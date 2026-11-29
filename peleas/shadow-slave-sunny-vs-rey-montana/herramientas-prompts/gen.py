@@ -251,11 +251,8 @@ REFS = [
 # ---- v13 · Hojas de poses del bloque A (REF-68 a REF-71): poses de piloto-bloque-a/poses.md (director-accion),
 # bloque de formato de produccion/inventario-visual.md y bloque de ficha de cada personaje, copiados tal cual.
 FORMATO_POSES = B2(R + '/produccion/inventario-visual.md', 'Bloque de formato')
-LARVA_SAFE = 'a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, '
-LARVA_B = {
- 'LARVA-F1': LARVA_SAFE + 'wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging',
- 'LARVA-F2': LARVA_SAFE + 'wearing ragged clothing, crouched low on all fours, fast and tense',
-}
+# v14: el director de arte dejó LARVA-F1 y LARVA-F2 como bloques seguros en §17 de la ficha; se copian tal cual también en las variantes
+LARVA_B = {k: CH[k][1] for k in ('LARVA-F1', 'LARVA-F2')}
 SUNNY_TRAPOS = "Sunny's feet wrapped in dirty brown cloth rags tied with cord in every pose, exactly as in the reference character sheet."
 _C1L = 'warm bonfire light from the front and from below, only a thin cold blue rim of moonlight on the edges, the moon behind the camera'
 def _ch(cid): return CH[cid][1]
@@ -295,7 +292,7 @@ POSE_L3 = ('pose sheet of one action of a single character, Sunny under a shower
   'Light in every pose: cold blue moonlight and churning orange firelight. ' + FORMATO_POSES + ', ' + STYLE + ', 16:9')
 _L4_HEAD = ('pose sheet of one action of a single figure, a fallen figure changing shape in silhouette, becoming a humanoid larval creature, unsettling but not graphic, nothing graphic. ')
 _L4_CH = ('Poses 1 and 2: ' + _ch('CORPULENTO-F1').replace(' with dark stains along the tear', '') + '. '
-  'From pose 3 on: ' + LARVA_B['LARVA-F1'] + '. '
+  'From pose 3 on: ' + _ch('LARVA-F1') + '. '
   'Camera in every pose: high angle looking down, medium distance, full body. '
   'Every pose is a black silhouette backlit by cold moonlight: only the outline and the size change, never the inside. '
   'The bald head, the ragged grey tunic, worn in every pose, and the iron shackles with the chain always trailing to the same side never change. ')
@@ -345,7 +342,7 @@ NEW = [
  ('N-L3', 2, 'Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)', 'peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L3» + produccion/inventario-visual.md «Bloque de formato» + ' + SRC('sunny') + ' (SUNNY-F1)', POSE_L3,
   'Adjuntar como referencia de imagen: REF-03 y REF-17. Cuatro poses, L3-1 a L3-4, cámara C3 en contrapicado; las rocas no van en la hoja (son el fondo y FX-06). Archivo: `ref-70-sunny-poses-ba-rocas-v1.png`.'),
  ('N-L4', 8, 'Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)', 'peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L4» + produccion/inventario-visual.md «Bloque de formato» + ' + SRC('larva-rey-montana') + ' §17 «Hoja de poses L4» + ' + SRC('esclavo-corpulento') + ' (CORPULENTO-F1)', POSE_L4,
-  'Adjuntar como referencia de imagen: REF-36 y REF-15 v5. Cinco poses, L4-1 a L4-5, cámara C2 en picado y a contraluz de luna. Es la última de la cola por el riesgo con el filtro. Siguiendo las reglas de §17 de la ficha de la larva, el bloque de `LARVA-F1` no se copia tal cual: lleva «burst» y «split», que §17 prohíbe, y se usa el de la variante segura v2b de `BA-P9`. Al bloque del corpulento se le quitan las manchas («sin manchas», §17). Archivo: `ref-71-larva-rey-montana-poses-ba-v1.png`.'),
+  'Adjuntar como referencia de imagen: REF-36 y REF-15 v5. Cinco poses, L4-1 a L4-5, cámara C2 en picado y a contraluz de luna. Es la última de la cola por el riesgo con el filtro. Sigue las reglas de §17 de la ficha de la larva: `LARVA-F1` va tal cual (bloque seguro de la ficha, v14) y al bloque del corpulento se le quitan las manchas («sin manchas», §17). Archivo: `ref-71-larva-rey-montana-poses-ba-v1.png`.'),
  ('N-MONT-DIA', 15, 'Montaña negra · de día (caps. 8–9)', ES('montana-negra') + ' §9 «Fondo limpio · de día · caps. 8–9»', sheet(E+'montana-negra.md', 'Fondo limpio · de día · caps. 8–9'), None),
 ]
 # Prompts rechazados por Higgsfield: se guarda el original y se da una variante segura.
@@ -532,8 +529,9 @@ SAFE['BA-P6'] = {
  'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, a long bone claw in silhouette held up in the air, lit from the front by the campfire, nothing falling yet',
 }
 for _sid in ['BB-P1', 'BB-P2', 'BB-P3', 'BB-P4', 'BB-P5', 'BB-P6', 'BC-P2', 'BC-P3', 'BC-P5']:
-    SAFE[_sid] = {'char_block': LARVA_B}
+    SAFE[_sid] = {'char_block': LARVA_B, 'sobra': True}
 SAFE['BC-P5']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in black ink')]
+SAFE['BC-P5'].pop('sobra')  # cambia también el golpe: se mantiene
 SAFE['BC-P4']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in black ink')]
 for _v in SAFE.values():
     _v['char_textsub'] = NO_STAINS
@@ -555,7 +553,7 @@ COMP = {
  'BA-P1': {'ver': 'v4', 'cam': 'REF-65',
    'imgs': [('REF-03',), ('REF-36',), ('REF-38',), ('REF-37',), ('REF-69', 'L2-1'), ('REF-65',)],
    'chars': ['SUNNY-F1', 'CORPULENTO-F1', 'PRISIONEROS-F1', 'SOLDADOS-F1'],
-   'act': 'wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 5, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the prisoners of image 3 pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers of image 4 on foot walking among the prisoners handing out water',
+   'act': 'wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 5, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, both facing the camera or in three-quarter view toward it, not seen from behind, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the prisoners of image 3 pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers of image 4 on foot walking among the prisoners handing out water',
    'scale': 'Sunny short and slight next to the huge burly man, the prisoners and soldiers at the same human scale',
    'axis': 'camera from the bonfire toward the rock wall; Sunny on the right of the burly man, the chain running from Sunny to the left toward him',
    'extra': "No riders and no horses in the camp. Sunny's feet out of frame. Every prisoner is linked by the long iron chain. Only one young man with messy black hair in the scene: Sunny; the other prisoners are older, grey-haired, bearded or hooded."},
@@ -618,7 +616,7 @@ COMP = {
    'imgs': [('REF-36',), ('REF-15',), ('REF-71', 'L4-1'), ('REF-66',)],
    'fin': ('REF-71', 'L4-5'),
    'chars': ['CORPULENTO-F1'], 'chars_fin': ['LARVA-F1'],
-   'block': {'CORPULENTO-F1': lambda t: t.replace(' with dark stains along the tear', '') + ', lying still, face down', 'LARVA-F1': lambda t: LARVA_B['LARVA-F1']},
+   'block': {'CORPULENTO-F1': lambda t: t.replace(' with dark stains along the tear', '') + ', lying still, face down'},
    'act': 'medium shot, high angle looking down: a fallen figure in the pose of image 3, lying still face down as a dark silhouette on the trampled snow on the right of the frame, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
    'act_fin': 'medium shot, high angle looking down: the same figure in the pose of image 3, half risen, slow and dazed, head tilted, as a dark silhouette on the right of the frame, becoming a humanoid larval creature, unsettling but not graphic, bone spikes rising along the spine as clear dark shapes, long claws as clear dark shapes, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
    'scale': 'the figure at the size of the burly man, slightly larger once half risen',
@@ -629,7 +627,7 @@ COMP = {
  'BA-P10': {'ver': 'v3', 'cam': 'REF-66',
    'imgs': [('REF-03',), ('REF-20',), ('REF-01',), ('REF-68', 'L1-4'), ('REF-66',)],
    'chars': ['SUNNY-F1', 'REY-F2'],
-   'act': 'close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying something just out of frame to the right; far in the background, out of focus, the Mountain King in the pose of image 4 as a dark silhouette wrecking the far end of the stone platform',
+   'act': 'close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying the larva just out of frame to the right, the larva never in frame; far in the background, out of focus, the Mountain King in the pose of image 4 as a dark silhouette wrecking the far end of the stone platform',
    'scale': 'the monster small in the far background but clearly huge against the bonfire',
    'axis': 'reverse view from the foot of the rock wall toward the bonfire and the abyss; Sunny on the left of the frame, on the left of the burly man\'s body out of frame',
    'light': 'orange bonfire light on his face, cold moon backlight from the abyss behind him',
@@ -698,7 +696,7 @@ def render_old(sh):
     v2 = V2.get(sid)
     L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **{vold(sid)}**' + (' (corregida en la revisión 2' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
-        L.append(f'- **Archivo que entrega Luis:** `sunny-rey-{sid}-{vold(sid)}.png`' + (f' (o `sunny-rey-{sid}-{vold(sid)}b.png` si usa la variante)' if sid in SAFE else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
+        L.append(f'- **Archivo que entrega Luis:** `sunny-rey-{sid}-{vold(sid)}.png`' + (f' (o `sunny-rey-{sid}-{vold(sid)}b.png` si usa la variante)' if sid in SAFE and not SAFE[sid].get('sobra') else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     if refs:
         ok = sum(1 for r in refs if r in APROB)
         L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
@@ -778,11 +776,11 @@ def render_old(sh):
     sv = SAFE.get(sid)
     if sv:
         ver = vold(sid)
-        L += ['', sv.get('head_main', f'**Imagen** · {ver} · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura {ver}b de debajo.'), '```', img, '```']
+        L += ['', (f'**Imagen** · {ver}. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.' if sv.get('sobra') else sv.get('head_main', f'**Imagen** · {ver} · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura {ver}b de debajo.')), '```', img, '```']
         merged = dict(base); merged.update(sv)
         for k in ('char_textsub',):
             merged[k] = base.get(k, []) + sv.get(k, [])
-        L += ['', sv.get('head_alt', f'**Imagen · variante segura {ver}b** (archivo `sunny-rey-{sid}-{ver}b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.'), '```', compose(merged, st_raw), '```']
+        L += ['', (f'**Imagen · variante segura {ver}b · Sobra desde la v14 (2026-11-29):** el prompt de arriba ya lleva el bloque seguro de la larva, así que esta variante no hace falta generarla. Se deja solo como historial.' if sv.get('sobra') else sv.get('head_alt', f'**Imagen · variante segura {ver}b** (archivo `sunny-rey-{sid}-{ver}b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.')), '```', compose(merged, st_raw), '```']
     else:
         L += ['', '**Imagen**', '```', img, '```']
     if tag == 'V':
@@ -799,7 +797,7 @@ def render_comp(sh):
     ver = version(sid)
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `sunny-rey-{sid}` · {dur} s · {tagtxt}', '']
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v14 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
     L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}`' + (f' y el fotograma final `{archivo_fin(sid)}`' if c.get('fin') else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     imgs = c['imgs']
     ok = sum(1 for i in imgs if i[0] in APROB)
@@ -814,7 +812,7 @@ def render_comp(sh):
     cite = ['fases ' + ', '.join(f'`{CHNAME.get(x, x)}`' for x in c['chars'] + c.get('chars_fin', []))]
     fx_all = c.get('fx', []) + ([FX_EDICION] if FX_EDICION in fxs else [])
     if fx_all: cite.append('efectos ' + ', '.join(f'`{f}` ({FX[f][0]})' + (' **en edición, no va en el prompt**' if f == FX_EDICION else '') for f in fx_all))
-    L.append('- **Bloques copiados:** ' + '; '.join(cite) + '.' + (' En `REY-F1` se quita «falling among a shower of rocks and ice»: la pose es un bulto quieto.' if 'REY-F1' in c['chars'] else '') + (' En el fotograma final, `LARVA-F1` va con el bloque de la variante segura y el corpulento sin manchas, según §17 de la ficha de la larva.' if sid == 'BA-P9' else ''))
+    L.append('- **Bloques copiados:** ' + '; '.join(cite) + '.' + (' En `REY-F1` se quita «falling among a shower of rocks and ice»: la pose es un bulto quieto.' if 'REY-F1' in c['chars'] else '') + (' El corpulento va sin manchas, según §17 de la ficha de la larva; `LARVA-F1`, tal cual.' if sid == 'BA-P9' else ''))
     if FX_EDICION in fxs:
         L.append('- **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.')
     if narr and narr != '—':

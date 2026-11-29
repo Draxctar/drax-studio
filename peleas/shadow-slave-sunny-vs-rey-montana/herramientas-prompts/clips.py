@@ -96,7 +96,7 @@ def render_clip(c):
         safe_txt = SAFE[fs]['motion'].replace(' ' + KEEP, '')
     if fs in COMP and COMP[fs].get('motion') and len(c['rows']) == 1:
         safe_txt = None  # v13: el prompt vigente ya es el de la composición, sin riesgo
-    if fs in SAFE and fs not in COMP:
+    if fs in SAFE and fs not in COMP and not SAFE[fs].get('sobra'):
         L.append(f'- **Si la imagen salió con la variante segura** (`sunny-rey-{fs}-{version(fs)}b.png`), úsala como fotograma inicial' + (' con el prompt seguro de debajo.' if safe_txt else ' con el mismo prompt.'))
     if safe_txt:
         L += ['', f'**Prompt** · Posible rechazo del filtro (2026-11-29). Se deja como está.', '```', prompt(c), '```', '',
@@ -135,7 +135,7 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v13 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v14 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',

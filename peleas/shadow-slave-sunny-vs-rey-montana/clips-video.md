@@ -1,6 +1,6 @@
 # Clips de video · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v13 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v14 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
 
 ## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)
 
@@ -148,7 +148,6 @@ The fallen figure stirs in silhouette, its back arches, a crest of bone spikes r
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BB-P1` 0,5–4,5 s (se descarta el arranque).
-- **Si la imagen salió con la variante segura** (`sunny-rey-BB-P1-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 The larva rises slowly from the snow, head hanging, joints clicking, the chain between them pulling taut; handheld camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
@@ -163,7 +162,6 @@ The larva rises slowly from the snow, head hanging, joints clicking, the chain b
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BB-P2` 0,5–3,5 s (se descarta el arranque).
-- **Si la imagen salió con la variante segura** (`sunny-rey-BB-P2-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 Sunny circles the larva fast and low, the chain whipping around its body in loops; fast tracking camera following him, speed lines. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
@@ -179,7 +177,6 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BB-P3` 0,5–3,5 s; `BB-P4` 1 s desde el tirón (cuadro de contacto).
 - **Golpe clave** (modelo mejor): `BB-P4`.
-- **Si la imagen salió con la variante segura** (`sunny-rey-BB-P3-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 Sunny loops the short chain between his shackles over the larva's head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, full color throughout. Static low camera until a sharp jolt on the pull. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
@@ -194,7 +191,6 @@ Sunny loops the short chain between his shackles over the larva's head and spins
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BB-P5` 0,5–3,5 s (se descarta el arranque).
-- **Si la imagen salió con la variante segura** (`sunny-rey-BB-P5-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 Sunny holds still with clenched teeth, trembling with effort; out of focus behind him the claws scrape the air, slow down and stop; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
@@ -229,7 +225,6 @@ Four dark shapes stir and rise in silhouette against the fire, bone spikes and c
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BC-P2` 0,5–3,5 s (se descarta el arranque).
-- **Si la imagen salió con la variante segura** (`sunny-rey-BC-P2-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 Shifty mutters a frantic prayer and stumbles back onto his backside, the larva crouched in front of him; handheld camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
@@ -243,7 +238,6 @@ Shifty mutters a frantic prayer and stumbles back onto his backside, the larva c
 - **Duración:** ideal 6 s; alternativa 8 s.
 - **Tramo que monta el editor:** `BC-P3` 0,5–1,5 s, termina antes del contacto; `BC-P4` 1 s desde el tajo (contacto); `BC-P5` 2,5–5,5 s, la ráfaga.
 - **Golpe clave** (modelo mejor): `BC-P4`.
-- **Si la imagen salió con la variante segura** (`sunny-rey-BC-P3-v1b.png`), úsala como fotograma inicial con el mismo prompt.
 
 ```
 A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, full color throughout, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
