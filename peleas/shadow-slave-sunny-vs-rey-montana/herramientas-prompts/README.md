@@ -15,7 +15,7 @@ Reescribe `../prompts.md` y `../clips-video.md`. Si existe `/mnt/project-files/d
 
 - `shots.py`: un plano por línea `s(...)`, en orden de montaje: acción en inglés, fases, golpes, escenario, objetos, efectos, luz y movimiento.
 - `gen.py`: qué bloque de cada ficha se copia para cada fase, escenario y objeto, las hojas de referencia y su orden, y cómo se compone cada plano.
-- `clips.py`: los 51 clips de video en el orden del editor (lee la tabla de `../presupuesto-video.md`), con los prompts propios de los 13 clips compartidos.
+- `clips.py`: los clips de video en el orden del editor (lee la tabla de `../presupuesto-video.md`), con los prompts propios de los clips compartidos.
 - `build.py`: la cabecera (recuentos, reglas, pendientes) y la escritura de los dos archivos.
 - `blocks.py` y `sb.py`: leen los bloques de las fichas y la tabla del storyboard.
 

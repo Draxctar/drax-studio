@@ -47,13 +47,13 @@ The long many-jointed arm rises slowly above the camp, joints unfolding one by o
 
 ---
 
-## Los 51 clips, en el orden del editor
+## Los 53 clips, en el orden del editor
 
-**68 planos [VIDEO] en 51 clips:** 13 clips dan 30 planos y 38 planos van en su propio clip. **Golpes clave** (modelo mejor): C02, C03, C07, C11, C27, C28, C33, C42, C46, C50. Duración ideal: 4 s: 32 clips, 5 s: 12 clips, 6 s: 3 clips, 8 s: 4 clips.
+**68 planos [VIDEO] en 53 clips:** 13 clips dan 28 planos y 40 planos van en su propio clip. **Golpes clave** (modelo mejor): C02, C03, C07, C11, C27, C28, C33, C42, C46, C50. Duración ideal: 4 s: 34 clips, 5 s: 14 clips, 6 s: 3 clips, 8 s: 2 clips.
 
 **Cómo están hechos:**
 - Un único prompt por clip, en inglés y sin nada propio de un modelo, para pegarlo igual en los tres. Las duraciones van fuera del prompt: elige la ideal o la alternativa según el modelo.
-- Los clips de un solo plano usan el prompt de imagen a video de ese plano en `prompts.md`, sin cambios. Los 13 compartidos llevan un prompt que pide toda la acción de sus planos en el orden en que se montan, sin cambiar de cámara.
+- Los clips de un solo plano usan el prompt de imagen a video de ese plano en `prompts.md`, sin cambios. Los compartidos llevan un prompt que pide toda la acción de sus planos en el orden en que se montan, sin cambiar de cámara.
 - Todos terminan con: `Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech`. El audio que genere el modelo no se usa (ver `presupuesto-video.md` §4).
 - El fotograma inicial es siempre la imagen del primer plano del clip; se genera antes, con las hojas que se indican.
 
@@ -421,20 +421,35 @@ The head snaps toward the sound before the body moves, the five milky eyes stay 
 Sunny whirls the chain noose over his head faster and faster, the links whistling, speed lines; the camera follows him slightly. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
-### C27 · `BE-P10` + `BE-P11` + `BE-P12` · **GOLPE CLAVE**
+### C27 · `BE-P10` + `BE-P11` · **GOLPE CLAVE**
 
-- **Planos que salen de él:** N.º 59 `BE-P10` (2 s), N.º 60 `BE-P11` (1 s), N.º 61 `BE-P12` (4 s).
+- **Planos que salen de él:** N.º 59 `BE-P10` (2 s), N.º 60 `BE-P11` (1 s).
 - **Fotograma inicial:** la imagen de N.º 59 `sunny-rey-BE-P10` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
-- **Duración:** ideal 8 s; alternativa 10 s.
-- **Tramo que monta el editor:** `BE-P10` 0,5–2,5 s; `BE-P11` 1 s desde que el lazo toca el cuello, recortado al 115 %; `BE-P12` 3,5–7,5 s.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P10` 0,5–2,5 s; `BE-P11` 2,5–3,5 s: 1 s desde que el lazo toca el cuello, recortado al 115 %.
 - **Golpe clave** (modelo mejor): `BE-P11`.
-- **Nota:** Shifty, Scholar y el carro no salen en la imagen de `BE-P10`; el prompt los descubre al abrir el plano. Es el riesgo medio que anota el editor.
 
 ```
-The chain noose sails through the air in a long arc toward the monster's ankle, like a fisherman's net, and the monster jerks back at the last instant; the camera follows the noose. The loop drops over the monster's neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame, sharp camera jolt. Then the camera holds wide: the monster scrapes clumsily at the chain around its neck with its long claws and cannot grip it, and the cart at the other end of the chain creaks an inch forward, Shifty and Scholar straining at it. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+The chain noose sails through the air in a long arc toward the monster's ankle, like a fisherman's net, and the monster jerks back at the last instant; the camera follows the noose. Then the loop drops over the monster's neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C27b · `BE-P12`
+
+- **Planos que salen de él:** N.º 61 `BE-P12` (4 s).
+- **Fotograma inicial:** la imagen de N.º 61 `sunny-rey-BE-P12` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BE-P12` 0,5–4,5 s; parte de su propia imagen (el Rey con el lazo, Shifty, Scholar y el carro).
+
+```
+The monster scrapes at the chain with its long claws and cannot grip it, the cart behind creaks an inch forward; static wide camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C28 · `BF-P1` + `BF-P3` + `BF-P6` · **GOLPE CLAVE**
@@ -737,19 +752,32 @@ The monster lumbers forward through the circles of moonlight, leaning on its lon
 A few dark droplets land on the marble and sink into the stone until the surface is spotless again; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
-### C50 · `BK-P12` + `BK-P13` + `BK-P14` · **GOLPE CLAVE**
+### C50b · `BK-P12`
 
-- **Planos que salen de él:** N.º 145 `BK-P12` (3 s), N.º 146 `BK-P13` (2 s), N.º 147 `BK-P14` (2 s).
+- **Planos que salen de él:** N.º 145 `BK-P12` (3 s).
 - **Fotograma inicial:** la imagen de N.º 145 `sunny-rey-BK-P12` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
-- **Duración:** ideal 8 s; alternativa 10 s.
-- **Tramo que monta el editor:** `BK-P12` 0,5–3,5 s, recortado al 115 %; `BK-P13` 3,5–5,5 s; `BK-P14` 1,5 s desde el tirón, después de los 12 fot. de negro que pone edición; la tinta que se disipa da la entrada de BK-P15.
-- **Golpe clave** (modelo mejor): `BK-P14`.
-- **Nota:** La imagen de `BK-P12` no lleva al Rey (solo las sombras y los círculos), y el editor recorta `BK-P12` al 115 % de este clip. Por eso el prompt pide un retroceso lento de cámara que lo descubra. **Editor:** si prefieres el plano fijo, que el fotograma inicial sea la imagen de `BK-P13` (N.º 146) y quito el retroceso.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BK-P12` 0,5–3,5 s; parte de su propia imagen (las sombras despiertan, sin el Rey).
 
 ```
-The black shadows around the circles of moonlight thicken and rise from the floor, their edges rippling with a faint violet glow, while the camera pulls back slowly to show the monster standing in the hall. Black ink tentacles with violet edges lash up from the floor and coil around its four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, one black and white impact frame, camera shake on the pull. Static low camera otherwise. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+The black shadows around the circles thicken and rise from the floor, their edges rippling with a faint violet glow; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C50 · `BK-P13` + `BK-P14` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 146 `BK-P13` (2 s), N.º 147 `BK-P14` (2 s).
+- **Fotograma inicial:** la imagen de N.º 146 `sunny-rey-BK-P13` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BK-P13` 0,5–2,5 s; el clip arranca desde la imagen de BK-P13; `BK-P14` 2,5–4 s: 1,5 s desde el tirón, después de los 12 fot. de negro que pone edición; la tinta que se disipa da la entrada de BK-P15.
+- **Golpe clave** (modelo mejor): `BK-P14`.
+
+```
+Black ink tentacles with violet edges lash up from the floor and coil around the monster's four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, one black and white impact frame, camera shake on the pull. Static low camera otherwise. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C51 · `BL-P5`

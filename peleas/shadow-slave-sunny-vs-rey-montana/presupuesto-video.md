@@ -47,11 +47,13 @@ El orden es el del montaje, empezando por el bloque A, y `BL-P5` (el látigo de 
 
 **Golpes clave:** 10 planos en 10 clips, para el modelo mejor: C02, C03, C07, C11, C27, C28, C33, C42, C46 y C50. Son los ocho golpes con FX-01, el despliegue del Rey y el arrastre del carro. Todos los planos que comparten clip con un golpe clave van con el modelo mejor.
 
-En total son **51 clips para los 68 planos**: 13 clips dan 30 planos y 38 planos van cada uno en su propio clip. Los clips por duración ideal son:
-- 4 s: 32 clips;
-- 5 s: 12 clips;
+En total son **53 clips para los 68 planos**: 13 clips dan 28 planos y 40 planos van cada uno en su propio clip. Los clips por duración ideal son:
+- 4 s: 34 clips;
+- 5 s: 14 clips;
 - 6 s: 3 clips;
-- 8 s: 4 clips.
+- 8 s: 2 clips.
+
+C27 y C50 se partieron en dos (C27b y C50b); el motivo está en el punto 3.
 
 | Clip | N.º | ID | Plan | Clip ideal | Alternativa | Tramo que se monta | Comparte clip | Golpe clave |
 |---|---|---|---|---|---|---|---|---|
@@ -88,9 +90,9 @@ En total son **51 clips para los 68 planos**: 13 clips dan 30 planos y 38 planos
 | C24 | 56 | `BE-P7` | 2 s | 4 s | 5 s | 0,5–2,5 s (se descarta el arranque) | No |  |
 | C25 | 57 | `BE-P8` | 2 s | 4 s | 5 s | 0,5–2,5 s (se descarta el arranque) | No |  |
 | C26 | 58 | `BE-P9` | 3 s | 4 s | 5 s | 0,5–3,5 s (se descarta el arranque) | No |  |
-| C27 | 59 | `BE-P10` | 2 s | 8 s | 10 s | 0,5–2,5 s | C27, con `BE-P11`, `BE-P12` |  |
-| C27 | 60 | `BE-P11` | 1 s | ↑ | ↑ | 1 s desde que el lazo toca el cuello, recortado al 115 % | C27, con `BE-P10`, `BE-P12` | sí |
-| C27 | 61 | `BE-P12` | 4 s | ↑ | ↑ | 3,5–7,5 s | C27, con `BE-P10`, `BE-P11` |  |
+| C27 | 59 | `BE-P10` | 2 s | 4 s | 5 s | 0,5–2,5 s | C27, con `BE-P11` |  |
+| C27 | 60 | `BE-P11` | 1 s | ↑ | ↑ | 2,5–3,5 s: 1 s desde que el lazo toca el cuello, recortado al 115 % | C27, con `BE-P10` | sí |
+| C27b | 61 | `BE-P12` | 4 s | 5 s | 6 s | 0,5–4,5 s; parte de su propia imagen (el Rey con el lazo, Shifty, Scholar y el carro) | No |  |
 | C28 | 62 | `BF-P1` | 3 s | 8 s | 10 s | 0,5–3,5 s | C28, con `BF-P3`, `BF-P6` |  |
 | C28 | 64 | `BF-P3` | 3 s | ↑ | ↑ | 4–7 s (mismo detalle, otro tramo) | C28, con `BF-P1`, `BF-P6` |  |
 | C28 | 67 | `BF-P6` | 1 s | ↑ | ↑ | 7–8 s: desde que la rueda vence (cuadro de contacto) | C28, con `BF-P1`, `BF-P3` | sí |
@@ -119,9 +121,9 @@ En total son **51 clips para los 68 planos**: 13 clips dan 30 planos y 38 planos
 | C47 | 136 | `BK-P3` | 4 s | 5 s | 6 s | 0,5–4,5 s (se descarta el arranque) | No |  |
 | C48 | 141 | `BK-P8` | 4 s | 5 s | 6 s | 0,5–4,5 s (se descarta el arranque) | No |  |
 | C49 | 142 | `BK-P9` | 3 s | 4 s | 5 s | 0,5–3,5 s (se descarta el arranque) | No |  |
-| C50 | 145 | `BK-P12` | 3 s | 8 s | 10 s | 0,5–3,5 s, recortado al 115 % | C50, con `BK-P13`, `BK-P14` |  |
-| C50 | 146 | `BK-P13` | 2 s | ↑ | ↑ | 3,5–5,5 s | C50, con `BK-P12`, `BK-P14` |  |
-| C50 | 147 | `BK-P14` | 2 s | ↑ | ↑ | 1,5 s desde el tirón, después de los 12 fot. de negro que pone edición; la tinta que se disipa da la entrada de BK-P15 | C50, con `BK-P12`, `BK-P13` | sí |
+| C50b | 145 | `BK-P12` | 3 s | 4 s | 5 s | 0,5–3,5 s; parte de su propia imagen (las sombras despiertan, sin el Rey) | No |  |
+| C50 | 146 | `BK-P13` | 2 s | 5 s | 6 s | 0,5–2,5 s; el clip arranca desde la imagen de BK-P13 | C50, con `BK-P14` |  |
+| C50 | 147 | `BK-P14` | 2 s | ↑ | ↑ | 2,5–4 s: 1,5 s desde el tirón, después de los 12 fot. de negro que pone edición; la tinta que se disipa da la entrada de BK-P15 | C50, con `BK-P13` | sí |
 | C51 | 10 | `BL-P5` | 3 s | 4 s | 5 s | 0,5–3,5 s (se descarta el arranque) | No |  |
 ---
 
@@ -136,13 +138,13 @@ Hay 13 clips que dan más de un plano. En todos, la acción es seguida y la cám
 | C11 | `BC-P3` + `BC-P4` + `BC-P5` | La larva salta, Héroe la decapita y sigue con las demás | Medio: la silueta de Héroe tiene que mantenerse estable |
 | C18 | `BD-P5` + `BD-P6` | El tajo y luego la hoja que resbala, recortada al 120 % | Medio: el detalle puede verse blando; si es así, se genera aparte un clip de 4 s |
 | C23 | `BE-P5` + `BE-P6` | Héroe esquiva, sale volando y cae de pie | Bajo |
-| C27 | `BE-P10` + `BE-P11` + `BE-P12` | El lazo vuela, cae en el cuello (recortado al 115 %) y las garras no lo encuentran | Medio |
+| C27 | `BE-P10` + `BE-P11` | El lazo vuela y cae en el cuello (recortado al 115 %). **Decisión del editor:** el clip se parte en dos. La imagen de BE-P10 no lleva a Shifty, a Scholar ni el carro, que salen en BE-P12; si el modelo tuviera que inventarlos, se perdería la continuidad. BE-P12 va en su propio clip, C27b | Bajo |
 | C28 | `BF-P1` + `BF-P3` + `BF-P6` | El mismo detalle de las ruedas en tres tramos; en el montaje se intercalan con BF-P2, BF-P4 y BF-P5 | Bajo |
 | C39 | `BG-P10` + `BG-P11` | El resbalón y la caída; el clip se corta antes del choque | Bajo |
 | C40 | `BH-P3` + `BH-P4` | Un solo gesto: saca la espada y baja la hoja, que queda fuera de cuadro | Medio: la pierna no debe verse |
 | C42 | `BI-P11` + `BI-P12` | Sunny se gira y el golpe lo estrella contra la pared, sin que se vea a Héroe | Bajo |
 | C44 | `BJ-P5` + `BJ-P9` | Principio y final del mismo detalle de la palma: la campana aparece, se sostiene y se deshace. En el montaje los separan BJ-P6 a BJ-P8 | Bajo |
-| C50 | `BK-P12` + `BK-P13` + `BK-P14` | Las sombras despiertan (recortadas al 115 %), atrapan y tiran. El último segundo, la tinta que se disipa, sirve de entrada a BK-P15 (que es fija) | Medio |
+| C50 | `BK-P13` + `BK-P14` | **Decisión del editor:** el clip arranca desde la imagen de BK-P13, en la que ya están el Rey y los tentáculos, en lugar de retroceder la cámara desde BK-P12 para descubrir al Rey (riesgo alto: el modelo tendría que inventarlo). BK-P12, las sombras que despiertan sin el Rey, va en su propio clip, C50b. Los tentáculos atrapan y tiran; el último segundo, la tinta que se disipa, sirve de entrada a BK-P15 (que es fija) | Medio |
 
 **No se reutilizan entre bloques:**
 - **Los giros de cabeza del Rey** (`BE-P8`, `BF-P8`, `BG-P6`): `BF-P8` lleva el lazo en el cuello y `BG-P6` cambia de fase y de luz.
