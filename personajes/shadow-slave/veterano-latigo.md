@@ -34,12 +34,12 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 |---|---|---|---|
 | Capa de piel | Capa de oficial | Piel gruesa pardo grisácea, larga hasta media pantorrilla en él, cerrada con un cordón de cuero | [✓ cap. 8]; color y cierre [◇]. Ver [capa-piel-botas](../../objetos/shadow-slave/capa-piel-botas.md) |
 | Coraza | Coraza de cuero | Como la de los soldados, más gastada, con una **placa de bronce verdigrís** en el pecho como insignia de oficial | Soldado imperial [✓ cap. 2]; insignia [◇] |
-| Túnica | Túnica imperial | Verde bronce oscuro, más gastada que la de Héroe | [◇] |
+| Túnica | Túnica imperial | Verde oliva oscuro, más gastada que la de Héroe | [◇ decisión de Luis 2026-11-29] |
 | Botas | Botas de cuero de oficial | Cuero oscuro engrasado, hasta media pantorrilla, con cordones; mejores que las de nadie | [✓ cap. 8]; diseño [◇] |
 | Látigo | Látigo de cuero | Enrollado al cinto, a la derecha | [✓ cap. 2]. Ver [latigo-veterano](../../objetos/shadow-slave/latigo-veterano.md) |
 | Espada | Espada corta imperial | Al cinto, a la izquierda | Tenía espada [✓ datos PDF §6]. Ver [espada-corta-imperial](../../objetos/shadow-slave/espada-corta-imperial.md) |
 
-| Caballo | Caballo de soldado | Pardo oscuro, silla sencilla, manta verde bronce | Va a caballo [✓ cap. 2]; color [◇] |
+| Caballo | Caballo de soldado | Pardo oscuro, silla sencilla, manta verde oliva | Va a caballo [✓ cap. 2]; color [◇] |
 
 ### Fase 2 · Moribundo (cap. 8) · `VETERANO-F2`
 Tendido en la nieve, sin capa ni botas una vez que Sunny se las quita [✓ cap. 8]. **Siempre fuera de cuadro o en silueta**; lo que se ve es la capa y las botas pasando a manos de Sunny.
@@ -59,10 +59,10 @@ Tendido en la nieve, sin capa ni botas una vez que Sunny se las quita [✓ cap. 
 | Espada corta (rota en el cap. 8) | Caps. 2–8 | [espada-corta-imperial](../../objetos/shadow-slave/espada-corta-imperial.md), [espada-rota](../../objetos/shadow-slave/espada-rota.md) |
 
 ## 8. Color
-Usa el **verde bronce imperial** de los soldados, más apagado, y el pardo de la capa [◇].
+Usa el **verde oliva imperial** de los soldados, más apagado, y el pardo de la capa [◇; oliva: decisión de Luis 2026-11-29].
 | Uso | Color | Hex |
 |---|---|---|
-| Túnica | Verde bronce apagado | `#3A5A52` |
+| Túnica | Verde oliva apagado (medido en REF-35) | `#423F35` |
 | Insignia | Bronce verdigrís | `#4E8A7A` |
 | Capa | Pardo grisáceo | `#6B5B4B` |
 | Botas | Cuero oscuro | `#3B2A20` |
@@ -132,7 +132,7 @@ the veteran officer: a burly weathered soldier with a thick neck and strong arms
 
 **Vestuario fase 1**
 ```
-fully clothed in a heavy grey-brown fur cloak to mid-calf tied at the throat with a leather cord, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green wool tunic, sturdy dark greased leather officer's boots laced to mid-calf, a coiled leather whip on the right hip, a short sword on the left hip
+fully clothed in a heavy grey-brown fur cloak to mid-calf tied at the throat with a leather cord, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green wool tunic, sturdy dark greased leather officer's boots laced to mid-calf, a coiled leather whip on the right hip, a short sword on the left hip
 ```
 
 **Objetos**
@@ -142,12 +142,12 @@ a coiled braided leather whip; a plain imperial short sword with a bronze crossg
 
 **Descripción completa · fase 1**
 ```
-the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket
+the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket
 ```
 
 **Fase 2 · tendido, en silueta** (`VETERANO-F2`; siempre fuera de cuadro o en silueta [✓ cap. 8; tratamiento ◇])
 ```
-the dark silhouette of a burly grey-haired soldier lying motionless on his side in the trampled snow at night, fully clothed in a worn brown leather cuirass and a faded bronze-green tunic, no cloak, his face turned away from camera, his legs out of frame, backlit only by a distant campfire, nothing graphic
+the dark silhouette of a burly grey-haired soldier lying motionless on his side in the trampled snow at night, fully clothed in a worn brown leather cuirass and a faded dark olive green tunic, no cloak, his face turned away from camera, his legs out of frame, backlit only by a distant campfire, nothing graphic
 ```
 
 **Hoja de vistas**
@@ -162,4 +162,4 @@ character turnaround sheet, single character only, [descripción completa fase 1
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas fase 1, a caballo (REF-35): [`ref-35-veterano-latigo-v1.png`](referencias/ref-35-veterano-latigo-v1.png) | 2026-11-29 | Aprobada (el verde de la túnica y de la manta sale oliva: corregir a `#3E6F64` en edición, como el de Héroe) |
+| v1 | Hoja de vistas fase 1, a caballo (REF-35): [`ref-35-veterano-latigo-v1.png`](referencias/ref-35-veterano-latigo-v1.png) | 2026-11-29 | Aprobada. Su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29] |

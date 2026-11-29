@@ -1,6 +1,157 @@
 # Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v3 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v4 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+
+## Estado de las hojas
+
+Revisión del director de arte del 29 nov 2026. **43 aprobadas**, **11 por rehacer** y **10 sin hoja generada**, de 64. Los archivos aprobados están en el repositorio; las notas de las que van «con nota» están en cada ficha.
+
+### Aprobadas (43) · adjuntar este archivo, no volver a generar
+
+| Hoja | Qué es | Archivo |
+|---|---|---|
+| REF-02 | Rey de la Montaña · hoja de detalle de cabeza | `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png` |
+| REF-03 | Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1) | `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png` |
+| REF-05 | Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3) | `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png` |
+| REF-06 | Objeto · capa de piel y botas del veterano | `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png` |
+| REF-07 | Héroe · hoja de vistas, fase 1 (HEROE-F1) | `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png` |
+| REF-10 | Templo de la cima · exterior | `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png` |
+| REF-11 · con nota | Templo de la cima · interior | `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png` |
+| REF-12 | Campamento de la hoguera | `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png` |
+| REF-13 | Objeto · el carro y sus cuñas | `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png` |
+| REF-14 · con nota | Sunny · hoja de vistas, fase 4 herido (SUNNY-F4) | `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png` |
+| REF-16 · con nota | Sombras del dios · hoja de forma (SOMBRAS-F1 a F4) | `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png` |
+| REF-17 | Objeto · grilletes y cadena | `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png` |
+| REF-18 | Objeto · lazo de cadena | `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png` |
+| REF-19 · con nota | Objeto · Campana de Plata | `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png` |
+| REF-20 | Sunny · hoja de expresiones | `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png` |
+| REF-21 | Héroe · hoja de expresiones | `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png` |
+| REF-22 | Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2) | `personajes/shadow-slave/referencias/ref-22-erudito-f1-v1.png` |
+| REF-25 | Shifty · hoja de vistas, fase 1 (sirve para F2) | `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png` |
+| REF-31 · con nota | Cueva sin fuego · visión de Sunny | `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png` |
+| REF-32 | Refugio de roca | `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png` |
+| REF-34 · con nota | Ladera del derrumbe | `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png` |
+| REF-35 | Veterano del látigo · hoja de vistas | `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png` |
+| REF-37 · con nota | Soldados imperiales · hoja de grupo | `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png` |
+| REF-38 | Prisioneros de la caravana · hoja de grupo | `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png` |
+| REF-39 | Policía viejo · hoja de vistas | `personajes/shadow-slave/referencias/ref-39-policia-viejo-v1.png` |
+| REF-40 | Caballo blanco de Héroe · hoja de vistas | `personajes/shadow-slave/referencias/ref-40-caballo-blanco-heroe-v1.png` |
+| REF-41 | Bueyes del carro · hoja de vistas | `personajes/shadow-slave/referencias/ref-41-bueyes-carro-v1.png` |
+| REF-43 | Mundo real · A, parque | `escenarios/shadow-slave/referencias/ref-43-mundo-real-sunny-parque-v1.png` |
+| REF-44 · con nota | Mundo real · C, sala blindada | `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png` |
+| REF-46 · con nota | Montaña negra | `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png` |
+| REF-48 · con nota | Vacío de la evaluación | `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png` |
+| REF-50 | Cueva sin fuego · sin visión (negro de Héroe) | `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png` |
+| REF-51 · con nota | Templo · detalle del altar | `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png` |
+| REF-52 | Ladera del derrumbe · vista desde arriba (cap. 11) | `escenarios/shadow-slave/referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png` |
+| REF-53 · con nota | Objeto · llave de los grilletes | `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png` |
+| REF-55 | Objeto · espada corta imperial (la de Sunny, caps. 8–9) | `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png` |
+| REF-57 | Objeto · lanza imperial | `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png` |
+| REF-59 | Objeto · cantimploras | `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png` |
+| REF-60 · con nota | Objeto · las bayas rojas (veneno) | `objetos/shadow-slave/referencias/ref-60-bloodbane-v1.png` |
+| REF-61 · con nota | Objeto · anillos de los muertos | `objetos/shadow-slave/referencias/ref-61-anillos-muertos-v1.png` |
+| REF-62 · falta el visto bueno de Luis | Objeto · cuchillo y piedra de afilar de Héroe | `objetos/shadow-slave/referencias/ref-62-cuchillo-heroe-v1.png` |
+| REF-63 | Erudito (Scholar) · hoja de expresiones | `personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png` |
+| REF-64 | Shifty · hoja de expresiones | `personajes/shadow-slave/referencias/ref-64-shifty-expresiones-v1.png` |
+
+### Por rehacer (11) · prompt nuevo, ya corregido en la ficha
+
+#### REF-01 · Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)
+- **Fuente:** `personajes/shadow-slave/rey-de-la-montana.md §17 «Hoja de vistas · fase 2»` (el veredicto está en la tabla de referencias de la ficha).
+- **Usar la v1 como referencia de imagen:** Adjunta la v1 de REF-01 (la del PDF de Luis) como referencia de imagen: la ficha dice que ojos, pelaje, garras, manos, gusanos y babas están bien.
+
+```
+creature turnaround sheet, single creature only, the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, front view, three-quarter view, side view and back view, full body, strongly hunched forward with a tall hump between the shoulders, each long upper arm bending at three separate elbow joints like an insect leg, short thick legs only a third of its total height, a plain human silhouette beside it for scale, the creature exactly two and a half times as tall as the human, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-15 · Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)
+- **Fuente:** `personajes/shadow-slave/larva-rey-montana.md §17 «Hoja de vistas»` (el veredicto está en la tabla de referencias de la ficha).
+- **Usar la v1 como referencia de imagen:** Adjunta la v1 de REF-15 (la del PDF de Luis) como referencia de forma: la ficha dice que cuerpo, púas, boca, gusanos, grilletes y túnica están bien.
+
+```
+creature turnaround sheet, single creature only, a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-24 · Erudito (Scholar) · hoja de vistas, fase 3
+- **Fuente:** `personajes/shadow-slave/erudito.md §17 «Hoja de vistas · fase 3»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+character turnaround sheet, single character only, Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-27 · Shifty · hoja de vistas, fase 3
+- **Fuente:** `personajes/shadow-slave/shifty.md §17 «Hoja de vistas · fase 3»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-28 · Sendero de los peregrinos · momento A (tarde)
+- **Fuente:** `escenarios/shadow-slave/sendero-peregrinos.md §9 «Fondo limpio · A»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light, no people
+```
+
+#### REF-30 · Sendero de los peregrinos · momento C (luna)
+- **Fuente:** `escenarios/shadow-slave/sendero-peregrinos.md §9 «Fondo limpio · C»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air, no people
+```
+
+#### REF-33 · Refugio de roca · vista abajo (la plataforma)
+- **Fuente:** `escenarios/shadow-slave/refugio-roca.md §9 «Fondo limpio · vista abajo (visión de Sunny)»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon, no people
+```
+
+#### REF-36 · Prisionero corpulento · hoja de vistas
+- **Fuente:** `personajes/shadow-slave/esclavo-corpulento.md §17 «Hoja de vistas»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+character turnaround sheet, single character only, the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic clearly visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-45 · Camino empedrado
+- **Fuente:** `escenarios/shadow-slave/camino-empedrado.md §9 «Fondo limpio»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
+```
+
+#### REF-49 · Campamento · tras la masacre
+- **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio · tras la masacre»` (el veredicto está en la tabla de referencias de la ficha).
+
+```
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows, no people
+```
+
+#### REF-56 · Objeto · espada rota del veterano
+- **Fuente:** `objetos/shadow-slave/espada-rota.md §8` (el veredicto está en la tabla de referencias de la ficha).
+- **Usar la v1 como referencia de imagen:** Adjunta REF-55 (`objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`) como referencia de imagen: la guarda tiene que ser la recta de la espada imperial.
+
+```
+prop design sheet, the same plain imperial short sword as the approved reference, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel, snapped a hand's length above the crossguard, jagged bright break edge, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+### Sin generar todavía (10)
+
+El prompt de cada una está en la Parte 1.
+
+- **REF-04** · Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2) · la usan 16 planos. Nota de la ficha: es la fase 1 sin grilletes, con las muñecas vendadas y hollín; si la hoja de la fase 1 (SUNNY-F1) está aprobada, basta con sacarla de ella cambiando solo eso. La vista de espaldas enseña la túnica rota.
+- **REF-08** · Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2) · la usan 23 planos. Nota de la ficha: necesita hoja propia (las tres marcas de garra en la coraza y la manga rota tienen que quedar fijas).
+- **REF-09** · Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3) · la usan 10 planos. Nota de la ficha: el vestuario es el de la fase 2; si la hoja de la fase 2 está aprobada, basta con ella y con la hoja de expresiones ("sickly sweating but defiant"). Esta hoja solo hace falta para los planos de cuerpo entero.
+- **REF-23** · Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2) · la usan 7 planos. Nota de la ficha: es la fase 1 sin grilletes, con las muñecas vendadas y hollín en el bajo; si la hoja de la fase 1 está aprobada, basta con sacarla de ella cambiando solo eso.
+- **REF-26** · Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2) · la usan 6 planos. Nota de la ficha: es la fase 1 sin grilletes y con las muñecas vendadas; si Luis aprueba la hoja de la fase 1, puede sacar esta de ella cambiando solo las muñecas.
+- **REF-29** · Sendero de los peregrinos · momento B (atardecer, cap. 12) · la usan 7 planos.
+- **REF-42** · Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0) · la usan 3 planos. Nota de la ficha: vestuario distinto, necesita hoja propia.
+- **REF-47** · Montaña negra · de día (caps. 8–9) · la usan 2 planos.
+- **REF-54** · Objeto · espada corta de Héroe · la usan 13 planos. Venía en el PDF de Luis marcada pendiente; no hay hoja aprobada.
+- **REF-58** · Objeto · látigo del veterano · la usan 2 planos. Venía en el PDF de Luis marcada pendiente; no hay hoja aprobada.
+
+Planos con todas sus hojas ya aprobadas: **46** de 152 que llevan hojas.
 
 ## Resumen
 
@@ -25,13 +176,16 @@ Hojas de referencia: **64** (`REF-01` a `REF-64`), en el orden de prioridad del 
   2. Los bloques «Fondo limpio» terminan en `no people`; en un plano con personajes se quita esa última cláusula. En las hojas de referencia se deja.
   3. Algunos bloques «Objetos» juntan dos objetos separados por `;`: el plano copia solo la parte que sale en cuadro (por ejemplo, la espada de Héroe sin la lanza).
   4. Las variantes que las fichas mandan añadir se añaden con su texto exacto: `SUNNY-F3` + espada (caps. 8–9), `HEROE-F1` + lanza (solo caps. 2–3), `REY-F2` + lazo y quemadura (desde el lazo), `REY-F3` + espada en la muñeca (cap. 14).
+  5. Filtro: en el bloque de la larva, `ash-grey` pasa a `ash-grey` (la propia ficha prohíbe "corpse" en prompts). Es el único cambio de palabra.
 - **Estilo fijo al final de cada prompt:** `dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9`.
 - **9:16:** en los planos que el storyboard marca vertical (V) se indica cómo sacar el vertical.
 - **Filtro de Higgsfield:** ningún prompt lleva edades ni las palabras prohibidas (lista en la ficha de Sunny, sección 16); se dice «prisoners», nunca la otra palabra; nadie va desvestido ni con los pies al aire; las muertes y heridas fuertes van fuera de cuadro, en silueta o como tinta negra. Sunny no usa ningún poder de sombra: las sombras del cap. 14 son la bendición del dios (`SOMBRAS-*`, `SS-FX-01`, `SS-FX-07`). No se usan `HEROE-G01`, `HEROE-G02`, `SUNNY-G02` ni `FX-04`. `SS-FX-04` (las bayas) solo sale en `BI-P6`; el veneno en Héroe es `SS-FX-09`.
-- **Ninguna hoja está aprobada todavía.** Las hojas que traen «Nota de la ficha» se pueden sacar de la fase anterior si esa ya está aprobada: respétalo antes de gastar en una hoja nueva. Cuando Luis apruebe una, se adjunta esa imagen en lugar de volver a generarla, y el director de arte la registra en su ficha.
+- **Hojas aprobadas:** cada plano dice, hoja por hoja, si está aprobada y con qué archivo del repositorio. Adjunta ese archivo en lugar de volver a generarla. Las que traen «Nota de la ficha» se pueden sacar de la fase anterior si esa ya está aprobada: respétalo antes de gastar en una hoja nueva.
 
 ## Pendientes que no son de este puesto
 
+- **Director de arte:** el bloque corregido de la larva (`larva-rey-montana.md` §17, hoja de vistas y descripciones) dice `ash-grey skin`, y la misma ficha prohíbe "corpse" en prompts. Aquí sale como `ash-grey`; falta cambiarlo en la ficha.
+- **Productor:** el registro dice 41 hojas aprobadas, pero las fichas marcan 43 como aprobadas, con su archivo en `referencias/`. Esta versión sigue a las fichas.
 - **Supervisor de calidad / productor:** la revisión 2 (animática) todavía no está registrada; estos prompts sirven para montarla con imágenes fijas antes de gastar en video.
 
 ---
@@ -44,14 +198,16 @@ Se generan primero, en este orden. Cada hoja trae su ID, su ficha de origen, el 
 
 #### REF-01 · Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)
 - **Fuente:** `personajes/shadow-slave/rey-de-la-montana.md §17 «Hoja de vistas · fase 2»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BA-P3`, `BA-P4`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P10`, `BD-P1`, `BD-P2`, `BD-P3`, `BD-P4`, `BD-P5`, `BD-P6`, `BE-P5`, `BE-P6`, `BE-P8`, `BE-P10`, `BE-P11`, `BE-P12`, `BF-P2`, `BF-P8`, `BF-P9`, `BG-P3`, `BG-P4`, `BG-P6`, `BG-P7`, `BJ-P13`, `BJ-P14`, `BK-P7`, `BK-P8`, `BK-P13`, `BK-P14` (32 planos)
 
 ```
-creature turnaround sheet, single creature only, the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, front view, three-quarter view, side view and back view, full body, a small plain human silhouette beside it for scale at less than half its height, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+creature turnaround sheet, single creature only, the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, front view, three-quarter view, side view and back view, full body, strongly hunched forward with a tall hump between the shoulders, each long upper arm bending at three separate elbow joints like an insect leg, short thick legs only a third of its total height, a plain human silhouette beside it for scale, the creature exactly two and a half times as tall as the human, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-02 · Rey de la Montaña · hoja de detalle de cabeza
 - **Fuente:** `personajes/shadow-slave/rey-de-la-montana.md §17 «Hoja de detalle de cabeza»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
 - **La usan:** `BA-P4`, `BD-P2`, `BE-P8`, `BF-P8`, `BG-P6`, `BJ-P13`, `BK-P7` (7 planos)
 
 ```
@@ -63,6 +219,7 @@ creature head detail sheet, single creature only, the Mountain King's head: broa
 
 #### REF-03 · Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de vistas · fase 1»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
 - **La usan:** `BL-P2`, `BL-P4`, `BL-P7`, `BL-P8`, `BA-P1`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P10`, `BB-P1`, `BB-P2`, `BB-P3`, `BB-P4`, `BB-P5`, `BB-P6`, `BB-P7`, `BC-P6`, `BC-P7`, `BC-P8` (19 planos)
 
 ```
@@ -71,6 +228,7 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 #### REF-04 · Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de vistas · fase 2»`
+- **Estado:** **sin generar**.
 - **La usan:** `BC-P8`, `BC-P9`, `BD-P7`, `BD-P9`, `BE-P3`, `BE-P4`, `BE-P9`, `BE-P10`, `BF-P5`, `BF-P10`, `BF-P11`, `BR-P2`, `BR-P3`, `BR-P4`, `BR-P5`, `BR-P6` (16 planos)
 - **Nota de la ficha:** es la fase 1 sin grilletes, con las muñecas vendadas y hollín; si la hoja de la fase 1 (SUNNY-F1) está aprobada, basta con sacarla de ella cambiando solo eso. La vista de espaldas enseña la túnica rota.
 
@@ -83,6 +241,7 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 #### REF-05 · Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de vistas · fase 3»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **La usan:** `BR-P6`, `BR-P7`, `BR-P8`, `BR-P9`, `BR-P10`, `BG-P1`, `BG-P2`, `BG-P5`, `BG-P8`, `BG-P9`, `BG-P12`, `BG-P13`, `BG-P14`, `BG-P15`, `BH-P1`, `BH-P5`, `BH-P7`, `BI-P1`, `BI-P2`, `BI-P4`, `BI-P5`, `BI-P6`, `BI-P11`, `BI-P12` (24 planos)
 
 ```
@@ -91,6 +250,7 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 #### REF-06 · Objeto · capa de piel y botas del veterano
 - **Fuente:** `objetos/shadow-slave/capa-piel-botas.md §8 «Hoja de objeto»`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png`.
 - **La usan:** `BR-P6` (1 planos)
 
 ```
@@ -102,28 +262,31 @@ prop design sheet, a heavy semicircular grey-brown long-haired fur cloak with th
 
 #### REF-07 · Héroe · hoja de vistas, fase 1 (HEROE-F1)
 - **Fuente:** `personajes/shadow-slave/heroe.md §17 «Hoja de vistas · fase 1»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
 - **La usan:** `BL-P3`, `BL-P6`, `BC-P4`, `BC-P5`, `BC-P6` (5 planos)
 
 ```
-character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-08 · Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)
 - **Fuente:** `personajes/shadow-slave/heroe.md §17 «Hoja de vistas · fase 2»`
+- **Estado:** **sin generar**.
 - **La usan:** `BD-P4`, `BD-P5`, `BD-P6`, `BD-P9`, `BE-P5`, `BE-P6`, `BE-P7`, `BF-P2`, `BF-P10`, `BR-P8`, `BR-P9`, `BG-P1`, `BG-P9`, `BG-P12`, `BG-P13`, `BG-P15`, `BH-P2`, `BH-P3`, `BH-P4`, `BH-P6`, `BI-P1`, `BI-P2`, `BI-P3` (23 planos)
 - **Nota de la ficha:** necesita hoja propia (las tres marcas de garra en la coraza y la manga rota tienen que quedar fijas).
 
 ```
-character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape, front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass identical in every front and three-quarter view, the torn left sleeve visible, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape, front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass identical in every front and three-quarter view, the torn left sleeve visible, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-09 · Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)
 - **Fuente:** `personajes/shadow-slave/heroe.md §17 «Hoja de vistas · fase 3»`
+- **Estado:** **sin generar**.
 - **La usan:** `BI-P8`, `BI-P9`, `BI-P10`, `BI-P13`, `BJ-P2`, `BJ-P6`, `BJ-P8`, `BJ-P11`, `BJ-P13`, `BJ-P14` (10 planos)
 - **Nota de la ficha:** el vestuario es el de la fase 2; si la hoja de la fase 2 está aprobada, basta con ella y con la hoja de expresiones ("sickly sweating but defiant"). Esta hoja solo hace falta para los planos de cuerpo entero.
 
 ```
-character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright, front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass, standing upright, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright, front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass, standing upright, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -131,6 +294,7 @@ character turnaround sheet, single character only, Hero: strikingly handsome you
 
 #### REF-10 · Templo de la cima · exterior
 - **Fuente:** `escenarios/shadow-slave/templo-cima.md §9 «Fondo limpio · exterior»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
 - **La usan:** `BK-P1`, `BK-P2`, `BK-P3` (3 planos)
 
 ```
@@ -139,6 +303,7 @@ an empty colossal ruined black marble temple on a snowy summit plateau at night,
 
 #### REF-11 · Templo de la cima · interior
 - **Fuente:** `escenarios/shadow-slave/templo-cima.md §9 «Fondo limpio · interior»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **La usan:** `BK-P4`, `BK-P7`, `BK-P8`, `BK-P12`, `BK-P13`, `BK-P15` (6 planos)
 
 ```
@@ -150,6 +315,7 @@ an empty vast ruined black marble hall, colossal columns, five circles of silver
 
 #### REF-12 · Campamento de la hoguera
 - **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **La usan:** `BL-P7`, `BL-P9`, `BA-P1`, `BA-P2`, `BA-P3`, `BA-P5`, `BA-P8`, `BA-P9`, `BC-P1`, `BD-P1`, `BD-P4`, `BD-P8`, `BE-P7` (13 planos)
 
 ```
@@ -158,6 +324,7 @@ an empty night camp in a clearing on a black mountainside, an overhanging black 
 
 #### REF-13 · Objeto · el carro y sus cuñas
 - **Fuente:** `objetos/shadow-slave/carro-cunas.md §8 «Hoja de objeto»`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **La usan:** `BL-P7`, `BD-P4`, `BD-P8`, `BE-P1`, `BE-P2`, `BE-P12`, `BF-P1`, `BF-P3`, `BF-P4`, `BF-P5`, `BF-P6`, `BF-P7` (12 planos)
 
 ```
@@ -169,6 +336,7 @@ prop design sheet, a heavy four-wheeled wooden supply cart with solid iron-rimme
 
 #### REF-14 · Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de vistas · fase 4»`
+- **Estado:** **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **La usan:** `BI-P12`, `BI-P13`, `BI-P14`, `BJ-P1`, `BJ-P3`, `BJ-P4`, `BJ-P5`, `BJ-P6`, `BJ-P9`, `BJ-P10`, `BJ-P12`, `BJ-P15`, `BK-P1`, `BK-P2`, `BK-P3`, `BK-P4`, `BK-P5`, `BK-P6`, `BK-P8`, `BK-P10`, `BK-P11`, `BK-P15`, `BZ-P1`, `BZ-P2`, `BZ-P4` (25 planos)
 
 ```
@@ -180,10 +348,11 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 #### REF-15 · Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)
 - **Fuente:** `personajes/shadow-slave/larva-rey-montana.md §17 «Hoja de vistas»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BA-P9`, `BB-P1`, `BB-P2`, `BB-P3`, `BB-P4`, `BB-P5`, `BB-P6`, `BC-P1`, `BC-P2`, `BC-P3`, `BC-P4`, `BC-P5` (12 planos)
 
 ```
-creature turnaround sheet, single creature only, a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+creature turnaround sheet, single creature only, a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -191,6 +360,7 @@ creature turnaround sheet, single creature only, a larva creature: hulking human
 
 #### REF-16 · Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)
 - **Fuente:** `personajes/shadow-slave/sombras-del-dios.md §17 «Hoja de forma»`
+- **Estado:** **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
 - **La usan:** `BK-P4`, `BK-P8`, `BK-P11`, `BK-P12`, `BK-P13`, `BK-P14`, `BK-P15` (7 planos)
 
 ```
@@ -202,6 +372,7 @@ effect design sheet, black ink shadow tentacles with thin glowing violet edges, 
 
 #### REF-17 · Objeto · grilletes y cadena
 - **Fuente:** `objetos/shadow-slave/grilletes-cadena.md §8 «Hoja de objeto»`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **La usan:** `BL-P1`, `BL-P2`, `BL-P7`, `BA-P1`, `BA-P6`, `BA-P7`, `BB-P1`, `BB-P2`, `BB-P3`, `BB-P4`, `BB-P7`, `BC-P2`, `BC-P6`, `BC-P8`, `BE-P3`, `BE-P4` (16 planos)
 
 ```
@@ -210,6 +381,7 @@ prop design sheet, a pair of heavy hand-forged black iron shackles, each a hinge
 
 #### REF-18 · Objeto · lazo de cadena
 - **Fuente:** `objetos/shadow-slave/lazo-cadena.md §8 «Hoja de objeto»`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **La usan:** `BE-P4`, `BE-P9`, `BE-P10`, `BE-P11`, `BE-P12`, `BF-P9` (6 planos)
 
 ```
@@ -218,6 +390,7 @@ prop design sheet, a running noose made from the broken end of a long thick iron
 
 #### REF-19 · Objeto · Campana de Plata
 - **Fuente:** `objetos/shadow-slave/campana-plata.md §8 «Hoja de objeto»`
+- **Estado:** **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
 - **La usan:** `BR-P5`, `BJ-P5`, `BJ-P6`, `BJ-P9` (4 planos)
 
 ```
@@ -229,6 +402,7 @@ prop design sheet, a small silver hand bell about seven centimeters tall that fi
 
 #### REF-20 · Sunny · hoja de expresiones
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de expresiones»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **La usan:** `B0-P1`, `B0-P2`, `B0-P4`, `BL-P4`, `BL-P8`, `BA-P10`, `BB-P5`, `BD-P7`, `BD-P9`, `BE-P9`, `BF-P5`, `BF-P11`, `BR-P2`, `BR-P3`, `BG-P2`, `BG-P8`, `BG-P14`, `BH-P5`, `BI-P4`, `BI-P5`, `BI-P12`, `BJ-P3`, `BJ-P4`, `BJ-P10`, `BJ-P12`, `BK-P2`, `BK-P6`, `BK-P11` (28 planos)
 
 ```
@@ -237,10 +411,11 @@ character expression sheet, single character only, head and shoulders, Sunny: sl
 
 #### REF-21 · Héroe · hoja de expresiones
 - **Fuente:** `personajes/shadow-slave/heroe.md §17 «Hoja de expresiones»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
 - **La usan:** `BD-P5`, `BD-P9`, `BE-P5`, `BE-P7`, `BH-P2`, `BI-P3`, `BI-P8`, `BI-P10`, `BJ-P2`, `BJ-P8`, `BJ-P11` (11 planos)
 
 ```
-character expression sheet, single character only, head and shoulders, Hero: strikingly handsome young soldier, about a head taller than Sunny, athletic lean build with square shoulders and long legs, perfect symmetrical features, clean jawline, straight nose, calm amber-brown eyes, short clean light-brown hair swept to one side with one loose strand over the forehead, healthy fair skin, upright noble posture, fully clothed in a plain brown leather cuirass over a bronze-green tunic, seven expressions in a grid: kind calm half smile, focused battle frown, shouting defiance, stoic calm with lowered eyes, cold emotionless stare, sickly sweating but defiant, wide-eyed surprise turning around, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character expression sheet, single character only, head and shoulders, Hero: strikingly handsome young soldier, about a head taller than Sunny, athletic lean build with square shoulders and long legs, perfect symmetrical features, clean jawline, straight nose, calm amber-brown eyes, short clean light-brown hair swept to one side with one loose strand over the forehead, healthy fair skin, upright noble posture, fully clothed in a plain brown leather cuirass over a dark olive green tunic, seven expressions in a grid: kind calm half smile, focused battle frown, shouting defiance, stoic calm with lowered eyes, cold emotionless stare, sickly sweating but defiant, wide-eyed surprise turning around, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -248,6 +423,7 @@ character expression sheet, single character only, head and shoulders, Hero: str
 
 #### REF-22 · Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)
 - **Fuente:** `personajes/shadow-slave/erudito.md §17 «Hoja de vistas · fase 1»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-22-erudito-f1-v1.png`.
 - **La usan:** `BL-P3`, `BC-P6` (2 planos)
 
 ```
@@ -256,6 +432,7 @@ character turnaround sheet, single character only, Scholar: tall, thin, elegant 
 
 #### REF-23 · Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)
 - **Fuente:** `personajes/shadow-slave/erudito.md §17 «Hoja de vistas · fase 2»`
+- **Estado:** **sin generar**.
 - **La usan:** `BC-P9`, `BE-P1`, `BE-P2`, `BE-P12`, `BF-P4`, `BF-P10`, `BR-P8` (7 planos)
 - **Nota de la ficha:** es la fase 1 sin grilletes, con las muñecas vendadas y hollín en el bajo; si la hoja de la fase 1 está aprobada, basta con sacarla de ella cambiando solo eso.
 
@@ -265,35 +442,39 @@ character turnaround sheet, single character only, Scholar: tall, thin, elegant 
 
 #### REF-24 · Erudito (Scholar) · hoja de vistas, fase 3
 - **Fuente:** `personajes/shadow-slave/erudito.md §17 «Hoja de vistas · fase 3»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BR-P9`, `BG-P1`, `BG-P9`, `BG-P12`, `BG-P13`, `BG-P15`, `BH-P1`, `BH-P3`, `BH-P4`, `BH-P6` (10 planos)
 
 ```
-character turnaround sheet, single character only, Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-25 · Shifty · hoja de vistas, fase 1 (sirve para F2)
 - **Fuente:** `personajes/shadow-slave/shifty.md §17 «Hoja de vistas · fase 1»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
 - **La usan:** `BL-P2`, `BC-P2`, `BC-P6` (3 planos)
 
 ```
-character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-26 · Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)
 - **Fuente:** `personajes/shadow-slave/shifty.md §17 «Hoja de vistas · fase 2»`
+- **Estado:** **sin generar**.
 - **La usan:** `BC-P9`, `BE-P1`, `BE-P2`, `BE-P12`, `BF-P4`, `BF-P10` (6 planos)
 - **Nota de la ficha:** es la fase 1 sin grilletes y con las muñecas vendadas; si Luis aprueba la hoja de la fase 1, puede sacar esta de ella cambiando solo las muñecas.
 
 ```
-character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips, front view, three-quarter view, side view and back view, full body, same outfit in every view, no shackles, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips, front view, three-quarter view, side view and back view, full body, same outfit in every view, no shackles, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-27 · Shifty · hoja de vistas, fase 3
 - **Fuente:** `personajes/shadow-slave/shifty.md §17 «Hoja de vistas · fase 3»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BR-P8`, `BR-P9`, `BG-P1`, `BG-P9`, `BG-P10`, `BG-P11`, `BI-P7` (7 planos)
 
 ```
-character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -301,30 +482,34 @@ character turnaround sheet, single character only, Shifty: wiry scrawny man, hun
 
 #### REF-28 · Sendero de los peregrinos · momento A (tarde)
 - **Fuente:** `escenarios/shadow-slave/sendero-peregrinos.md §9 «Fondo limpio · A»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BG-P13`, `BG-P14`, `BH-P1` (3 planos)
 
 ```
-an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, grey afternoon light, no people
+an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light, no people
 ```
 
 #### REF-29 · Sendero de los peregrinos · momento B (atardecer, cap. 12)
 - **Fuente:** `escenarios/shadow-slave/sendero-peregrinos.md §9 «Fondo limpio · B»`
+- **Estado:** **sin generar**.
 - **La usan:** `BH-P2`, `BH-P3`, `BH-P4`, `BH-P5`, `BH-P6`, `BH-P7`, `BI-P1` (7 planos)
 
 ```
-an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows, no people
+an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows, no people
 ```
 
 #### REF-30 · Sendero de los peregrinos · momento C (luna)
 - **Fuente:** `escenarios/shadow-slave/sendero-peregrinos.md §9 «Fondo limpio · C»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BI-P14`, `BJ-P1`, `BJ-P2`, `BJ-P6`, `BJ-P8`, `BJ-P11`, `BJ-P15` (7 planos)
 
 ```
-an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air, no people
+an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air, no people
 ```
 
 #### REF-31 · Cueva sin fuego · visión de Sunny
 - **Fuente:** `escenarios/shadow-slave/cueva-sin-fuego.md §9 «Fondo limpio · visión de Sunny»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **La usan:** `BI-P2`, `BI-P4`, `BI-P9`, `BI-P11`, `BI-P13` (5 planos)
 
 ```
@@ -333,6 +518,7 @@ an empty small hidden rock cave with no fire, a narrow vertical crack as the onl
 
 #### REF-32 · Refugio de roca
 - **Fuente:** `escenarios/shadow-slave/refugio-roca.md §9 «Fondo limpio · refugio»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
 - **La usan:** `BG-P1`, `BG-P5` (2 planos)
 
 ```
@@ -341,14 +527,16 @@ an empty shallow rock shelter under a black stone overhang with icicles, a small
 
 #### REF-33 · Refugio de roca · vista abajo (la plataforma)
 - **Fuente:** `escenarios/shadow-slave/refugio-roca.md §9 «Fondo limpio · vista abajo (visión de Sunny)»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BG-P3`, `BG-P4`, `BG-P6`, `BG-P7` (4 planos)
 
 ```
-a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon, no people
+a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon, no people
 ```
 
 #### REF-34 · Ladera del derrumbe
 - **Fuente:** `escenarios/shadow-slave/ladera-derrumbe.md §9 «Fondo limpio»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
 - **La usan:** `BG-P9`, `BG-P10`, `BG-P11`, `BG-P12` (4 planos)
 
 ```
@@ -360,30 +548,34 @@ an empty steep unstable rockslide slope on a black mountain, loose angular bould
 
 #### REF-35 · Veterano del látigo · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/veterano-latigo.md §17 «Hoja de vistas»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
 - **La usan:** `BL-P3`, `BL-P5`, `BL-P6`, `BR-P1` (4 planos)
 
 ```
-character turnaround sheet, single character only, the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-36 · Prisionero corpulento · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/esclavo-corpulento.md §17 «Hoja de vistas»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BL-P2`, `BA-P1`, `BA-P6`, `BA-P7` (4 planos)
 
 ```
-character turnaround sheet, single character only, the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic clearly visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-37 · Soldados imperiales · hoja de grupo
 - **Fuente:** `personajes/shadow-slave/soldados-imperiales.md §17 «Hoja de grupo»`
+- **Estado:** **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
 - **La usan:** `BL-P3`, `BL-P7`, `BA-P1`, `BD-P1`, `BD-P3` (5 planos)
 
 ```
-character lineup sheet, three different imperial soldiers side by side, imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets, front view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character lineup sheet, three different imperial soldiers side by side, imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets, front view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-38 · Prisioneros de la caravana · hoja de grupo
 - **Fuente:** `personajes/shadow-slave/esclavos-caravana.md §17 «Hoja de grupo»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **La usan:** `BL-P3`, `BL-P6`, `BL-P7`, `BA-P1`, `BA-P2`, `BA-P8` (6 planos)
 
 ```
@@ -395,6 +587,7 @@ character lineup sheet, five different background figures side by side, a long l
 
 #### REF-39 · Policía viejo · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/policia-viejo.md §17 «Hoja de vistas»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-39-policia-viejo-v1.png`.
 - **La usan:** `B0-P2`, `B0-P3` (2 planos)
 
 ```
@@ -403,14 +596,16 @@ character turnaround sheet, single character only, an old police officer: weathe
 
 #### REF-40 · Caballo blanco de Héroe · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/caballo-blanco-heroe.md §17 «Hoja de vistas»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-40-caballo-blanco-heroe-v1.png`.
 - **La usan:** `BL-P3`, `BL-P6` (2 planos)
 
 ```
-creature turnaround sheet, single animal only, a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark bronze-green saddle blanket, breath steaming from its nostrils, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+creature turnaround sheet, single animal only, a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-41 · Bueyes del carro · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/bueyes-carro.md §17 «Hoja de vistas»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-41-bueyes-carro-v1.png`.
 - **La usan:** ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).
 
 ```
@@ -419,6 +614,7 @@ creature turnaround sheet, single animal only, a heavy dark brown draft ox with 
 
 #### REF-42 · Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)
 - **Fuente:** `personajes/shadow-slave/sunny.md §17 «Hoja de vistas · fase 0»`
+- **Estado:** **sin generar**.
 - **La usan:** `B0-P1`, `B0-P2`, `B0-P4` (3 planos)
 - **Nota de la ficha:** vestuario distinto, necesita hoja propia.
 
@@ -428,6 +624,7 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 #### REF-43 · Mundo real · A, parque
 - **Fuente:** `escenarios/shadow-slave/mundo-real-sunny.md §9 «Fondo limpio · A · parque»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-43-mundo-real-sunny-parque-v1.png`.
 - **La usan:** `B0-P1` (1 planos)
 
 ```
@@ -436,6 +633,7 @@ a small empty concrete park in a futuristic city, a rusty peeling green metal be
 
 #### REF-44 · Mundo real · C, sala blindada
 - **Fuente:** `escenarios/shadow-slave/mundo-real-sunny.md §9 «Fondo limpio · C · sala blindada»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
 - **La usan:** `B0-P2`, `B0-P3`, `B0-P4` (3 planos)
 
 ```
@@ -444,14 +642,16 @@ an empty underground armored room with steel-plated walls, a round vault door, a
 
 #### REF-45 · Camino empedrado
 - **Fuente:** `escenarios/shadow-slave/camino-empedrado.md §9 «Fondo limpio»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BL-P1`, `BL-P2`, `BL-P3`, `BL-P5` (4 planos)
 
 ```
-an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side, no people
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
 ```
 
 #### REF-46 · Montaña negra
 - **Fuente:** `escenarios/shadow-slave/montana-negra.md §9 «Fondo limpio»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
 - **La usan:** `BL-P3`, `BF-P7`, `BJ-P7` (3 planos)
 
 ```
@@ -460,6 +660,7 @@ a lone jagged black mountain with a sharp crooked peak and three smaller teeth o
 
 #### REF-47 · Montaña negra · de día (caps. 8–9)
 - **Fuente:** `escenarios/shadow-slave/montana-negra.md §9 «Fondo limpio · de día · caps. 8–9»`
+- **Estado:** **sin generar**.
 - **La usan:** `BR-P9`, `BR-P10` (2 planos)
 
 ```
@@ -468,6 +669,7 @@ the same lone jagged black mountain by day, crooked peak with three smaller teet
 
 #### REF-48 · Vacío de la evaluación
 - **Fuente:** `escenarios/shadow-slave/vacio-evaluacion.md §9 «Fondo limpio»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **La usan:** `BZ-P1`, `BZ-P2`, `BZ-P3`, `BZ-P4`, `BZ-P5` (5 planos)
 
 ```
@@ -476,14 +678,16 @@ an endless black void filled with countless stars connected by thin threads of s
 
 #### REF-49 · Campamento · tras la masacre
 - **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio · tras la masacre»`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BF-P10`, `BR-P1`, `BR-P8` (3 planos)
 
 ```
-the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows, no people
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows, no people
 ```
 
 #### REF-50 · Cueva sin fuego · sin visión (negro de Héroe)
 - **Fuente:** `escenarios/shadow-slave/cueva-sin-fuego.md §9 «Fondo limpio · sin visión»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
 - **La usan:** `BI-P3`, `BI-P8`, `BI-P10` (3 planos)
 
 ```
@@ -492,6 +696,7 @@ a completely dark small rock cave, only a narrow vertical crack of faint dark bl
 
 #### REF-51 · Templo · detalle del altar
 - **Fuente:** `escenarios/shadow-slave/templo-cima.md §9 «Detalle · altar»`
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **La usan:** `BK-P5`, `BK-P6`, `BK-P9`, `BK-P10` (4 planos)
 
 ```
@@ -500,6 +705,7 @@ a single block of polished black marble as wide as a bed, dry and spotless, worn
 
 #### REF-52 · Ladera del derrumbe · vista desde arriba (cap. 11)
 - **Fuente:** `escenarios/shadow-slave/ladera-derrumbe.md §9 «Fondo limpio · vista desde arriba (cap. 11)»`
+- **Estado:** **aprobada** → `escenarios/shadow-slave/referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png`.
 - **La usan:** `BG-P15` (1 planos)
 
 ```
@@ -508,6 +714,7 @@ looking down from a narrow carved path at a steep rockslide slope below, a large
 
 #### REF-53 · Objeto · llave de los grilletes
 - **Fuente:** `objetos/shadow-slave/llave-grilletes.md §8`
+- **Estado:** **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
 - **La usan:** `BC-P7`, `BC-P8`, `BC-P9`, `BE-P3` (4 planos)
 
 ```
@@ -516,6 +723,7 @@ prop design sheet, a simple old iron key: a short thin round iron rod with a rig
 
 #### REF-54 · Objeto · espada corta de Héroe
 - **Fuente:** `objetos/shadow-slave/espada-corta-heroe.md §8`
+- **Estado:** **sin generar** (en el PDF, marcada pendiente).
 - **La usan:** `BC-P4`, `BC-P5`, `BC-P6`, `BD-P5`, `BD-P6`, `BR-P8`, `BH-P2`, `BH-P3`, `BH-P4`, `BI-P2`, `BI-P8`, `BJ-P2`, `BJ-P14` (13 planos)
 
 ```
@@ -524,6 +732,7 @@ prop design sheet, a well-kept imperial short sword: a straight double-edged lea
 
 #### REF-55 · Objeto · espada corta imperial (la de Sunny, caps. 8–9)
 - **Fuente:** `objetos/shadow-slave/espada-corta-imperial.md §8`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`.
 - **La usan:** `BR-P9`, `BR-P10` (2 planos)
 
 ```
@@ -532,22 +741,25 @@ prop design sheet, a plain imperial short sword: a straight double-edged leaf-sh
 
 #### REF-56 · Objeto · espada rota del veterano
 - **Fuente:** `objetos/shadow-slave/espada-rota.md §8`
+- **Estado:** **por rehacer** (no adjuntar la v1 como hoja buena).
 - **La usan:** `BR-P1`, `BR-P2`, `BR-P3` (3 planos)
 
 ```
-prop design sheet, a broken short sword snapped a hand's length above the bronze crossguard, jagged bright break edge, cord-wrapped grip and round bronze pommel, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, the same plain imperial short sword as the approved reference, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel, snapped a hand's length above the crossguard, jagged bright break edge, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-57 · Objeto · lanza imperial
 - **Fuente:** `objetos/shadow-slave/lanza-imperial.md §8`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
 - **La usan:** `BL-P3`, `BD-P1`, `BD-P3` (3 planos)
 
 ```
-prop design sheet, a plain military spear: a two-meter ash wood shaft, an iron leaf-shaped spearhead with a socket, an iron butt cap, a strip of dark bronze-green cloth tied below the head, full length view and head detail, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, a plain military spear: a two-meter ash wood shaft, an iron leaf-shaped spearhead with a socket, an iron butt cap, a strip of dark olive green cloth tied below the head, full length view and head detail, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-58 · Objeto · látigo del veterano
 - **Fuente:** `objetos/shadow-slave/latigo-veterano.md §8`
+- **Estado:** **sin generar** (en el PDF, marcada pendiente).
 - **La usan:** `BL-P3`, `BL-P5` (2 planos)
 
 ```
@@ -556,6 +768,7 @@ prop design sheet, a long braided dark leather whip with a leather-wrapped woode
 
 #### REF-59 · Objeto · cantimploras
 - **Fuente:** `objetos/shadow-slave/cantimploras.md §8`
+- **Estado:** **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
 - **La usan:** `BL-P6`, `BR-P7`, `BI-P6`, `BI-P7` (4 planos)
 
 ```
@@ -564,6 +777,7 @@ prop design sheet, a flattened pear-shaped hardened leather water flask with vis
 
 #### REF-60 · Objeto · las bayas rojas (veneno)
 - **Fuente:** `objetos/shadow-slave/bloodbane.md §8`
+- **Estado:** **aprobada** con nota → `objetos/shadow-slave/referencias/ref-60-bloodbane-v1.png`.
 - **La usan:** `BI-P6` (1 planos)
 
 ```
@@ -572,6 +786,7 @@ prop design sheet, a low bush of black twisted almost leafless branches growing 
 
 #### REF-61 · Objeto · anillos de los muertos
 - **Fuente:** `objetos/shadow-slave/anillos-muertos.md §8`
+- **Estado:** **aprobada** con nota → `objetos/shadow-slave/referencias/ref-61-anillos-muertos-v1.png`.
 - **La usan:** `BR-P8`, `BG-P9` (2 planos)
 
 ```
@@ -580,6 +795,7 @@ prop design sheet, a dozen mismatched dirty rings: bronze signet rings, plain si
 
 #### REF-62 · Objeto · cuchillo y piedra de afilar de Héroe
 - **Fuente:** `objetos/shadow-slave/cuchillo-heroe.md §8`
+- **Estado:** **aprobada** (falta el visto bueno de Luis) → `objetos/shadow-slave/referencias/ref-62-cuchillo-heroe-v1.png`.
 - **La usan:** `BR-P8` (1 planos)
 
 **Prompt original · Rechazado por Higgsfield (2026-11-29).**
@@ -595,6 +811,7 @@ prop design sheet, a small camp utility knife in a leather sheath with an antler
 
 #### REF-63 · Erudito (Scholar) · hoja de expresiones
 - **Fuente:** `personajes/shadow-slave/erudito.md §17 «Hoja de expresiones»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png`.
 - **La usan:** `BH-P1` (1 planos)
 
 ```
@@ -603,10 +820,11 @@ character expression sheet, single character only, head and shoulders, Scholar: 
 
 #### REF-64 · Shifty · hoja de expresiones
 - **Fuente:** `personajes/shadow-slave/shifty.md §17 «Hoja de expresiones»`
+- **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-64-shifty-expresiones-v1.png`.
 - **La usan:** ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).
 
 ```
-character expression sheet, single character only, head and shoulders, Shifty: wiry, scrawny man of medium height, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, a crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy uneven stubble, a thin scar through his left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows, six expressions in a grid: hostile snarl cursing, wide-eyed panic praying, gleeful open-mouthed joy, disgust and terror covering his mouth, greedy crooked grin, weak shivering with sunken eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character expression sheet, single character only, head and shoulders, Shifty: wiry, scrawny man of medium height, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, a crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy uneven stubble, a thin scar through his left eyebrow, fully clothed in a sleeveless mud-brown tunic, six expressions in a grid: hostile snarl cursing, wide-eyed panic praying, gleeful open-mouthed joy, disgust and terror covering his mouth, greedy crooked grin, weak shivering with sunken eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ---
@@ -619,8 +837,11 @@ Cada plano: etiqueta, hojas que adjuntar, bloques copiados, nota 9:16 si va en v
 
 ### N.º 1 · `sunny-rey-B0-P1` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)), REF-43 (Mundo real · A, parque), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **sin generar**.
+  - REF-43 (Mundo real · A, parque): **aprobada** → `escenarios/shadow-slave/referencias/ref-43-mundo-real-sunny-parque-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F0`; escenario `escenarios/shadow-slave/mundo-real-sunny.md` «Establishing · A · parque».
 - **Narración / diálogo (storyboard):** N1.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -635,8 +856,12 @@ Medium shot, eye level, static: Sunny sitting hunched on a rusty peeling bench f
 
 ### N.º 2 · `sunny-rey-B0-P2` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)), REF-44 (Mundo real · C, sala blindada), REF-39 (Policía viejo · hoja de vistas), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 4 aprobadas):
+  - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **sin generar**.
+  - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
+  - REF-39 (Policía viejo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-39-policia-viejo-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F0`, `POLICIA-F1`; escenario `escenarios/shadow-slave/mundo-real-sunny.md` «Establishing · C · sala blindada».
 - **Narración / diálogo (storyboard):** N1 (final).
 - **Duración:** 4 s.
@@ -650,8 +875,10 @@ Wide high-angle shot from above: Sunny strapped by padded straps on his wrists a
 
 ### N.º 3 · `sunny-rey-B0-P3` · 8 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-39 (Policía viejo · hoja de vistas), REF-44 (Mundo real · C, sala blindada).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-39 (Policía viejo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-39-policia-viejo-v1.png`.
+  - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
 - **Bloques copiados:** fases `POLICIA-F1`; escenario `escenarios/shadow-slave/mundo-real-sunny.md` «Fondo limpio · C · sala blindada».
 - **Narración / diálogo (storyboard):** D1.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -666,8 +893,11 @@ Close-up, eye level: the old police officer glancing at the steel wristwatch on 
 
 ### N.º 4 · `sunny-rey-B0-P4` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)), REF-20 (Sunny · hoja de expresiones), REF-44 (Mundo real · C, sala blindada).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F0`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/mundo-real-sunny.md` «Fondo limpio · C · sala blindada».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s.
@@ -681,7 +911,7 @@ Close-up, eye level: Sunny strapped into the chair, eyes closed, falling asleep,
 
 ### N.º 5 · `sunny-rey-B0-P5` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar:** ninguna.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo).
 - **Narración / diálogo (storyboard):** H0.
@@ -700,8 +930,10 @@ Pure black frame, faint ancient runes barely visible in the center of the darkne
 
 ### N.º 6 · `sunny-rey-BL-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-17 (Objeto · grilletes y cadena), REF-45 (Camino empedrado).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-45 (Camino empedrado): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** escenario `escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N2.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -709,15 +941,20 @@ Pure black frame, faint ancient runes barely visible in the center of the darkne
 
 **Imagen**
 ```
-Detail shot, high angle, static: dark ink-like droplets falling onto the snow of an ancient cobblestone road, a long iron chain dragging across them, no feet or legs in frame. Set: an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: cold moonlight from the abyss side, muted grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, high angle, static: dark ink-like droplets falling onto the snow of an ancient cobblestone road, a long iron chain dragging across them, no feet or legs in frame. Set: an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: cold moonlight from the abyss side, muted grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje muy leve (100 % a 104 %). Nieve y gotas en capa de partículas.
 
 ### N.º 7 · `sunny-rey-BL-P2` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-36 (Prisionero corpulento · hoja de vistas), REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)), REF-17 (Objeto · grilletes y cadena), REF-45 (Camino empedrado).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 5 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-45 (Camino empedrado): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `SHIFTY-F1`; escenario `escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N3.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -725,30 +962,42 @@ Detail shot, high angle, static: dark ink-like droplets falling onto the snow of
 
 **Imagen**
 ```
-Medium shot framed from the knees up, side view: Sunny walking in a chained line between the burly man in front of him and Shifty behind him, the diagonal tear across the back of his tunic visible, breath steaming in the cold. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: moonlight from the abyss side, the rock wall in half shadow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot framed from the knees up, side view: Sunny walking in a chained line between the burly man in front of him and Shifty behind him, the diagonal tear across the back of his tunic visible, breath steaming in the cold. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: moonlight from the abyss side, the rock wall in half shadow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Travelling lateral simulado: paneo lento de izquierda a derecha sobre una imagen ancha en 7 s. Vaho y nieve en partículas.
 
 ### N.º 8 · `sunny-rey-BL-P3` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-38 (Prisioneros de la caravana · hoja de grupo), REF-37 (Soldados imperiales · hoja de grupo), REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)), REF-40 (Caballo blanco de Héroe · hoja de vistas), REF-35 (Veterano del látigo · hoja de vistas), REF-22 (Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)), REF-46 (Montaña negra), REF-45 (Camino empedrado), REF-57 (Objeto · lanza imperial), REF-58 (Objeto · látigo del veterano).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (8 de 10 aprobadas):
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
+  - REF-40 (Caballo blanco de Héroe · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-40-caballo-blanco-heroe-v1.png`.
+  - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
+  - REF-22 (Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-22-erudito-f1-v1.png`.
+  - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
+  - REF-45 (Camino empedrado): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
+  - REF-58 (Objeto · látigo del veterano): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `PRISIONEROS-F1`, `SOLDADOS-F1`, `HEROE-F1`, `CABALLO-F1`, `VETERANO-F1`, `ERUDITO-F1`; escenario `escenarios/shadow-slave/camino-empedrado.md` «Establishing» + `escenarios/shadow-slave/montana-negra.md` «Establishing»; objetos `objetos/shadow-slave/lanza-imperial.md` «Fragmento para planos», `objetos/shadow-slave/latigo-veterano.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N4.
 - **Duración:** 6 s.
 
 **Imagen**
 ```
-Wide high-angle shot: the caravan climbing the black mountain at night, dozens of prisoners on one long chain, riders in ancient-style armor, Hero on his white horse holding a spear, the veteran officer on horseback, Scholar among the chained. Characters: a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark bronze-green saddle blanket, breath steaming from its nostrils; the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing, old half-fallen stone markers at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side; a lone jagged black mountain towering far above a snowy mountain range at night, a sharp crooked main peak with three smaller teeth along the right ridge, black basalt streaked with ice and snow, bright moonlight outlining the ridge, snow blowing from the crests in a fierce wind. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark bronze-green cloth tied below the head; a long braided dark leather whip with a leather-wrapped wooden handle, coiled on his right hip. Light and color: bright high moon, cold silver, snow flying from the crests. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide high-angle shot: the caravan climbing the black mountain at night, dozens of prisoners on one long chain, riders in ancient-style armor, Hero on his white horse holding a spear, the veteran officer on horseback, Scholar among the chained. Characters: a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils; the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, large irregular worn flagstones, plain weathered half-fallen stone markers without carvings at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side; a lone jagged black mountain towering far above a snowy mountain range at night, a sharp crooked main peak with three smaller teeth along the right ridge, black basalt streaked with ice and snow, bright moonlight outlining the ridge, snow blowing from the crests in a fierce wind. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark olive green cloth tied below the head; a long braided dark leather whip with a leather-wrapped wooden handle, coiled on his right hip. Light and color: bright high moon, cold silver, snow flying from the crests. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Grúa simulada: escala de 106 % a 100 % con inclinación hacia arriba en 6 s. Nieve de las crestas en partículas.
 
 ### N.º 9 · `sunny-rey-BL-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N4 (final).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -756,22 +1005,25 @@ Wide high-angle shot: the caravan climbing the black mountain at night, dozens o
 
 **Imagen**
 ```
-Close-up, eye level: Sunny staring at glowing runes hanging in the air in front of his face that only he can see. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. Set: an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: faint silver light of the runes on his face, night. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny staring at glowing runes hanging in the air in front of his face that only he can see. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. Set: an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: faint silver light of the runes on his face, night. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 110 % en 4 s. Brillo de las runas pulsando suave en edición.
 
 ### N.º 10 · `sunny-rey-BL-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-35 (Veterano del látigo · hoja de vistas), REF-58 (Objeto · látigo del veterano), REF-45 (Camino empedrado).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
+  - REF-58 (Objeto · látigo del veterano): **sin generar** (en el PDF, marcada pendiente).
+  - REF-45 (Camino empedrado): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `VETERANO-F1`; efectos `FX-02` (Smear); escenario `escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio»; objetos `objetos/shadow-slave/latigo-veterano.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, low angle: the veteran officer on horseback raising his braided leather whip toward the caravan, the lash itself out of frame. Characters: the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket. Set: an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: a long braided dark leather whip with a leather-wrapped wooden handle, coiled on his right hip. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: moon behind the rider, cold grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: the veteran officer on horseback raising his braided leather whip toward the caravan, the lash itself out of frame. Characters: the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket. Set: an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: a long braided dark leather whip with a leather-wrapped wooden handle, coiled on his right hip. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: moon behind the rider, cold grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -781,38 +1033,51 @@ The veteran raises the whip high and snaps it down out of frame in one fast moti
 
 ### N.º 11 · `sunny-rey-BL-P6` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)), REF-40 (Caballo blanco de Héroe · hoja de vistas), REF-59 (Objeto · cantimploras), REF-38 (Prisioneros de la caravana · hoja de grupo), REF-35 (Veterano del látigo · hoja de vistas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (5 de 5 aprobadas):
+  - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
+  - REF-40 (Caballo blanco de Héroe · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-40-caballo-blanco-heroe-v1.png`.
+  - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
 - **Bloques copiados:** fases `HEROE-F1`, `CABALLO-F1`, `PRISIONEROS-F1`, `VETERANO-F1`; escenario `escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio»; objetos `objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Hero on his white horse leaning down to offer his leather water flask to a chained prisoner, the veteran officer scolding him from a distance in the background. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark bronze-green saddle blanket, breath steaming from its nostrils; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket. Set: an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Light and color: moonlight, the bronze-green of the Empire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero on his white horse leaning down to offer his leather water flask to a chained prisoner, the veteran officer scolding him from a distance in the background. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket. Set: an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Light and color: moonlight, the dark olive green of the Empire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje muy leve (100 % a 104 % en 3 s).
 
 ### N.º 12 · `sunny-rey-BL-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-38 (Prisioneros de la caravana · hoja de grupo), REF-37 (Soldados imperiales · hoja de grupo), REF-13 (Objeto · el carro y sus cuñas), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (6 de 6 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`, `SOLDADOS-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Establishing»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N5 (inicio).
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, eye level: the camp at night under the overhanging rock, a great bonfire, prisoners huddled in a circle around it, Sunny among the weakest at the cold outer edge of the circle, the heavy cart in the background. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets. Set: a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: the bonfire is the only warm light, faces orange and backs blue, cold moonlight from the abyss side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: the camp at night under the overhanging rock, a great bonfire, prisoners huddled in a circle around it, Sunny among the weakest at the cold outer edge of the circle, the heavy cart in the background. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets. Set: a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: the bonfire is the only warm light, faces orange and backs blue, cold moonlight from the abyss side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Deriva muy lenta hacia la hoguera (100 % a 103 %). Chispas de la hoguera en partículas.
 
 ### N.º 13 · `sunny-rey-BL-P8` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N5.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -827,8 +1092,9 @@ Extreme close-up of Sunny's eyes, eye level: a wary, calculating stare, somethin
 
 ### N.º 14 · `sunny-rey-BL-P9` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Visión de huesos».
 - **Narración / diálogo (storyboard):** N5 (final).
 - **Duración:** 4 s.
@@ -845,23 +1111,31 @@ Wide high-angle shot, static: the vision, the same camp clearing seen empty. Set
 
 ### N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-38 (Prisioneros de la caravana · hoja de grupo), REF-36 (Prisionero corpulento · hoja de vistas), REF-37 (Soldados imperiales · hoja de grupo), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (5 de 6 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`, `CORPULENTO-F1`, `SOLDADOS-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Establishing»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N6.
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: calm before the attack, the bonfire, prisoners huddled together against the wind, Sunny and the burly man chained side by side among them. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets. Set: a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: calm bonfire, high moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: calm before the attack, the bonfire, prisoners huddled together against the wind, Sunny and the burly man chained side by side among them. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets. Set: a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: calm bonfire, high moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.
 
 ### N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera), REF-38 (Prisioneros de la caravana · hoja de grupo).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -878,8 +1152,10 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 ### N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `REY-F1`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 3 s.
 
@@ -892,8 +1168,10 @@ Wide shot, low angle, static: a mound of dirty snow the size of a mounted rider 
 
 ### N.º 18 · `sunny-rey-BA-P4` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F1` → `REY-F2`; golpes/poderes `REY-G04`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Cambio de fase dentro del plano** (REY-F1 → REY-F2): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -911,8 +1189,10 @@ Five milky eyes open one after another in the mound, snow crumbling off the fur 
 
 ### N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `REY-F2`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
@@ -928,15 +1208,19 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
 
 ### N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-36 (Prisionero corpulento · hoja de vistas), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `REY-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, low angle: one long many-jointed arm rising high with a bone claw as long as a sword, Sunny in the foreground chained to the burly man. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Action: the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: one long many-jointed arm rising high with a bone claw as long as a sword, Sunny in the foreground chained to the burly man. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Action: the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -946,15 +1230,19 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 
 ### N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-36 (Prisionero corpulento · hoja de vistas), REF-17 (Objeto · grilletes y cadena), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `SUNNY-G06`, `REY-G01`; efectos `FX-01` (Impact frame), `FX-02` (Smear), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Action: Sunny throws himself sideways out of the path of a huge descending bone claw, a burly chained man left between him and the blow, framed from the waist up, campfire backlight, the impact hidden in silhouette; the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing; camera shake in the direction of the hit. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Action: Sunny throws himself sideways out of the path of a huge descending bone claw, a burly chained man left between him and the blow, framed from the waist up, campfire backlight, the impact hidden in silhouette; the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing; camera shake in the direction of the hit. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -964,8 +1252,12 @@ Sunny dives sideways, the claw falls in a single frame with a smear, one black a
 
 ### N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-38 (Prisioneros de la caravana · hoja de grupo).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 4 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`, `PRISIONEROS-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Duración:** 4 s.
 
@@ -978,15 +1270,17 @@ Wide shot, eye level, static: the camp in chaos, the monster in the background, 
 
 ### N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
 ```
-Medium shot, high angle: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: campfire backlight, bile yellow on the rim of the silhouette. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, high angle: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: campfire backlight, bile yellow on the rim of the silhouette. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -996,8 +1290,11 @@ The dark figure convulses and swells in silhouette, bone spikes push up along th
 
 ### N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-20 (Sunny · hoja de expresiones), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N7.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1015,15 +1312,18 @@ Close-up, eye level: Sunny not frozen, coldly reading the stunned larva in front
 
 ### N.º 25 · `sunny-rey-BB-P1` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `LARVA-F1`, `SUNNY-F1`; golpes/poderes `LARVA-G02`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
 ```
-Medium shot framed from the knees up, eye level: the larva rising slowly, clicking, the caravan chain still linking it to Sunny. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. Action: a larva creature rising slowly from the snow, head hanging, sluggish, a long iron chain trailing from its wrists, silhouette against a campfire. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot framed from the knees up, eye level: the larva rising slowly, clicking, the caravan chain still linking it to Sunny. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. Action: a larva creature rising slowly from the snow, head hanging, sluggish, a long iron chain trailing from its wrists, silhouette against a campfire. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1033,15 +1333,18 @@ The larva rises slowly from the snow, head hanging, joints clicking, the chain b
 
 ### N.º 26 · `sunny-rey-BB-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; efectos `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, high angle: Sunny circling crouched around the larva, wrapping the long chain around it and pinning its arms to its body. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: anime speed lines streaking past the subject. Light and color: orange and black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, high angle: Sunny circling crouched around the larva, wrapping the long chain around it and pinning its arms to its body. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: anime speed lines streaking past the subject. Light and color: orange and black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1051,15 +1354,18 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
 
 ### N.º 27 · `sunny-rey-BB-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Sunny passing the short chain between his shackles over the larva's neck and turning back to back with it. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Sunny passing the short chain between his shackles over the larva's neck and turning back to back with it. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1069,15 +1375,18 @@ Sunny loops the short chain over the larva's head and spins to put his back agai
 
 ### N.º 28 · `sunny-rey-BB-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; efectos `FX-01` (Impact frame), `FX-12` (Cadena que se tensa); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Sunny bending sharply forward, the larva arched over his back in silhouette, the chain pulled tight. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; a heavy iron chain snapping taut, links vibrating, frost shaking off them. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Sunny bending sharply forward, the larva arched over his back in silhouette, the chain pulled tight. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Action: Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; a heavy iron chain snapping taut, links vibrating, frost shaking off them. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1087,15 +1396,18 @@ Sunny bends sharply forward, the larva arches over his back, the chain snaps tau
 
 ### N.º 29 · `sunny-rey-BB-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-20 (Sunny · hoja de expresiones), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Close-up, eye level: Sunny's face straining, teeth clenched, neck tense; behind him and out of focus, spikes and claws scraping the air. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: orange light on his face. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny's face straining, teeth clenched, neck tense; behind him and out of focus, spikes and claws scraping the air. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: orange light on his face. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1105,23 +1417,27 @@ Sunny holds still with clenched teeth, trembling with effort; out of focus behin
 
 ### N.º 30 · `sunny-rey-BB-P6` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** H5.
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: Sunny on his knees, the larva motionless in shadow beside him, glowing runes hanging in the air. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: bonfire light and the silver of the runes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: Sunny on his knees, the larva motionless in shadow beside him, glowing runes hanging in the air. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: bonfire light and the silver of the runes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Las runas entran con fundido de 1 s; empuje leve (100 % a 104 %). El texto en pantalla, en edición.
 
 ### N.º 31 · `sunny-rey-BB-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N8.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1139,15 +1455,17 @@ Detail shot, high angle: only Sunny's hands trembling in the iron shackles, knuc
 
 ### N.º 32 · `sunny-rey-BC-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `REY-P01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, high angle: four more fallen bodies twisting in silhouette against the bonfire. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: campfire backlight, bile yellow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, high angle: four more fallen bodies twisting in silhouette against the bonfire. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: campfire backlight, bile yellow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1157,15 +1475,18 @@ Four dark shapes twist and rise in silhouette against the fire, spikes and claws
 
 ### N.º 33 · `sunny-rey-BC-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F1`, `LARVA-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Shifty praying in panic and falling on his backside in front of a crouching larva. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: churning orange firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Shifty praying in panic and falling on his backside in front of a crouching larva. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: churning orange firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1175,15 +1496,16 @@ Shifty mutters a frantic prayer and stumbles back onto his backside, the larva c
 
 ### N.º 34 · `sunny-rey-BC-P3` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 1 aprobadas):
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `LARVA-G01`; efectos `FX-02` (Smear), `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, low angle: a larva leaping at the chained prisoners, claws first. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: a larva creature crouched low on all fours springs forward claws first, speed lines, campfire backlight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: smear frames, stretched motion blur shapes along the swing; anime speed lines streaking past the subject. Light and color: backlit. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: a larva leaping at the chained prisoners, claws first. Characters: a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: a larva creature crouched low on all fours springs forward claws first, speed lines, campfire backlight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: smear frames, stretched motion blur shapes along the swing; anime speed lines streaking past the subject. Light and color: backlit. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1193,15 +1515,18 @@ The larva springs forward claws first toward the camera, smear and speed lines; 
 
 ### N.º 35 · `sunny-rey-BC-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F1`, `LARVA-F2`; golpes/poderes `HEROE-G04`, `HEROE-P03`; efectos `FX-01` (Impact frame), `FX-02` (Smear); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Hero bursting into frame and cutting down the leaping larva with one stroke, both in silhouette against the bonfire, the head out of frame. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink; Hero dashing forward as a blur, speed lines, short sword low. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero bursting into frame and cutting down the leaping larva with one stroke, both in silhouette against the bonfire, the head out of frame. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink; Hero dashing forward as a blur, speed lines, short sword low. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1211,15 +1536,18 @@ Hero blurs into frame and cuts once, a smear along the blade, one black and whit
 
 ### N.º 36 · `sunny-rey-BC-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)), REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F1`, `LARVA-F2`; golpes/poderes `HEROE-G04`; efectos `FX-02` (Smear); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Hero moving fluidly like a dance through the other larvae, silhouettes only, no cut visible. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero moving fluidly like a dance through the other larvae, silhouettes only, no cut visible. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense. Action: Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: firelight backlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1229,22 +1557,30 @@ Hero flows through the larvae like a dance, three fast strokes in silhouette aga
 
 ### N.º 37 · `sunny-rey-BC-P6` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)), REF-22 (Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)), REF-54 (Objeto · espada corta de Héroe), REF-17 (Objeto · grilletes y cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (5 de 6 aprobadas):
+  - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
+  - REF-22 (Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-22-erudito-f1-v1.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `HEROE-F1`, `SUNNY-F1`, `SHIFTY-F1`, `ERUDITO-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos», `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, slight low angle, static: Hero standing among fallen larvae lying in shadow, his armor without a single stain, the chained prisoners staring at him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel; heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: bonfire behind Hero. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, slight low angle, static: Hero standing among fallen larvae lying in shadow, his armor without a single stain, the chained prisoners staring at him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel; heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line. Light and color: bonfire behind Hero. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje lento de 100 % a 105 % en 4 s.
 
 ### N.º 38 · `sunny-rey-BC-P7` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-53 (Objeto · llave de los grilletes), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -1261,8 +1597,12 @@ The small iron key spins through the air and Sunny's hand snaps shut around it; 
 
 ### N.º 39 · `sunny-rey-BC-P8` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-53 (Objeto · llave de los grilletes), REF-17 (Objeto · grilletes y cadena), REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 4 aprobadas):
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F1` → `SUNNY-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos», `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Cambio de fase dentro del plano** (SUNNY-F1 → SUNNY-F2): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1280,15 +1620,19 @@ His shaking fingers miss the keyhole twice, then the key turns and the shackle s
 
 ### N.º 40 · `sunny-rey-BC-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)), REF-53 (Objeto · llave de los grilletes).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 4 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`, `SHIFTY-F2`, `ERUDITO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Sunny unlocking the shackles of Shifty and Scholar, Shifty dancing with joy. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a short thin black iron rod with a right-angle bent tip and a small ring at the end, used as a key in an iron shackle. Light and color: bonfire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Sunny unlocking the shackles of Shifty and Scholar, Shifty dancing with joy. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a short thin black iron rod with a right-angle bent tip and a small ring at the end, used as a key in an iron shackle. Light and color: bonfire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1301,14 +1645,18 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
 
 ### N.º 41 · `sunny-rey-BD-P1` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-37 (Soldados imperiales · hoja de grupo), REF-57 (Objeto · lanza imperial), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 4 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `SOLDADOS-F1`; golpes/poderes `SOLDADOS-G01`, `REY-P02`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lanza-imperial.md` «Fragmento para planos».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
 ```
-Wide shot, low angle: the monster tearing through the soldiers, arrows and spears glancing off its fur. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets. Action: imperial soldiers thrust spears and loose arrows at a huge furred monster in the firelight, the points glancing off its thick matted fur, silhouettes; arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark bronze-green cloth tied below the head. Light and color: firelight on the front of the monster, black abyss behind it. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, low angle: the monster tearing through the soldiers, arrows and spears glancing off its fur. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets. Action: imperial soldiers thrust spears and loose arrows at a huge furred monster in the firelight, the points glancing off its thick matted fur, silhouettes; arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark olive green cloth tied below the head. Light and color: firelight on the front of the monster, black abyss behind it. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1318,8 +1666,10 @@ Arrows and spear points glance off the monster's fur as it sweeps through the so
 
 ### N.º 42 · `sunny-rey-BD-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F2`; golpes/poderes `REY-G05`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -1336,15 +1686,18 @@ The huge head lowers toward the camera, drool stretching in strings, the mouth o
 
 ### N.º 43 · `sunny-rey-BD-P3` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-37 (Soldados imperiales · hoja de grupo), REF-57 (Objeto · lanza imperial).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `SOLDADOS-F1 · el lancero`; golpes/poderes `REY-G06`; efectos `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lanza-imperial.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, low angle: a short grey hand closing on a spearman in silhouette and flinging him over the edge. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; an imperial spearman: weathered soldier in a plain brown leather cuirass over a faded bronze-green tunic, gripping a wooden spear with an iron leaf-shaped head. Action: in silhouette against the firelight, one of the Mountain King's short lower arms with grey almost human fingers grabbing an imperial spearman and flinging the figure over a cliff edge into darkness. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark bronze-green cloth tied below the head. Effects: camera shake in the direction of the hit. Light and color: silhouette against the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: a short grey hand closing on a spearman in silhouette and flinging him over the edge. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; an imperial spearman: weathered soldier in a plain brown leather cuirass over a faded dark olive green tunic, gripping a wooden spear with an iron leaf-shaped head. Action: in silhouette against the firelight, one of the Mountain King's short lower arms with grey almost human fingers grabbing an imperial spearman and flinging the figure over a cliff edge into darkness. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark olive green cloth tied below the head. Effects: camera shake in the direction of the hit. Light and color: silhouette against the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1354,29 +1707,37 @@ The short grey hand closes on the spearman and flings him over the cliff edge in
 
 ### N.º 44 · `sunny-rey-BD-P4` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-12 (Campamento de la hoguera), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `HEROE-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: the platform with fallen figures in shadow, the monster standing at the edge against the abyss, Hero facing it, the cart in the background. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the front, black behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: the platform with fallen figures in shadow, the monster standing at the edge against the abyss, Hero facing it, the cart in the background. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the front, black behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Deriva lenta hacia el Rey (100 % a 103 %).
 
 ### N.º 45 · `sunny-rey-BD-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 4 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2`; golpes/poderes `HEROE-G11`; efectos `FX-02` (Smear); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Hero slashing at the monster with his short sword. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero slashing at the monster with his short sword. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1386,15 +1747,18 @@ Hero runs in and slashes at the monster, a smear along the blade; the camera tra
 
 ### N.º 46 · `sunny-rey-BD-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-54 (Objeto · espada corta de Héroe), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 3 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
 - **Bloques copiados:** fases `REY-F2`, `HEROE-F2`; golpes/poderes `REY-P02`, `HEROE-G11`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Detail shot, eye level: the blade skidding across the dirty yellowish-grey fur without a scratch. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks; Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: dirty ochre. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the blade skidding across the dirty yellowish-grey fur without a scratch. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks; Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: dirty ochre. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1404,8 +1768,10 @@ The blade skids along the matted fur and slides off without a scratch, no sparks
 
 ### N.º 47 · `sunny-rey-BD-P7` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N9 (inicio).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1420,8 +1786,10 @@ Extreme close-up of Sunny's eyes, eye level: searching for another way out. Char
 
 ### N.º 48 · `sunny-rey-BD-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N9.
 - **Duración:** 4 s.
@@ -1435,8 +1803,12 @@ Wide point-of-view shot, eye level: the heavy cart parked sideways at the high e
 
 ### N.º 49 · `sunny-rey-BD-P9` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `SUNNY-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N9 (final).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1444,7 +1816,7 @@ Wide point-of-view shot, eye level: the heavy cart parked sideways at the high e
 
 **Imagen**
 ```
-Medium shot and reverse shot, eye level: Hero meeting Sunny's eyes across the fire and understanding the plan (generate two images: Hero; Sunny). Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot and reverse shot, eye level: Hero meeting Sunny's eyes across the fire and understanding the plan (generate two images: Hero; Sunny). Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Dos imágenes fijas (plano y contraplano), 1,5 s cada una, corte seco entre ellas.
@@ -1454,15 +1826,18 @@ Medium shot and reverse shot, eye level: Hero meeting Sunny's eyes across the fi
 
 ### N.º 50 · `sunny-rey-BE-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas), REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
 - **Bloques copiados:** fases `SHIFTY-F2`, `ERUDITO-F2`; golpes/poderes `SHIFTY-G01`, `ERUDITO-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Detail shot, high angle: only the hands of Shifty and Scholar wrenching the two wooden wedges out from under the rear wheels, no feet in frame. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: Shifty and Scholar pull the wooden wedges from under the rear wheels of a heavy cart and shove it with their shoulders, framed from the waist up, firelight; Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: orange firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, high angle: only the hands of Shifty and Scholar wrenching the two wooden wedges out from under the rear wheels, no feet in frame. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: Shifty and Scholar pull the wooden wedges from under the rear wheels of a heavy cart and shove it with their shoulders, framed from the waist up, firelight; Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: orange firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1472,14 +1847,17 @@ Two pairs of hands grip the rope handles and wrench the wooden wedges out from u
 
 ### N.º 51 · `sunny-rey-BE-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)), REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F2`, `ERUDITO-F2`; golpes/poderes `SHIFTY-G01`, `ERUDITO-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot framed from the waist up, eye level: Shifty and Scholar pushing the heavy cart with their shoulders, it barely moves. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: Shifty and Scholar pull the wooden wedges from under the rear wheels of a heavy cart and shove it with their shoulders, framed from the waist up, firelight; Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot framed from the waist up, eye level: Shifty and Scholar pushing the heavy cart with their shoulders, it barely moves. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: Shifty and Scholar pull the wooden wedges from under the rear wheels of a heavy cart and shove it with their shoulders, framed from the waist up, firelight; Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1489,8 +1867,11 @@ Both men strain against the cart, it creaks and barely moves; static camera. Kee
 
 ### N.º 52 · `sunny-rey-BE-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-53 (Objeto · llave de los grilletes), REF-17 (Objeto · grilletes y cadena), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos», `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -1507,8 +1888,11 @@ Sunny's hands turn the key in a shackle on a motionless wrist in shadow and the 
 
 ### N.º 53 · `sunny-rey-BE-P4` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-18 (Objeto · lazo de cadena), REF-17 (Objeto · grilletes y cadena), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -1525,15 +1909,18 @@ He snaps the two shackles shut around the links of the broken chain end, forming
 
 ### N.º 54 · `sunny-rey-BE-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2`; golpes/poderes `HEROE-G05`; efectos `FX-02` (Smear), `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Hero slipping between the four arms of the monster and rolling across the snow. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing; anime speed lines streaking past the subject. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero slipping between the four arms of the monster and rolling across the snow. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: smear frames, stretched motion blur shapes along the swing; anime speed lines streaking past the subject. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1543,14 +1930,16 @@ Hero ducks between the swinging arms and rolls across the snow, claws slicing th
 
 ### N.º 55 · `sunny-rey-BE-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 2 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2`; golpes/poderes `HEROE-G05`; efectos `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Wide shot, eye level: Hero knocked flying by a blow and landing back on his feet. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: camera shake in the direction of the hit. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: Hero knocked flying by a blow and landing back on his feet. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: camera shake in the direction of the hit. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1560,15 +1949,18 @@ A sweeping arm knocks Hero through the air, he twists and lands on his feet in a
 
 ### N.º 56 · `sunny-rey-BE-P7` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones), REF-12 (Campamento de la hoguera).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`; golpes/poderes `HEROE-G06`; efectos `FX-11` (Estela de brasas); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio» + `escenarios/shadow-slave/campamento-hoguera.md` «Tizón»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Hero pulling a burning brand from the bonfire and hurling it at the monster, shouting at it to face him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: Hero hurls a burning brand from the campfire at a huge furred monster, shouting, the brand spinning through the air with a trail of glowing embers. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight; a thick burning branch pulled from a bonfire, glowing embers and a short flame at its tip. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: a burning brand spinning through the air, leaving a trail of glowing embers. Light and color: orange embers. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero pulling a burning brand from the bonfire and hurling it at the monster, shouting at it to face him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: Hero hurls a burning brand from the campfire at a huge furred monster, shouting, the brand spinning through the air with a trail of glowing embers. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight; a thick burning branch pulled from a bonfire, glowing embers and a short flame at its tip. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: a burning brand spinning through the air, leaving a trail of glowing embers. Light and color: orange embers. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1578,8 +1970,10 @@ Hero yanks the burning brand from the fire and hurls it, shouting, the brand spi
 
 ### N.º 57 · `sunny-rey-BE-P8` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F2`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -1596,8 +1990,11 @@ The head snaps toward the sound before the body moves, the five milky eyes stay 
 
 ### N.º 58 · `sunny-rey-BE-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones), REF-18 (Objeto · lazo de cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G07`; efectos `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -1614,8 +2011,11 @@ Sunny whirls the chain noose over his head faster and faster, the links whistlin
 
 ### N.º 59 · `sunny-rey-BE-P10` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-18 (Objeto · lazo de cadena), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F2`; golpes/poderes `SUNNY-G07`, `REY-G09`; efectos `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
@@ -1631,8 +2031,10 @@ The noose sails through the air in a long arc, the monster steps back at the las
 
 ### N.º 60 · `sunny-rey-BE-P11` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-18 (Objeto · lazo de cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `SUNNY-G07`; efectos `FX-01` (Impact frame), `FX-12` (Cadena que se tensa); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
@@ -1649,14 +2051,19 @@ The loop drops over the neck and cinches tight, the chain snaps taut and vibrate
 
 ### N.º 61 · `sunny-rey-BE-P12` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-18 (Objeto · lazo de cadena), REF-13 (Objeto · el carro y sus cuñas), REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 5 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`, `SHIFTY-F2`, `ERUDITO-F2`; golpes/poderes `REY-G10`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level: the monster clawing clumsily at the chain around its neck, Shifty and Scholar straining at the cart, which barely moves. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: an iron chain noose locked with two iron shackles, the chain trailing back across the snow to a heavy wooden cart. Light and color: firelight from the front, abyss behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: the monster clawing clumsily at the chain around its neck, Shifty and Scholar straining at the cart, which barely moves. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Action: the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Objects: an iron chain noose locked with two iron shackles, the chain trailing back across the snow to a heavy wooden cart. Light and color: firelight from the front, abyss behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1669,8 +2076,9 @@ The monster scrapes at the chain with its long claws and cannot grip it, the car
 
 ### N.º 62 · `sunny-rey-BF-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -1687,15 +2095,17 @@ The heavy wheels creak and turn a few centimeters at a time, snow packing under 
 
 ### N.º 63 · `sunny-rey-BF-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 2 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `HEROE-G07`; efectos `FX-03` (Líneas de velocidad), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Hero slamming his shoulder into one short leg of the monster, it staggers but does not fall. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: Hero slams his shoulder into one short thick leg of a huge furred monster to knock it off balance, snow bursting, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: anime speed lines streaking past the subject; camera shake in the direction of the hit. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero slamming his shoulder into one short leg of the monster, it staggers but does not fall. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: Hero slams his shoulder into one short thick leg of a huge furred monster to knock it off balance, snow bursting, speed lines. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Effects: anime speed lines streaking past the subject; camera shake in the direction of the hit. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1705,8 +2115,9 @@ Hero charges and slams into the leg, snow bursts, the monster staggers; speed li
 
 ### N.º 64 · `sunny-rey-BF-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -1723,14 +2134,17 @@ The rear wheels slip over the edge and the cart tips back and rocks, balanced ov
 
 ### N.º 65 · `sunny-rey-BF-P4` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)), REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F2`, `ERUDITO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Shifty and Scholar falling to the ground beside the cart. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Shifty and Scholar falling to the ground beside the cart. Characters: Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1740,8 +2154,11 @@ The cart lurches and both men lose their footing and fall into the snow beside i
 
 ### N.º 66 · `sunny-rey-BF-P5` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones), REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G08`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s.
@@ -1755,8 +2172,9 @@ Close-up, low angle: Sunny alone pressing his shoulder against the wood of the c
 
 ### N.º 67 · `sunny-rey-BF-P6` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** golpes/poderes `SUNNY-G08`; efectos `FX-01` (Impact frame); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
@@ -1773,8 +2191,10 @@ The rear wheel rolls over the edge and the whole cart tips past the point of bal
 
 ### N.º 68 · `sunny-rey-BF-P7` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-13 (Objeto · el carro y sus cuñas), REF-46 (Montaña negra).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
 - **Bloques copiados:** efectos `FX-03` (Líneas de velocidad), `FX-06` (Escombros en cubos); escenario `escenarios/shadow-slave/montana-negra.md` «Fondo limpio»; objetos `objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
@@ -1790,15 +2210,17 @@ The cart tumbles into the dark void, the chain whipping after it, splinters brea
 
 ### N.º 69 · `sunny-rey-BF-P8` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Close-up, eye level: the monster turning its head toward the noise of the falling cart. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: firelight from the front. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: the monster turning its head toward the noise of the falling cart. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: firelight from the front. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1808,14 +2230,16 @@ The head snaps toward the sound, the five milky eyes stay fixed; quick reframe w
 
 ### N.º 70 · `sunny-rey-BF-P9` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-18 (Objeto · lazo de cadena).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `REY-G10`; efectos `FX-12` (Cadena que se tensa), `FX-03` (Líneas de velocidad), `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Wide shot, eye level: the chain snapping tight and dragging the monster over the edge like a rag doll, silhouette against the abyss. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: an iron chain noose locked with two iron shackles, the chain trailing back across the snow to a heavy wooden cart. Effects: a heavy iron chain snapping taut, links vibrating, frost shaking off them; anime speed lines streaking past the subject; debris breaking into angular cube-shaped chunks of ice and rock; camera shake in the direction of the hit. Light and color: silhouette against the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: the chain snapping tight and dragging the monster over the edge like a rag doll, silhouette against the abyss. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, an iron chain loop with closed iron shackles tight around its neck, a scorched patch in the fur of its chest. Action: the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: an iron chain noose locked with two iron shackles, the chain trailing back across the snow to a heavy wooden cart. Effects: a heavy iron chain snapping taut, links vibrating, frost shaking off them; anime speed lines streaking past the subject; debris breaking into angular cube-shaped chunks of ice and rock; camera shake in the direction of the hit. Light and color: silhouette against the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1825,23 +2249,30 @@ The chain snaps taut and yanks the monster off its feet and over the edge, rock 
 
 ### N.º 71 · `sunny-rey-BF-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)), REF-49 (Campamento · tras la masacre).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 5 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **sin generar**.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
+  - REF-49 (Campamento · tras la masacre): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F2`, `HEROE-F2`, `SHIFTY-F2`, `ERUDITO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** H1, N10 (inicio).
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: the four survivors at the edge, framed from the knees up, silhouetted against the abyss, Hero's armor dirty and scratched. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Light and color: bonfire behind them, black abyss in front. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: the four survivors at the edge, framed from the knees up, silhouetted against the abyss, Hero's armor dirty and scratched. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Light and color: bonfire behind them, black abyss in front. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Deriva lenta hacia el borde (100 % a 103 %).
 
 ### N.º 72 · `sunny-rey-BF-P11` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** N10.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1849,7 +2280,7 @@ Wide shot, eye level, static: the four survivors at the edge, framed from the kn
 
 **Imagen**
 ```
-Close-up, eye level: Sunny waiting for a message that does not come, empty air in front of him, no runes. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Light and color: low firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny waiting for a message that does not come, empty air in front of him, no runes. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Light and color: low firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 108 % en 3 s. Fundido de salida.
@@ -1859,52 +2290,62 @@ Close-up, eye level: Sunny waiting for a message that does not come, empty air i
 
 ### N.º 73 · `sunny-rey-BR-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-49 (Campamento · tras la masacre), REF-35 (Veterano del látigo · hoja de vistas), REF-56 (Objeto · espada rota del veterano).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-49 (Campamento · tras la masacre): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
+  - REF-56 (Objeto · espada rota del veterano): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `VETERANO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/espada-rota.md` «Fragmento para planos».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: the platform after the attack, still shapes out of focus in deep shadow or under snow, the dying veteran officer lying in silhouette beside his broken sword. Characters: the dark silhouette of a burly grey-haired soldier lying motionless on his side in the trampled snow at night, fully clothed in a worn brown leather cuirass and a faded bronze-green tunic, no cloak, his face turned away from camera, his legs out of frame, backlit only by a distant campfire, nothing graphic. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow. Light and color: bonfire light, dancing shadows. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: the platform after the attack, still shapes out of focus in deep shadow or under snow, the dying veteran officer lying in silhouette beside his broken sword. Characters: the dark silhouette of a burly grey-haired soldier lying motionless on his side in the trampled snow at night, fully clothed in a worn brown leather cuirass and a faded dark olive green tunic, no cloak, his face turned away from camera, his legs out of frame, backlit only by a distant campfire, nothing graphic. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow. Light and color: bonfire light, dancing shadows. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Parpadeo de la hoguera y sombras que bailan en edición.
 
 ### N.º 74 · `sunny-rey-BR-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones), REF-56 (Objeto · espada rota del veterano).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-56 (Objeto · espada rota del veterano): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G09`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/espada-rota.md` «Variante · en la mano de Sunny».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Close-up, eye level: Sunny holding the broken sword fragment, deciding. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, gripped low at his side in a thin hand. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny holding the broken sword fragment, deciding. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, gripped low at his side in a thin hand. Light and color: firelight from the side. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 106 % en 3 s.
 
 ### N.º 75 · `sunny-rey-BR-P3` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)), REF-20 (Sunny · hoja de expresiones), REF-56 (Objeto · espada rota del veterano).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-56 (Objeto · espada rota del veterano): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G09`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/espada-rota.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
 
 **Imagen**
 ```
-Close-up, eye level: only Sunny's cold empty face, the act out of frame, the blade fragment dropping into the snow (generate two images: the face; the fragment in the snow). Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: only Sunny's cold empty face, the act out of frame, the blade fragment dropping into the snow (generate two images: the face; the fragment in the snow). Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Dos imágenes fijas: la cara (1,2 s) y el trozo en la nieve (0,8 s), corte seco con el sonido.
 
 ### N.º 76 · `sunny-rey-BR-P4` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 1 aprobadas):
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F2`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** H6.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1912,15 +2353,17 @@ Close-up, eye level: only Sunny's cold empty face, the act out of frame, the bla
 
 **Imagen**
 ```
-Medium shot, eye level: glowing runes hanging in the air in front of Sunny. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: silver light of the runes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: glowing runes hanging in the air in front of Sunny. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Effects: glowing ancient runes hanging in the air, faint silver light, an unknown alphabet. Light and color: silver light of the runes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Runas con fundido de entrada y brillo pulsante.
 
 ### N.º 77 · `sunny-rey-BR-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-19 (Objeto · Campana de Plata), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-P06`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N11 (inicio).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1928,7 +2371,7 @@ Medium shot, eye level: glowing runes hanging in the air in front of Sunny. Char
 
 **Imagen**
 ```
-Detail shot, eye level: the small silver bell appearing in Sunny's open palm and fading, it does not ring. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: cold silver. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the small silver bell appearing in Sunny's open palm and fading, it does not ring. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Action: a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: cold silver. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1938,8 +2381,11 @@ Silver motes gather in the open palm and form the small bell, it rests a moment 
 
 ### N.º 78 · `sunny-rey-BR-P6` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-06 (Objeto · capa de piel y botas del veterano), REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-06 (Objeto · capa de piel y botas del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F2` → `SUNNY-F3`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/capa-piel-botas.md` «Fragmento para planos (Sunny, caps. 8–13)».
 - **Cambio de fase dentro del plano** (SUNNY-F2 → SUNNY-F3): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **Narración / diálogo (storyboard):** N11 (final).
@@ -1948,7 +2394,7 @@ Silver motes gather in the open palm and form the small bell, it rests a moment 
 
 **Imagen**
 ```
-Medium shot framed from the waist up, eye level: Sunny throwing the veteran's heavy fur cloak over his shoulders, much too big for him. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a heavy grey-brown long-haired fur cloak too big for him reaching his ankles, tied at the throat with a leather cord, dried dark rust-brown stains on the collar and chest, sturdy dark leather officer's boots too big for him, laced tight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot framed from the waist up, eye level: Sunny throwing the veteran's heavy fur cloak over his shoulders, much too big for him. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a heavy grey-brown long-haired fur cloak too big for him reaching his ankles, tied at the throat with a leather cord, dried dark rust-brown stains on the collar and chest, sturdy dark leather officer's boots too big for him, laced tight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -1958,51 +2404,70 @@ Sunny swings the heavy fur cloak over his shoulders, it settles too big around h
 
 ### N.º 79 · `sunny-rey-BR-P7` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-59 (Objeto · cantimploras).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3 + espada corta (caps. 8–9)`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Sunny from behind, crouched beside the soldiers' leather water flasks, his body hiding what he is doing. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Light and color: deep shadow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Sunny from behind, crouched beside the soldiers' leather water flasks, his body hiding what he is doing. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Light and color: deep shadow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Sin movimiento (no se debe ver qué hace).
 
 ### N.º 80 · `sunny-rey-BR-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-49 (Campamento · tras la masacre), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-27 (Shifty · hoja de vistas, fase 3), REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-62 (Objeto · cuchillo y piedra de afilar de Héroe), REF-54 (Objeto · espada corta de Héroe), REF-61 (Objeto · anillos de los muertos).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 8 aprobadas):
+  - REF-49 (Campamento · tras la masacre): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **sin generar**.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-62 (Objeto · cuchillo y piedra de afilar de Héroe): **aprobada** (falta el visto bueno de Luis) → `objetos/shadow-slave/referencias/ref-62-cuchillo-heroe-v1.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
+  - REF-61 (Objeto · anillos de los muertos): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-61-anillos-muertos-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `SHIFTY-F3`, `ERUDITO-F2`, `SUNNY-F3 + espada corta (caps. 8–9)`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos», `objetos/shadow-slave/cuchillo-heroe.md` «Fragmento para planos + «Junto al fuego (cap. 8)»», `objetos/shadow-slave/anillos-muertos.md` «Fragmento para planos».
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Wide shot, eye level: nobody sleeps, Hero sharpening his short sword with a whetstone, Shifty pulling rings off the fallen in the shadows, Scholar staring into the dark, Sunny apart. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel; a small camp utility knife with an antler handle in a horizontal leather sheath at the back of his belt, running a worn dark grey whetstone along his short sword; several mismatched dirty rings too big for his thin fingers, bronze, silver and one gold ring with a dark stone, more rings strung on a rough cord around his neck. Light and color: their backs to the bonfire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: nobody sleeps, Hero sharpening his short sword with a whetstone, Shifty pulling rings off the fallen in the shadows, Scholar staring into the dark, Sunny apart. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip. Set: the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel; a small camp utility knife with an antler handle in a horizontal leather sheath at the back of his belt, running a worn dark grey whetstone along his short sword; several mismatched dirty rings too big for his thin fingers, bronze, silver and one gold ring with a dark stone, more rings strung on a rough cord around his neck. Light and color: their backs to the bonfire. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 %). Fundido de salida.
 
 ### N.º 81 · `sunny-rey-BR-P9` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-27 (Shifty · hoja de vistas, fase 3), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3), REF-47 (Montaña negra · de día (caps. 8–9)), REF-55 (Objeto · espada corta imperial (la de Sunny, caps. 8–9)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 6 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-47 (Montaña negra · de día (caps. 8–9)): **sin generar**.
+  - REF-55 (Objeto · espada corta imperial (la de Sunny, caps. 8–9)): **aprobada** → `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3 + espada corta (caps. 8–9)`, `HEROE-F2`, `SHIFTY-F3`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/montana-negra.md` «Variante de día · caps. 8–9 (días de subida)»; objetos `objetos/shadow-slave/espada-corta-imperial.md` «Fragmento para planos».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, high angle: at dawn the four climbing on foot up an icy unstable slope of the black mountain, Sunny with a short sword at his hip. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: the same lone jagged black mountain by day, a sharp crooked main peak with three smaller teeth on the right ridge lost in low clouds, black basalt streaked with ice and snow, flat grey-white daylight with no visible sun, gusts of blowing snow coming and going across the slopes, muted cold colors, tiny figures climbing far below. Objects: a plain imperial short sword with small nicks, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel. Light and color: grey dawn, no sun visible. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle: at dawn the four climbing on foot up an icy unstable slope of the black mountain, Sunny with a short sword at his hip. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips, a short sword in a plain leather scabbard at his hip; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: the same lone jagged black mountain by day, a sharp crooked main peak with three smaller teeth on the right ridge lost in low clouds, black basalt streaked with ice and snow, flat grey-white daylight with no visible sun, gusts of blowing snow coming and going across the slopes, muted cold colors, tiny figures climbing far below. Objects: a plain imperial short sword with small nicks, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel. Light and color: grey dawn, no sun visible. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Grúa simulada: escala de 106 % a 100 % con inclinación hacia arriba en 4 s.
 
 ### N.º 82 · `sunny-rey-BR-P10` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-55 (Objeto · espada corta imperial (la de Sunny, caps. 8–9)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-47 (Montaña negra · de día (caps. 8–9)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-55 (Objeto · espada corta imperial (la de Sunny, caps. 8–9)): **aprobada** → `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-47 (Montaña negra · de día (caps. 8–9)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F3 + espada corta (caps. 8–9)`; escenario `escenarios/shadow-slave/montana-negra.md` «Fondo limpio · de día · caps. 8–9»; objetos `objetos/shadow-slave/espada-corta-imperial.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
@@ -2019,22 +2484,29 @@ Detail shot, eye level: Sunny's hand laying the short sword down on a rock, too 
 
 ### N.º 83 · `sunny-rey-BG-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-32 (Refugio de roca), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-27 (Shifty · hoja de vistas, fase 3), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 5 aprobadas):
+  - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F3`, `SHIFTY-F3`, `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/refugio-roca.md` «Establishing»; objetos `objetos/shadow-slave/capa-piel-botas.md` «Fragmento para planos (Sunny, caps. 8–13)».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: night in the rock shelter, a small fire, Shifty asleep and alive beside it, Hero and Scholar asleep, Sunny keeping watch at the edge. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: a shallow rock shelter under a black stone overhang high on a dark mountainside at night, a small campfire at the back with three figures asleep around it, a lone slight figure in a fur cloak sitting at the edge with his back to the fire, looking down at a flat stone platform far below, a thin crescent moon and faint stars. Objects: a heavy grey-brown long-haired fur cloak too big for him reaching his ankles, tied at the throat with a leather cord, dried dark rust-brown stains on the collar and chest, sturdy dark leather officer's boots too big for him, laced tight. Light and color: thin crescent moon, a small orange glow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: night in the rock shelter, a small fire, Shifty asleep and alive beside it, Hero and Scholar asleep, Sunny keeping watch at the edge. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: a shallow rock shelter under a black stone overhang high on a dark mountainside at night, a small campfire at the back with three figures asleep around it, a lone slight figure in a fur cloak sitting at the edge with his back to the fire, looking down at a flat stone platform far below, a thin crescent moon and faint stars. Objects: a heavy grey-brown long-haired fur cloak too big for him reaching his ankles, tied at the throat with a leather cord, dried dark rust-brown stains on the collar and chest, sturdy dark leather officer's boots too big for him, laced tight. Light and color: thin crescent moon, a small orange glow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Brillo del fuego pequeño en edición.
 
 ### N.º 84 · `sunny-rey-BG-P2` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-P01`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
@@ -2048,14 +2520,16 @@ Extreme close-up of Sunny's eyes, eye level: seeing in the dark as if it were da
 
 ### N.º 85 · `sunny-rey-BG-P3` · 5 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-33 (Refugio de roca · vista abajo (la plataforma)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 2 aprobadas):
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F3`; golpes/poderes `REY-G07`, `SUNNY-P01`; escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · vista abajo (visión de Sunny)».
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide point-of-view shot, high angle: far below, the monster climbing up over the cliff edge onto the platform of the first attack. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars; night scene seen with unnatural clarity, cold blue tones, every detail sharp. Set: a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: Sunny's vision: cold blue-grey with no light source. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide point-of-view shot, high angle: far below, the monster climbing up over the cliff edge onto the platform of the first attack. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars; night scene seen with unnatural clarity, cold blue tones, every detail sharp. Set: a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: Sunny's vision: cold blue-grey with no light source. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2065,22 +2539,26 @@ Far below, the monster hauls itself up over the cliff edge onto the platform and
 
 ### N.º 86 · `sunny-rey-BG-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-33 (Refugio de roca · vista abajo (la plataforma)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 2 aprobadas):
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F3`; golpes/poderes `REY-G07`; escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · vista abajo (visión de Sunny)».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, high angle, static: the monster hunched among the dark shapes on the platform, seen from behind, head low, its shoulders moving as it eats, nothing shown. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars. Set: a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: cold blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle, static: the monster hunched among the dark shapes on the platform, seen from behind, head low, its shoulders moving as it eats, nothing shown. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars. Set: a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: cold blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Sin movimiento de cámara; leve respiración (escala 100 % a 101 %).
 
 ### N.º 87 · `sunny-rey-BG-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-32 (Refugio de roca), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -2097,15 +2575,18 @@ His fingers brush the stone, it tips and drops away down the slope; static camer
 
 ### N.º 88 · `sunny-rey-BG-P6` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-33 (Refugio de roca · vista abajo (la plataforma)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F3`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · vista abajo (visión de Sunny)».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Telephoto close-up, low angle: the monster turning its head toward the sound for a few seconds, the five eyes perfectly still. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: cold blue-grey, milky eyes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Telephoto close-up, low angle: the monster turning its head toward the sound for a few seconds, the five eyes perfectly still. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: cold blue-grey, milky eyes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2115,22 +2596,26 @@ The head turns slowly toward the sound and holds, the five milky eyes never move
 
 ### N.º 89 · `sunny-rey-BG-P7` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-33 (Refugio de roca · vista abajo (la plataforma)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 2 aprobadas):
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `REY-F3`; golpes/poderes `REY-P03`; escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · vista abajo (visión de Sunny)».
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Wide shot, high angle, static: the monster returning to its meal as if it had seen nothing, seen from behind. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: five milky pupil-less eyes that never move, staring at nothing. Set: a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: cold blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle, static: the monster returning to its meal as if it had seen nothing, seen from behind. Characters: the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: five milky pupil-less eyes that never move, staring at nothing. Set: a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon. Light and color: cold blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Puede reutilizar la imagen de BG-P4.
 
 ### N.º 90 · `sunny-rey-BG-P8` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
 - **Narración / diálogo (storyboard):** N12.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2145,29 +2630,37 @@ Close-up, eye level: Sunny understanding, a calculating unblinking stare. Charac
 
 ### N.º 91 · `sunny-rey-BG-P9` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-34 (Ladera del derrumbe), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-27 (Shifty · hoja de vistas, fase 3), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3), REF-61 (Objeto · anillos de los muertos).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 6 aprobadas):
+  - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-61 (Objeto · anillos de los muertos): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-61-anillos-muertos-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F3`, `SUNNY-F3`, `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/ladera-derrumbe.md` «Establishing»; objetos `objetos/shadow-slave/anillos-muertos.md` «Fragmento para planos».
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, high angle: around midday the four climbing the steep icy slope, Shifty pale and weak falling behind. Characters: Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: a steep unstable slope of a rockslide on a jagged black mountain, loose angular black boulders, broken old paving stones of a destroyed road, hard snow and slabs of black ice, a large rounded black boulder at the bottom, four small figures climbing in a line using their hands, flat grey midday light, gusting wind. Objects: several mismatched dirty rings too big for his thin fingers, bronze, silver and one gold ring with a dark stone, more rings strung on a rough cord around his neck. Light and color: whitish grey, sun hidden. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle: around midday the four climbing the steep icy slope, Shifty pale and weak falling behind. Characters: Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: a steep unstable slope of a rockslide on a jagged black mountain, loose angular black boulders, broken old paving stones of a destroyed road, hard snow and slabs of black ice, a large rounded black boulder at the bottom, four small figures climbing in a line using their hands, flat grey midday light, gusting wind. Objects: several mismatched dirty rings too big for his thin fingers, bronze, silver and one gold ring with a dark stone, more rings strung on a rough cord around his neck. Light and color: whitish grey, sun hidden. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Grúa simulada: escala de 106 % a 100 % con inclinación hacia arriba en 5 s. Ráfagas de nieve en partículas.
 
 ### N.º 92 · `sunny-rey-BG-P10` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-27 (Shifty · hoja de vistas, fase 3), REF-34 (Ladera del derrumbe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F3`; golpes/poderes `SHIFTY-G02`; escenario `escenarios/shadow-slave/ladera-derrumbe.md` «Fondo limpio».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Shifty stepping on an icy rock and falling backward. Characters: Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Action: seen from a distance, Shifty slips on an icy rock on a steep snowy slope, falls backward and tumbles down the mountainside, cut before he reaches the bottom. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Shifty stepping on an icy rock and falling backward. Characters: Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Action: seen from a distance, Shifty slips on an icy rock on a steep snowy slope, falls backward and tumbles down the mountainside, cut before he reaches the bottom. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2177,14 +2670,16 @@ Shifty's footing slips on the ice and he falls backward with his arms flung out;
 
 ### N.º 93 · `sunny-rey-BG-P11` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-27 (Shifty · hoja de vistas, fase 3), REF-34 (Ladera del derrumbe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F3`; golpes/poderes `SHIFTY-G02`; efectos `FX-03` (Líneas de velocidad), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/ladera-derrumbe.md` «Fondo limpio».
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Wide shot, high angle: Shifty tumbling down the slope, cut before he reaches the large boulder. Characters: Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Action: seen from a distance, Shifty slips on an icy rock on a steep snowy slope, falls backward and tumbles down the mountainside, cut before he reaches the bottom. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Effects: anime speed lines streaking past the subject; camera shake in the direction of the hit. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle: Shifty tumbling down the slope, cut before he reaches the large boulder. Characters: Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Action: seen from a distance, Shifty slips on an icy rock on a steep snowy slope, falls backward and tumbles down the mountainside, cut before he reaches the bottom. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Effects: anime speed lines streaking past the subject; camera shake in the direction of the hit. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2194,37 +2689,48 @@ He tumbles down the slope in a spray of snow and loose stones; the camera tracks
 
 ### N.º 94 · `sunny-rey-BG-P12` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-34 (Ladera del derrumbe), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F3`, `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/ladera-derrumbe.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N13.
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, high angle, static: the empty slope and the wind, three small figures looking down from above. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle, static: the empty slope and the wind, three small figures looking down from above. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: an empty steep unstable rockslide slope on a black mountain, loose angular boulders, broken paving stones, hard snow and black ice, a large rounded black boulder at the bottom, flat grey daylight. Light and color: grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Nieve arrastrada por el viento en partículas. Fundido de salida.
 
 ### N.º 95 · `sunny-rey-BG-P13` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-28 (Sendero de los peregrinos · momento A (tarde)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 4 aprobadas):
+  - REF-28 (Sendero de los peregrinos · momento A (tarde)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F3`, `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Establishing · A · llegada de tarde».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, low angle: in the afternoon the three finding the pilgrims' path, Scholar sitting down exhausted. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: a narrow, flat, ancient pilgrims' path carved smoothly into the black rock of a jagged mountain, barely wide enough for two people, winding upward in long curves like the tail of a sleeping dragon, patches of snow covering it, a sheer drop on one side, grey afternoon light, strong wind, three small figures on it. Light and color: grey afternoon, lower light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, low angle: in the afternoon the three finding the pilgrims' path, Scholar sitting down exhausted. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: a narrow, flat, ancient pilgrims' path carved smoothly into the black rock of a jagged mountain, barely wide enough for two people, winding upward in long curves like the tail of a sleeping dragon, patches of snow covering it, a sheer drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light, strong wind, three small figures on it. Light and color: grey afternoon, lower light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Grúa simulada: escala de 104 % a 100 % con inclinación hacia arriba en 4 s.
 
 ### N.º 96 · `sunny-rey-BG-P14` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-28 (Sendero de los peregrinos · momento A (tarde)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-28 (Sendero de los peregrinos · momento A (tarde)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · A».
 - **Narración / diálogo (storyboard):** N14 (inicio).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2232,22 +2738,26 @@ Wide shot, low angle: in the afternoon the three finding the pilgrims' path, Sch
 
 **Imagen**
 ```
-Close-up, eye level: Sunny looking back down the way they came, warning the others. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, grey afternoon light. Light and color: grey afternoon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny looking back down the way they came, warning the others. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light. Light and color: grey afternoon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje muy leve (100 % a 104 %).
 
 ### N.º 97 · `sunny-rey-BG-P15` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-52 (Ladera del derrumbe · vista desde arriba (cap. 11)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-52 (Ladera del derrumbe · vista desde arriba (cap. 11)): **aprobada** → `escenarios/shadow-slave/referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F3`, `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/ladera-derrumbe.md` «Fondo limpio · vista desde arriba (cap. 11)».
 - **Narración / diálogo (storyboard):** N14 (final).
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, high angle: the three seen from behind peering over the edge, dark stains like ink on the rocks far below, the body gone. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: looking down from a narrow carved path at a steep rockslide slope below, a large black boulder at the bottom with dark stains on the nearby rocks and no one there, grey afternoon light. Light and color: grey afternoon, the stains like dark ink. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle: the three seen from behind peering over the edge, dark stains like ink on the rocks far below, the body gone. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: looking down from a narrow carved path at a steep rockslide slope below, a large black boulder at the bottom with dark stains on the nearby rocks and no one there, grey afternoon light. Light and color: grey afternoon, the stains like dark ink. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 110 % en 5 s hacia la roca grande.
@@ -2257,23 +2767,31 @@ Wide shot, high angle: the three seen from behind peering over the edge, dark st
 
 ### N.º 98 · `sunny-rey-BH-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-24 (Erudito (Scholar) · hoja de vistas, fase 3), REF-63 (Erudito (Scholar) · hoja de expresiones), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-28 (Sendero de los peregrinos · momento A (tarde)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-63 (Erudito (Scholar) · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-28 (Sendero de los peregrinos · momento A (tarde)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `ERUDITO-F3`, `SUNNY-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · A».
 - **Narración / diálogo (storyboard):** D10.
 - **Duración:** 6 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Scholar speaking softly with a courteous half smile, gesturing toward Sunny, who stands perfectly still behind him. Characters: Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, grey afternoon light. Light and color: grey afternoon, slate grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Scholar speaking softly with a courteous half smile, gesturing toward Sunny, who stands perfectly still behind him. Characters: Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light. Light and color: grey afternoon, slate grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje muy lento hacia Scholar (100 % a 105 % en 6 s).
 
 ### N.º 99 · `sunny-rey-BH-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones), REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 4 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F2`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D11.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2281,22 +2799,26 @@ Medium shot, eye level: Scholar speaking softly with a courteous half smile, ges
 
 **Imagen**
 ```
-Close-up, low angle: Hero listening perfectly still, then telling Scholar he knows who he is. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: the last cold light of dusk, bronze-green. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, low angle: Hero listening perfectly still, then telling Scholar he knows who he is. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: the last cold light of dusk, dark olive green. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje imperceptible (100 % a 103 %).
 
 ### N.º 100 · `sunny-rey-BH-P3` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3), REF-54 (Objeto · espada corta de Héroe), REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 4 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
 - **Bloques copiados:** fases `HEROE-F2`, `ERUDITO-F3`; golpes/poderes `HEROE-P03`; efectos `FX-03` (Líneas de velocidad), `FX-05` (Destello en la hoja); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Hero drawing his sword and already standing beside Scholar. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Action: Hero dashing forward as a blur, speed lines, short sword low. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: anime speed lines streaking past the subject; a glint of light running along the blade. Light and color: a glint on the blade, last cold light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero drawing his sword and already standing beside Scholar. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Action: Hero dashing forward as a blur, speed lines, short sword low. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: anime speed lines streaking past the subject; a glint of light running along the blade. Light and color: a glint on the blade, last cold light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2306,15 +2828,19 @@ Hero vanishes from one spot and is beside Scholar in a blur, a glint running alo
 
 ### N.º 101 · `sunny-rey-BH-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3), REF-54 (Objeto · espada corta de Héroe), REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 4 aprobadas):
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
 - **Bloques copiados:** fases `HEROE-F2`, `ERUDITO-F3`; golpes/poderes `HEROE-G08`; efectos `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot framed from the waist up, low angle: the flat of the blade coming down out of frame, the leg never visible, Scholar in silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Action: Hero raises his short sword flat side down over a tall man in a fur cloak on a narrow path carved into black rock, the moment before the strike. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: camera shake in the direction of the hit. Light and color: last cold light, silhouette. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot framed from the waist up, low angle: the flat of the blade coming down out of frame, the leg never visible, Scholar in silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Action: Hero raises his short sword flat side down over a tall man in a fur cloak on a narrow path carved into black rock, the moment before the strike. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: camera shake in the direction of the hit. Light and color: last cold light, silhouette. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2324,37 +2850,45 @@ The flat of the blade swings down and out of the bottom of the frame; camera sha
 
 ### N.º 102 · `sunny-rey-BH-P5` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones), REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
 
 **Imagen**
 ```
-Close-up, eye level: Sunny's face, the second crack off-frame, suppressed fear, wide eyes and tight lips. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows. Effects: camera shake in the direction of the hit. Light and color: last cold light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny's face, the second crack off-frame, suppressed fear, wide eyes and tight lips. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows. Effects: camera shake in the direction of the hit. Light and color: last cold light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija con sacudida corta en edición (FX-10) justo con el crujido.
 
 ### N.º 103 · `sunny-rey-BH-P6` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-24 (Erudito (Scholar) · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 3 aprobadas):
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F2`, `ERUDITO-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Establishing · B · atardecer (cap. 12)».
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, high angle, static: small figures in the snow, Hero dragging Scholar down the path. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff. Set: a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it. Light and color: dusk. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, high angle, static: small figures in the snow, Hero dragging Scholar down the path. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape; Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff. Set: a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it. Light and color: dusk. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Paneo muy lento siguiendo el arrastre (3–4 % del ancho en 5 s).
 
 ### N.º 104 · `sunny-rey-BH-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B».
 - **Narración / diálogo (storyboard):** N15.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2362,7 +2896,7 @@ Wide shot, high angle, static: small figures in the snow, Hero dragging Scholar 
 
 **Imagen**
 ```
-Wide shot, eye level: Sunny alone on the path, terrible screams far away off-frame. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows. Light and color: the last grey before sunset. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: Sunny alone on the path, terrible screams far away off-frame. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Set: an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows. Light and color: the last grey before sunset. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Fundido de salida.
@@ -2372,36 +2906,46 @@ Wide shot, eye level: Sunny alone on the path, terrible screams far away off-fra
 
 ### N.º 105 · `sunny-rey-BI-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **sin generar**.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F3`, `HEROE-F2`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Establishing · B · atardecer (cap. 12)».
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: tall rocks beside the path, Sunny and Hero squeezing into a narrow crack in the rock. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it. Light and color: dusk fading out. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: tall rocks beside the path, Sunny and Hero squeezing into a narrow crack in the rock. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it. Light and color: dusk fading out. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Oscurecimiento progresivo de la imagen en 4 s.
 
 ### N.º 106 · `sunny-rey-BI-P2` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-31 (Cueva sin fuego · visión de Sunny), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `SUNNY-F3`, `HEROE-F2`; golpes/poderes `SUNNY-P03`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Establishing (visión de Sunny)»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: inside in total darkness, the two sitting facing each other against opposite walls, Hero not guarding his sword and unable to sense Sunny. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: pitch black small cave, a soldier staring blindly into the dark past a thin figure sitting motionless against the rock wall, only faint cold outlines visible. Set: inside a small hidden rock cave at night with no fire, reached through a narrow crack in the mountainside, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, two figures sitting facing each other with their backs against opposite walls, a soldier in a leather cuirass near the entrance crack. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: Sunny's vision: desaturated blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: inside in total darkness, the two sitting facing each other against opposite walls, Hero not guarding his sword and unable to sense Sunny. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips; Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Action: pitch black small cave, a soldier staring blindly into the dark past a thin figure sitting motionless against the rock wall, only faint cold outlines visible. Set: inside a small hidden rock cave at night with no fire, reached through a narrow crack in the mountainside, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, two figures sitting facing each other with their backs against opposite walls, a soldier in a leather cuirass near the entrance crack. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: Sunny's vision: desaturated blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Sin movimiento.
 
 ### N.º 107 · `sunny-rey-BI-P3` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-50 (Cueva sin fuego · sin visión (negro de Héroe)), REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)), REF-21 (Héroe · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-50 (Cueva sin fuego · sin visión (negro de Héroe)): **aprobada** → `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión».
 - **Narración / diálogo (storyboard):** D12.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2409,15 +2953,18 @@ Wide shot, eye level, static: inside in total darkness, the two sitting facing e
 
 **Imagen**
 ```
-Close-up, low angle: Hero confessing he means to kill him while he sleeps, a sacred duty, stoic calm. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Light and color: black, a minimal edge of light only on Hero. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, low angle: Hero confessing he means to kill him while he sleeps, a sacred duty, stoic calm. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Light and color: black, a minimal edge of light only on Hero. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje imperceptible (100 % a 104 % en 7 s) mientras habla (D12).
 
 ### N.º 108 · `sunny-rey-BI-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-31 (Cueva sin fuego · visión de Sunny), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-P03`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **Narración / diálogo (storyboard):** N16.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2432,8 +2979,10 @@ Close-up, eye level: Sunny watching him in the dark, no edge of light on him, li
 
 ### N.º 109 · `sunny-rey-BI-P5` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
@@ -2447,8 +2996,11 @@ Extreme close-up of Sunny's eyes, eye level: the card he has kept hidden. Charac
 
 ### N.º 110 · `sunny-rey-BI-P6` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-60 (Objeto · las bayas rojas (veneno)), REF-59 (Objeto · cantimploras), REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-60 (Objeto · las bayas rojas (veneno)): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-60-bloodbane-v1.png`.
+  - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `SS-FX-04` (Bloodbane: las bayas), `FX-07` (Kagenashi); objetos `objetos/shadow-slave/bloodbane.md` «Fragmento para planos», `objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N17 (inicio).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2463,8 +3015,10 @@ Detail shot, eye level, flashback: crimson berries crushed between Sunny's finge
 
 ### N.º 111 · `sunny-rey-BI-P7` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-59 (Objeto · cantimploras), REF-27 (Shifty · hoja de vistas, fase 3).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
+  - REF-27 (Shifty · hoja de vistas, fase 3): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SHIFTY-F3`; efectos `FX-07` (Kagenashi); objetos `objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N17.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2472,15 +3026,19 @@ Detail shot, eye level, flashback: crimson berries crushed between Sunny's finge
 
 **Imagen**
 ```
-Detail shot, eye level, flashback: the row of leather flasks, one set apart with an extra knot in its strap, and Shifty drinking, pale. Characters: Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Effects: flat colors with no shadows, kagenashi style. Light and color: kagenashi flat colors. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level, flashback: the row of leather flasks, one set apart with an extra knot in its strap, and Shifty drinking, pale. Characters: Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags. Objects: flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Effects: flat colors with no shadows, kagenashi style. Light and color: kagenashi flat colors. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Paneo lento a lo largo de la hilera (6 s). Corte a blanco.
 
 ### N.º 112 · `sunny-rey-BI-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-21 (Héroe · hoja de expresiones), REF-50 (Cueva sin fuego · sin visión (negro de Héroe)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-50 (Cueva sin fuego · sin visión (negro de Héroe)): **aprobada** → `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F3`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D2.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2488,22 +3046,24 @@ Detail shot, eye level, flashback: the row of leather flasks, one set apart with
 
 **Imagen**
 ```
-Medium shot, low angle: Hero rising to his feet, sword still sheathed, saying he will make it quick. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: black, a thin edge of light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero rising to his feet, sword still sheathed, saying he will make it quick. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: black, a thin edge of light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje imperceptible (100 % a 103 %).
 
 ### N.º 113 · `sunny-rey-BI-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-31 (Cueva sin fuego · visión de Sunny).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-P01`; efectos `SS-FX-09` (Efecto del veneno); escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Medium shot, eye level: Hero doubling over, his back to the camera, dark drops on the stone. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up. Set: an empty small hidden rock cave with no fire, a narrow vertical crack as the only entrance, cold desaturated blue-grey clarity with no light source. Effects: a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor. Light and color: blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero doubling over, his back to the camera, dark drops on the stone. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up. Set: an empty small hidden rock cave with no fire, a narrow vertical crack as the only entrance, cold desaturated blue-grey clarity with no light source. Effects: a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor. Light and color: blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2513,8 +3073,11 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
 
 ### N.º 114 · `sunny-rey-BI-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-21 (Héroe · hoja de expresiones), REF-50 (Cueva sin fuego · sin visión (negro de Héroe)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-50 (Cueva sin fuego · sin visión (negro de Héroe)): **aprobada** → `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-P01`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión».
 - **Narración / diálogo (storyboard):** N18.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2522,15 +3085,17 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
 
 **Imagen**
 ```
-Medium shot, low angle: Hero straightening up again, cold-eyed, surviving. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Light and color: black, a thin edge of light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero straightening up again, cold-eyed, surviving. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up. Set: a completely dark small rock cave, only a narrow vertical crack of faint dark blue night visible. Light and color: black, a thin edge of light. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 108 % en 4 s.
 
 ### N.º 115 · `sunny-rey-BI-P11` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-31 (Cueva sin fuego · visión de Sunny).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -2547,8 +3112,11 @@ Sunny twists and lunges toward the faint crack of the entrance; the camera follo
 
 ### N.º 116 · `sunny-rey-BI-P12` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3` → `SUNNY-F4`; golpes/poderes `HEROE-G09`; efectos `FX-01` (Impact frame), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **Cambio de fase dentro del plano** (SUNNY-F3 → SUNNY-F4): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2566,29 +3134,34 @@ He is hurled forward toward the camera and the rock wall, face twisted in silent
 
 ### N.º 117 · `sunny-rey-BI-P13` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-31 (Cueva sin fuego · visión de Sunny), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
 - **Bloques copiados:** fases `SUNNY-F4`, `HEROE-F3`; escenario `escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: Sunny on the ground against the wall, Hero standing as a silhouette in the black. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest; Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty small hidden rock cave with no fire, a narrow vertical crack as the only entrance, cold desaturated blue-grey clarity with no light source. Light and color: blue-grey, Hero in black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: Sunny on the ground against the wall, Hero standing as a silhouette in the black. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest; Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty small hidden rock cave with no fire, a narrow vertical crack as the only entrance, cold desaturated blue-grey clarity with no light source. Light and color: blue-grey, Hero in black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Sin movimiento.
 
 ### N.º 118 · `sunny-rey-BI-P14` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-30 (Sendero de los peregrinos · momento C (luna)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G10`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** N19.
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Wide shot, eye level: Sunny coming out of the crack onto the path, hunched, his hand pressed to his left side, stars and a pale moon. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Light and color: pale bright moon, nothing warm. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: Sunny coming out of the crack onto the path, hunched, his hand pressed to his left side, stars and a pale moon. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Light and color: pale bright moon, nothing warm. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Paneo de seguimiento lento de izquierda a derecha (5 % del ancho en 4 s).
@@ -2598,22 +3171,28 @@ Wide shot, eye level: Sunny coming out of the crack onto the path, hunched, his 
 
 ### N.º 119 · `sunny-rey-BJ-P1` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-30 (Sendero de los peregrinos · momento C (luna)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Establishing · C · sendero bajo la luna».
 - **Duración:** 3 s.
 
 **Imagen**
 ```
-Wide shot, eye level, static: Sunny stopping on the path, out of breath. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above. Light and color: pale moon, long shadows. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level, static: Sunny stopping on the path, out of breath. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above. Light and color: pale moon, long shadows. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Vaho en partículas.
 
 ### N.º 120 · `sunny-rey-BJ-P2` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-21 (Héroe · hoja de expresiones), REF-30 (Sendero de los peregrinos · momento C (luna)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 4 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-G03`; efectos `FX-05` (Destello en la hoja); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D3.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2621,7 +3200,7 @@ Wide shot, eye level, static: Sunny stopping on the path, out of breath. Charact
 
 **Imagen**
 ```
-Medium shot, low angle: Hero catching up, drawing his sword and asking if he has any last words. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero draws his short sword in one smooth motion on a narrow moonlit path, a glint of light running along the blade, his face grey and cold. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: a glint of light running along the blade. Light and color: moonlight on the blade. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero catching up, drawing his sword and asking if he has any last words. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Hero draws his short sword in one smooth motion on a narrow moonlit path, a glint of light running along the blade, his face grey and cold. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: a glint of light running along the blade. Light and color: moonlight on the blade. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2631,8 +3210,10 @@ Hero draws the short sword in one smooth pull, a glint runs along the blade, he 
 
 ### N.º 121 · `sunny-rey-BJ-P3` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** N20.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2640,37 +3221,41 @@ Hero draws the short sword in one smooth pull, a glint runs along the blade, he 
 
 **Imagen**
 ```
-Close-up, eye level: Sunny not answering, just breathing, exhausted. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Light and color: pale moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, eye level: Sunny not answering, just breathing, exhausted. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Light and color: pale moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 110 % en 6 s. Vaho en partículas.
 
 ### N.º 122 · `sunny-rey-BJ-P4` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
 
 **Imagen**
 ```
-Extreme close-up of Sunny's eyes, eye level: calculating, just before the Memory. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Effects: extreme close-up of the eyes, fast push-in. Light and color: moonlight in his eyes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Extreme close-up of Sunny's eyes, eye level: calculating, just before the Memory. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Effects: extreme close-up of the eyes, fast push-in. Light and color: moonlight in his eyes. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Empuje rápido de 100 % a 120 % en 2 s.
 
 ### N.º 123 · `sunny-rey-BJ-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-19 (Objeto · Campana de Plata), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P06`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Detail shot, eye level: the small silver bell appearing in Sunny's palm. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: cold silver. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the small silver bell appearing in Sunny's palm. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: cold silver. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2680,15 +3265,19 @@ Silver motes gather in the open palm and form the small bell; static camera. Kee
 
 ### N.º 124 · `sunny-rey-BJ-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-19 (Objeto · Campana de Plata), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-30 (Sendero de los peregrinos · momento C (luna)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 4 aprobadas):
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SUNNY-F4`, `HEROE-F3`; golpes/poderes `SUNNY-G05`; efectos `FX-08` (Anillo de sonido); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
 ```
-Wide overhead shot looking straight down: Sunny shaking the bell once, a ring of sound spreading across the snow of the path, Hero facing him. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest; Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Sunny raises a small silver hand bell and shakes it once on a moonlit mountain path, a visible ring of sound rippling outward across the snow. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a visible ring of sound rippling outward across the ground. Light and color: silver and blue. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide overhead shot looking straight down: Sunny shaking the bell once, a ring of sound spreading across the snow of the path, Hero facing him. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest; Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Action: Sunny raises a small silver hand bell and shakes it once on a moonlit mountain path, a visible ring of sound rippling outward across the snow. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a visible ring of sound rippling outward across the ground. Light and color: silver and blue. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2698,8 +3287,9 @@ Sunny shakes the bell once and a visible ring of sound ripples outward across th
 
 ### N.º 125 · `sunny-rey-BJ-P7` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-46 (Montaña negra).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
 - **Bloques copiados:** efectos `FX-08` (Anillo de sonido); escenario `escenarios/shadow-slave/montana-negra.md` «Establishing».
 - **Duración:** 3 s.
 
@@ -2712,8 +3302,11 @@ Extreme wide shot, eye level: the sound carrying away across the mountain, kilom
 
 ### N.º 126 · `sunny-rey-BJ-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-21 (Héroe · hoja de expresiones), REF-30 (Sendero de los peregrinos · momento C (luna)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D4, D5.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2721,15 +3314,17 @@ Extreme wide shot, eye level: the sound carrying away across the mountain, kilom
 
 **Imagen**
 ```
-Medium shot, eye level: Hero annoyed, demanding where he hid it and shouting at him to stop. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: moonlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero annoyed, demanding where he hid it and shouting at him to stop. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: moonlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje muy leve (100 % a 103 %).
 
 ### N.º 127 · `sunny-rey-BJ-P9` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-19 (Objeto · Campana de Plata), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D6.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2737,7 +3332,7 @@ Medium shot, eye level: Hero annoyed, demanding where he hid it and shouting at 
 
 **Imagen**
 ```
-Detail shot, eye level: the bell fading out of Sunny's hand. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: silver fading out. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the bell fading out of Sunny's hand. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a small silver hand bell held between his fingers. Effects: a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away. Light and color: silver fading out. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2747,8 +3342,10 @@ The bell dissolves into faint silver motes that drift away from the open palm; s
 
 ### N.º 128 · `sunny-rey-BJ-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G04`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** D7.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2756,15 +3353,18 @@ The bell dissolves into faint silver motes that drift away from the open palm; s
 
 **Imagen**
 ```
-Close-up, low angle, static: Sunny silent, holding his breath, lips sealed, nothing moving. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny standing perfectly still on a narrow moonlit path carved into black rock, hunched, holding his breath, lips sealed, eyes wide and fixed on the darkness beyond the soldier in front of him. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Light and color: hard moonlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Close-up, low angle, static: Sunny silent, holding his breath, lips sealed, nothing moving. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny standing perfectly still on a narrow moonlit path carved into black rock, hunched, holding his breath, lips sealed, eyes wide and fixed on the darkness beyond the soldier in front of him. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Light and color: hard moonlight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija y quieta del todo: ningún movimiento de cámara (el silencio es el golpe).
 
 ### N.º 129 · `sunny-rey-BJ-P11` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-21 (Héroe · hoja de expresiones), REF-30 (Sendero de los peregrinos · momento C (luna)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `HEROE-F3`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D8.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2772,30 +3372,35 @@ Close-up, low angle, static: Sunny silent, holding his breath, lips sealed, noth
 
 **Imagen**
 ```
-Medium shot, eye level: Hero growing furious, demanding why he will not speak, darkness behind him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: moonlight, black behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, eye level: Hero growing furious, demanding why he will not speak, darkness behind him. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Light and color: moonlight, black behind. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Empuje imperceptible (100 % a 103 %).
 
 ### N.º 130 · `sunny-rey-BJ-P12` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P01`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s.
 
 **Imagen**
 ```
-Extreme close-up of Sunny's eyes, eye level: looking past Hero into the darkness. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: night scene seen with unnatural clarity, cold blue tones, every detail sharp. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Effects: extreme close-up of the eyes, fast push-in. Light and color: blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Extreme close-up of Sunny's eyes, eye level: looking past Hero into the darkness. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: night scene seen with unnatural clarity, cold blue tones, every detail sharp. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Effects: extreme close-up of the eyes, fast push-in. Light and color: blue-grey. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija (sin empuje, como pide el storyboard).
 
 ### N.º 131 · `sunny-rey-BJ-P13` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-02 (Rey de la Montaña · hoja de detalle de cabeza).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 3 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`, `REY-F3`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** D9.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2803,22 +3408,25 @@ Extreme close-up of Sunny's eyes, eye level: looking past Hero into the darkness
 
 **Imagen**
 ```
-Medium shot, low angle: Hero starting to say "What..."; behind him in the darkness, five milky eyes and a huge silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright; the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: silhouette in black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero starting to say "What..."; behind him in the darkness, five milky eyes and a huge silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright; the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Action: the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Effects: five milky pupil-less eyes glowing pale in the darkness. Light and color: silhouette in black. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Los ojos del fondo entran con un fundido rápido (6 fotogramas); medio segundo de silencio.
 
 ### N.º 132 · `sunny-rey-BJ-P14` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-54 (Objeto · espada corta de Héroe).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (0 de 3 aprobadas):
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **sin generar**.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-54 (Objeto · espada corta de Héroe): **sin generar** (en el PDF, marcada pendiente).
 - **Bloques copiados:** fases `HEROE-F3`, `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `REY-G08`, `HEROE-G10`, `HEROE-P03`; efectos `FX-01` (Impact frame), `FX-02` (Smear); escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Medium shot, low angle: Hero spinning with his sword at full speed and driving it into the monster's wrist, but the monster has already seized him from behind, silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright; the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, a short sword buried to the crossguard in the wrist of its upper right arm. Action: on a moonlit mountain path, a huge furred silhouette rises out of the darkness behind a soldier and seizes him from behind with its long arms, silhouette only; Hero spins with his short sword at full speed on a moonlit mountain path, the blade sinking into the wrist of a huge furred arm that already grips him from behind, silhouette; Hero dashing forward as a blur, speed lines, short sword low. Set: an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Medium shot, low angle: Hero spinning with his sword at full speed and driving it into the monster's wrist, but the monster has already seized him from behind, silhouette. Characters: Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright; the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin, a short sword buried to the crossguard in the wrist of its upper right arm. Action: on a moonlit mountain path, a huge furred silhouette rises out of the darkness behind a soldier and seizes him from behind with its long arms, silhouette only; Hero spins with his short sword at full speed on a moonlit mountain path, the blade sinking into the wrist of a huge furred arm that already grips him from behind, silhouette; Hero dashing forward as a blur, speed lines, short sword low. Set: an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air. Objects: a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel. Effects: impact frame, 1 to 3 frames of black and white high contrast, silhouettes; smear frames, stretched motion blur shapes along the swing. Light and color: black and white impact frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -2828,14 +3436,16 @@ Hero whirls with a smear of the blade, the sword sinks into the huge wrist as th
 
 ### N.º 133 · `sunny-rey-BJ-P15` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-30 (Sendero de los peregrinos · momento C (luna)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G10`; escenario `escenarios/shadow-slave/sendero-peregrinos.md` «Establishing · C · sendero bajo la luna».
 - **Duración:** 5 s.
 
 **Imagen**
 ```
-Wide shot, eye level: Sunny fleeing uphill, a small figure under the moon, Hero's screams off-frame. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming. Set: a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above. Light and color: pale moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide shot, eye level: Sunny fleeing uphill, a small figure under the moon, Hero's screams off-frame. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest. Action: Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming. Set: a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above. Light and color: pale moon. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Fundido de salida.
@@ -2845,8 +3455,10 @@ Wide shot, eye level: Sunny fleeing uphill, a small figure under the moon, Hero'
 
 ### N.º 134 · `sunny-rey-BK-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-10 (Templo de la cima · exterior), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/templo-cima.md` «Establishing · exterior».
 - **Narración / diálogo (storyboard):** N21 (inicio).
 - **Duración:** 6 s.
@@ -2860,8 +3472,11 @@ Extreme wide shot, low angle: the summit, Sunny small and hunched at the foot of
 
 ### N.º 135 · `sunny-rey-BK-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-10 (Templo de la cima · exterior), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · exterior».
 - **Narración / diálogo (storyboard):** N21.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2876,8 +3491,10 @@ Medium shot framed from the waist up, high angle: Sunny climbing the staircase a
 
 ### N.º 136 · `sunny-rey-BK-P3` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-10 (Templo de la cima · exterior), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P04`; efectos `SS-FX-05` (Guardián invisible); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · exterior».
 - **Narración / diálogo (storyboard):** N21 (final).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -2895,8 +3512,11 @@ Beside Sunny the air ripples like heat haze and the snow swirls in a slow circle
 
 ### N.º 137 · `sunny-rey-BK-P4` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-11 (Templo de la cima · interior), REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`, `SOMBRAS-F1`; escenario `escenarios/shadow-slave/templo-cima.md` «Establishing · interior».
 - **Duración:** 5 s.
 
@@ -2909,8 +3529,10 @@ Wide shot, eye level, static: inside the great hall, Sunny small at the entrance
 
 ### N.º 138 · `sunny-rey-BK-P5` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-51 (Templo · detalle del altar), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G11`; escenario `escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 4 s.
@@ -2924,8 +3546,11 @@ Medium shot, high angle: Sunny lying down on the altar, a single dry block of bl
 
 ### N.º 139 · `sunny-rey-BK-P6` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones), REF-51 (Templo · detalle del altar).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s.
@@ -2939,8 +3564,11 @@ Close-up, overhead: Sunny lying on his back, eyes half open, frost on his eyelas
 
 ### N.º 140 · `sunny-rey-BK-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-02 (Rey de la Montaña · hoja de detalle de cabeza), REF-11 (Templo de la cima · interior).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `REY-G03`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 5 s.
@@ -2954,8 +3582,12 @@ Wide shot, low angle: the monster's silhouette in the broken doorway, backlit by
 
 ### N.º 141 · `sunny-rey-BK-P8` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-11 (Templo de la cima · interior), REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 4 aprobadas):
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `REY-F3 + espada en la muñeca (cap. 14)`, `SOMBRAS-F1`, `SUNNY-F4`; golpes/poderes `REY-G03`; escenario `escenarios/shadow-slave/templo-cima.md` «Establishing · interior».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
@@ -2971,8 +3603,9 @@ The monster lumbers forward through the circles of moonlight, leaning on its lon
 
 ### N.º 142 · `sunny-rey-BK-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-51 (Templo · detalle del altar).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G11`; efectos `SS-FX-06` (El altar absorbe); escenario `escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -2989,8 +3622,10 @@ A few dark droplets land on the marble and sink into the stone until the surface
 
 ### N.º 143 · `sunny-rey-BK-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-51 (Templo · detalle del altar), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
 - **Narración / diálogo (storyboard):** H2.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -3005,8 +3640,11 @@ Medium shot, high angle: glowing runes hanging above the altar and Sunny. Charac
 
 ### N.º 144 · `sunny-rey-BK-P11` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)), REF-20 (Sunny · hoja de expresiones), REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **Narración / diálogo (storyboard):** N22.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -3021,8 +3659,10 @@ Extreme close-up of Sunny's eyes, eye level: the shadows of the hall starting to
 
 ### N.º 145 · `sunny-rey-BK-P12` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-11 (Templo de la cima · interior).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `SOMBRAS-F2`; golpes/poderes `SOMBRAS-P01`; efectos `SS-FX-01` (Sombras vivas); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -3039,8 +3679,11 @@ The black shadows around the circles thicken and rise from the floor, their edge
 
 ### N.º 146 · `sunny-rey-BK-P13` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)), REF-11 (Templo de la cima · interior).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 3 aprobadas):
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `SOMBRAS-F3`, `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `SOMBRAS-G01`; efectos `SS-FX-07` (Tentáculos de sombra), `SS-FX-01` (Sombras vivas); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -3057,8 +3700,10 @@ Black ink tentacles with violet edges lash up from the floor and coil around the
 
 ### N.º 147 · `sunny-rey-BK-P14` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **por rehacer** (no adjuntar la v1 como hoja buena).
 - **Bloques copiados:** fases `SOMBRAS-F3`, `REY-F4`; golpes/poderes `SOMBRAS-G02`; efectos `FX-01` (Impact frame), `SS-FX-07` (Tentáculos de sombra), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -3075,8 +3720,11 @@ Half a second of black, then the tentacles pull hard in opposite directions and 
 
 ### N.º 148 · `sunny-rey-BK-P15` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-11 (Templo de la cima · interior), REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SOMBRAS-F4`, `SUNNY-F4`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **Narración / diálogo (storyboard):** N23 (silencio), H3.
 - **Duración:** 6 s.
@@ -3093,8 +3741,10 @@ Wide shot, eye level, static: the shadows lying still again, the last black ink 
 
 ### N.º 149 · `sunny-rey-BZ-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-48 (Vacío de la evaluación), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Establishing».
 - **Narración / diálogo (storyboard):** N24 (inicio).
 - **Duración:** 6 s.
@@ -3108,8 +3758,10 @@ Extreme wide shot, eye level: the endless void, Sunny small in silhouette at the
 
 ### N.º 150 · `sunny-rey-BZ-P2` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-48 (Vacío de la evaluación), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N24.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -3124,8 +3776,9 @@ Medium shot, eye level: Sunny's silhouette among the silver threads, no moving s
 
 ### N.º 151 · `sunny-rey-BZ-P3` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-48 (Vacío de la evaluación).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** H4.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -3140,8 +3793,10 @@ Detail shot, eye level: glowing runes filling the frame in the void. Set: an end
 
 ### N.º 152 · `sunny-rey-BZ-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-48 (Vacío de la evaluación), REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (2 de 2 aprobadas):
+  - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N25 (inicio).
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -3156,8 +3811,9 @@ Close-up, eye level: Sunny's silhouette in profile, lips closed. Characters: Sun
 
 ### N.º 153 · `sunny-rey-BZ-P5` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar:** REF-48 (Vacío de la evaluación).
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (1 de 1 aprobadas):
+  - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N25 (final).
 - **Duración:** 4 s.
@@ -3171,7 +3827,7 @@ Wide shot, eye level, static: the silver threads of the void. Set: an endless bl
 
 ### N.º 154 · `sunny-rey-BZ-P6` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar:** ninguna.
 - **Movimiento en edición:** No se genera en Higgsfield: tarjeta de crédito en negro hecha en edición («Shadow Slave», de Guiltythree).
 - **Formato:** vale igual en 16:9 y en 9:16 (es texto).

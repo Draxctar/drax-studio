@@ -41,7 +41,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
 | Coraza | Coraza de cuero sencilla | Cuero endurecido marrón medio, peto y espaldar unidos por correas en los costados, sin adornos ni piezas de metal | [✓ cap. 2]; color y corte [◇] |
-| Túnica | Túnica de lana del ejército imperial | Verde bronce oscuro, mangas largas, asoma bajo la coraza hasta medio muslo | [◇] (color del Imperio en el estudio) |
+| Túnica | Túnica de lana del ejército imperial | Verde oliva oscuro, mangas largas, asoma bajo la coraza hasta medio muslo | [◇] (color del Imperio en el estudio; oliva: decisión de Luis 2026-11-29) |
 | Pantalón | Pantalón de lana | Pardo oscuro, metido en las botas | [◇] |
 | Botas | Botas de soldado | Cuero marrón hasta la pantorrilla, sencillas (peores que las del veterano, que era oficial) | [◇]; jerarquía [✓ cap. 8] |
 | Cinturón | Cinturón de cuero | Lleva la espada corta a la izquierda, la cantimplora a la derecha y el cuchillo a la espalda | Cantimplora al cinto [✓ cap. 2]; distribución [◇] |
@@ -89,11 +89,11 @@ Igual que la fase 2, salvo:
 | Caballo blanco | Solo caps. 2–3 | [caballo-blanco-heroe](caballo-blanco-heroe.md) |
 
 ## 8. Color
-Color propio de Héroe: **verde bronce imperial y cuero** [◇]. El verde es el color del Imperio en este video (lo llevan todos los soldados); Héroe lo lleva limpio. No usa rojo: el rojo saturado es del Bloodbane.
+Color propio de Héroe: **verde oliva imperial y cuero** [◇ decisión de Luis 2026-11-29: el oliva que sale en Higgsfield sustituye al verde bronce `#3E6F64`]. El verde es el color del Imperio en este video (lo llevan todos los soldados); Héroe lo lleva limpio. No usa rojo: el rojo saturado es del Bloodbane.
 
 | Uso | Color | Hex |
 |---|---|---|
-| Color propio (túnica imperial) | Verde bronce | `#3E6F64` |
+| Color propio (túnica imperial) | Verde oliva oscuro (medido en REF-07 y REF-37) [◇ decisión de Luis 2026-11-29] | `#3D3628` |
 | Coraza | Cuero marrón medio | `#7A5234` |
 | Pantalón y botas | Pardo oscuro | `#4A3526` |
 | Acero de la espada | Acero claro | `#B4BAC0` |
@@ -340,17 +340,17 @@ Hero: strikingly handsome young soldier, about a head taller than Sunny, athleti
 
 **Vestuario fase 1 · impecable**
 ```
-fully clothed in a plain hardened brown leather cuirass with side straps and no metal plates, a long-sleeved dark bronze-green wool tunic showing beneath it to mid-thigh, dark brown wool trousers tucked into plain brown leather soldier's boots, a leather belt with a short sword on the left hip, a water flask on the right hip and a knife at the back, no cape, spotless and clean
+fully clothed in a plain hardened brown leather cuirass with side straps and no metal plates, a long-sleeved dark olive green wool tunic showing beneath it to mid-thigh, dark brown wool trousers tucked into plain brown leather soldier's boots, a leather belt with a short sword on the left hip, a water flask on the right hip and a knife at the back, no cape, spotless and clean
 ```
 
 **Vestuario fase 2 · sucio y rayado**
 ```
-fully clothed in a plain hardened brown leather cuirass scratched with three parallel gouges across the chest and smeared with mud and soot, a dark bronze-green wool tunic stained with ash and torn at the left sleeve, dark brown trousers and boots, a short sword on the left hip and a water flask on the right hip, no cape, a little soot on his right cheek, no injuries
+fully clothed in a plain hardened brown leather cuirass scratched with three parallel gouges across the chest and smeared with mud and soot, a dark olive green wool tunic stained with ash and torn at the left sleeve, dark brown trousers and boots, a short sword on the left hip and a water flask on the right hip, no cape, a little soot on his right cheek, no injuries
 ```
 
 **Vestuario fase 3 · envenenado**
 ```
-same scratched leather cuirass and stained bronze-green tunic with a dark stain at the collar, grey sickly skin, cold sweat on his forehead, dark circles under his eyes, darkened lips, still standing upright with cold eyes
+same scratched leather cuirass and stained dark olive green tunic with a dark stain at the collar, grey sickly skin, cold sweat on his forehead, dark circles under his eyes, darkened lips, still standing upright with cold eyes
 ```
 
 **Objetos**
@@ -360,17 +360,17 @@ a plain imperial short sword with a simple bronze crossguard and a well-kept, po
 
 **Descripción completa · fase 1** (la que se pega en los planos)
 ```
-Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless
+Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a water flask on the belt, no cape, spotless
 ```
 
 **Descripción completa · fase 2**
 ```
-Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark bronze-green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape
+Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short light-brown hair swept to one side, soot on his right cheek, fully clothed in a plain brown leather cuirass scratched with three parallel gouges and smeared with mud over an ash-stained dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape
 ```
 
 **Descripción completa · fase 3**
 ```
-Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark bronze-green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright
+Hero: strikingly handsome young soldier, athletic lean build, perfect features gone grey and sickly, cold sweat on his forehead, darkened lips, cold amber-brown eyes, short light-brown hair, fully clothed in a scratched plain brown leather cuirass over a stained dark olive green wool tunic with a dark stain at the collar, a short sword on the left hip, no cape, standing upright
 ```
 
 **Hoja de vistas · fase 1**
@@ -391,7 +391,7 @@ El vestuario es el de la fase 2; solo cambian la piel, el sudor, los labios y la
 
 **Hoja de expresiones**
 ```
-character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a plain brown leather cuirass over a bronze-green tunic, seven expressions in a grid: kind calm half smile, focused battle frown, shouting defiance, stoic calm with lowered eyes, cold emotionless stare, sickly sweating but defiant, wide-eyed surprise turning around, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a plain brown leather cuirass over a dark olive green tunic, seven expressions in a grid: kind calm half smile, focused battle frown, shouting defiance, stoic calm with lowered eyes, cold emotionless stare, sickly sweating but defiant, wide-eyed surprise turning around, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ## 18. Referencias
@@ -402,6 +402,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (vestuario y arma no cuadran con la novela) |
-| v2 | Hoja de vistas fase 1 (REF-07): [`ref-07-heroe-f1-v1.png`](referencias/ref-07-heroe-f1-v1.png) | 2026-11-29 | Aprobada con nota: la túnica sale verde oliva; corregir el tono a verde bronce `#3E6F64` en la propia referencia antes de subirla |
-| v3 | Hoja de expresiones (REF-21): [`ref-21-heroe-expresiones-v1.png`](referencias/ref-21-heroe-expresiones-v1.png) | 2026-11-29 | Aprobada con nota (el mismo verde oliva) |
+| v2 | Hoja de vistas fase 1 (REF-07): [`ref-07-heroe-f1-v1.png`](referencias/ref-07-heroe-f1-v1.png) | 2026-11-29 | Aprobada. Su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29] |
+| v3 | Hoja de expresiones (REF-21): [`ref-21-heroe-expresiones-v1.png`](referencias/ref-21-heroe-expresiones-v1.png) | 2026-11-29 | Aprobada |
 | — | Hojas de vistas fase 2 (REF-08) y fase 3 (REF-09) | — | Pendientes (no venían en el PDF de Luis) |

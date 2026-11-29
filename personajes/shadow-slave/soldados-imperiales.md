@@ -30,10 +30,10 @@ Caras curtidas, barbas cortas, cascos no (no se mencionan) [◇]: pelo corto, al
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
 | Coraza | Armadura de cuero de estilo antiguo | Coraza de cuero endurecido como la de Héroe, de corte antiguo (peto y espaldar con faldar de tiras de cuero), más gastada | Armaduras de estilo antiguo [✓ cap. 2], de cuero [✓ cap. 8]; corte [◇] |
-| Túnica | Túnica imperial | **Verde bronce oscuro**, el color del Imperio en el estudio | [◇] |
+| Túnica | Túnica imperial | **Verde oliva oscuro**, el color del Imperio en el estudio | [◇ decisión de Luis 2026-11-29] |
 | Capucha o bufanda | Lana | Pardo oscuro | [◇] |
 | Botas | Cuero marrón | Sencillas | [◇] |
-| Caballos | Caballos pardos y oscuros con manta verde bronce | Son jinetes en la subida (cap. 2) y cuidan a los caballos al acampar (cap. 3); desde el ataque no se vuelven a ver | [✓ cap. 2–3; datos finales §3]; colores [◇] |
+| Caballos | Caballos pardos y oscuros con manta verde oliva | Son jinetes en la subida (cap. 2) y cuidan a los caballos al acampar (cap. 3); desde el ataque no se vuelven a ver | [✓ cap. 2–3; datos finales §3]; colores [◇] |
 | Armas | Lanza y espada corta; algunos arco | Ver objetos | Lanzas y espadas [✓ cap. 6; datos §6]; arcos por las flechas [✓ cap. 4] |
 
 ### Fase 2 · Muertos (cap. 4–7)
@@ -50,10 +50,10 @@ Una **chapa de bronce** pequeña en el cinturón con un símbolo de lanza (insig
 | Cantimplora | [cantimploras](../../objetos/shadow-slave/cantimploras.md) |
 
 ## 8. Color
-Comparten el color propio de Héroe: **verde bronce imperial** [◇], en versión más apagada.
+Comparten el color propio de Héroe: **verde oliva imperial** [◇ decisión de Luis 2026-11-29], en versión más apagada.
 | Uso | Hex |
 |---|---|
-| Túnica | `#3A5A52` |
+| Túnica | `#423F35` (oliva apagado, medido en REF-35 y REF-37) |
 | Coraza | `#6E4A2E` |
 | Bronce | `#8C6A3A` |
 
@@ -115,12 +115,12 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Cuerpo, vestuario y descripción completa**
 ```
-imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets
+imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets
 ```
 
 **El lancero**
 ```
-an imperial spearman: weathered soldier in a plain brown leather cuirass over a faded bronze-green tunic, gripping a wooden spear with an iron leaf-shaped head
+an imperial spearman: weathered soldier in a plain brown leather cuirass over a faded dark olive green tunic, gripping a wooden spear with an iron leaf-shaped head
 ```
 
 **Hoja de grupo**
@@ -135,4 +135,4 @@ character lineup sheet, three different imperial soldiers side by side, [descrip
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de grupo (REF-37): [`ref-37-soldados-imperiales-v1.png`](referencias/ref-37-soldados-imperiales-v1.png) | 2026-11-29 | Aprobada con nota: las lanzas no llevan la tira verde (en los planos, pegar el fragmento de [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md)); el verde sale oliva (corregir a `#3E6F64`); las capas pardas con capucha valen [◇] |
+| v1 | Hoja de grupo (REF-37): [`ref-37-soldados-imperiales-v1.png`](referencias/ref-37-soldados-imperiales-v1.png) | 2026-11-29 | Aprobada con nota: las lanzas no llevan la tira verde (en los planos, pegar el fragmento de [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md)); su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29]; las capas pardas con capucha valen [◇] |

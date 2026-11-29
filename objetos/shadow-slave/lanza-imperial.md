@@ -14,7 +14,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 - Scholar carga un arma de un soldado muerto, sin especificar [✓ cap. 9]: el estudio le da una lanza que usa de bastón [◇].
 
 ## 3. Forma y medidas [◇]
-Asta de fresno de 2,2 m, punta de hierro en hoja de laurel de 25 cm con cubo, regatón de hierro abajo; una tira de tela **verde bronce** atada bajo la punta (marca imperial).
+Asta de fresno de 2,2 m, punta de hierro en hoja de laurel de 25 cm con cubo, regatón de hierro abajo; una tira de tela **verde oliva** atada bajo la punta (marca imperial; oliva [◇ decisión de Luis 2026-11-29]).
 
 ## 4. Materiales y desgaste
 Madera clara oscurecida por las manos, hierro mate; la de Héroe, limpia [◇].
@@ -27,7 +27,7 @@ Madera clara oscurecida por las manos, hierro mate; la de Héroe, limpia [◇].
 | Scholar | Caps. 9–12, como bastón [◇] |
 
 ## 6. Color
-Asta `#8A6E4E`, hierro `#5A626C`, tela `#3E6F64`.
+Asta `#8A6E4E`, hierro `#5A626C`, tela `#3D3628` [◇ decisión de Luis 2026-11-29].
 
 ## 7. No hacer
 Alabardas o puntas decoradas; Scholar luchando con ella [✓ datos §6].
@@ -35,11 +35,11 @@ Alabardas o puntas decoradas; Scholar luchando con ella [✓ datos §6].
 ## 8. Bloques de prompt para Higgsfield
 **Hoja de objeto**
 ```
-prop design sheet, a plain military spear: a two-meter ash wood shaft, an iron leaf-shaped spearhead with a socket, an iron butt cap, a strip of dark bronze-green cloth tied below the head, full length view and head detail, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, a plain military spear: a two-meter ash wood shaft, an iron leaf-shaped spearhead with a socket, an iron butt cap, a strip of dark olive green cloth tied below the head, full length view and head detail, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 **Fragmento para planos**
 ```
-a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark bronze-green cloth tied below the head
+a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark olive green cloth tied below the head
 ```
 Héroe (caps. 2–3): `, held upright while riding`. Scholar (caps. 9–12): `, leaning on it as a walking staff`.
 
@@ -47,4 +47,4 @@ Héroe (caps. 2–3): `, held upright while riding`. Scholar (caps. 9–12): `, 
 *Shadow Slave*, de Guiltythree: caps. 2, 6, 9; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto (REF-57): [`ref-57-lanza-imperial-v1.png`](referencias/ref-57-lanza-imperial-v1.png) | Aprobada (2026-11-29); la tira sale verde oliva: corregir en color a `#3E6F64` |
+| v1 | Hoja de objeto (REF-57): [`ref-57-lanza-imperial-v1.png`](referencias/ref-57-lanza-imperial-v1.png) | Aprobada (2026-11-29). Su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29] |

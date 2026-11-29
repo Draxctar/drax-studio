@@ -50,7 +50,7 @@ s(10,'BL-P5',3,'V',True,['REF-29','REF-50','REF-38'],
   'The veteran raises the whip high and snaps it down out of frame in one fast motion, a smear along the whip, the horse shifts its weight, snow blowing sideways; static low-angle camera. ' + K)
 s(11,'BL-P6',3,'F',True,['REF-06','REF-34','REF-51','REF-32','REF-29'],
   'medium shot, eye level: Hero on his white horse leaning down to offer his leather water flask to a chained prisoner, the veteran officer scolding him from a distance in the background',
-  ['HEROE-F1','CABALLO-F1','PRISIONEROS-F1','VETERANO-F1'],[],'CAMINO_F',['CANT'],[],'moonlight, the bronze-green of the Empire',
+  ['HEROE-F1','CABALLO-F1','PRISIONEROS-F1','VETERANO-F1'],[],'CAMINO_F',['CANT'],[],'moonlight, the dark olive green of the Empire',
   'Fija. Empuje muy leve (100 % a 104 % en 3 s).')
 s(12,'BL-P7',5,'F',False,['REF-09','REF-03','REF-32','REF-31','REF-10','REF-14'],
   'wide shot, eye level: the camp at night under the overhanging rock, a great bonfire, prisoners huddled in a circle around it, Sunny among the weakest at the cold outer edge of the circle, the heavy cart in the background',
@@ -420,7 +420,7 @@ s(98,'BH-P1',6,'F',False,['REF-20','REF-55','REF-04','REF-23'],
   'Fija. Empuje muy lento hacia Scholar (100 % a 105 % en 6 s).')
 s(99,'BH-P2',3,'F',True,['REF-06','REF-18','REF-23','REF-46'],
   'close-up, low angle: Hero listening perfectly still, then telling Scholar he knows who he is',
-  ['HEROE-F2'],[],'SEN_B_F',['ESPADA_H'],[],'the last cold light of dusk, bronze-green',
+  ['HEROE-F2'],[],'SEN_B_F',['ESPADA_H'],[],'the last cold light of dusk, dark olive green',
   'Fija. Empuje imperceptible (100 % a 103 %).')
 s(100,'BH-P3',1,'V',True,['REF-06','REF-20','REF-46'],
   'medium shot, low angle: Hero drawing his sword and already standing beside Scholar',

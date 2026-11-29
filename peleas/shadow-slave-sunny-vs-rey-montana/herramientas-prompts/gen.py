@@ -311,6 +311,37 @@ for sh in S:
     for rid in sh[5]:
         USE[rid].append(sh[1])
 
+# ---- Estado de las hojas (v4): se lee de las carpetas referencias/ y de las fichas ----
+import glob
+APROB = {}   # REF-NN -> (ruta relativa al repo, con_nota)
+for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 'ref-*.png'))):
+    rid = 'REF-' + os.path.basename(png).split('-')[1]
+    rel = os.path.relpath(png, R)
+    ficha = REFD[rid][3].split(' ')[0]
+    row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
+    assert row and 'Aprobada' in row[-1], (rid, ficha)
+    APROB[rid] = (rel, 'con nota' in row[-1])
+REHACER = {  # las 11 que pidió rehacer el director de arte (2026-11-29); nota de imagen solo donde la ficha la da
+    'REF-01': 'Adjunta la v1 de REF-01 (la del PDF de Luis) como referencia de imagen: la ficha dice que ojos, pelaje, garras, manos, gusanos y babas están bien.',
+    'REF-15': 'Adjunta la v1 de REF-15 (la del PDF de Luis) como referencia de forma: la ficha dice que cuerpo, púas, boca, gusanos, grilletes y túnica están bien.',
+    'REF-24': '', 'REF-27': '', 'REF-28': '', 'REF-30': '', 'REF-33': '', 'REF-36': '', 'REF-45': '', 'REF-49': '',
+    'REF-56': 'Adjunta REF-55 (`objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`) como referencia de imagen: la guarda tiene que ser la recta de la espada imperial.',
+}
+EN_PDF_PEND = {'REF-54', 'REF-58'}  # venían en el PDF marcadas pendientes; no hay hoja aprobada
+NO_GEN = ['REF-04', 'REF-08', 'REF-09', 'REF-23', 'REF-26', 'REF-29', 'REF-42', 'REF-47', 'REF-54', 'REF-58']
+assert not (set(APROB) & set(REHACER)) and not (set(APROB) & set(NO_GEN))
+assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
+NOTA_CUCHILLO = 'REF-62'  # aprobada por el director de arte; la ficha dice que falta el visto bueno de Luis
+
+def estado(rid):
+    if rid in APROB:
+        rel, nota = APROB[rid]
+        extra = ' (falta el visto bueno de Luis)' if rid == NOTA_CUCHILLO else (' con nota' if nota else '')
+        return f'**aprobada**{extra} → `{rel}`'
+    if rid in REHACER:
+        return '**por rehacer** (no adjuntar la v1 como hoja buena)'
+    return '**sin generar**' + (' (en el PDF, marcada pendiente)' if rid in EN_PDF_PEND else '')
+
 def phase_groups(chars):
     groups = []
     for c in chars:
@@ -337,9 +368,12 @@ def render_shot(sh):
     full = f'sunny-rey-{sid}'
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
-    L.append('- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
+    L.append('- **Ficha:** plano v1 (storyboard) · prompts v4 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
     if refs:
-        L.append('- **Referencias que adjuntar:** ' + ', '.join(f'{r} ({REFD[r][2]})' for r in refs) + '.')
+        ok = sum(1 for r in refs if r in APROB)
+        L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
+        for r in refs:
+            L.append(f'  - {r} ({REFD[r][2]}): {estado(r)}.')
     else:
         L.append('- **Referencias que adjuntar:** ninguna.')
     if action is None:
@@ -397,6 +431,7 @@ def render_refs():
         used = USE[rid]
         L.append(f'#### {rid} · {title}')
         L.append(f'- **Fuente:** `{src}`')
+        L.append('- **Estado:** ' + estado(rid) + '.')
         L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
         if note:
             L.append('- **' + note.split(':')[0] + ':**' + note.split(':', 1)[1])
@@ -434,3 +469,32 @@ def render_shots():
     return '\n'.join(L)
 
 assert len(S) == 154 and [x[0] for x in S] == list(range(1, 155))
+
+def render_estado():
+    L = ['## Estado de las hojas', '',
+         f'Revisión del director de arte del 29 nov 2026. **{len(APROB)} aprobadas**, **{len(REHACER)} por rehacer** y **{len(NO_GEN)} sin hoja generada**, de {len(REFS)}. Los archivos aprobados están en el repositorio; las notas de las que van «con nota» están en cada ficha.', '',
+         f'### Aprobadas ({len(APROB)}) · adjuntar este archivo, no volver a generar', '',
+         '| Hoja | Qué es | Archivo |', '|---|---|---|']
+    for rid in sorted(APROB):
+        rel, nota = APROB[rid]
+        extra = ' · falta el visto bueno de Luis' if rid == NOTA_CUCHILLO else (' · con nota' if nota else '')
+        L.append(f'| {rid}{extra} | {REFD[rid][2]} | `{rel}` |')
+    L += ['', f'### Por rehacer ({len(REHACER)}) · prompt nuevo, ya corregido en la ficha', '']
+    for rid in sorted(REHACER):
+        r = REFD[rid]
+        L.append(f'#### {rid} · {r[2]}')
+        L.append(f'- **Fuente:** `{r[3]}` (el veredicto está en la tabla de referencias de la ficha).')
+        if REHACER[rid]:
+            L.append('- **Usar la v1 como referencia de imagen:** ' + REHACER[rid])
+        L += ['', '```', r[4], '```', '']
+    L += [f'### Sin generar todavía ({len(NO_GEN)})', '',
+          'El prompt de cada una está en la Parte 1.', '']
+    for rid in NO_GEN:
+        r = REFD[rid]
+        extra = ''
+        if rid in EN_PDF_PEND: extra = ' Venía en el PDF de Luis marcada pendiente; no hay hoja aprobada.'
+        if r[5]: extra += ' ' + r[5].split(':', 1)[0] + ':' + r[5].split(':', 1)[1]
+        L.append(f'- **{rid}** · {r[2]} · la usan {len(USE[rid])} planos.{extra}')
+    full = [x for x in S if x[5] and all(r in APROB for r in x[5])]
+    L += ['', f'Planos con todas sus hojas ya aprobadas: **{len(full)}** de {sum(1 for x in S if x[5])} que llevan hojas.', '']
+    return '\n'.join(L)

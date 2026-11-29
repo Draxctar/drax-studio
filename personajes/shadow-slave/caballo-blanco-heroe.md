@@ -26,7 +26,7 @@ Cabeza fina, ojos oscuros, crin blanca larga y limpia [◇].
 |---|---|---|---|
 | Silla | Silla de cuero | Marrón, sencilla | [◇] |
 | Brida | Cuero | Con una chapa de bronce imperial | [◇] |
-| Manta | Manta bajo la silla | Verde bronce imperial | [◇] |
+| Manta | Manta bajo la silla | Verde oliva imperial | [◇ decisión de Luis 2026-11-29] |
 
 ## 6. Detalles pequeños
 Limpio como su jinete; vaho por los ollares [◇].
@@ -39,7 +39,7 @@ La lanza de Héroe, apoyada en la silla. Ver [lanza-imperial](../../objetos/shad
 |---|---|
 | Pelaje blanco (en luna) | `#E9ECEF` |
 | Cuero | `#6E4A2E` |
-| Manta | `#3E6F64` |
+| Manta | `#3D3628` [◇ decisión de Luis 2026-11-29] |
 
 ## 9. Expresiones
 | Expresión | Cuándo |
@@ -83,7 +83,7 @@ Desde el ataque no vuelve a aparecer ni a oírse [✓ datos finales §3].
 ## 17. Bloques de prompt para Higgsfield
 **Cuerpo, vestuario y descripción completa**
 ```
-a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark bronze-green saddle blanket, breath steaming from its nostrils
+a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils
 ```
 
 **Hoja de vistas**

@@ -153,7 +153,7 @@ wearing the burst remains of a ragged grey tunic, iron shackles still on its wri
 
 **Fase 2 · rápida**
 ```
-wearing the torn remains of a brown leather cuirass and a bronze-green tunic, crouched low on all fours, tense and ready to pounce
+wearing the torn remains of a brown leather cuirass and a dark olive green tunic, crouched low on all fours, tense and ready to pounce
 ```
 
 **Descripción completa · fase 1**
