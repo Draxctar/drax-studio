@@ -321,11 +321,7 @@ for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 
     row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
     assert row and 'Aprobada' in row[-1], (rid, ficha)
     APROB[rid] = (rel, 'con nota' in row[-1])
-REHACER = {  # las 12 que pidió rehacer el director de arte tras la tanda v3 (2026-11-29); adjunto solo donde lo manda
-    'REF-01': 'la v1 de REF-01 (la del PDF de Luis): ojos, pelaje, garras, manos, gusanos y babas están bien; la escala, los codos y la joroba los corrige el prompt.',
-    'REF-15': '', 'REF-24': '', 'REF-27': '', 'REF-28': '', 'REF-29': '', 'REF-30': '', 'REF-33': '', 'REF-36': '', 'REF-45': '', 'REF-49': '',
-    'REF-56': 'REF-55, `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`: la guarda tiene que ser la recta de la espada imperial.',
-}
+REHACER = {'REF-49': ''}  # la única por rehacer tras la tanda v5 (2026-11-29); la ficha no pide imagen adjunta
 NO_GEN = []
 assert not (set(APROB) & set(REHACER))
 assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
@@ -366,7 +362,7 @@ def render_shot(sh):
     full = f'sunny-rey-{sid}'
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
-    L.append('- **Ficha:** plano v1 (storyboard) · prompts v5 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
+    L.append('- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
     if refs:
         ok = sum(1 for r in refs if r in APROB)
         L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
@@ -469,20 +465,33 @@ def render_shots():
 assert len(S) == 154 and [x[0] for x in S] == list(range(1, 155))
 
 def render_falta():
+    n = len(REHACER)
     L = ['## Lo que falta generar', '',
-         f'**{len(REHACER)} hojas por rehacer.** Las otras {len(APROB)} ya están aprobadas (lista en «Estado de las hojas», abajo).', '',
-         '> **Usa estos prompts nuevos; en la tanda v3 estas 12 salieron iguales a la v1.**', '',
-         'Copia cada bloque tal cual. Solo dos llevan imagen adjunta como referencia: REF-01 (con su v1) y REF-56 (con REF-55). Guarda cada hoja con su ID y pásala al director de arte.', '']
+         f'**{n} hoja por rehacer.** Las otras {len(APROB)} ya están aprobadas (lista en «Estado de las hojas», abajo).', '',
+         '> **Usa este prompt nuevo:** la ficha ya pide la docena de bultos alargados en silueta que faltaban en la v5.', '']
     for rid in sorted(REHACER):
         r = REFD[rid]
         L.append(f'### {rid} · {r[2]}')
+        L.append(f'- **Fuente:** `{r[3]}`.')
         L.append('- **Adjuntar como referencia de imagen:** ' + (REHACER[rid] if REHACER[rid] else 'ninguna.'))
+        L.append('- **La usan:** ' + ', '.join(f'`{u}`' for u in USE[rid]) + '.')
         L += ['', '```', r[4], '```', '']
+    sh = [x for x in S if x[1].startswith('BA-')]
+    refs = sorted({r for x in sh for r in x[5]})
+    assert all(r in APROB for r in refs)
+    v = sum(1 for x in sh if x[3] == 'V')
+    L += ['### Siguiente: generar las imágenes de los planos, empezando por un bloque completo para la animática', '',
+          f'**Recomendado: Bloque A · El Rey cae (cap. 4), planos N.º {sh[0][0]} a {sh[-1][0]}** ({len(sh)} planos, {sum(x[2] for x in sh)} s: {v} [VIDEO] y {len(sh) - v} [IMAGEN FIJA]). Por qué este:', '',
+          '- Todas sus hojas están aprobadas (' + ', '.join(refs) + '); ningún plano espera a la REF-49.',
+          '- Es la primera aparición del Rey con la hoja nueva (REF-01 v5): si la escala, los codos y la joroba aguantan en un plano real, el resto de la pelea va sobre seguro.',
+          '- Mezcla de todo lo que tiene la pelea: plano general del campamento, primeros planos del Rey y de Sunny, multitud de prisioneros y soldados, y una muerte en silueta (`BA-P9`) para comprobar que el filtro la deja pasar.',
+          '- Es un tramo corto, que basta para que el editor monte una animática de prueba con voz provisional antes de la revisión 2.', '',
+          'Solo la imagen fija de cada plano (bloque **Imagen**). Los clips de video de los planos [VIDEO] no se generan hasta que se apruebe la revisión 2.', '']
     return '\n'.join(L)
 
 def render_estado():
     L = ['## Estado de las hojas', '',
-         f'Revisión del director de arte de la tanda v3 (29 nov 2026): **{len(APROB)} aprobadas** y **{len(REHACER)} por rehacer** (arriba), de {len(REFS)}. No queda ninguna sin generar. Las notas de las que van «con nota» están en cada ficha.', '',
+         f'Revisión del director de arte de la tanda v5 (29 nov 2026): **{len(APROB)} aprobadas** y **{len(REHACER)} por rehacer** (arriba), de {len(REFS)}. No queda ninguna sin generar. Las notas de las que van «con nota» están en cada ficha.', '',
          f'### Aprobadas ({len(APROB)}) · adjuntar este archivo, no volver a generar', '',
          '| Hoja | Qué es | Archivo |', '|---|---|---|']
     for rid in sorted(APROB):
