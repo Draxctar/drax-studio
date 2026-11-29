@@ -1,0 +1,39 @@
+# El látigo del veterano
+
+Obra: *Shadow Slave*, de Guiltythree. Cap. 2.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Hoja de objeto | **Generar.** Prioridad baja. |
+
+## 2. En la obra
+El soldado veterano le abre la espalda a Sunny de un latigazo [✓ cap. 2].
+
+## 3. Forma y medidas [◇]
+Látigo de cuero trenzado de 2,5 m, mango de madera de 25 cm forrado de cuero, punta deshilachada.
+
+## 4. Materiales y desgaste
+Cuero oscuro trenzado, gastado y brillante cerca del mango; punta oscurecida [◇].
+
+## 5. Quién lo lleva y cuándo
+[Veterano](../../personajes/shadow-slave/veterano-latigo.md), enrollado al cinto a la derecha, caps. 2–7.
+
+## 6. Color
+Cuero `#3B2A20`, mango `#5A4632`.
+
+## 7. No hacer
+El golpe con herida visible; látigo con puntas de metal.
+
+## 8. Bloques de prompt para Higgsfield
+**Hoja de objeto**
+```
+prop design sheet, a long braided dark leather whip with a leather-wrapped wooden handle and a frayed tip, coiled and uncoiled views, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 9. Referencias
+*Shadow Slave*, de Guiltythree: cap. 2. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
+| Versión | Archivo | Estado |
+|---|---|---|
+| v1 | Hoja de objeto | Pendiente |

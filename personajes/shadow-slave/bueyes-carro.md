@@ -1,0 +1,91 @@
+# Los bueyes del carro
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, cap. 7 (antes, no consta). Cuatro bueyes que tiraban del carro.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia | Ninguna. Prioridad muy baja: solo si el storyboard los pone en cuadro. |
+
+## 2. En la obra
+- El carro lo tiraban **cuatro bueyes**, que han muerto cuando llega el plan del carro [✓ cap. 7]. Si se ven vivos antes: no consta [◇]. En el cap. 8 Héroe los despieza para sacar carne [✓ datos finales §3, §7] (fuera de cuadro).
+
+## 3. Cuerpo y proporciones
+Bueyes de tiro grandes, unos 1,50 m a la cruz, cuernos cortos y gruesos [◇].
+
+## 4. Cabeza y cara
+Cabeza ancha, cuernos cortos curvados hacia delante, ojos oscuros [◇].
+
+## 5. Vestuario por fase
+### Fase 1 · Uncidos (antes del ataque) · `BUEYES-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Yugo | Yugo doble de madera | Dos yugos, dos bueyes por yugo, unidos a la lanza del carro | Cuatro bueyes [✓ cap. 7]; yugo [◇] |
+
+### Fase 2 · Muertos (cap. 7)
+Bultos oscuros bajo la nieve junto al carro, sin detalle [✓ cap. 7; cómo se ven ◇].
+
+## 6. Detalles pequeños
+Escarcha en el lomo, vaho [◇].
+
+## 7. Objetos y armas que lleva
+[carro-cunas](../../objetos/shadow-slave/carro-cunas.md).
+
+## 8. Color
+| Uso | Hex |
+|---|---|
+| Pelaje pardo oscuro | `#4A3A2C` |
+| Yugo | `#5A4632` |
+
+## 9. Expresiones
+No aplica.
+
+## 10. Silueta y lenguaje corporal
+Masas bajas y pesadas delante del carro [◇].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion.
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Bueyes vivos tirando del carro durante la trampa: ya están muertos [✓ cap. 7].
+- Cadáveres con detalle.
+
+## 17. Bloques de prompt para Higgsfield
+**Descripción completa · fase 1**
+```
+four heavy dark brown draft oxen with short thick horns in two wooden yokes, harnessed to a heavy wooden cart, frost on their backs, breath steaming
+```
+
+**Fase 2**
+```
+dark snow-covered shapes lying still beside a heavy wooden cart, no detail
+```
+
+**Hoja de vistas**
+```
+creature turnaround sheet, single animal only, a heavy dark brown draft ox with short thick horns and a wooden yoke, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 7.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Hoja de vistas | — | Pendiente (solo si hace falta) |

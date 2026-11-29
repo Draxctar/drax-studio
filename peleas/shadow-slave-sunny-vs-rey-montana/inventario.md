@@ -1,7 +1,7 @@
 # Inventario · Sunny vs. el Rey de la Montaña
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 1 a 15.
-Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`, `fuentes/personajes-segun-la-novela.md` y `fuentes/datos-para-el-inventario.md` (leídas del PDF, parte 01). En este inventario, "datos §N" es la sección N de `datos-para-el-inventario.md`.
+Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`, `fuentes/personajes-segun-la-novela.md` `fuentes/datos-para-el-inventario.md` y `fuentes/datos-finales-para-las-fichas.md` (leídas del PDF, parte 01). En este inventario, "datos §N" es la sección N de `datos-para-el-inventario.md` y "finales §N" la de `datos-finales-para-las-fichas.md`.
 
 **Marcas:**
 - `[✓ cap. N]`: lo dicen las notas verificadas.
@@ -48,18 +48,19 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`,
 
 **Personajes en escena:**
 - **Sunny:** túnica raída que casi no abriga; descalzo o casi, pies sangrando; grilletes de hierro en las dos muñecas, en carne viva; unido a una cadena larga con los demás [✓ cap. 2]. Espalda abierta y sangrando por el látigo [✓ cap. 2]. Marcas en la piel de esclavo de templo de nacimiento: solo las menciona Scholar una vez [✓ cap. 2]. Cómo son, de qué color y dónde están no lo dice el texto: lo decide el diseño, mejor algo discreto [◇] (datos §2).
-- **Héroe:** soldado joven, "no mucho mayor" que Sunny, muy guapo, aire noble [✓ cap. 2]. Caballo blanco, coraza de cuero sencilla, lanza, espada corta, cantimplora al cinto [✓ cap. 2]. Pelo, ojos y edad: no los dicen las notas (diseño `[◇]`).
-- **Scholar (Erudito):** alto, unos cuarenta años, delgado, "extrañamente guapo", aire de académico, voz suave [✓ cap. 2–3]. Su ropa en este punto: **falta leer en el PDF (cap. 2)**.
-- **Shifty:** ojos rápidos y desesperados; maldice todo el tiempo en un idioma que Sunny entiende sin conocerlo; va justo detrás de Sunny en la cadena [✓ cap. 2]. Amenaza a Sunny [✓ cap. 2]. Su cuerpo y su ropa: **falta leer en el PDF (cap. 2)**.
-- **Esclavo corpulento:** va delante de Sunny en la cadena [✓ cap. 4]. Su aspecto: **falta leer en el PDF (cap. 2–4)**.
-- **Soldado veterano (el del látigo):** es oficial [✓ cap. 8]; lleva la capa de piel y las botas de cuero que luego tomará Sunny [✓ cap. 8]. Su cara: **falta leer en el PDF (cap. 2)**.
-- **Soldados imperiales y demás esclavos** de la caravana [✓ cap. 2]. Número y aspecto: **falta leer en el PDF (cap. 2)**.
+- **Héroe:** soldado joven, "no mucho mayor" que Sunny, muy guapo, aire noble [✓ cap. 2]. Caballo blanco, coraza de cuero sencilla, lanza, espada corta, cantimplora al cinto [✓ cap. 2]. La lanza y el caballo solo aparecen en este capítulo [✓ finales §3]. Pelo, ojos y edad: no los dice el texto [◇].
+- **Scholar (Erudito):** alto, unos cuarenta años, delgado, "extrañamente guapo", aire de académico, voz suave [✓ cap. 2–3]. Es un esclavo más de la caravana, con grilletes [✓ cap. 2]. Su ropa no se describe [◇] (finales §6).
+- **Shifty:** ojos rápidos y desesperados; maldice todo el tiempo en un idioma que Sunny entiende sin conocerlo; va justo detrás de Sunny en la cadena [✓ cap. 2]. Amenaza a Sunny [✓ cap. 2]. Solo se le describe como "de aspecto escurridizo" [✓ cap. 2]; edad, altura, complexión y ropa no se dicen [◇] (finales §6).
+- **Esclavo corpulento:** va delante de Sunny en la cadena [✓ cap. 4]; ancho de hombros, espalda ensangrentada, camina con paso medido; pesimista: dice que la montaña los matará a todos [✓ cap. 2]. Cara y edad: [◇] (finales §6).
+- **Soldado veterano (el del látigo):** mayor y furioso; va a caballo con un látigo, con el que le abre la espalda de la túnica a Sunny; desprecia a los esclavos ("no son personas") y regaña a Héroe por darle agua a uno [✓ cap. 2]. Es oficial: capa de piel y botas de mejor calidad, armadura de cuero y una espada [✓ cap. 8; finales §6]. Su cara: [◇].
+- **Soldados imperiales:** jinetes armados con armaduras de estilo antiguo [✓ cap. 2]; al morir llevan armadura de cuero y una cantimplora cada uno [✓ cap. 8]. No se da su número; las cantimploras del cap. 8 sugieren unos 6 o 7 muertos sin contar a Héroe, pero es deducción [◇] (finales §6).
+- **Esclavos:** "docenas y docenas" en una cadena larga [✓ cap. 2]. Cifra exacta: [◇].
 
-**Criaturas:** caballo blanco de Héroe [✓ cap. 2]. Los bueyes del carro: se sabe que eran cuatro [✓ cap. 7]; si se ven en este capítulo: **falta leer en el PDF (cap. 2–3)**.
+**Criaturas:** caballo blanco de Héroe; los soldados van a caballo [✓ cap. 2] y cuidan los caballos al acampar [✓ cap. 3]. Los bueyes del carro: se sabe que eran cuatro [✓ cap. 7]; si se ven en este capítulo: **falta leer en el PDF (cap. 2–3)**.
 
 **Escenario:** camino antiguo empedrado y nevado; pared de roca a la derecha, abismo negro sin fondo a la izquierda; viento muy fuerte; luna brillante [✓ cap. 2].
 
-**Objetos y armas:** cadena larga de la caravana, grilletes de hierro, látigo del veterano, lanza, espada corta y cantimplora de Héroe [✓ cap. 2].
+**Objetos y armas:** cadena larga de la caravana, grilletes de hierro, látigo del veterano, lanza, espada corta y cantimplora de Héroe, armaduras de estilo antiguo de los soldados [✓ cap. 2].
 
 **Sonidos:** viento muy fuerte [✓ cap. 2], cadenas, latigazo [✓ cap. 2], maldiciones de Shifty en idioma extraño [✓ cap. 2], cascos del caballo (`[◇]`, deducido del caballo).
 
@@ -159,61 +160,64 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`,
 - El Hechizo no anuncia ninguna muerte: Sunny deduce que el Rey sigue vivo [✓ cap. 7–8].
 - Sunny remata al veterano moribundo (su primer humano) [✓ cap. 8] y recibe su primer Recuerdo, la **Campana de Plata** [✓ cap. 8].
 - Le quita al veterano la capa de piel y las botas de cuero [✓ cap. 8].
-- Usa una vez un trozo de espada rota y lo tira [✓ cap. 8].
+- El trozo de espada rota es la espada del veterano, que estaba rota a su lado: con ella lo remata (lo degüella) y luego la tira [✓ cap. 8; finales §7]. En prompts, fuera de cuadro.
 - Echa jugo de Bloodbane en todas las cantimploras menos la suya, "por si acaso" [✓ cap. 8 y 13].
 - Shifty, en vez de buscar abrigo, les saca los anillos a los muertos [✓ cap. 8].
-- Héroe afila su espada con una piedra junto al fuego; lleva un cuchillo afilado [✓ cap. 8].
+- Héroe despieza a los bueyes con un cuchillo para sacar carne [✓ cap. 8; finales §3]. Recogen comida, agua (cantimploras), ropa de abrigo y leña [✓ cap. 8].
+- Nadie duerme: pasan la noche de espaldas a la hoguera mirando la oscuridad, y Héroe afila su espada con una piedra [✓ cap. 8]. Salen al amanecer [✓ cap. 8; finales §7].
 
 **Personajes:**
-- **Sunny, vestuario nuevo:** capa de piel (manchada de sangre) y botas de cuero de oficial sobre la túnica raída [✓ cap. 8 y 12]. Espada corta durante un tiempo (la deja en el cap. 9) [✓ cap. 9].
+- **Sunny, vestuario nuevo:** capa de piel (manchada de sangre) y botas de cuero de oficial sobre la túnica raída [✓ cap. 8 y 12]. Espada corta "recién conseguida", que deja en el cap. 9 [✓ cap. 9]. De dónde la saca no lo dice el texto, y **no es la del veterano** (esa estaba rota) [✓ finales §7]; lo coherente es que sea de un soldado muerto [◇].
 - **Veterano:** moribundo, muere a manos de Sunny [✓ cap. 8] (en prompts, fuera de cuadro).
 - **Héroe, Shifty, Scholar.**
 
-**Escenario:** el campamento destrozado tras el ataque. Cómo queda: **falta leer en el PDF (cap. 8)**.
+**Escenario:** el campamento tras la masacre (caps. 7–8): todos muertos menos los cuatro; cuerpos mutilados o despedazados por toda la plataforma y, aquí y allá, cadáveres de larvas; la hoguera sigue encendida y las sombras bailan; muchas zonas de sombra profunda; los bueyes muertos [✓ cap. 7–8; finales §7]. En prompts, los cuerpos se sugieren (siluetas, nieve, sombra).
 
 **Objetos:** Campana de Plata: pequeña, de plata, cabe en la mano; su descripción dice que es el recuerdo de un hogar perdido hace mucho y que su sonido claro se oye a kilómetros [✓ cap. 8, 13; datos §4]. Su forma exacta (mango, cinta, adornos) no la dice el texto [◇]. Capa de piel, botas, trozo de espada rota, espada corta, cantimploras, Bloodbane, anillos de los muertos, piedra de afilar, cuchillo de Héroe [✓ cap. 8–9].
 
 **Poderes y efectos:** invocar y deshacer un Recuerdo: la Campana aparece de la nada en su mano y desaparece en el aire cuando deja de usarla [✓ cap. 8, 13; datos §4] (el aspecto del efecto es diseño: `SS-FX-08` [◇]); el Hechizo le susurra al oído [✓ cap. 8; datos §7]; mensaje del primer humano muerto [✓ cap. 8, por la lista del cap. 15].
 
-**Sonidos:** piedra de afilar, fuego, viento.
+**Sonidos:** piedra de afilar, fuego, viento, cuchillo despiezando (fuera de cuadro).
 
 ### Cap. 9 (pág. 82) · El sendero de los peregrinos
 **Momentos clave:**
-- Scholar conoce el antiguo sendero de los peregrinos hacia la cumbre [✓ cap. 9].
+- Scholar cuenta que antiguamente había un sendero hasta la cumbre que usaban los peregrinos, y que el Imperio ensanchó partes de él para hacer el camino del paso. Para llegar hay que escalar la ladera, empinada, helada e inestable por un derrumbe de rocas que destruyó el camino [✓ cap. 9; finales §8].
 - Sunny deja la espada corta antes de escalar porque pesa [✓ cap. 9].
 - Shifty quiere abandonar a Sunny por "maldito" [✓ cap. 9].
 - El Rey tiene cinco núcleos de alma [✓ cap. 9].
 
-**Personajes:** Scholar con capa de piel recogida de los muertos y un arma de un soldado muerto [✓ cap. 9]. Shifty con un arma de soldado [✓ cap. 9]. El texto solo dice "las armas que recogieron de los soldados muertos" y ninguno las usa nunca; cuáles son lo decide el diseño entre las que usaban los soldados (lanza o espada) [◇] (datos §6). Sunny con capa y botas, sin la espada corta desde que escalan [✓ cap. 9]. Héroe: si sigue con caballo y lanza: **falta leer en el PDF (cap. 8–9)**.
+**Personajes:** Scholar con capa de piel recogida de los muertos, con el cuello subido, y un arma de un soldado muerto [✓ cap. 9; finales §6]. Shifty con un arma de soldado [✓ cap. 9]. El texto solo dice "las armas que recogieron de los soldados muertos" y ninguno las usa nunca; cuáles son lo decide el diseño entre las que usaban los soldados (lanza o espada) [◇] (datos §6). Sunny con capa y botas, sin la espada corta desde que escalan [✓ cap. 9]. Héroe: solo con la espada (y el cuchillo); la lanza y el caballo no se vuelven a mencionar después del cap. 2 [✓ finales §3]. Suben **a pie**, escalando [✓ cap. 9; finales §3]. Que no lleve lanza ni caballo desde el ataque es lo coherente [◇].
 
-**Escenario:** el sendero de los peregrinos. Cómo es: **falta leer en el PDF (cap. 9)**.
+**Escenario:** la ladera que escalan: empinada, helada, inestable, con un derrumbe de rocas [✓ cap. 9]. El sendero aún no lo ven: lo encuentran en el cap. 11 [✓ finales §8].
 
 **Sonidos:** viento, pasos en nieve.
 
 ### Cap. 10 · "First Man Down" (pág. 88) · Muere Shifty; el Rey es ciego
-**Orden dentro del capítulo: pendiente de PDF (cap. 10).** Las notas ponen las dos cosas en el cap. 10: Shifty muere "durante la subida" y Sunny descubre la ceguera "de noche". No dicen cuál va primero ni si el Rey come a Shifty o a otros muertos. Lo lógico es subida de día y descubrimiento de noche, después de la muerte, pero eso es deducción, no texto. Hasta leerlo, el guion y la coreografía lo marcan [◇ pendiente de PDF]. La hora del cap. 11 (cuándo ven que el cuerpo desapareció) tampoco está en las notas.
+**Orden dentro del capítulo [✓ cap. 10; finales §1]: primero la ceguera (de noche), después la muerte de Shifty (al día siguiente, hacia el mediodía).**
 
-**Momentos clave:**
-- Shifty llevaba días débil (lo atribuían al mal de altura). En la subida resbala en una roca con hielo, cae de espaldas, rueda ladera abajo y muere al estrellarse contra una roca grande [✓ cap. 10]. La causa real (el Bloodbane) se revela en el cap. 13 [✓ cap. 13].
-- De noche: el Rey sobrevivió a la caída, volvió a subir trepando y se come a los muertos [✓ cap. 10].
-- Sunny descubre que es ciego: el Rey mira hacia el ruido de unas piedras y sigue comiendo como si no viera; Sunny recuerda que nunca movía los ojos y que solo reaccionó al carro cuando hizo ruido [✓ cap. 10]. Caza por el oído y el olfato (olfatea la sangre) [✓ cap. 10].
+**Momentos clave, en orden:**
+1. **De noche, en la guardia de Sunny**, en el refugio de roca donde duermen; Shifty todavía vivo, dormido junto al fuego [✓ cap. 10; finales §1].
+2. Desde lo alto, Sunny ve al Rey trepar de vuelta desde debajo del precipicio a la **plataforma de piedra** del primer ataque. Se arrastra entre los cadáveres de los esclavos y se los va comiendo; el viento trae el crujido de huesos [✓ cap. 10; finales §1]. **No se come a Shifty.**
+3. Sunny tira sin querer **una piedra**; el ruido retumba, el Rey gira la cabeza hacia él unos segundos y luego sigue comiendo como si no lo viera [✓ cap. 10; finales §1]. Sunny recuerda que nunca movía los ojos y que solo reaccionó al carro cuando hizo ruido: es ciego, caza por el oído y el olfato [✓ cap. 10].
+4. **Al día siguiente, hacia el mediodía:** Shifty, débil desde hacía días (lo atribuían al mal de altura), resbala en una roca con hielo, cae de espaldas, rueda ladera abajo y muere contra una roca grande [✓ cap. 10; finales §1, §9]. La causa real (el Bloodbane) se revela en el cap. 13 [✓ cap. 13].
 
 **Personajes:** Shifty débil y pálido (por el veneno) [✓ cap. 10]; Sunny ve en la oscuridad [✓ cap. 10].
 
-**Criaturas:** el Rey trepando de vuelta y comiendo [✓ cap. 10].
+**Criaturas:** el Rey trepando de vuelta y comiendo cadáveres de esclavos [✓ cap. 10]. Si conserva el lazo de cadena al cuello: el texto no lo dice ni aquí ni en el templo; lo coherente es que lo rompiera o perdiera en la caída [◇] (finales §1). Si quedó herido: no se dice [◇].
 
-**Escenario:** ladera helada con roca con hielo y roca grande abajo [✓ cap. 10]. De noche: luna creciente fina y estrellas tenues [✓ cap. 10]. Desde dónde mira Sunny al Rey: **falta leer en el PDF (cap. 10)**.
+**Escenarios:** de noche, el refugio de roca con fuego, en alto, desde donde se ve la plataforma del primer ataque, abajo [✓ cap. 10; finales §1]; luna creciente fina y estrellas tenues [✓ cap. 10]. De día, la ladera helada, con la roca con hielo y la roca grande abajo [✓ cap. 10].
 
-**Sonidos:** resbalón y caída de Shifty, piedras que caen (el ruido que delata la ceguera) [✓ cap. 10], el Rey comiendo (fuera de cuadro), olfateo.
+**Sonidos:** crujido de huesos que trae el viento (fuera de cuadro), la piedra que cae y retumba (el ruido que delata la ceguera) [✓ cap. 10; finales §1], fuego del refugio, y de día el resbalón y la caída de Shifty.
 
 ### Cap. 11 (pág. 94) · El cuerpo desaparecido
 **Momentos clave:**
-- El cuerpo de Shifty ha desaparecido: el tirano los viene siguiendo [✓ cap. 11].
+- **El mismo día, por la tarde:** tras unas horas más de subida encuentran el sendero de los peregrinos [✓ cap. 10–11; finales §9]. Hora exacta: [◇].
+- Scholar se sienta agotado; Sunny mira hacia abajo, por donde vinieron, y avisa. Los tres se asoman al borde: ven las manchas de sangre en las rocas donde murió Shifty, pero el cuerpo ya no está. El tirano los viene siguiendo [✓ cap. 11; finales §9]. Cómo se lo llevó no se muestra [◇] (finales §1).
 - Scholar propone hacer sangrar a Sunny y dejarlo de cebo [✓ cap. 11].
 
 **Personajes:** Sunny, Héroe, Scholar.
-**Escenario:** lugar de la caída de Shifty, sin el cuerpo [✓ cap. 11]; detalles: **falta leer en el PDF (cap. 11)**.
-**Sonidos:** viento.
+**Escenario:** el **sendero de los peregrinos**: viejo, desgastado y estrecho (apenas caben dos personas lado a lado); no empedrado, sino **tallado en la roca negra** con una herramienta o magia desconocida; serpentea montaña arriba "como la cola de un dragón dormido"; en algunos tramos lo tapa la nieve; es plano. Aire muy fino; el viento puede tirarte [✓ cap. 11; finales §8]. Desde el borde, abajo: las rocas manchadas de sangre [✓ cap. 11; finales §9].
+**Sonidos:** viento fuerte, respiración por el aire fino.
 
 ### Cap. 12 (pág. 101) · Héroe sacrifica a Scholar
 **Momentos clave:**
@@ -224,27 +228,29 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`,
 - Se refugian en una cueva sin fuego [✓ cap. 12–13].
 
 **Personajes:** Héroe con rostro de rasgos perfectos [✓ cap. 12]; Sunny con la capa manchada de sangre [✓ cap. 12]; Scholar herido (fuera de cuadro).
-**Escenario:** el camino por donde arrastra a Scholar; la cueva sin fuego [✓ cap. 12–13]. Cómo son: **falta leer en el PDF (cap. 12)**.
-**Objetos:** espada de Héroe (usa el plano de la hoja) [✓ cap. 12].
+**Escenario:** el sendero por donde arrastra a Scholar [✓ cap. 12]. La **cueva**: cerca del sendero, escondida detrás de unas rocas altas; se entra por una grieta estrecha que se mete en la ladera y lleva a una cueva pequeña y bien oculta, a salvo del viento [✓ cap. 12; finales §5]. Sin fuego para que el Rey no los encuentre; al ponerse el sol queda completamente a oscuras: Sunny ve perfectamente, Héroe no ve nada [✓ cap. 12; finales §5]. Se sientan frente a frente, cada uno con la espalda contra una pared [✓ cap. 12; finales §5]. Tamaño, suelo y roca: [◇].
+**Objetos:** espada de Héroe: la saca para dejar cojo a Scholar y le rompe una pierna con el plano de la hoja [✓ cap. 12; finales §4].
 **Sonidos:** crujido de huesos (fuera de cuadro), gritos de Scholar a lo lejos [✓ cap. 12], silencio de la cueva.
 
 ### Cap. 13 (pág. 107) · El veneno y el golpe
 **Momentos clave:**
 - En la cueva, Héroe admite que piensa matar a Sunny mientras duerma [✓ cap. 12–13]. Dice tener un deber sagrado y que por eso no puede morir [✓ cap. 13].
 - Sunny revela el veneno; Héroe vomita sangre pero sobrevive: su Núcleo de Alma despertó hace mucho y ha absorbido el poder de muchos enemigos [✓ cap. 13].
-- Héroe le rompe las costillas a Sunny de un golpe en la espalda [✓ cap. 13–14].
-- Sunny huye al sendero bajo la luna [✓ cap. 13–14].
-- Si Héroe desenvaina en esta escena: **falta leer en el PDF (cap. 13)**.
+- Héroe se pone de pie y le dice a Sunny que lo hará rápido; vomita sangre por el veneno y se recupera [✓ cap. 13; finales §4].
+- **El golpe:** Sunny se gira para huir y "algo" le da en la espalda, lo estrella contra la pared de roca de la cueva y le rompe las costillas del lado izquierdo [✓ cap. 13; finales §4]. **Con qué le pega no se dice** (espada envainada o no, mano, pie) [◇].
+- Sunny sale por la grieta hasta el sendero antiguo, donde ya se ven las estrellas y una luna pálida y brillante [✓ cap. 13; finales §5].
+- **En el sendero, Héroe desenvaina** y le pregunta si tiene unas últimas palabras [✓ cap. 13; finales §4]. Si ya tenía la espada en la mano en la cueva no se dice [◇].
 
 **Personajes:** Héroe envenenado (vomita sangre: en prompts, sugerido) [✓ cap. 13]; Sunny con costillas rotas [✓ cap. 13–14].
-**Escenario:** cueva sin fuego; sendero bajo la luna [✓ cap. 12–14].
+**Escenario:** cueva sin fuego, a oscuras, con la pared de roca contra la que estrella a Sunny; la grieta de salida; el sendero bajo las estrellas y la luna pálida [✓ cap. 12–13; finales §4, §5].
 **Poderes:** Núcleo de Alma despierto que aguanta el Bloodbane [✓ cap. 13]; Bloodbane como veneno [✓ cap. 3, 8, 13].
-**Sonidos:** voz de Héroe, arcadas (fuera de cuadro), golpe seco en la espalda, respiración rota de Sunny.
+**Sonidos:** voz de Héroe ("lo haré rápido", "¿últimas palabras?") [✓ cap. 13], arcadas (fuera de cuadro), golpe seco en la espalda y el choque contra la roca, respiración rota de Sunny, la espada al desenvainar en el sendero.
 
 ### Cap. 14 · "Child of Shadows" (pág. 115) · La campana y el templo
 **Momentos clave:**
 - Sunny invoca la campana (aparece de la nada en su mano), la sacude y su sonido bonito, claro y "encantador" llena la noche; se queda callado y sin respirar [✓ cap. 13–14; datos §4].
-- Héroe sigue hablando: es el único ruido. El Rey lo atrapa por la espalda; Héroe se gira y su espada se clava en la muñeca del Rey, pero ya es tarde [✓ cap. 14]. Sunny huye mientras se oyen sus gritos [✓ cap. 14].
+- **Lo que dice Héroe en el silencio** [✓ cap. 13–14; finales §2]: le pregunta, molesto, dónde tenía escondida la campana y le grita que pare; cuando la campana desaparece, le exige que diga qué acaba de hacer. Sunny no responde. Héroe se enfada cada vez más: lo amenaza con que se arrepentirá si no habla ya, le pregunta por qué no dice nada, por qué no contesta. Es "la única fuente de ruido en la montaña" [✓ cap. 14].
+- Al final nota que Sunny mira detrás de él, a la oscuridad, y empieza a decir "Qué…". Gira con la espada a toda velocidad, pero el Rey ya lo ha atrapado por la espalda; su espada se clava en la muñeca del Rey, ya tarde [✓ cap. 14; finales §2]. Sunny huye mientras se oyen sus gritos [✓ cap. 14].
 - Sunny llega a la cima malherido y con hipotermia. Unos guardianes invisibles lo dejan pasar porque huelen la divinidad de su alma [✓ cap. 14].
 - Se acuesta en el altar de mármol negro. El Rey aparece en la entrada del templo, olfateando, y avanza hacia él [✓ cap. 14].
 - Sunny tose espuma de sangre sobre el altar y el mármol la absorbe [✓ cap. 14].
@@ -308,45 +314,48 @@ Continuidad de ropa, armas y objetos por tramo de capítulos. `[✓ cap. N]` lo 
 | Cap. 1 (mundo real) | Ropa barata; ojeroso, flaco, pálido [✓ cap. 1]. Qué prendas: [◇] | — | Vaso de café de planta [✓ cap. 1]; atado a la silla-cama blindada [✓ cap. 1] |
 | Caps. 2–4 | Túnica raída; descalzo o casi, pies sangrando; espalda abierta por el latigazo; muñecas en carne viva [✓ cap. 2]. Marcas de esclavo de templo [✓ cap. 2], cómo y dónde [◇] | — (contra la larva usa las cadenas [✓ cap. 4]) | **Grilletes de hierro** en las dos muñecas, unidos por una cadena corta y fina, fijados a un eslabón de la cadena larga de la caravana [✓ cap. 2, 4, 5; datos §3]. Forma de los grilletes [◇] |
 | Caps. 5–7 | Igual: túnica raída, descalzo, heridas [✓ cap. 2; nada cambia hasta el cap. 8]. Muñecas ensangrentadas [✓ cap. 5] | — | **Sin grilletes desde el cap. 5** [✓ cap. 5; datos §3]. La llave (barra corta de hierro con punta doblada) [✓ cap. 5]; la usa en el cap. 6 para abrir los grilletes de un cadáver [✓ cap. 6]. El lazo de cadena, caps. 6–7 [✓ cap. 6–7]. Si guarda la llave después: [◇] |
-| Cap. 8 | Más la **capa de piel** (manchada de sangre) y las **botas de cuero** del veterano [✓ cap. 8, 12] | **Trozo de espada rota**: lo usa una vez y lo tira [✓ cap. 8]. **Espada corta** desde aquí [✓ cap. 9: "durante un tiempo"]; de dónde la saca: pendiente de PDF (cap. 8) | **Campana de Plata**: no la lleva encima, la invoca y desaparece [✓ cap. 8, 13]. Su cantimplora, la única sin veneno [✓ cap. 8, 13] |
+| Cap. 8 | Más la **capa de piel** (manchada de sangre) y las **botas de cuero** del veterano [✓ cap. 8, 12] | **Trozo de espada rota** (la espada del veterano): lo usa una vez, para rematarlo, y lo tira [✓ cap. 8; finales §7]. **Espada corta** "recién conseguida" desde aquí [✓ cap. 9]; de dónde la saca el texto no lo dice y no es la del veterano [✓ finales §7]: de un soldado muerto [◇] | **Campana de Plata**: no la lleva encima, la invoca y desaparece [✓ cap. 8, 13]. Su cantimplora, la única sin veneno [✓ cap. 8, 13] |
 | Cap. 9 | Túnica, capa de piel, botas [✓ cap. 8–9] | **Espada corta hasta que empiezan a escalar**; la deja porque pesa [✓ cap. 9] | Campana invocable; cantimplora [✓ cap. 8–9] |
 | Caps. 10–13 (hasta el golpe de Héroe) | Túnica, capa manchada de sangre, botas [✓ cap. 8, 12] | Ninguna [✓ cap. 9] | Campana invocable; cantimplora [✓ cap. 8] |
-| Caps. 13 (tras el golpe)–14 | Túnica y capa rotas y llenas de sangre; ojos hundidos; golpes y cortes; espuma de sangre en los labios; encorvado, sujetándose el lado izquierdo del pecho (costillas rotas); hipotermia [✓ cap. 13–14]. Botas: siguen [◇] | Ninguna | **Campana en la mano** solo mientras suena; luego desaparece [✓ cap. 13–14; datos §4] |
+| Caps. 13 (tras el golpe)–14 | Golpe en la espalda contra la pared de la cueva, costillas izquierdas rotas [✓ cap. 13]. Túnica y capa rotas y llenas de sangre; ojos hundidos; golpes y cortes; espuma de sangre en los labios; encorvado, sujetándose el lado izquierdo del pecho (costillas rotas); hipotermia [✓ cap. 13–14]. Botas: siguen [◇] | Ninguna | **Campana en la mano** solo mientras suena; luego desaparece [✓ cap. 13–14; datos §4] |
 | Cap. 15 | Recibe el Puppeteer's Shroud pero **no lo lleva puesto** [✓ cap. 15; datos §4] | — | — |
 
 ### Héroe (Auro of the Nine)
 | Tramo | Ropa y estado | Armas | Objetos |
 |---|---|---|---|
-| Caps. 2–5 | **Coraza de cuero sencilla** [✓ cap. 2]; ni una mancha tras el primer ataque [✓ cap. 5]. Pelo, ojos: [◇] | **Lanza** y **espada corta** [✓ cap. 2]. Contra las larvas usa la espada [✓ cap. 5] | **Caballo blanco** [✓ cap. 2]; cantimplora al cinto [✓ cap. 2]; la llave, que le lanza a Sunny [✓ cap. 5] |
-| Caps. 6–7 | Coraza **sucia y rayada** al terminar, él ileso [✓ cap. 7] | Espada corta, que resbala en el pelaje del Rey [✓ cap. 6–7]. Lanza en esta pelea: pendiente de PDF (cap. 6) | **Tizón encendido** que le lanza al Rey [✓ cap. 6] |
-| Caps. 8–11 | Coraza sucia y rayada [✓ cap. 7] | Espada corta, que afila con una piedra junto al fuego; **cuchillo afilado** [✓ cap. 8]. Lanza y caballo después del cap. 5: pendiente de PDF (caps. 5–9) | Cantimplora (envenenada) [✓ cap. 8, 13]; piedra de afilar [✓ cap. 8] |
+| Cap. 2–3 (antes del ataque) | **Coraza de cuero sencilla** [✓ cap. 2]. Pelo, ojos: [◇] | **Lanza** y **espada corta** [✓ cap. 2] | **Caballo blanco** [✓ cap. 2] (los soldados cuidan los caballos al acampar [✓ cap. 3]); cantimplora al cinto [✓ cap. 2] |
+| Caps. 4–5 | Ni una mancha tras el primer ataque [✓ cap. 5] | **Solo la espada corta** desde el ataque [✓ finales §3]; contra las larvas [✓ cap. 5] | Sin caballo ni lanza: no se vuelven a mencionar [◇] (finales §3); cantimplora al cinto [✓ cap. 2]; la llave, que le lanza a Sunny [✓ cap. 5] |
+| Caps. 6–7 | Coraza **sucia y rayada** al terminar, él ileso [✓ cap. 7] | **Solo la espada corta** desde el ataque [✓ finales §3]; resbala en el pelaje del Rey [✓ cap. 6–7]. Sin lanza [◇: no se vuelve a mencionar] | **Tizón encendido** que le lanza al Rey [✓ cap. 6] |
+| Caps. 8–11 | Coraza sucia y rayada [✓ cap. 7]. Sube **a pie**, escalando [✓ cap. 9; finales §3] | Espada corta, que afila con una piedra junto al fuego; **cuchillo afilado**, con el que despieza a los bueyes [✓ cap. 8; finales §3]. Sin lanza ni caballo [◇] | Cantimplora (envenenada) [✓ cap. 8, 13]; piedra de afilar [✓ cap. 8] |
 | Cap. 12 | Igual | Espada corta: le rompe una pierna a Scholar con el plano de la hoja; primera noche que no la cuida [✓ cap. 12] | — |
-| Caps. 13–14 | Envenenado: vomita sangre pero sigue en pie [✓ cap. 13] | Espada corta: se la clava al Rey en la muñeca al morir [✓ cap. 14]. Si desenvaina antes de golpear a Sunny: pendiente de PDF (cap. 13) | — |
+| Caps. 13–14 | Envenenado: vomita sangre y se recupera [✓ cap. 13] | Espada corta: con qué golpea a Sunny en la cueva no se dice [◇]; **la desenvaina en el sendero**, al preguntarle por sus últimas palabras [✓ cap. 13; finales §4]; gira con ella y se la clava al Rey en la muñeca [✓ cap. 14] | — |
 
 ### Scholar (Erudito)
 | Tramo | Ropa y estado | Armas | Objetos |
 |---|---|---|---|
-| Caps. 2–4 | Ropa: [◇] (pendiente de PDF, cap. 2) | — | Grilletes en la cadena de la caravana [✓ cap. 2, 5] |
+| Caps. 2–4 | Ropa: no se describe [◇] (finales §6) | — | Grilletes en la cadena de la caravana [✓ cap. 2, 5] |
 | Caps. 5–8 | Igual | — | Sin grilletes: lo libera Sunny en el cap. 5 [✓ cap. 5; datos §3]. Cantimplora (envenenada desde el cap. 8) [✓ cap. 8, 13] |
-| Caps. 9–12 | Más una **capa de piel** recogida de los muertos [✓ cap. 9] | **Un arma** de un soldado muerto; nunca la usa; cuál no lo dice el texto [✓ cap. 9; datos §6]. Cuál: [◇ lanza o espada] | Cantimplora [✓ cap. 8, 13] |
+| Caps. 9–12 | Más una **capa de piel** recogida de los muertos, con el cuello subido [✓ cap. 9; finales §6] | **Un arma** de un soldado muerto; nunca la usa; cuál no lo dice el texto [✓ cap. 9; datos §6]. Cuál: [◇ lanza o espada] | Cantimplora [✓ cap. 8, 13] |
 | Cap. 12 | Piernas rotas, arrastrado camino abajo (fuera de cuadro) [✓ cap. 12] | — | — |
 
 ### Shifty
 | Tramo | Ropa y estado | Armas | Objetos |
 |---|---|---|---|
-| Caps. 2–4 | Ropa y cuerpo: [◇] (pendiente de PDF, cap. 2) | — | Grilletes, justo detrás de Sunny en la cadena [✓ cap. 2] |
+| Caps. 2–4 | "De aspecto escurridizo", ojos rápidos y desesperados [✓ cap. 2]; ropa, edad, altura y complexión no se dicen [◇] (finales §6) | — | Grilletes, justo detrás de Sunny en la cadena [✓ cap. 2] |
 | Caps. 5–7 | Igual | — | Sin grilletes: lo libera Sunny [✓ cap. 5; datos §3] |
 | Caps. 8–10 | **Sin ropa de abrigo nueva**: en vez de buscarla, les saca los anillos a los muertos [✓ cap. 8]. Débil y pálido [✓ cap. 10] | **Un arma** de soldado; nunca la usa; cuál no lo dice el texto [✓ cap. 9; datos §6]. Cuál: [◇ lanza o espada] | **Anillos de los muertos** [✓ cap. 8]; cantimplora (es el que más bebió) [✓ cap. 13] |
 
 ### Otros
 | Personaje | Tramo | Qué lleva |
 |---|---|---|
-| Veterano (el del látigo) | Caps. 2–7 | **Látigo** [✓ cap. 2]; **capa de piel** y **botas de cuero** de oficial [✓ cap. 8]; una **espada**, que acaba rota [✓ datos §6] |
+| Veterano (el del látigo) | Caps. 2–7 | Mayor, a **caballo** [✓ cap. 2]; **látigo** [✓ cap. 2]; **armadura de cuero**, **capa de piel** y **botas de cuero** de oficial [✓ cap. 8; finales §6]; una **espada**, que acaba rota [✓ datos §6] |
 | Veterano | Cap. 8 | Moribundo; Sunny le quita la capa y las botas [✓ cap. 8]. La espada rota es el trozo que usa Sunny [✓ cap. 8; datos §6] |
 | Lancero | Cap. 6 | **Lanza** [✓ cap. 6] |
+| Soldados | Caps. 2–7 | Jinetes con **armaduras de estilo antiguo**; al morir, armadura de cuero y una cantimplora cada uno [✓ cap. 2, 8; finales §6]. Número: [◇ unos 6 o 7, deducido] |
+| Esclavo corpulento | Caps. 2–4 | Ancho de hombros, espalda ensangrentada, en la cadena delante de Sunny [✓ cap. 2, 4] |
 | Policía viejo | Cap. 1 | Pelo gris, **reloj de pulsera** [✓ cap. 1] |
 | Policías de la sala blindada | Cap. 1 | **Rifles automáticos** [✓ cap. 1] |
-| El Rey | Caps. 7–14 | Nada. Si conserva el lazo de cadena al cuello tras la caída: pendiente de PDF (cap. 10). La espada de Héroe en su muñeca tras el cap. 14: [◇] |
+| El Rey | Caps. 7–14 | Nada. El lazo de cadena no se vuelve a mencionar tras la caída del cap. 7, ni en el cap. 10 ni en el templo: sin cadena desde el cap. 10 [◇: lo coherente es que la rompiera o perdiera en la caída] (finales §1). La espada de Héroe en su muñeca tras el cap. 14: [◇] |
 
 ---
 
@@ -364,6 +373,9 @@ Continuidad de ropa, armas y objetos por tramo de capítulos. `[✓ cap. N]` lo 
 | Storyboard 35–38 | La campana suena justo tras el veneno | Antes, Héroe golpea a Sunny y este huye al sendero bajo la luna [✓ cap. 13–14] | storyboard |
 | Storyboard 44 | Cadena rota en el altar | Sunny se abre los grilletes en el cap. 5 y ya no los lleva [✓ cap. 5; datos §3] | storyboard |
 | Storyboard 18, `HEROE-G02` | Héroe bloquea un zarpazo con chispas | Las notas solo dicen que esquiva, rueda, lanza el tizón y que su espada resbala en el pelaje [✓ cap. 6–7]. El bloqueo no está confirmado | director-accion |
+| Esqueleto Giro 3, Bloque G, N14 | Muere Shifty y después aparecen los ojos del Rey; el cuerpo desaparece al "amanecer" | Primero la ceguera, de noche, desde el refugio (el Rey come cadáveres de esclavos en la plataforma, no a Shifty); al día siguiente, hacia el mediodía, muere Shifty; esa misma tarde, en el sendero, ven que el cuerpo no está [✓ cap. 10–11; finales §1, §9] | guionista, director-accion |
+| `HEROE-G03` (desenvainar) | En espera, pendiente de PDF | Confirmado: desenvaina en el sendero, después del golpe en la cueva y antes de la campana, al preguntar por las últimas palabras [✓ cap. 13; finales §4] | director-accion |
+| Fichas `heroe.md` y `caballo-blanco-heroe.md` | Caballo en las fases de los caps. 2–5 | Lanza y caballo solo en el cap. 2 (caballos cuidados en el cap. 3); desde el ataque, solo espada; suben a pie [✓ finales §3] | director-arte |
 | N2, Marketing | "Diecisiete años" | Casi 17: morirá antes de cumplirlos [✓ cap. 3] | guionista, marketing |
 
 ---
@@ -387,7 +399,7 @@ Rutas de fichas propuestas (las de escenarios, objetos y sonidos no existen toda
 | Soldado veterano (látigo) | Personaje | 2, 8 | Falta | `veterano-latigo` |
 | Soldados imperiales (incluye el lancero) | Personaje genérico | 2–6 | Falta | `soldados-imperiales` |
 | Esclavos de la caravana | Personaje genérico | 2–6 | Falta | `esclavos-caravana` |
-| Caballo blanco de Héroe | Criatura | 2 (después: falta leer) | Falta | `caballo-blanco-heroe` |
+| Caballo blanco de Héroe | Criatura | 2–3 (no se vuelve a mencionar) [✓ finales §3] | Existe | `caballo-blanco-heroe` (ajustar fases) |
 | Bueyes del carro (cuatro) | Criatura | 7 (antes: falta leer) | Falta | `bueyes-carro` |
 
 ### Escenarios (director-arte)
@@ -397,9 +409,11 @@ Rutas de fichas propuestas (las de escenarios, objetos y sonidos no existen toda
 | Sala blindada del sótano (puerta de bóveda, silla-cama) | Escenario | 1 | Falta [✓ cap. 1] | `sala-blindada` |
 | La montaña negra y la cordillera | Escenario | 2, 10 | Falta | `montana-negra` |
 | Camino empedrado nevado (pared a la derecha, abismo a la izquierda) | Escenario | 2 | Falta | `camino-empedrado` |
-| Campamento (claro, roca saliente, hoguera, plataforma, borde del abismo) | Escenario | 3–8 | Falta | `campamento-hoguera` |
-| Sendero de los peregrinos y ladera helada | Escenario | 9–11 | Falta; aspecto: **falta leer en el PDF (cap. 9)** | `sendero-peregrinos` |
-| Cueva sin fuego | Escenario | 12–13 | Falta; aspecto: **falta leer en el PDF (cap. 12)** | `cueva-sin-fuego` |
+| Campamento (claro, roca saliente, hoguera, plataforma, borde del abismo; tras la masacre, cuerpos y cadáveres de larvas) | Escenario | 3–8, 10 (visto desde arriba) | Falta [✓ cap. 3, 7–8; finales §7] | `campamento-hoguera` |
+| Ladera helada del derrumbe (escalada) | Escenario | 9–10 | Falta [✓ cap. 9–10] | `ladera-derrumbe` |
+| Refugio de roca con fuego (la guardia del cap. 10, vista a la plataforma) | Escenario | 10 | Falta [✓ cap. 10; finales §1] | `refugio-roca` |
+| Sendero de los peregrinos (tallado en roca negra, estrecho, plano) | Escenario | 11–14 | Falta [✓ cap. 11; finales §8] | `sendero-peregrinos` |
+| Cueva sin fuego (grieta tras rocas altas, pequeña, a oscuras) | Escenario | 12–13 | Falta [✓ cap. 12; finales §5] | `cueva-sin-fuego` |
 | Sendero bajo la luna (la campana) | Escenario | 13–14 | Falta | `sendero-luna` (puede ser variante de `sendero-peregrinos`) |
 | Templo de la cima (explanada, escalinata con huesos, columnas, ruinas, salón con círculos de luna, altar) | Escenario | 14 | Falta [✓ cap. 14; datos §5] | `templo-cima` |
 | Vacío de la evaluación (estrellas, red de hilos plateados) | Escenario | 15 | Falta [✓ cap. 15] | `vacio-evaluacion` (solo si el guion lo usa) |
@@ -413,14 +427,14 @@ Rutas de fichas propuestas (las de escenarios, objetos y sonidos no existen toda
 | Carro pesado con cuñas de madera | Objeto | 3, 6–7 | Falta | `carro-cunas` |
 | Látigo del veterano | Arma | 2 | Falta | `latigo-veterano` |
 | Espada corta de Héroe | Arma | 2–14 | Existe como "espada larga" en `heroe.md`, ⚠ contradice | `heroe.md` (corregir) |
-| Lanza de Héroe | Arma | 2 | Falta | entra en `heroe.md` |
+| Lanza de Héroe | Arma | 2 (solo ahí) [✓ finales §3] | Falta | entra en `heroe.md` |
 | Coraza de cuero de Héroe | Vestuario | 2–14 | Existe como armadura con acero, ⚠ contradice | `heroe.md` (corregir) |
 | Cuchillo de Héroe, piedra de afilar | Objeto | 8 | Falta | entran en `heroe.md` |
 | Cantimploras | Objeto | 2, 8, 13 | Falta | `cantimploras` |
 | Bayas de Bloodbane | Objeto | 3, 8, 13 | Falta | `bloodbane` |
 | Tizón encendido | Objeto | 6 | Falta | entra en `campamento-hoguera` |
 | Capa de piel y botas de cuero (del veterano, luego de Sunny) | Vestuario | 2, 8–14 | Falta | entran en `sunny.md` y `veterano-latigo` |
-| Trozo de espada rota | Arma | 8 | Falta | `espada-rota` |
+| Trozo de espada rota (la espada del veterano) | Arma | 2–8 | Falta | entra en `veterano-latigo` |
 | Espada corta de Sunny | Arma | 8–9 | Falta | entra en `sunny.md` |
 | Campana de Plata (Recuerdo) | Objeto | 8, 13–14 | Parcial en `sunny.md`; pequeña, de plata, cabe en la mano [✓ cap. 8, 13]; forma exacta [◇] | `campana-plata` |
 | Anillos de los muertos (Shifty) | Objeto | 8 | Falta | entran en `shifty.md` |
@@ -450,9 +464,10 @@ Rutas de fichas propuestas (las de escenarios, objetos y sonidos no existen toda
 | Lanzar el tizón | Golpe | 6 | Falta | `HEROE-G06` |
 | Embestir la pierna del Rey | Golpe | 7 | Falta | `HEROE-G07` |
 | Romper las piernas a Scholar (plano de la espada y pisotón) | Golpe | 12 | Falta (fuera de cuadro) | `HEROE-G08` |
-| Golpe en la espalda que rompe costillas | Golpe | 13 | Falta | `HEROE-G09` |
+| Golpe en la espalda que estrella a Sunny contra la pared de la cueva (con qué: [◇]) | Golpe | 13 | Falta | `HEROE-G09` |
 | Espada en la muñeca del Rey | Golpe | 14 | Falta | `HEROE-G10` |
-| Bloqueo con chispas, desenvainar, corte en arco | Golpe | — | Existen `HEROE-G01`–`G03`, sin confirmar en las notas | revisar si se usan |
+| Desenvainar en el sendero | Golpe | 13 | Existe `HEROE-G03`; confirmado [✓ cap. 13; finales §4] | `HEROE-G03` |
+| Bloqueo con chispas, corte en arco | Golpe | — | Existen `HEROE-G01`, `G02`, sin confirmar en las notas | revisar si se usan |
 | Núcleo de Alma despierto (aguanta el veneno) | Poder | 13 | Existe `HEROE-P01` | `HEROE-P01` |
 | Sentir presencias a oscuras | Poder | 12 | Falta | `HEROE-P02` |
 | Velocidad casi inhumana | Poder | 5, 12 | Falta | `HEROE-P03` |
@@ -495,12 +510,13 @@ No hay ficha de sonidos. Hoy solo existen la columna "Sonido" de `biblioteca/efe
 | Madera del carro, cuñas, ruedas | 6–7 | Falta | `SS-SND-11` |
 | Cadena que se tensa y arrastra | 7 | Falta | `SS-SND-12` |
 | Piedra de afilar | 8 | Falta | `SS-SND-13` |
-| Piedras que caen (el ruido que delata la ceguera) | 10 | Falta | `SS-SND-14` |
+| La piedra que tira Sunny y retumba (el ruido que delata la ceguera) | 10 | Falta | `SS-SND-14` |
+| Crujido de huesos que trae el viento | 10 | Falta | `SS-SND-24` |
 | Olfateo del Rey | 10, 14 | Parcial en `REY-G03` | `SS-SND-15` |
 | Gritos de Scholar a lo lejos | 12 | Falta | `SS-SND-16` |
 | Golpe seco en la espalda, costillas | 13 | Falta | `SS-SND-17` |
 | Campana de Plata | 14 | Parcial en `FX-08` y en "Sonido y voz" | `SS-SND-18` |
-| Voz de Héroe en el silencio y sus gritos | 14 | Falta | `SS-SND-19` |
+| Voz de Héroe en el silencio (preguntas y amenazas cada vez más enfadadas, el "Qué…" final) y sus gritos | 13–14 | Falta [✓ finales §2] | `SS-SND-19` |
 | Tos de Sunny en el altar | 14 | Falta | `SS-SND-20` |
 | Sombras que atrapan y desgarran | 14 | Parcial en `SS-FX-01` ("suspiro grave al revés") | `SS-SND-21` |
 | Voz del Hechizo (levemente familiar; susurra; resuena en el templo; en el cap. 15, como si hablara el universo) | 1–4, 8, 14–15 | Falta [✓ datos §7] | `SS-SND-22` |
@@ -511,16 +527,11 @@ No hay ficha de sonidos. Hoy solo existen la columna "Sonido" de `biblioteca/efe
 ## Qué falta leer en el PDF (resumen)
 | Cap. | Qué |
 |---|---|
-| 2 | Ropa de Scholar y cuerpo y ropa de Shifty; aspecto del esclavo corpulento; cara del veterano; cuántos soldados y esclavos hay |
-| 3 | Si los bueyes se ven vivos |
-| 5–9 | Qué pasa con el caballo y la lanza de Héroe después del cap. 5 |
-| 8 | Cómo queda el campamento después del ataque; de dónde saca Sunny la espada corta |
-| 9 | Cómo es el sendero de los peregrinos |
-| 10 | **Orden del capítulo:** si Sunny descubre la ceguera antes o después de la muerte de Shifty, y si lo que come el Rey es Shifty; desde dónde lo ve Sunny; si el Rey conserva la cadena al cuello tras la caída |
-| 11 | A qué hora ven que el cuerpo de Shifty desapareció; cómo es el lugar de la caída |
-| 12 | Cómo es la cueva |
-| 13 | Si Héroe desenvaina antes del golpe |
-| 14 | Qué dice Héroe mientras habla en el silencio |
+| 3 | Si los bueyes se ven vivos (no entró en ninguna tanda) |
+
+**Llegó en la última tanda (datos-finales-para-las-fichas.md) y se quitó:** el orden del cap. 10 (§1: ceguera de noche, antes; Shifty al día siguiente); lo que dice Héroe en la campana (§2); la lanza y el caballo (§3: solo en el cap. 2); el golpe y el desenvainar (§4); la cueva (§5); el cap. 2 (§6); el cap. 8 (§7); el sendero (§8); el cap. 11 (§9).
+
+**El texto no lo dice, así que lo decide el diseño [◇] (no hay más que leer):** la ropa de Scholar antes del cap. 9; el cuerpo y la ropa de Shifty; la cara y la edad del esclavo corpulento; la cara del veterano; cuántos soldados (unos 6 o 7, deducido) y esclavos ("docenas y docenas"); de dónde saca Sunny la espada corta (no es la del veterano); si el Rey sigue con la cadena al cuello o herido tras la caída; con qué golpea Héroe a Sunny en la espalda; cómo se lleva el Rey el cuerpo de Shifty; tamaño y suelo de la cueva; la hora exacta del cap. 11.
 
 **Ya llegó (datos-para-el-inventario.md) y se quitó de esta lista:** el cap. 1 entero (§1); las marcas de esclavo (§2: el texto no las describe, son diseño); los grilletes (§3: se los quita en el cap. 5); la Campana y el Shroud (§4); el templo por fuera y por dentro y los guardianes (§5); las armas de Shifty y Scholar (§6: el texto no dice cuáles, son diseño); los mensajes del Hechizo (§7); el Defecto (§8: no hay en la pesadilla) y dónde está Sunny en la evaluación (§7: el vacío de estrellas).
 

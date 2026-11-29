@@ -1,86 +1,188 @@
 # Shifty
 
-Obra: *Shadow Slave*, de Guiltythree. Prisionero violento.
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 a 10. Prisionero cobarde y ladrón.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 
-**Estado:** Aprobado en Higgsfield (referencia grupal v1). Falta su hoja individual.
+---
 
-## Fidelidad a la novela
-Lo que fija esta ficha, según de dónde sale:
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia v1 grupal (29 nov 2026) | **Superada para Shifty.** El bruto calvo y musculoso no cuadra con un cobarde de ojos rápidos. Ese diseño pasa al [esclavo corpulento](esclavo-corpulento.md). |
+| Hoja de vistas fase 1 (encadenado) | **Generar.** Prioridad media. |
+| Hoja de vistas fase 3 (débil, con anillos) | **Generar.** Prioridad media. |
+| Hoja de expresiones | **Generar.** Prioridad baja. |
 
-**✓ Confirmado con el PDF de la novela (caps. 1 a 15):**
-- Débil por el veneno de Sunny, resbala en el hielo y muere al caer por la ladera (cap. 10).
+## 2. En la obra
+- **Ojos rápidos y desesperados**; maldice todo el tiempo en un idioma que Sunny no conoce pero entiende; va justo detrás de Sunny en la cadena [✓ cap. 2].
+- Esperaba la horca en un calabozo [✓ cap. 3]. Amenaza con matar a Sunny y quiere abandonarlo por "maldito" [✓ cap. 2, 9].
+- Cobarde: reza y se cae de culo ante la larva, baila de alegría cuando lo liberan [✓ cap. 5], vomita al ver al Rey [✓ cap. 6]. Quita las cuñas y empuja el carro con Scholar; cae cuando se balancea [✓ cap. 6–7].
+- En vez de buscar abrigo, les saca los anillos a los muertos [✓ cap. 8]. Carga un arma de un soldado [✓ cap. 9]; cuál, no se dice [✓ datos PDF §6].
+- Días débil (creen que es el mal de altura); resbala en una roca con hielo, rueda ladera abajo y muere contra una roca [✓ cap. 10]. Era el que más bebió del agua envenenada [✓ cap. 13].
+- Solo se le describe como **de aspecto escurridizo**, con ojos rápidos y desesperados; edad, altura, complexión y ropa no se dicen [✓ datos finales §6].
 
-**? De resúmenes, falta cotejar con el PDF:**
-- Convicto violento.
-- Ayuda a soltar las cuñas del carro.
+## 3. Cuerpo y proporciones
+- **Altura:** unos 1,70 m [◇], **7 cabezas** [◇].
+- **Comparado:** algo más alto que Sunny (Sunny le llega a la nariz); le llega a Héroe a la frente [◇].
+- **Complexión:** flaco y nervudo, brazos largos de dedos largos, cuello tenso, sin músculo de luchador [◇, desarrollo de "aspecto escurridizo" ✓ cap. 2]. Pensado para que se lea "ladrón que huye", no "bruto que pelea".
+- **Postura:** encorvado hacia delante, hombros subidos, cabeza que gira a todos lados [◇].
 
-**◇ Diseño del estudio (la novela no lo dice o no se ha cotejado; se puede cambiar si el texto dice otra cosa):**
-- Calvo, musculoso, cicatrices, túnica sin mangas: de la referencia aprobada.
-- El golpe SHIFTY-G01.
+## 4. Cabeza y cara
+- **Ojos:** rápidos y desesperados [✓ cap. 2]: pequeños, marrón claro, muy móviles, siempre mirando a los lados [color y tamaño ◇].
+- **Cara:** estrecha y huesuda, nariz torcida (rota alguna vez), mejillas hundidas, dientes torcidos que enseña al maldecir [◇].
+- **Pelo:** rapado a trasquilones, desigual, castaño ratón, como cortado en el calabozo [◇].
+- **Barba:** rala y desigual [◇].
+- **Cicatriz:** una fina en la ceja izquierda [◇].
 
-Si el texto contradice algo de esta ficha, manda el texto: se corrige la ficha y se regenera la referencia.
+## 5. Vestuario por fase
 
-## En la obra
-Convicto violento. Debilitado por el veneno que Sunny puso en el agua, resbala en el hielo y muere al caer por la ladera (cap. 10).
+### Fase 1 · Encadenado (cap. 2–4) · `SHIFTY-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Túnica | Túnica de prisionero | Pardo barro, sin mangas, rota en el costado derecho | [◇] |
+| Pantalón | Pantalón raído | Pardo oscuro, a media pantorrilla | [◇] |
+| Pies | Trapos atados | Como los demás prisioneros | [◇] |
+| Grilletes | Grilletes de hierro con cadena corta | Unidos a la cadena larga, justo detrás de Sunny | [✓ cap. 2] |
 
-## Silueta y proporciones
-Unos 7,5 cabezas, el humano más corpulento. Brazos muy musculosos, cuello grueso.
+### Fase 2 · Liberado (cap. 5–7) · `SHIFTY-F2`
+Igual que la fase 1, sin grilletes [✓ cap. 5]. Muñecas envueltas en tela [◇]. Hollín y nieve [◇].
 
-## Rasgos fijos (no cambian nunca)
-- Calvo.
-- Cicatrices en los brazos y una en la frente.
-- Ceño fruncido permanente, mirada de lobo.
+### Fase 3 · Anillos y arma, débil (cap. 8–10) · `SHIFTY-F3`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Ropa | La de la fase 1, **sin abrigo** | Sigue con la túnica sin mangas: no buscó ropa de abrigo. Se envuelve con una manta raída de los muertos solo de noche [◇] | Sin abrigo [✓ cap. 8] |
+| Anillos | Anillos de los muertos | Varios en los dedos (que no le quedan) y el resto ensartados en un cordón al cuello | Anillos [✓ cap. 8]; cómo los lleva [◇]. Ver [anillos-muertos](../../objetos/shadow-slave/anillos-muertos.md) |
+| Arma | Arma de un soldado | **No se especifica** [✓ datos PDF §6]. El estudio le da una [espada corta imperial](../../objetos/shadow-slave/espada-corta-imperial.md) metida en el cinturón, sin vaina | [◇] |
+| Calzado | Trapos | Sigue con trapos | [◇] |
+| Estado | Débil, pálido | Piel gris, ojeras hondas, labios agrietados, tiembla | Débil por días [✓ cap. 10]; signos [◇] |
 
-## Vestuario por arco
-**Primera Pesadilla:** túnica gris oscura sin mangas, cinturón ancho de cuero con hebilla, muñequeras de cuero, pantalón gris oscuro, botas.
+## 6. Detalles pequeños
+| Detalle | Dónde | Fases | Origen |
+|---|---|---|---|
+| Cicatriz fina | Ceja izquierda | Todas | [◇] |
+| Nariz torcida | — | Todas | [◇] |
+| Anillos que le bailan | Dedos | 3 | [◇] |
+| Brazos amoratados por el frío | Brazos desnudos | 3 | [◇] (no tiene abrigo) |
 
-## Objetos y armas
-- Ninguno.
+## 7. Objetos y armas que lleva
+| Objeto | Cuándo | Ficha |
+|---|---|---|
+| Grilletes y cadena | Caps. 2–5 | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
+| Cuñas del carro | Cap. 6 | [carro-cunas](../../objetos/shadow-slave/carro-cunas.md) |
+| Anillos de los muertos | Caps. 8–10 | [anillos-muertos](../../objetos/shadow-slave/anillos-muertos.md) |
+| Espada corta (diseño del estudio) | Caps. 9–10 | [espada-corta-imperial](../../objetos/shadow-slave/espada-corta-imperial.md) |
+| Cantimplora (envenenada) | Caps. 8–10 | [cantimploras](../../objetos/shadow-slave/cantimploras.md) |
 
-## Color
-Gris oscuro `#4A4A4F`, cuero `#5A3A28`.
+## 8. Color
+Color propio: **pardo barro** [◇].
+| Uso | Color | Hex |
+|---|---|---|
+| Color propio, túnica | Pardo barro | `#6B5A45` |
+| Pantalón | Pardo oscuro | `#463A2E` |
+| Pelo | Castaño ratón | `#6A5A4A` |
+| Ojos | Marrón claro | `#8A6A44` |
+| Piel | Curtida | `#C9A98C` |
+| Piel débil (fase 3) | Gris amarillento | `#B5AA98` |
+| Anillos | Oro sucio y plata | `#B8963E` / `#A7ADB2` |
 
-## Expresiones
+## 9. Expresiones
 | Expresión | Cuándo |
 |---|---|
-| Neutra | Hostil. |
-| Esfuerzo | Empujando el carro (20). |
-| Debilidad | Pálido, ojos hundidos, antes de caer (28). |
+| Rabia hostil | Dientes torcidos, maldiciendo: contra Sunny (caps. 2, 9). |
+| Pánico | Ojos desorbitados, rezando, caído de culo: la larva (cap. 5). |
+| Euforia | Boca abierta, bailando: liberado (cap. 5). |
+| Asco y terror | Doblado, tapándose la boca: el Rey (cap. 6; el vómito fuera de cuadro). |
+| Codicia | Media sonrisa torcida, ojos rápidos: los anillos (cap. 8). |
+| Debilidad | Ojos hundidos, tiritando: la subida (cap. 10). |
 
-## Cómo se mueve
-Pesado, ocupa espacio, empuja en vez de esquivar.
+## 10. Silueta y lenguaje corporal
+- **Silueta:** flaca, encorvada, brazos desnudos y largos; cabeza siempre girada [◇].
+- Nervioso: no se queda quieto, se frota las manos, mira atrás. Se aparta de todo peligro; empuja solo si alguien empuja con él [◇].
+- En el cap. 10 arrastra los pies y se apoya en las rocas [◇].
 
-## No hacer
-- Pelo o barba.
-- Mostrar el cuerpo tras la caída.
+## 11. Estilo de pelea
+Lo completa director-accion.
 
-## Estilo de pelea
-Fuerza bruta sin técnica: empuja, embiste, agarra.
+## 12. Golpes y movimientos
+Lo completa director-accion. (ID existente: `SHIFTY-G01`.)
 
-## Golpes y movimientos
-Cada uno tiene un ID para citarlo desde los planos. Tiempos: preparación, golpe, reposo.
+## 13. Poderes
+Lo completa director-accion.
 
-### SHIFTY-G01 · Empuje bruto
-- **Cuándo:** Mover algo pesado o derribar
-- **Preparación / golpe / reposo:** hombro contra el objeto / empujón con todo el cuerpo / respira por la boca
-- **Cámara:** detalle de pies y plano medio
-- **Efecto:** ninguno
-- **Sonido:** golpe sordo de madera
-- **Prompt:** `Shifty shoves with his whole body, shoulder first`
-- **Usado en:** Sunny vs. el Rey de la Montaña, planos 20
-- **Clip aprobado:** pendiente
-## Prompts para Higgsfield
-**Descripción fija** (va dentro de cada prompt de plano, tal cual):
-`Shifty: very muscular bald man, scars on his arms, wolfish stare, sleeveless dark grey tunic, wide leather belt, leather wrist wraps, boots`
+## 14. Efectos propios
+Lo completa director-accion.
 
-**Hoja de vistas** (generar primero, una sola figura):
-`character turnaround sheet, single character only, Shifty: very muscular bald man, scars on his arms, wolfish stare, sleeveless dark grey tunic, wide leather belt, leather wrist wraps, boots, front view, three-quarter view, side view and back view, full body, same outfit in every view, dark cinematic anime, action manhwa style, clean linework, hard shadows, neutral grey background`
+## 15. Sonidos propios
+Lo completa sonido-voz.
 
-**Hoja de expresiones:**
-`character expression sheet, single character only, head and shoulders, Shifty: very muscular bald man, scars on his arms, wolfish stare, sleeveless dark grey tunic, wide leather belt, leather wrist wraps, boots, three expressions in a grid: neutral, straining effort, pale and weak, dark cinematic anime, action manhwa style, clean linework, hard shadows, neutral grey background`
+## 16. No hacer
+- Calvo y musculoso, cinturón ancho, muñequeras, botas: ese es el diseño superado [◇].
+- Valiente o pose de luchador: es un cobarde [✓ cap. 5–6].
+- Capa o abrigo de los muertos: eligió los anillos [✓ cap. 8].
+- Usar el arma en combate: no la usa nunca [✓ datos PDF §6].
+- Su caída y su muerte con detalle: se ve la caída de lejos y se corta antes del golpe contra la roca.
+- En prompts: "slave", "convict", vómito.
 
-## Referencias aprobadas
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara**
+```
+Shifty: wiry, scrawny man of medium height, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, a crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy uneven stubble, a thin scar through his left eyebrow
+```
+
+**Vestuario fase 1 · encadenado**
+```
+fully clothed in a sleeveless mud-brown tunic torn at the right side, ragged dark brown trousers to mid-calf, feet wrapped in dirty cloth rags, heavy iron shackles on both wrists joined by a short iron chain
+```
+
+**Vestuario fase 2 · liberado**
+```
+fully clothed in a sleeveless mud-brown tunic torn at the right side, ragged dark brown trousers, feet wrapped in dirty cloth rags, wrists wrapped in cloth strips, soot on his arms
+```
+
+**Vestuario fase 3 · anillos y arma, débil**
+```
+fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no warm coat, bare arms reddened by cold, several mismatched gold and silver rings loose on his fingers and more rings strung on a cord around his neck, a short sword stuck through his rope belt without a scabbard, feet wrapped in cloth rags, grey sickly skin, deep dark circles, cracked lips, shivering
+```
+
+**Descripción completa · fase 1**
+```
+Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain
+```
+
+**Descripción completa · fase 2**
+```
+Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips
+```
+
+**Descripción completa · fase 3**
+```
+Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags
+```
+
+**Hoja de vistas · fase 1**
+```
+character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Hoja de vistas · fase 3**
+```
+character turnaround sheet, single character only, [descripción completa fase 3], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Hoja de expresiones**
+```
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a sleeveless mud-brown tunic, six expressions in a grid: hostile snarl cursing, wide-eyed panic praying, gleeful open-mouthed joy, disgust and terror covering his mouth, greedy crooked grin, weak shivering with sunken eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (ojos, maldiciones), 3 (calabozo), 5 (cobardía), 6–7 (carro), 8 (anillos), 9 (arma, "maldito"), 10 (muerte), 13 (veneno). Datos del PDF §6.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño (sobre todo para el cuerpo de Shifty, que la novela no describe), sin copiar viñetas.
+
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | Aprobada (grupal) |
-| v2 | Hoja de vistas individual | — | Pendiente |
+| v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** para Shifty (se reutiliza para el esclavo corpulento) |
+| v2 | Hoja de vistas fase 1 | — | Pendiente |
+| v3 | Hoja de vistas fase 3 | — | Pendiente |

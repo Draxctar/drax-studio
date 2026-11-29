@@ -1,0 +1,102 @@
+# Prisioneros de la caravana (genérico)
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–6. Los demás esclavos encadenados (fondo y víctimas).
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia | Ninguna. |
+| Hoja de grupo (5 variantes) | **Generar.** Prioridad baja (fondo). |
+
+## 2. En la obra
+- Esclavos de una caravana que sube la montaña, unidos por una cadena larga [✓ cap. 2]. En el campamento se sientan en círculo alrededor de la hoguera; los más débiles quedan por fuera [✓ cap. 3].
+- Varios mueren en el ataque; de algunos cadáveres salen larvas [✓ cap. 4–5]. El Rey parte a uno de un mordisco [✓ cap. 6].
+- Son **"docenas y docenas"** en una cadena larga [✓ cap. 2; datos finales §6]; cómo son, no se dice. El estudio usa **unos 50** en la fila; en el campamento, todos mueren menos los cuatro [✓ cap. 7–8].
+
+## 3. Cuerpo y proporciones
+Variados: alturas de 1,60 a 1,80 m, todos delgados y encogidos por el frío [◇]. Ninguno tan pequeño como Sunny ni tan grande como el corpulento, para que esos dos se distingan [◇].
+
+## 4. Cabeza y cara
+Caras curtidas y sucias, pelo descuidado, barbas de días; ojos bajos. Rasgos variados [◇]. Nunca un primer plano: son fondo.
+
+## 5. Vestuario por fase
+
+### Fase 1 · Encadenados (cap. 2–4) · `PRISIONEROS-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Túnica | Raída | Grises, pardas y gris verdosas apagadas, todas desteñidas | [◇] |
+| Pantalón | Raído | Gris o pardo oscuro | [◇] |
+| Pies | Trapos atados | Como Sunny | [◇] |
+| Grilletes | Hierro con cadena corta | Cada par fijado a un eslabón de la cadena larga | [✓ cap. 2; datos PDF §3] |
+| Mantas | Algunos, por los hombros | Mantas raídas | [◇] |
+
+### Fase 2 · Muertos (cap. 4–7)
+Siempre fuera de cuadro, desenfocados o tapados por la nieve [◇].
+
+## 6. Detalles pequeños
+Escarcha en el pelo y las barbas; muñecas envueltas en tela bajo los grilletes [◇].
+
+## 7. Objetos y armas que lleva
+[grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md).
+
+## 8. Color
+Gama apagada para que los principales destaquen [◇]:
+| Uso | Hex |
+|---|---|
+| Gris | `#4C4C50` |
+| Pardo | `#5E5145` |
+| Gris verdoso apagado | `#55594F` |
+
+## 9. Expresiones
+| Expresión | Cuándo |
+|---|---|
+| Agotamiento | La subida. |
+| Terror | El ataque. |
+
+## 10. Silueta y lenguaje corporal
+Fila encorvada, cabezas gachas, hombros juntos; la cadena traza una línea que une la fila [◇].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion.
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Colores vivos o ropa entera.
+- Muertes o cadáveres en primer plano.
+- En prompts: "slaves", "prisoners in chains" como etiqueta: describir la ropa y los grilletes.
+
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara / vestuario / descripción completa**
+```
+a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair
+```
+
+**Hoja de grupo**
+```
+character lineup sheet, five different background figures side by side, [descripción completa], front view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–6; datos del PDF §3.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Hoja de grupo | — | Pendiente |

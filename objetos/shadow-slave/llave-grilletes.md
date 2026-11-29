@@ -1,0 +1,39 @@
+# La llave de los grilletes
+
+Obra: *Shadow Slave*, de Guiltythree. Caps. 5–6.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Hoja de objeto | **Generar.** Prioridad baja. |
+
+## 2. En la obra
+- Héroe se la **lanza** a Sunny: una **barra corta y fina de hierro con una punta doblada**. A Sunny le cuesta un par de intentos; se abre los grilletes y libera a Shifty y a Scholar [✓ cap. 5; datos §3]. En el cap. 6 abre con ella los grilletes de un cadáver [✓ cap. 6].
+
+## 3. Forma y medidas
+Barra de hierro redonda de unos 12 cm y 6 mm de grosor [✓ corta y fina; medidas ◇], con la punta doblada en ángulo recto (1,5 cm) y una anilla pequeña en el otro extremo [anilla ◇].
+
+## 4. Materiales y desgaste
+Hierro negro, punta gastada y brillante por el uso [◇].
+
+## 5. Quién lo lleva y cuándo
+Héroe (cap. 5, la lanza) → Sunny (caps. 5–6).
+
+## 6. Color
+Hierro `#5A626C`, punta gastada `#9AA3AC`.
+
+## 7. No hacer
+Llave de forma moderna o con dientes; dorada.
+
+## 8. Bloques de prompt para Higgsfield
+**Hoja de objeto**
+```
+prop design sheet, a simple old iron key: a short thin round iron rod with a right-angle bent tip and a small ring at the other end, worn shiny tip, front view and side view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 9. Referencias
+*Shadow Slave*, de Guiltythree: caps. 5–6; datos del PDF §3. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
+| Versión | Archivo | Estado |
+|---|---|---|
+| v1 | Hoja de objeto | Pendiente |

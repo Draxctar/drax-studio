@@ -1,0 +1,114 @@
+# El esclavo corpulento
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–4. Prisionero que va delante de Sunny en la cadena; de su cuerpo nace la primera larva.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia | **Reutiliza la figura de la derecha de la v1 grupal** (hombre calvo y musculoso, antes "Shifty") para cuerpo y cara [◇]. Vestuario a corregir: sin cinturón ancho, muñequeras ni botas; con grilletes de hierro y trapos. |
+| Hoja de vistas | **Regenerar** con el vestuario corregido. Prioridad media. |
+
+## 2. En la obra
+- Es **corpulento** y va **delante de Sunny** en la cadena [✓ cap. 4].
+- El Rey lo parte de un zarpazo cuando Sunny salta de lado y lo usa de escudo [✓ cap. 4]. Su cadáver se transforma en la primera larva [✓ cap. 4]. Ver [larva-rey-montana](larva-rey-montana.md).
+- **Ancho de hombros**, con la **espalda ensangrentada**, camina con paso medido delante de Sunny; es pesimista: dice que la montaña los matará a todos [✓ cap. 2; datos finales §6]. Su cara y su edad no se describen [◇].
+
+## 3. Cuerpo y proporciones
+- **Altura:** unos 1,85 m [◇], **7,5 cabezas** [◇].
+- **Comparado:** el prisionero más grande; Sunny, detrás de él en la cadena, le llega al hombro y desaparece tras su espalda [◇].
+- **Complexión:** muy ancho y musculoso, cuello de toro, manos grandes [✓ corpulento; detalle ◇, de la v1].
+
+## 4. Cabeza y cara
+Calvo, cejas pobladas, ceño fruncido, mandíbula ancha, cicatriz en la frente [◇, de la v1].
+
+## 5. Vestuario por fase
+
+### Fase 1 · Encadenado (cap. 2–4) · `CORPULENTO-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Túnica | Túnica de prisionero | Gris oscura, sin mangas, tirante en los hombros; la espalda rasgada con manchas oscuras, como la de Sunny | Espalda ensangrentada [✓ cap. 2]; prenda [◇] |
+| Pantalón | Raído | Gris oscuro, a media pantorrilla | [◇] |
+| Pies | Trapos atados | Como todos los prisioneros | [◇] |
+| Grilletes | Hierro, cadena corta | Unidos a la cadena larga, con Sunny detrás | [✓ cap. 4] |
+
+Fase 2: es la larva (ver su ficha).
+
+## 6. Detalles pequeños
+Cicatrices en los brazos y una en la frente [◇, de la v1].
+
+## 7. Objetos y armas que lleva
+| Objeto | Ficha |
+|---|---|
+| Grilletes y cadena larga | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
+
+## 8. Color
+| Uso | Color | Hex |
+|---|---|---|
+| Túnica y pantalón | Gris oscuro | `#3F3F45` |
+| Piel | Curtida | `#C8A486` |
+
+## 9. Expresiones
+| Expresión | Cuándo |
+|---|---|
+| Hostil | Por defecto. |
+| Pesimismo | Mirada al suelo, "la montaña nos matará a todos" (cap. 2). |
+| Sorpresa | Un instante antes del zarpazo (cap. 4). |
+
+## 10. Silueta y lenguaje corporal
+Una espalda ancha que tapa a Sunny en la fila; camina con paso medido [✓ cap. 2].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion.
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Confundirlo con Shifty: Shifty es flaco y va **detrás** de Sunny; el corpulento va **delante** [✓ cap. 2, 4].
+- Cinturón ancho, muñequeras de cuero, botas (eran de la v1).
+- Su muerte dentro de cuadro.
+
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara**
+```
+the burly man: a huge, very broad muscular bald man with a bull neck and big hands, heavy brows, a deep frown, a wide jaw, scars on his arms and one across his forehead
+```
+
+**Vestuario fase 1**
+```
+fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, its back torn with dark stains, ragged dark grey trousers to mid-calf, feet wrapped in dirty cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
+```
+
+**Descripción completa · fase 1**
+```
+the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles
+```
+
+**Hoja de vistas**
+```
+character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 4.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png), figura de la derecha | 29 nov 2026 | Vale para cuerpo y cara; vestuario superado |
+| v2 | Hoja de vistas | — | Pendiente |

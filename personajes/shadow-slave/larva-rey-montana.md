@@ -1,0 +1,145 @@
+# Larva del Rey de la Montaña
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 4–5. Criatura: "dormant beast, Mountain King's Larva".
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia aprobada | Ninguna. |
+| Hoja de vistas de la larva | **Generar.** Prioridad alta (es la primera víctima de Sunny). |
+| Las cuatro larvas del cap. 5 | Misma hoja, variando el cuerpo de origen (ver sección 5). |
+
+## 2. En la obra
+- La primera nace del **esclavo corpulento**, al que el Rey parte de un zarpazo [✓ cap. 4]. Algo se retuerce bajo la piel del cadáver, que convulsiona y se transforma: **púas de hueso** atraviesan la piel, los músculos se hinchan, las uñas se vuelven **garras** y la cara se abre en una boca retorcida con demasiadas filas de **colmillos como agujas**. Hace **chasquidos** [✓ cap. 4].
+- Está lenta y aturdida por la transformación cuando Sunny la ataca [✓ cap. 4]. El Hechizo: "dormant beast, Mountain King's Larva" [✓ cap. 4].
+- Se levantan **cuatro larvas más** de otros cadáveres, muy rápidas; Héroe decapita una de un golpe, a otra le arranca un brazo y las mata a todas [✓ cap. 5].
+- Crear versiones menores de sí mismo es habilidad de tiranos o superiores [✓ cap. 4]. Más adelante Sunny deduce que el Rey era un Gusano Titiritero [✓ cap. 24]: las larvas son cuerpos ocupados por sus gusanos.
+
+## 3. Cuerpo y proporciones
+- **Altura:** la del cuerpo de origen más hinchazón: la primera, unos 1,95 m encorvada [◇] (el esclavo corpulento mide 1,85 m).
+- **Comparado:** más alta que Héroe, mucho más ancha que Sunny; al Rey le llega a la cintura [◇].
+- **Cuerpo:** forma humana deformada: músculos hinchados de forma desigual (un hombro más alto que el otro), espalda arqueada, brazos más largos que en vida [✓ músculos hinchados; resto ◇].
+- **Púas de hueso:** salen de la columna (una cresta de 7 a 9), de los codos y de los hombros, de 10 a 40 cm, marfil sucio [✓ púas de hueso; ubicación ◇].
+- **Manos:** las uñas convertidas en garras negras curvas de unos 8 cm [✓ garras; tamaño ◇].
+- **Postura:** a cuatro patas o muy agachada; se levanta a dos para atacar [◇].
+
+## 4. Cabeza y cara
+- **Boca:** la cara entera se abre en vertical desde la frente hasta la barbilla como una flor torcida, con **demasiadas filas de colmillos como agujas** [✓ cap. 4; apertura vertical ◇].
+- **Ojos:** los ojos humanos quedan en blanco, empujados a los lados por la boca [◇]. No tiene los cinco ojos del Rey.
+- **Pelo:** el del cuerpo de origen, apelmazado [◇].
+- **Gusanos bajo la piel:** como en el Rey, se mueven bajo la piel del cuello y los brazos [◇, coherente con el Gusano Titiritero, cap. 24].
+
+## 5. Vestuario por fase
+Lleva los restos de la ropa del muerto.
+
+### Fase 1 · Recién nacida, aturdida (cap. 4) · `LARVA-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Ropa | Túnica raída del esclavo corpulento | Reventada por la hinchazón y las púas | [◇] |
+| Grilletes | Los del esclavo corpulento | Siguen en las muñecas; la cadena larga sigue enganchada | Iba en la cadena delante de Sunny [✓ cap. 4]; grilletes en la larva [◇] |
+| Estado | Lenta, aturdida | Movimientos torpes, cabeza que cuelga | [✓ cap. 4] |
+
+### Fase 2 · Las cuatro larvas rápidas (cap. 5) · `LARVA-F2`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Ropa | Restos de túnicas de prisioneros o de soldados | Al menos una con restos de **coraza de cuero y túnica verde** (era soldado) para que se distingan | Cadáveres [✓ cap. 5]; quiénes eran [◇] |
+| Estado | Muy rápidas | Postura baja, tensa, lista para saltar | [✓ cap. 5] |
+
+## 6. Detalles pequeños
+| Detalle | Dónde | Origen |
+|---|---|---|
+| Piel desgarrada alrededor de cada púa | Columna, codos | [◇] |
+| Vapor saliendo de la boca abierta | Boca | [◇] (frío de la montaña) |
+| Babas como las del Rey | Boca | [◇] |
+
+## 7. Objetos y armas que lleva
+| Objeto | Cuándo | Ficha |
+|---|---|---|
+| Grilletes y cadena larga del esclavo corpulento | Cap. 4 | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
+
+## 8. Color
+De la familia del Rey (es su poder), pero más carne y menos pelaje [◇].
+| Uso | Color | Hex |
+|---|---|---|
+| Piel | Gris cadavérico | `#8E8A80` |
+| Púas | Marfil sucio (el mismo hueso del Rey) | `#D8CFB0` |
+| Garras | Negro | `#1E1B1E` |
+| Interior de la boca | Carne oscura | `#4A2E2A` |
+| Color de la transformación (poder del Rey) | Amarillo bilis | `#B9A24A` |
+
+## 9. Expresiones
+| Expresión | Cuándo |
+|---|---|
+| Aturdida | Cabeza colgando, boca entreabierta: recién nacida (cap. 4). |
+| Ataque | Boca abierta del todo, chasquidos (cap. 4–5). |
+
+## 10. Silueta y lenguaje corporal
+- **Silueta:** humana pero rota: hombros desiguales, cresta de púas en la espalda, brazos largos colgando [◇].
+- Fase 1: torpe, a sacudidas. Fase 2: rápida, a cuatro patas, saltos [✓ cap. 4–5].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion. (ID propuesto en el inventario: `LARVA-G01`.)
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Cinco ojos o cuatro brazos: eso es del Rey [◇].
+- Que la primera larva sea rápida: está aturdida [✓ cap. 4].
+- Mostrar la transformación con gore: se ve en silueta, en contraluz del fuego o con bultos bajo la ropa.
+- La decapitación y el brazo arrancado del cap. 5 dentro de cuadro: fuera de cuadro o silueta.
+- En prompts: "corpse", sangre, carne abierta.
+
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara**
+```
+a larva creature: a hulking human-shaped monster with unevenly swollen muscles, one shoulder higher than the other, an arched back with a crest of bone spikes along the spine and bone spikes from the elbows and shoulders, long arms ending in curved black claws, grey lifeless skin with worm-like shapes moving beneath it, its whole face split open vertically into a twisted mouth with far too many rows of needle-like fangs
+```
+
+**Fase 1 · aturdida**
+```
+wearing the burst remains of a ragged grey tunic, iron shackles still on its wrists trailing a long iron chain, moving sluggishly with its head hanging
+```
+
+**Fase 2 · rápida**
+```
+wearing the torn remains of a brown leather cuirass and a bronze-green tunic, crouched low on all fours, tense and ready to pounce
+```
+
+**Descripción completa · fase 1**
+```
+a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
+```
+
+**Descripción completa · fase 2**
+```
+a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, curved black claws, grey skin with worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense
+```
+
+**Hoja de vistas**
+```
+creature turnaround sheet, single creature only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 4 (nacimiento, aspecto, Sunny la mata), 5 (cuatro larvas, Héroe), 24 (Gusano Titiritero, fuera del video).
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Hoja de vistas | — | Pendiente |

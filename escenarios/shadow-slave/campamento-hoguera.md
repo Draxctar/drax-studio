@@ -1,0 +1,111 @@
+# El campamento de la hoguera (y la plataforma del carro)
+
+Obra: *Shadow Slave*, de Guiltythree. Caps. 3–8. Escenario principal de la pelea: ataque, larva, carro.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia | Ninguna. |
+| Establishing de noche con la hoguera | **Generar.** **Prioridad alta** (bloques A a F de la coreografía). |
+| Plano de planta (para storyboard) | En la sección 3; no hace falta generarlo. |
+
+## 2. En la obra
+- Un **claro donde el camino se ensancha**, protegido por una **roca saliente**, con una **gran hoguera** en el centro. Los prisioneros en círculo alrededor del fuego; los más débiles, como Sunny, por fuera [✓ cap. 3].
+- Bayas de **Bloodbane** en la nieve [✓ cap. 3]. Visión de Sunny: **huesos humanos bajo la nieve** en ese mismo lugar [✓ cap. 2–3].
+- El **carro pesado** está en el **extremo alto de la plataforma**, de lado para cortar el viento: el **frente hacia la pared** y la **trasera hacia el abismo**, con dos cuñas bajo las ruedas traseras [✓ cap. 6].
+- Ataque del Rey de noche (cap. 4–7). Después, una masacre: todos muertos menos los cuatro; Héroe despieza a los bueyes; recogen comida, cantimploras, ropa de abrigo y leña; la hoguera sigue encendida y nadie duerme; salen al amanecer [✓ cap. 7–8; datos finales §7]. En el cap. 10 el Rey vuelve trepando a esta plataforma y se come a los muertos [✓ cap. 10].
+
+## 3. Geografía y distribución
+Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de abajo a arriba:
+```
+              PARED DE ROCA (con la ROCA SALIENTE encima, como un techo parcial)
+   ┌──────────────────────────────────────────────────────────────┐
+   │   bloodbane          ┌────── CARRO ──────┐  ← extremo alto   │
+   │   (junto a la pared) │frente→pared       │                   │
+   │                      │trasera→abismo     │                   │
+   │        círculo de prisioneros  ●HOGUERA●   └─ cuñas           │
+   │   camino entra ↑     (Sunny fuera del círculo,                 │
+   │                       del lado del abismo)                     │
+   └──────────────── BORDE DEL ABISMO ─────────────────────────────┘
+                         ABISMO
+```
+- Claro: unos 25 × 12 m [◇]. La roca saliente cubre la mitad de la pared [✓ roca saliente; tamaño ◇].
+- El carro, en el extremo alto (el más alejado de la entrada del camino), a unos 4 m del borde [✓ extremo alto, trasera al abismo; distancia ◇].
+- Sunny se sienta por fuera del círculo, **del lado del abismo**, de espaldas al frío [✓ por fuera; lado ◇].
+
+## 4. Elementos fijos
+| Elemento | Detalle | Origen |
+|---|---|---|
+| Gran hoguera | Troncos grandes, llamas de 2 m, chispas | [✓ cap. 3] |
+| <a id="tizón"></a>Tizón encendido | Rama gruesa de la hoguera, de un metro, punta en brasa con llama | Héroe lo lanza [✓ cap. 6]; forma [◇] |
+| Roca saliente | Losa negra que sobresale de la pared, con carámbanos | [✓ cap. 3]; carámbanos [◇] |
+| Carro con cuñas | Ver [carro-cunas](../../objetos/shadow-slave/carro-cunas.md) | [✓ cap. 6] |
+| Cadena principal | Amarrada al carro; sale de él y recorre el campamento | [✓ cap. 3] |
+| Bloodbane | Arbustos bajos con bayas rojas junto a la pared, en la nieve | [✓ cap. 3]; ubicación [◇]. Ver [bloodbane](../../objetos/shadow-slave/bloodbane.md) |
+| Huesos bajo la nieve | **Solo en la visión** de Sunny: costillas y cráneos asomando | [✓ cap. 2–3] |
+| Borde del abismo | Recto, sin pretil, nieve que cae al vacío | [◇] |
+
+## 5. Luz y clima por momento
+| Momento | Luz | Clima |
+|---|---|---|
+| Cap. 3 · noche tranquila | **Hoguera**: única luz cálida, desde abajo y desde el centro; caras naranjas, espaldas azules. Luna fría desde el lado del abismo como contraluz. Colores apagados alrededor | Viento cortado por la roca, nieve suave |
+| Cap. 3 · visión de huesos | Plano frío y desaturado, sin fuego, como si la luz se fuera | Quieto [◇] |
+| Caps. 4–5 · ataque y larvas | Hoguera revuelta y chispas, contraluz de fuego para siluetas (la transformación de la larva siempre en contraluz); luna detrás del Rey | Lluvia de rocas y hielo [✓ cap. 4], luego nieve con ceniza |
+| Caps. 6–7 · el carro | La hoguera queda a la espalda del carro: el Rey, junto al borde, iluminado de frente por el fuego y recortado contra el negro del abismo. Alto contraste | Viento fuerte |
+| Caps. 7–8 · después | Masacre: cuerpos por toda la plataforma y cadáveres de larvas (siempre fuera de foco, en sombra o bajo la nieve). **La hoguera sigue encendida** y las sombras bailan; muchas zonas en sombra profunda. Nadie duerme: los cuatro de espaldas al fuego mirando la oscuridad [✓ cap. 7–8; datos finales §7] | Viento |
+| Cap. 9 · salida | Primera luz gris del amanecer [✓ salen al amanecer] | Calma, humo |
+| Cap. 10 · noche del Rey | Vista **desde arriba**, desde el refugio de roca: la plataforma vacía de vivos, a oscuras, el Rey entre los cadáveres (ver [sendero-peregrinos](sendero-peregrinos.md), momento C) [✓ cap. 10] | Calma helada |
+
+## 6. Color
+| Uso | Hex |
+|---|---|
+| Fuego | `#E8742A` |
+| Brasas | `#FF9A3C` |
+| Nieve en sombra | `#5C6B80` |
+| Roca | `#1A1C22` |
+| Bloodbane | `#B3122E` |
+| Visión (desaturado) | `#8E959C` |
+
+## 7. Sonido ambiente
+Lo completa sonido-voz.
+
+## 8. No hacer
+- Carro en el centro o de frente al abismo: está de lado, frente a la pared, trasera al abismo [✓ cap. 6].
+- Huesos fuera de la visión.
+- Bueyes vivos en el cap. 6–7 [✓ cap. 7].
+- Sunny dentro del círculo del fuego [✓ cap. 3].
+- Que la hoguera ilumine el abismo: el abismo es negro siempre.
+
+## 9. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Establishing**
+```
+a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow
+```
+
+**Fondo limpio**
+```
+an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight, no people
+```
+
+**Visión de huesos**
+```
+the same snowy clearing seen cold and desaturated, human ribs and skulls half buried under the snow, no fire light, still air
+```
+
+**Tizón**
+```
+a thick burning branch pulled from a bonfire, glowing embers and a short flame at its tip
+```
+
+## 10. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–3 (campamento, Bloodbane, visión), 4–7 (ataque, carro), 8 (después).
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Establishing | — | Pendiente |

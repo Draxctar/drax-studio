@@ -1,73 +1,186 @@
-# Erudito
+# Erudito (Scholar)
 
-Obra: *Shadow Slave*, de Guiltythree. Prisionero que propone usar a Sunny de cebo.
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 a 12. Prisionero noble, frío y calculador.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 
-**Estado:** Aprobado en Higgsfield (referencia grupal v1). Falta su hoja individual.
+---
 
-## Fidelidad a la novela
-Lo que fija esta ficha, según de dónde sale:
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia v1 grupal (29 nov 2026) | **Superada.** Hombre mayor de pelo y barba grises, más bajo que Héroe: la novela dice alto, unos cuarenta años, delgado y guapo. |
+| Hoja de vistas fase 1 (encadenado) | **Regenerar.** Prioridad media. |
+| Hoja de vistas fase 3 (capa y arma) | **Generar.** Prioridad media. |
+| Hoja de expresiones | **Generar.** Prioridad baja. |
 
-**✓ Confirmado con el PDF de la novela (caps. 1 a 15):**
-- (nada todavía)
+## 2. En la obra
+- **Alto, unos cuarenta años, delgado**, "extrañamente guapo", aire digno de académico; voz suave e inteligente [✓ cap. 2–3].
+- Es un noble: Héroe lo llama "Su Gracia" e insinúa crímenes repugnantes [✓ cap. 12]; cuáles, no se dice.
+- Sabe mucho: el Bloodbane, que el paso suele ser más cálido, el antiguo sendero de los peregrinos [✓ cap. 3, 9]. Siempre "te aconsejaría…" [✓ cap. 3, 5].
+- Le quita las cuñas al carro y empuja con Shifty; cae cuando el carro se balancea [✓ cap. 6–7].
+- Su ropa en el cap. 2 no se describe: solo que es un prisionero con grilletes [✓ datos finales §6].
+- Desde el cap. 9 lleva una capa de piel de los muertos, **con el cuello subido** y un arma de un soldado muerto [✓ cap. 9]; qué arma, la novela no lo dice [✓ datos PDF §6].
+- Propone hacer sangrar a Sunny como cebo [✓ cap. 11]. Héroe le rompe las piernas y lo arrastra como cebo [✓ cap. 12]. Ya estaba envenenado [✓ cap. 13].
 
-**? De resúmenes, falta cotejar con el PDF:**
-- Educado; luego se revela duque caído.
-- Recuerda el camino de peregrinos y advierte de las bayas.
-- Propone usar a Sunny de cebo y termina con las piernas rotas por Héroe.
+## 3. Cuerpo y proporciones
+- **Altura:** unos 1,85 m [◇], **8 cabezas** [◇]: el más alto de los humanos [✓ cap. 2 "alto"].
+- **Comparado:** media cabeza más alto que Héroe; Sunny le llega al hombro [◇].
+- **Complexión:** delgado y largo, hombros estrechos, cuello largo, manos largas y finas de dedos cuidados [✓ "delgado"; detalle ◇].
+- **Postura:** erguido aunque esté encadenado; cabeza un poco inclinada, como quien escucha [◇].
 
-**◇ Diseño del estudio (la novela no lo dice o no se ha cotejado; se puede cambiar si el texto dice otra cosa):**
-- Pelo y barba grises, túnica larga clara: de la referencia aprobada.
+## 4. Cabeza y cara
+- **Cara:** alargada, pómulos altos, nariz fina y larga, labios finos con media sonrisa cortés; guapo de un modo inquietante [✓ cap. 2 "extrañamente guapo"; detalle ◇]. Arrugas finas en los ojos, propias de unos cuarenta [◇].
+- **Ojos:** gris pálido, párpados tranquilos, mirada que mide a todos [◇].
+- **Pelo:** castaño oscuro con canas en las sienes, largo hasta la nuca, peinado hacia atrás con los dedos [◇].
+- **Barba:** barba corta de pocos días, bien perfilada a pesar de todo [◇].
 
-Si el texto contradice algo de esta ficha, manda el texto: se corrige la ficha y se regenera la referencia.
+## 5. Vestuario por fase
 
-## En la obra
-Educado y cortés; más adelante se revela como un duque caído. Conoce el viejo camino de peregrinos y advierte que las bayas son mortales.
+### Fase 1 · Encadenado (cap. 2–4) · `ERUDITO-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Túnica | Túnica de prisionero | Gris pizarra, larga hasta la rodilla, más entera que las demás; la lleva ceñida con un cordón como si fuera ropa buena | Prisionero en la caravana [✓ cap. 2]; ropa no descrita [◇] |
+| Pantalón | Pantalón raído | Gris oscuro | [◇] |
+| Pies | Trapos atados | Igual que los demás prisioneros | [◇] |
+| Grilletes | Grilletes de hierro con cadena corta | Unidos a la cadena larga de la caravana | [✓ cap. 2, 5] |
 
-## Silueta y proporciones
-Unos 7 cabezas, delgado, algo más bajo que Héroe. Postura erguida y elegante pese a todo.
+### Fase 2 · Liberado (cap. 5–8) · `ERUDITO-F2`
+Igual que la fase 1, sin grilletes (Sunny lo libera con la llave [✓ cap. 5]). Muñecas envueltas en tela [◇]. Hollín y nieve tras el carro [◇].
 
-## Rasgos fijos (no cambian nunca)
-- Pelo gris peinado hacia atrás.
-- Barba gris corta y cuidada.
-- Cara alargada con arrugas, mirada inteligente.
+### Fase 3 · Capa y arma (cap. 9–12) · `ERUDITO-F3`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Capa de piel | Capa recogida de los muertos | Piel de pelo corto gris oscuro, a media pierna, **con el cuello subido** hasta las orejas; la cierra con una mano, como un manto de corte | [✓ cap. 9, cuello subido datos finales §6]; color y largo [◇] |
+| Arma | Arma de un soldado muerto | **No se especifica** [✓ datos PDF §6]. El estudio le da una [lanza imperial](../../objetos/shadow-slave/lanza-imperial.md) que usa como bastón para subir | [◇] |
+| Túnica, pantalón | Los de la fase 1 | Más sucios | [◇] |
+| Calzado | Botas de un soldado muerto | Botas de soldado | [◇] |
 
-## Vestuario por arco
-**Primera Pesadilla:** túnica larga gris clara hasta las rodillas, atada con un cordón; pantalón oscuro; zapatos gastados.
+Cap. 12: piernas rotas y arrastrado como cebo [✓ cap. 12]: **siempre fuera de cuadro**.
 
-## Objetos y armas
-- Ninguno.
+## 6. Detalles pequeños
+| Detalle | Dónde | Fases | Origen |
+|---|---|---|---|
+| Manos cuidadas | Uñas limpias, dedos largos | Todas | [◇] |
+| Muñecas en carne viva | Bajo los grilletes o la tela | 1–3 | [◇] (como todos los prisioneros) |
+| Canas | Sienes | Todas | [◇] |
+| Cordón ceñido | Cintura de la túnica | Todas | [◇] |
+| Envenenado | Ojeras más marcadas, piel más pálida | 3 | [✓ cap. 13] estaba envenenado; signos [◇] |
 
-## Color
-Gris claro `#B8B8B8`.
+## 7. Objetos y armas que lleva
+| Objeto | Cuándo | Ficha |
+|---|---|---|
+| Grilletes de hierro y cadena | Caps. 2–5 | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
+| Cuñas del carro | Cap. 6 (las quita) | [carro-cunas](../../objetos/shadow-slave/carro-cunas.md) |
+| Cantimplora (envenenada) | Caps. 8–12 | [cantimploras](../../objetos/shadow-slave/cantimploras.md) |
+| Lanza de soldado (diseño del estudio) | Caps. 9–12 | [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md) |
 
-## Expresiones
+## 8. Color
+Color propio: **gris pizarra azulado** [◇]. Frío y apagado, como él.
+| Uso | Color | Hex |
+|---|---|---|
+| Color propio, túnica | Gris pizarra azulado | `#5A6470` |
+| Pantalón | Gris oscuro | `#3A3E44` |
+| Capa (fase 3) | Gris piel oscuro | `#4E4A46` |
+| Pelo | Castaño oscuro | `#3B2E26` |
+| Canas | Gris claro | `#B8B4AE` |
+| Ojos | Gris pálido | `#9AA3A8` |
+| Piel | Clara cetrina | `#DCCDBE` |
+
+## 9. Expresiones
 | Expresión | Cuándo |
 |---|---|
-| Neutra | Cortés, media sonrisa. |
-| Cálculo | Ojos que miden a los demás (30). |
-| Dolor | Tras el golpe de Héroe (fuera de cuadro). |
+| Cortesía | Media sonrisa, voz suave: "te aconsejaría…" (caps. 3, 5). |
+| Cálculo | Ojos entornados que miden a los demás (caps. 9, 11). |
+| Miedo controlado | Ojos abiertos, sonrisa congelada: ante el Rey (cap. 6). |
+| Desenmascarado | La sonrisa se le borra cuando Héroe lo llama "Su Gracia" (cap. 12). |
 
-## Cómo se mueve
-Gestos de noble: manos quietas, señala con un dedo, habla antes de moverse.
+## 10. Silueta y lenguaje corporal
+- **Silueta:** la más alta y más estrecha; una línea vertical larga. Desde el cap. 9, la capa cerrada con una mano y la lanza de bastón [◇].
+- Gestos de noble: manos quietas o juntas, señala con un dedo, habla antes de moverse, nunca corre si puede andar [◇].
 
-## No hacer
-- Ropa de esclavo o harapos: siempre la túnica larga.
-- Mostrar el golpe en sus piernas dentro de cuadro.
+## 11. Estilo de pelea
+Lo completa director-accion.
 
-## Estilo de pelea
-No pelea. Su arma es la palabra: convence, propone y señala.
-## Prompts para Higgsfield
-**Descripción fija** (va dentro de cada prompt de plano, tal cual):
-`Scholar: older thin man, swept-back grey hair, trimmed grey beard, long light grey tunic with a rope belt, dark trousers, elegant posture`
+## 12. Golpes y movimientos
+Lo completa director-accion.
 
-**Hoja de vistas** (generar primero, una sola figura):
-`character turnaround sheet, single character only, Scholar: older thin man, swept-back grey hair, trimmed grey beard, long light grey tunic with a rope belt, dark trousers, elegant posture, front view, three-quarter view, side view and back view, full body, same outfit in every view, dark cinematic anime, action manhwa style, clean linework, hard shadows, neutral grey background`
+## 13. Poderes
+Lo completa director-accion.
 
-**Hoja de expresiones:**
-`character expression sheet, single character only, head and shoulders, Scholar: older thin man, swept-back grey hair, trimmed grey beard, long light grey tunic with a rope belt, dark trousers, elegant posture, three expressions in a grid: neutral, calculating stare, pain, dark cinematic anime, action manhwa style, clean linework, hard shadows, neutral grey background`
+## 14. Efectos propios
+Lo completa director-accion.
 
-## Referencias aprobadas
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Hombre mayor, pelo y barba grises, bajo o encorvado: tiene unos cuarenta, es alto y guapo [✓ cap. 2].
+- Llamarlo "duque": la novela solo dice que es noble ("Su Gracia") [✓ cap. 12].
+- Capa antes del cap. 9 [✓ cap. 9].
+- Usar el arma en una pelea: no la usa nunca [✓ datos PDF §6].
+- Mostrar sus piernas rotas o su muerte: fuera de cuadro, solo sonido.
+- En prompts: edad, "slave", "prisoner in chains" como etiqueta; describir la ropa y los grilletes.
+
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara**
+```
+Scholar: tall, thin, elegant man, the tallest of the group, long neck and long refined hands, unsettlingly handsome long face with high cheekbones and a thin long nose, fine lines around pale grey eyes, a courteous thin half smile, dark brown hair with grey at the temples swept back to the nape, short neatly kept stubble, upright dignified posture
+```
+
+**Vestuario fase 1 · encadenado**
+```
+fully clothed in a knee-length slate blue-grey tunic cinched neatly with a cord, ragged dark grey trousers, feet wrapped in dirty cloth rags, heavy iron shackles on both wrists joined by a short iron chain
+```
+
+**Vestuario fase 2 · liberado**
+```
+fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in dirty cloth rags, wrists wrapped in cloth strips, soot on the hem
+```
+
+**Vestuario fase 3 · capa y arma**
+```
+fully clothed in a knee-length slate blue-grey tunic and dark grey trousers under a short-haired dark grey fur cloak to mid-leg with its collar turned up to his ears, held closed with one hand like a court mantle, plain soldier's boots, leaning on a simple wooden spear with an iron head used as a walking staff
+```
+
+**Descripción completa · fase 1**
+```
+Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain
+```
+
+**Descripción completa · fase 2**
+```
+Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, courteous half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged dark grey trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips
+```
+
+**Descripción completa · fase 3**
+```
+Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff
+```
+
+**Hoja de vistas · fase 1**
+```
+character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Hoja de vistas · fase 3**
+```
+character turnaround sheet, single character only, [descripción completa fase 3], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Hoja de expresiones**
+```
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a slate blue-grey tunic, four expressions in a grid: courteous half smile, calculating narrowed eyes, frozen smile with controlled fear, smile wiped away in cold shock, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–3 (aspecto, voz), 5 ("te aconsejaría"), 6–7 (carro), 9 (capa, arma, sendero), 11 (cebo), 12 ("Su Gracia", muerte), 13 (veneno). Datos del PDF §6 (armas sin especificar).
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | Aprobada (grupal) |
-| v2 | Hoja de vistas individual | — | Pendiente |
+| v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (edad, pelo, altura) |
+| v2 | Hoja de vistas fase 1 | — | Pendiente |
+| v3 | Hoja de vistas fase 3 | — | Pendiente |

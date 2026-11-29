@@ -1,0 +1,140 @@
+# Las sombras del Dios de la Sombra
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, cap. 14. Entidad: la bendición del Dios de la Sombra en el salón del templo. **No es un poder de Sunny.**
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia aprobada | Ninguna. |
+| Hoja de forma (tentáculos de sombra, estados) | **Generar.** Prioridad alta: es el golpe final. |
+| Relación con efectos | Su aspecto base es `SS-FX-01` (sombras vivas) de [`biblioteca/efectos.md`](../../biblioteca/efectos.md); el detalle del golpe es de director-accion (`SOMBRAS-G01`, `SOMBRAS-G02`, `SS-FX-07`). |
+
+## 2. En la obra
+- En el gran salón del templo, la luna cae por los agujeros del techo en círculos de luz plateada, y **las sombras profundas rodean esos círculos sin tocarlos** [✓ cap. 14; datos PDF §5].
+- Sunny se ofrece en sacrificio sobre el altar; el Hechizo dice que los dioses están muertos pero que él es un esclavo del templo [✓ cap. 14].
+- **El Dios de la Sombra** le manda una bendición: **las sombras del salón se vuelven tentáculos**, atrapan los brazos y las piernas del Rey, tiran en direcciones opuestas y lo despedazan [✓ cap. 14].
+- Sunny no hace nada: está tendido en el altar [✓ cap. 14]. Sus propios poderes despiertan en el cap. 16, fuera del video [✓ notas §1].
+
+## 3. Cuerpo y proporciones
+- **Sin cuerpo propio:** son las sombras del salón [✓ cap. 14]. Nacen del suelo, de la base de las columnas y de los muros, siempre **fuera** de los círculos de luna [✓ las sombras rodean los círculos; regla ◇].
+- **Tentáculos** [✓ cap. 14]: de 6 a 12 visibles a la vez [◇]; grosor en la base como una columna pequeña (unos 60 cm), se afinan hasta la punta [◇]; largo suficiente para cruzar el salón (8 a 15 m) [◇].
+- **Comparado:** cada tentáculo es más grueso que el brazo largo del Rey; todos juntos lo superan en escala, aunque el Rey mide 4 m [◇].
+
+## 4. Cabeza y cara
+No tiene cara, ojos ni boca [◇]. Nunca se dibuja un rostro del dios: la novela no lo muestra [◇].
+
+## 5. Vestuario por fase
+No lleva ropa. Fases de estado:
+
+### Fase 1 · Sombras quietas (llegada de Sunny y del Rey) · `SOMBRAS-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Sombras | Sombras normales del salón | Negro profundo alrededor de los círculos de luna; bordes nítidos, nada se mueve | [✓ cap. 14] |
+
+### Fase 2 · Despiertan (tras la sangre en el altar) · `SOMBRAS-F2`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Sombras | Se espesan y se levantan del suelo | Los bordes empiezan a ondular; aparece el **borde violeta** | Bendición [✓ cap. 14]; borde violeta [◇] |
+
+### Fase 3 · Tentáculos (el golpe) · `SOMBRAS-F3`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Tentáculos | Sombra sólida como tinta | Lisos, sin ventosas ni escamas; superficie negra mate con brillo violeta solo en el borde | Tentáculos [✓ cap. 14]; textura [◇] |
+| Agarre | Se enrollan en brazos y piernas del Rey | Dos o tres vueltas por miembro | [✓ cap. 14] |
+| Tirón | En direcciones opuestas | El Rey queda en cruz, en silueta, y se rompe en tinta negra | [✓ cap. 14]; tinta [◇] |
+
+### Fase 4 · Vuelven a ser sombra · `SOMBRAS-F4`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Sombras | Regresan al suelo | Quietas otra vez, rodeando los círculos de luna; no queda rastro del Rey | [◇] |
+
+## 6. Detalles pequeños
+| Detalle | Origen |
+|---|---|
+| Nunca entran en los círculos de luz de luna: la luz las corta como un borde limpio | [✓ rodean los círculos sin tocarlos; regla ◇] |
+| Tampoco tocan el altar ni a Sunny | [◇] |
+| No hacen ruido al moverse hasta el tirón (lo define sonido-voz) | [◇] |
+
+## 7. Objetos y armas que lleva
+Ninguno. Ver [templo-cima](../../escenarios/shadow-slave/templo-cima.md) para el altar y los círculos de luna.
+
+## 8. Color
+Color propio: **violeta sombra** sobre **negro absoluto** [◇]. Es el **único** violeta del video. Complementario del ocre amarillento del Rey: el golpe final se lee por color.
+| Uso | Color | Hex |
+|---|---|---|
+| Cuerpo de la sombra | Negro absoluto | `#08070C` |
+| Borde, color propio | Violeta sombra | `#5B3E8C` |
+| Brillo del borde en el tirón | Violeta claro | `#8E6BC9` |
+
+## 9. Expresiones
+No tiene. Su "expresión" es el movimiento: quieto (F1), ondula (F2), azota y aprieta (F3).
+
+## 10. Silueta y lenguaje corporal
+- Siluetas curvas y orgánicas contra la geometría recta del templo (columnas, altar) [◇].
+- Se mueven lentas al despertar y de golpe en el agarre: el mismo esquema preparación larga, golpe corto [◇].
+- Se leen mejor en contraluz de la luna, recortadas contra los círculos de plata [◇].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion. (IDs ya usados en la coreografía: `SOMBRAS-G01`, `SOMBRAS-G02`.)
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Que salgan de Sunny, de su cuerpo, de sus manos o de su sombra: vienen del salón [✓ cap. 14].
+- Que Sunny las dirija, levante la mano o abra los ojos con brillo: está tendido y no hace nada [✓ cap. 14].
+- Violeta en cualquier otro punto del video antes de este momento (ni en Sunny ni en efectos).
+- Cara, ojos o figura humana del dios.
+- Que entren en los círculos de luna.
+- Sangre, vísceras o miembros arrancados: el Rey se rompe en tinta negra y silueta.
+
+## 17. Bloques de prompt para Higgsfield
+Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Forma base** (cuerpo)
+```
+living shadows of a ruined black marble hall: pitch black matte shadow like ink, smooth tentacles with no suckers or scales, thick as small columns at the base and tapering to a point, a thin glowing violet edge along every outline, never entering the circles of moonlight on the floor
+```
+
+**Fase 1 · quietas**
+```
+deep black shadows lying still around circles of silver moonlight on a snowy marble floor, sharp clean edges
+```
+
+**Fase 2 · despiertan**
+```
+the deep black shadows around the circles of moonlight thickening and rising from the floor, their edges starting to ripple with a faint violet glow
+```
+
+**Fase 3 · tentáculos**
+```
+dozens of black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns, coiling twice around each of the four arms and the legs of a huge hunched furred monster and pulling them in opposite directions, the monster in silhouette breaking apart into black ink, no gore
+```
+
+**Hoja de forma**
+```
+effect design sheet, black ink shadow tentacles with thin glowing violet edges, four states in a grid: still shadows around circles of moonlight, shadows rising and rippling, tentacles lashing upward, tentacles coiled tight around a dark limb silhouette, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+No lleva hoja de vistas ni de expresiones: no tiene cuerpo ni cara.
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 14 (salón, círculos de luna, bendición, tentáculos, muerte del Rey); datos del PDF §5.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Hoja de forma | — | Pendiente |

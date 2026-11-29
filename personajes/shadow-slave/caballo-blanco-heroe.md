@@ -1,0 +1,91 @@
+# El caballo blanco de Héroe
+
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, solo cap. 2. Criatura de fondo.
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
+
+---
+
+## 1. Estado
+| Qué | Estado |
+|---|---|
+| Referencia | Ninguna. |
+| Hoja de vistas | **Generar** solo si el storyboard lo pone en un plano cercano. Prioridad baja. |
+
+## 2. En la obra
+- Héroe monta un **caballo blanco** [✓ cap. 2]. Los soldados cuidan a los caballos al acampar [✓ cap. 3]. **No se vuelve a mencionar** después; los supervivientes suben a pie [✓ datos finales §3]. El estudio no lo muestra después del cap. 3.
+
+## 3. Cuerpo y proporciones
+Caballo de guerra mediano, unos 1,60 m a la cruz [◇]; con Héroe montado, la cabeza de Héroe queda a unos 2,5 m: la misma altura aproximada que el bulto del Rey plegado ("del tamaño de un jinete a caballo", cap. 4) [◇].
+
+## 4. Cabeza y cara
+Cabeza fina, ojos oscuros, crin blanca larga y limpia [◇].
+
+## 5. Vestuario por fase
+### Fase 1 · Montado (cap. 2–3) · `CABALLO-F1`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Silla | Silla de cuero | Marrón, sencilla | [◇] |
+| Brida | Cuero | Con una chapa de bronce imperial | [◇] |
+| Manta | Manta bajo la silla | Verde bronce imperial | [◇] |
+
+## 6. Detalles pequeños
+Limpio como su jinete; vaho por los ollares [◇].
+
+## 7. Objetos y armas que lleva
+La lanza de Héroe, apoyada en la silla. Ver [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md).
+
+## 8. Color
+| Uso | Hex |
+|---|---|
+| Pelaje blanco (en luna) | `#E9ECEF` |
+| Cuero | `#6E4A2E` |
+| Manta | `#3E6F64` |
+
+## 9. Expresiones
+| Expresión | Cuándo |
+|---|---|
+| Calma | La subida. |
+| Pánico | El ataque, si se muestra. |
+
+## 10. Silueta y lenguaje corporal
+Recto, noble, paso tranquilo junto a la fila de prisioneros: la imagen de Héroe por encima de todos [◇].
+
+## 11. Estilo de pelea
+Lo completa director-accion.
+
+## 12. Golpes y movimientos
+Lo completa director-accion.
+
+## 13. Poderes
+Lo completa director-accion.
+
+## 14. Efectos propios
+Lo completa director-accion.
+
+## 15. Sonidos propios
+Lo completa sonido-voz.
+
+## 16. No hacer
+- Caballo de otro color.
+- El caballo después del cap. 3, en el ataque o en la subida [✓ datos finales §3].
+- Su muerte dentro de cuadro.
+
+## 17. Bloques de prompt para Higgsfield
+**Cuerpo, vestuario y descripción completa**
+```
+a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark bronze-green saddle blanket, breath steaming from its nostrils
+```
+
+**Hoja de vistas**
+```
+creature turnaround sheet, single animal only, [descripción completa], front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+## 18. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 2.
+
+**Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 | Hoja de vistas | — | Pendiente (solo si hace falta) |
