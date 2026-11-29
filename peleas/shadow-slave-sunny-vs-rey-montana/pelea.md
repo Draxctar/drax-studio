@@ -98,10 +98,10 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 ## Biblia visual (Director de arte)
 **Repetir estas descripciones tal cual en cada prompt.**
 
-- **Sunny:** chico de 17 años, delgado y desnutrido, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, harapos grises de esclavo, grillete de hierro con un trozo de cadena en la muñeca izquierda, descalzo con trapos en los pies. Color: **negro y violeta sombra**.
+- **Sunny:** joven delgado de complexión ligera, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, vestido con túnica gris gastada de manga larga y pantalón, grillete de hierro con un trozo de cadena en la muñeca izquierda, pies envueltos en trapos. (En la obra tiene 17 años, pero los prompts no dicen edad ni "esclavo" y lo muestran vestido: así Higgsfield no los rechaza por sus normas de contenido.) Color: **negro y violeta sombra**.
 - **Rey de la Montaña:** Tirano gigante (más de tres veces la altura de un hombre), cuerpo descarnado y alargado, piel gris pálida como piedra helada, brazos larguísimos con garras, cabeza cubierta de muchos ojos lechosos sin pupila. Color: **blanco hueso y azul hielo**. **DUDA:** confirmar diseño con la obra o el manhwa antes de fijarlo.
 - **Héroe (Auro):** joven soldado de unos 20 años, pelo castaño claro corto, rostro noble, armadura ligera de cuero y acero gastado, capa roja oscura, espada recta. Color: **rojo oscuro**.
-- **Erudito:** hombre mayor, delgado, barba gris recortada, túnica de esclavo con postura elegante.
+- **Erudito:** hombre mayor, delgado, barba gris recortada, túnica gris sencilla de manga larga, postura elegante.
 - **Shifty:** hombre corpulento, cabeza rapada, cicatrices, mirada de lobo.
 - **Color de los choques:** **chispas doradas** (espada contra garra, cadena contra hueso).
 - **Escenarios y luz por acto:**
