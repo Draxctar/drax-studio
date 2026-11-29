@@ -1,6 +1,6 @@
 # Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v15 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v15: máximo 4 imágenes por toma (límite de Higgsfield). Los 9 fotogramas del bloque A adjuntan solo las poses recortadas y el fondo (y, en `BA-P10`, la ficha y las expresiones de Sunny); las fichas de los personajes con pose y las hojas de grupo salen de la lista y quedan en el texto. Los 11 planos de otros bloques que pasaban de 4 se recortan: primero el fondo, luego las fichas (Sunny primero) y luego los objetos. En 5 de ellos no cabe la ficha de Scholar: hay una lámina combinada propuesta, pendiente de consulta. Cambios de la v14: `LARVA-F1` y `LARVA-F2` vuelven a copiarse tal cual de la ficha de la larva, que ya los trae seguros, en todos los prompts vigentes, en REF-71 y en las variantes; las variantes v1b y v2b que solo cambiaban el bloque de la larva quedan marcadas «Sobra desde la v14»; `BA-P1` con Sunny y el corpulento de frente o de tres cuartos a la cámara y `BA-P10` con la larva fuera de cuadro, como el `poses.md` ajustado. Cambios de la v13: método de Luis en el bloque A (entornos, personajes y poses por separado; cada fotograma junta ficha + pose recortada + fondo); hojas de poses REF-68 a REF-71 en la Parte 1, por generar, con el bloque de formato de `produccion/inventario-visual.md` y las poses de `piloto-bloque-a/poses.md`; REF-67 descartada; orden de generación del inventario v3 (REF-65, REF-66, REF-68 a REF-71 y después los 9 fotogramas); `BA-P1` a `BA-P10`, menos `BA-P4` v1 (aprobada), reescritos en composición, con las imágenes numeradas, la pose del fotograma inicial y la del final en los de video, y la versión anterior conservada debajo de cada plano. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v17 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v17: prefijo del supervisor (revisiones.md, «Revisión · prueba de video 1») delante de C03, de su variante segura y de A6-4. A6-4 lleva sus 4 imágenes: `BA-P6` v4, REF-01 v5, REF-02 y REF-36. A6-1, A6-2 y A6-3 llevan lo que les toca: cámara fija salvo donde el storyboard pide movimiento (empuje e inclinación en A6-1, sacudida en A6-2), el Rey con sus 5 ojos lechosos sin pupila y sus 4 brazos, sin destello de impacto y sin jinetes. Cambios de la v16: prompts de video de 6 s del bloque A según `piloto-bloque-a/clips-6s.md` (editor). A6-1 (`BA-P4` + `BA-P5`, desde `BA-P4` v1 con REF-01, REF-02 y REF-38) está listo y va arriba; A6-2, A6-3 y A6-4 quedan pendientes de sus imágenes. Cambios de la v15: máximo 4 imágenes por toma (límite de Higgsfield). Los 9 fotogramas del bloque A adjuntan solo las poses recortadas y el fondo (y, en `BA-P10`, la ficha y las expresiones de Sunny); las fichas de los personajes con pose y las hojas de grupo salen de la lista y quedan en el texto. Los 11 planos de otros bloques que pasaban de 4 se recortan: primero el fondo, luego las fichas (Sunny primero) y luego los objetos. En 5 de ellos no cabe la ficha de Scholar: hay una lámina combinada propuesta, pendiente de consulta. Cambios de la v14: `LARVA-F1` y `LARVA-F2` vuelven a copiarse tal cual de la ficha de la larva, que ya los trae seguros, en todos los prompts vigentes, en REF-71 y en las variantes; las variantes v1b y v2b que solo cambiaban el bloque de la larva quedan marcadas «Sobra desde la v14»; `BA-P1` con Sunny y el corpulento de frente o de tres cuartos a la cámara y `BA-P10` con la larva fuera de cuadro, como el `poses.md` ajustado. Cambios de la v13: método de Luis en el bloque A (entornos, personajes y poses por separado; cada fotograma junta ficha + pose recortada + fondo); hojas de poses REF-68 a REF-71 en la Parte 1, por generar, con el bloque de formato de `produccion/inventario-visual.md` y las poses de `piloto-bloque-a/poses.md`; REF-67 descartada; orden de generación del inventario v3 (REF-65, REF-66, REF-68 a REF-71 y después los 9 fotogramas); `BA-P1` a `BA-P10`, menos `BA-P4` v1 (aprobada), reescritos en composición, con las imágenes numeradas, la pose del fotograma inicial y la del final en los de video, y la versión anterior conservada debajo de cada plano. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
 ## Orden de generación del bloque A
 
@@ -22,6 +22,23 @@ Método de Luis (`produccion/inventario-visual.md`, «Hoja de poses»; `piloto-b
 
 **Recorte de las poses:** de la hoja aprobada se recorta solo la pose que dice cada plano (`REF-NN · Lx-y`, la tabla «Qué pose usa cada plano» de `poses.md`) y se adjunta como imagen suelta. En los planos de video, el fotograma inicial y el final llevan las mismas imágenes y cambian solo la pose.
 
+## Bloque A en clips de 6 s
+
+El editor dividió el bloque A en clips de 6 s (`piloto-bloque-a/clips-6s.md`), que Luis genera de uno en uno. **A6-1 va primero:** no necesita ninguna imagen nueva. Los prompts de A6-2, A6-3 y A6-4 están en `clips-6s.md` y en `clips-video.md`, pendientes de sus imágenes.
+
+### A6-1 · `BA-P4` + `BA-P5` · prompt de video, 6 s
+
+**Imágenes que se adjuntan** (máximo 4; la 1 es el fotograma inicial):
+
+1. `sunny-rey-BA-P4-v1.png` · `BA-P4` v1, aprobada
+2. REF-01 v5 · `ref-01-rey-de-la-montana-f2-v5.png`
+3. REF-02 v1 · `ref-02-rey-de-la-montana-cabeza-v1.png`
+4. REF-38 v1 · `ref-38-esclavos-caravana-v1.png`
+
+```
+One single continuous shot, no cuts, the camera moves only as described below. The monster is the Mountain King exactly as in the references: five milky white blind eyes in an arc with no pupils that never move, no ears, four arms: two long many-jointed upper arms ending in bone claws as long as swords, two shorter lower arms with grey almost human hands, about two and a half times the height of the men, the rock wall behind it. Prisoners fall and scatter in panic, soldiers on foot only, no riders, no horses. No impact flash; full color throughout. Image 1 is the start frame: the low-angle close-up of the snow-covered mound of dirty fur with five milky white eyes, against the black rock wall. Image 2 is the character sheet of the Mountain King: keep its design exactly. Image 3 is the head detail sheet of the Mountain King: keep its five eyes and its mouth exactly. Image 4 is the group sheet of the chained prisoners: keep their clothing and chains exactly. 6-second shot, one continuous camera move, no cuts. 0 to 2 seconds: start exactly on image 1. Five milky white pupil-less eyes open slowly, one after another, in the mound, snow crumbling off the fur around them; the eyes are blind and stay fixed, they never move; a slow push toward the eyes. 2 to 6 seconds: the camera pulls back and tilts up in one smooth move while the mound unfolds at the foot of the rock wall: short thick legs, a thin hunched torso, four arms spreading, two long many-jointed upper arms ending in long bone claws and two shorter lower arms with grey almost human hands, the joints cracking and unfolding one by one, snow and ice sliding off the matted fur, until it stands at full height, about four meters tall, about two and a half times the height of the prisoners, hunched, the long arms hanging, blotting out the rock and the night sky. In the foreground the chained prisoners of image 4 fall in panic over one another, dragged by the long iron chain, not in an orderly line; imperial soldiers on foot among them; no riders and no mounted horses. The monster does not roar or howl. Camera: camera C1, from beside the bonfire toward the black rock wall, low angle; it starts as a close-up on the eyes and ends as a wide shot of the monster at full height in front of the rock wall; one continuous pull back and tilt up, no handheld shake. Character: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame; the eyes bone white on black. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
 ## Bloque A: fotogramas en composición (v13)
 
 Cada prompt empieza por «Generate a single image, not a grid or sheet.», numera las imágenes que se adjuntan (fichas, poses recortadas y fondo, en ese orden), pide mantener el vestuario, la escala y la dirección del movimiento según el eje, y lleva la luz del storyboard: en C1, la hoguera de frente contra la roca y la luna detrás de la cámara; en C2, contraluz de luna desde el abismo; en C3, azul de luna y naranja revuelto. Debajo de cada uno se conserva, plegada, la versión anterior (escena completa).
@@ -30,7 +47,7 @@ Cada prompt empieza por «Generate a single image, not a grid or sheet.», numer
 
 ### Fotograma · N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P1-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-69 · L2-1**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
@@ -72,7 +89,7 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 ### Fotograma · N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 1 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
@@ -123,7 +140,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 ### Fotograma · N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P3-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-1**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -165,7 +182,7 @@ Wide shot, low angle, single still frame: a huge folded mound of dirty snow-cove
 
 ### Fotograma · N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P5-v3.png` y el fotograma final `sunny-rey-BA-P5-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-3**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -215,7 +232,7 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
 
 ### Fotograma · N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P6-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-5**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -269,7 +286,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 
 ### Fotograma · N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P7-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -330,7 +347,7 @@ Sunny dives sideways, a long bone claw in silhouette sweeps down in a single fra
 
 ### Fotograma · N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P8-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-69 · L2-5**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
@@ -375,7 +392,7 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
 
 ### Fotograma · N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P9-v3.png` y el fotograma final `sunny-rey-BA-P9-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-71 · L4-1**: REF-71 (Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-36 y REF-15 v5 como referencia de imagen).
@@ -435,7 +452,7 @@ The dark figure stirs and slowly grows larger in silhouette, a crest of bone spi
 
 ### Fotograma · N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P10-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (4 de 4 como máximo; 2 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1595,7 +1612,7 @@ Wide high-angle shot, static: the vision, the same camp clearing seen empty. Set
 
 ### N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P1-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-69 · L2-1**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
@@ -1637,7 +1654,7 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 ### N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 1 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
@@ -1688,7 +1705,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 ### N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P3-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-1**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -1753,7 +1770,7 @@ Five milky eyes open one after another in the mound, snow crumbling off the fur 
 
 ### N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P5-v3.png` y el fotograma final `sunny-rey-BA-P5-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-3**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -1803,7 +1820,7 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
 
 ### N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P6-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-5**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -1857,7 +1874,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 
 ### N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P7-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
@@ -1918,7 +1935,7 @@ Sunny dives sideways, a long bone claw in silhouette sweeps down in a single fra
 
 ### N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P8-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (3 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-69 · L2-5**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
@@ -1963,7 +1980,7 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
 
 ### N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P9-v3.png` y el fotograma final `sunny-rey-BA-P9-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-71 · L4-1**: REF-71 (Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-36 y REF-15 v5 como referencia de imagen).
@@ -2023,7 +2040,7 @@ The dark figure stirs and slowly grows larger in silhouette, a crest of bone spi
 
 ### N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P10-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Imágenes que adjuntar, en este orden** (4 de 4 como máximo; 2 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.

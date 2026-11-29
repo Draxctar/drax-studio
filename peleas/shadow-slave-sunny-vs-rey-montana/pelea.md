@@ -734,6 +734,7 @@ Ver [`prompts.md`](prompts.md): un prompt de imagen y uno de video por plano, nu
 - **Ficha:** lista v1 · responsable editor · revisor supervisor-calidad · estado **pendiente**. Es provisional por dos motivos: aún no hay planos generados y la revisión 2 (animática) no está en el registro. Los tiempos se cierran con la animática (punto 8) y se vuelven a comprobar con los videos.
 - **Formato:** 16:9, 1920×1080, 24 fps; los cortes verticales van a 1080×1920 y 24 fps. "fot." quiere decir fotogramas a 24 fps. Los IDs se escriben sin el prefijo `sunny-rey-`.
 - **Origen:** las decisiones de montaje de esta sección son diseño del estudio [◇]. Ninguna cambia lo que pasa en la novela.
+- **Bloque A en clips de 6 s (piloto):** los 6 planos de video del bloque salen de 4 clips de 6 s, A6-1 a A6-4, y las 4 fijas se quedan como fijas. Qué tramo de cada clip se monta está en [`piloto-bloque-a/clips-6s.md`](piloto-bloque-a/clips-6s.md). No cambia ninguna duración de esta lista.
 
 ### 1. Mapa de ritmo por bloque
 Tempo de corte: **lento** = planos de 4 s o más, con fundidos y movimiento en edición; **medio** = 3 a 4 s; **rápido** = ráfagas de planos de 1 a 2 s, solo cortes. Entre paréntesis va la duración de cada plano de la ráfaga. Después de cada ráfaga hay un plano general de 3 a 5 s para reubicar.

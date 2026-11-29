@@ -205,3 +205,55 @@ Se cambia solo lo que se indica. Los bloques de personaje (Sunny, corpulento, Re
 | storyboard | El eje de P1, P6, P7 y P8: Sunny a la derecha del corpulento, mirados desde el lado del fuego hacia la pared. Encuadre de P3 y P5 al pie de la pared | `BA-P1`, `BA-P3`, `BA-P5` a `BA-P8` |
 | Luis | Regenerar P1, P2, P3, P5, P6 y P9. Entregar P7, P8 y P10 v2b sueltos en PNG. A partir de ahora, ninguna hoja de contacto como base de revisión | — |
 | productor | Anotar: "Revisión 2 · piloto: REF-12 v2 aprobada con nota; `BA-P4` v1 aprobada; `BA-P1`, `BA-P2`, `BA-P3`, `BA-P5`, `BA-P6` y `BA-P9` por rehacer; P7, P8 y P10 sin entregar". Retirar del registro la aprobación de P2, P5 y P9 | — |
+
+---
+
+## Revisión · prueba de video 1
+**Fecha:** 2026-11-29 · **Archivo:** `64ad84d4-prueba-video.mp4` (subido por Luis, fuera del repo): 5,04 s, 1280 × 720, 24 fps, H.264, con audio AAC estéreo a 32 kHz. Luis no dijo con qué modelo ni con qué imagen se generó. Lo revisé con 2 fotogramas por segundo (f01–f10), fotogramas extra alrededor de los movimientos, detección de cortes y el espectrograma del audio.
+**Cotejado con:** `clips-video.md` (C03), `piloto-bloque-a/poses.md` (cámara C1, poses L1-5, L1-6, L2-2 y L2-3), `piloto-bloque-a/investigacion.md`, las filas `BA-P6` y `BA-P7`, las fichas del Rey (REF-01 y REF-02), de Sunny (REF-03) y del corpulento (REF-36), y el campamento (REF-12 v2).
+
+**Qué plano es:** el clip **C03, `BA-P6` + `BA-P7`** (el zarpazo). La garra baja sobre el corpulento, encadenado a Sunny, que tira de la cadena y queda con el corpulento entre él y el monstruo [✓ cap. 4 pág. 18]. El contacto cae hacia 3,4 s, con el golpe del audio. **No sale del fotograma inicial previsto** (`BA-P6`; ninguna de las imágenes del plano se parece), así que la fidelidad al fotograma inicial no se puede evaluar.
+
+### Veredicto: **REHACER** (no sirve para montaje)
+
+**Qué funciona**
+- El estilo: anime oscuro de manhwa, línea limpia y sombras duras. El color se mantiene todo el clip.
+- El escenario se reconoce: la roca saliente con carámbanos, la hoguera, la luna llena, el carro y las bayas en la nieve a la izquierda.
+- La idea del golpe se lee: Sunny y el corpulento unidos por la cadena de los grilletes, y el corpulento entre Sunny y la garra [✓ pág. 18].
+- Sunny se reconoce: pelo negro revuelto y túnica gris raída.
+- No hay sangre ni gore: el contacto queda tapado por un destello.
+- Dura 5 s, la duración alternativa del plan.
+
+**Qué falla, de más a menos grave**
+1. **El monstruo no es el Rey.** Tiene cara de hombre lobo o simio, con **dos ojos** amarillos y pupilas que miran, orejas puntiagudas y una mano peluda con cuatro garras curvas. El Rey tiene **cinco ojos blancos lechosos**, es ciego, tiene dos brazos largos de muchas articulaciones con garras de hueso largas como espadas y dos brazos cortos con manos casi humanas [✓ cap. 4 pág. 18; REF-01; REF-02]. Nunca se ve entero, así que tampoco se puede comprobar su escala (unos 4 m, 2,5 alturas).
+2. **La cámara no está quieta.** De 0 a 0,75 s hay un primer plano de la cara rugiendo; de 0,75 a 1,0 s, un barrido rápido hasta la garra; de 2,2 a 3,2 s, la cámara baja y se abre al plano general. El prompt pide cámara fija hasta la sacudida, y el editor necesita 2 s de la garra subiendo sobre Sunny y el corpulento (`BA-P6`, 0,5–2,5 s). Aquí Sunny no aparece hasta los 2,8 s: **`BA-P6` no se puede sacar de este clip.**
+3. **El corpulento no se reconoce:** tiene el pelo oscuro y lleva una prenda de piel, cuando es **calvo** y lleva túnica gris oscura sin mangas (REF-36). Es el mismo fallo que hizo rehacer `BA-P8`.
+4. **Hay un jinete a caballo con lanza** a la derecha, y los prisioneros están **de pie en fila, tranquilos**, en pleno ataque. En el campamento los soldados van a pie [✓ cap. 3 pág. 16] y los esclavos caen en pánico [✓ cap. 4 pág. 18]. Es el BA-QA-01 otra vez.
+5. **La cámara está en el lado contrario.** Mira hacia la hoguera y el abismo, que es la C2 (con Sunny a la izquierda del corpulento: dentro de la C2 es coherente). P6 y P7 van en **C1**: desde la hoguera hacia la pared, con Sunny **a la derecha** del corpulento y el Rey de cara, con la pared detrás (`poses.md`). Con la C2 no se ve al Rey y el eje choca con P1, P3 y P5.
+6. **Se ven los pies de Sunny** (f07 y f10, abajo a la izquierda), y la regla de A a F no lo permite.
+7. **La acción de Sunny** se parece más a una cuerda de tira y afloja (piernas abiertas, tirando de la cadena con el corpulento quieto) que al salto de lado hacia cámara que pide L2-3 ("saltó hacia un lado, todo lo que la cadena permitía" [✓ pág. 18]).
+8. **Hay un destello blanco de impacto, en color, generado por el modelo** desde los 3,4 s. El FX-01 lo hace el editor sobre el cuadro de contacto (Montaje §3). Con este destello no hay un cuadro limpio de contacto.
+
+**Audio:** el espectrograma tiene un rugido de banda ancha (0,34–1,5 s), un silbido de la garra (1,7–2,1 s), un golpe seco (3,39 s) y una cola débil (4,4 s). **No se ven voces ni música**: no aparecen las bandas armónicas que dejan la voz o un instrumento. Media -16,8 dB, pico -1,2 dB. No lo pude escuchar, así que lo de las voces se apoya solo en el espectrograma. Da igual: según el plan, **el audio del modelo se silencia** (`presupuesto-video.md` §4) y el sonido lo pone sonido-voz.
+
+### Para el próximo intento
+- **Fotograma inicial (obligatorio):** `sunny-rey-BA-P6-v4.png`. Se genera antes, con REF-68 · L1-5, REF-69 · L2-2 y REF-65 (cámara C1), según `clips-video.md`. **No usar `BA-P6` v2**, que está en rehacer por la escala y el eje. Si el modelo admite fotograma final: `sunny-rey-BA-P7-v3.png` (L1-6 + L2-3).
+- **Imágenes que adjuntar (máximo 4):**
+  1. el fotograma inicial `BA-P6` v4;
+  2. REF-01 v5 (el Rey entero, con la escala);
+  3. REF-02 (la cabeza, con los cinco ojos);
+  4. REF-36 (el corpulento calvo).
+
+  Sunny ya va en el fotograma inicial; si sobra un hueco, REF-03.
+- **Prompt:** el de C03 en `clips-video.md`. Delante, añadir:
+  ```
+  One single continuous shot, locked-off static camera from beside the bonfire looking toward the rock wall, no cuts, no zoom, no pan, no close-ups. The monster is the Mountain King exactly as in the start frame and references: five milky white blind eyes in an arc with no pupils that never move, no ears, two long many-jointed upper arms ending in bone claws as long as swords, two shorter lower arms with grey almost human hands, about two and a half times the height of the men, the rock wall behind it. The burly man is completely bald, in a sleeveless dark grey tunic. Sunny stays on the right of the burly man and dives to the right and toward camera, the claw sweeping down diagonally from upper left to lower right onto the burly man. Prisoners fall and scatter in panic, soldiers on foot only, no riders, no horses. Sunny's feet stay out of frame. No impact flash; full color throughout.
+  ```
+  Al final, mantener la línea fija del plan: `Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech`. Si el filtro lo rechaza, usar la variante segura de C03 con el mismo añadido.
+- **Pedir a Luis** que diga con cada prueba el modelo, la duración, el fotograma inicial y las imágenes adjuntas. Sin eso no se pueden comparar los modelos (C03 se prueba con la misma imagen, el mismo prompt y la misma duración en los tres).
+
+| Puesto | Qué |
+|---|---|
+| Luis | Generar primero REF-65, REF-68, REF-69 y `BA-P6` v4. Repetir C03 desde ese fotograma, con las 4 imágenes y el prompt de arriba. Decir el modelo |
+| artista-prompts | Añadir el bloque de arriba al prompt de C03 en `clips-video.md` (y a su variante segura) |
+| editor | No montar este clip. Silenciar el audio del modelo en todas las pruebas |

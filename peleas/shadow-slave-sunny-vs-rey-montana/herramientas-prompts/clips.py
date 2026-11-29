@@ -2,7 +2,7 @@
 # Los planos de un solo clip reutilizan el prompt de imagen a video de shots.py.
 # Los clips compartidos llevan un prompt propio que pide toda la acción en orden (lo pide el editor en su §3).
 import os, re
-from gen import S, REFD, estado, archivo, SAFE, version, COMP, comp_refs, archivo_fin, adjuntos
+from gen import S, REFD, estado, archivo, SAFE, version, COMP, comp_refs, archivo_fin, adjuntos, A6, render_a6, PREFIJO_C03
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRES = os.path.join(HERE, '..', 'presupuesto-video.md')
@@ -30,7 +30,7 @@ NOTAS = {}
 FINAL = {
  'C01': f'`{archivo_fin("BA-P2")}`, pose REF-70 · L3-3 (prompt «fotograma final» de `BA-P2`). L3-4 queda como colchón del clip.',
  'C02': f'`{archivo_fin("BA-P5")}`, pose REF-68 · L1-4 (prompt «fotograma final» de `BA-P5`). El inicio es la imagen de `BA-P4` v1 (L1-2).',
- 'C03': f'`{archivo("BA-P7")}`, la imagen de `BA-P7` (REF-68 · L1-6 + REF-69 · L2-3): el cuadro de contacto.',
+ 'C03': f'`{archivo("BA-P7")}`, la imagen de `BA-P7` (REF-68 · L1-6 + REF-69 · L2-3): el cuadro de contacto. No cabe junto a las 4 imágenes del supervisor: si el modelo lo admite, que el supervisor diga cuál de ellas sale.',
  'C04': f'`{archivo_fin("BA-P9")}`, pose REF-71 · L4-5 (prompt «fotograma final» de `BA-P9`).',
 }
 # Variantes seguras de video (2026-11-29), para los clips cuyo prompt tiene el mismo riesgo que las imágenes bloqueadas
@@ -61,7 +61,7 @@ assert len(KEY) == 10
 
 def prompt(c):
     if c['id'] in SHARED:
-        txt = SHARED[c['id']] + ' ' + KEEP
+        txt = (PREFIJO_C03 + ' ' if c['id'] == 'C03' else '') + SHARED[c['id']] + ' ' + KEEP
     else:
         sid0 = c['rows'][0][2]
         txt = COMP[sid0]['motion'] if sid0 in COMP and COMP[sid0].get('motion') else D[sid0][13]
@@ -85,6 +85,8 @@ def render_clip(c):
             L.append(f'  - {rid} ({REFD[rid][2]}): {estado(rid)}.')
         if fuera:
             L.append('  - No se adjuntan (máximo 4 imágenes por toma; van en el texto): ' + ', '.join(fuera) + '.')
+    if c['id'] == 'C03':
+        L.append(f'- **Imágenes que adjuntar en la toma de video** (máximo 4; supervisor, revisiones.md «Revisión · prueba de video 1»): 1. `{archivo("BA-P6")}` (fotograma inicial, obligatorio; no usar `BA-P6` v2); 2. REF-01 v5; 3. REF-02; 4. REF-36. Sunny ya va en el fotograma inicial; si sobra un hueco, REF-03. Delante del prompt va el prefijo del supervisor (ya incluido abajo).')
     if c['id'] in FINAL:
         L.append('- **Fotograma final** (si el modelo lo admite): ' + FINAL[c['id']])
     L.append(f'- **Duración:** ideal {c["ideal"]}; alternativa {c["alt"]}.')
@@ -103,7 +105,7 @@ def render_clip(c):
         L.append(f'- **Si la imagen salió con la variante segura** (`sunny-rey-{fs}-{version(fs)}b.png`), úsala como fotograma inicial' + (' con el prompt seguro de debajo.' if safe_txt else ' con el mismo prompt.'))
     if safe_txt:
         L += ['', f'**Prompt** · Posible rechazo del filtro (2026-11-29). Se deja como está.', '```', prompt(c), '```', '',
-              ('**Prompt · variante segura**' if fs in COMP else f'**Prompt · variante segura {version(fs)}b**'), '```', safe_txt + ' ' + KEEP + ' ' + END, '```', '']
+              ('**Prompt · variante segura**' if fs in COMP else f'**Prompt · variante segura {version(fs)}b**'), '```', (PREFIJO_C03 + ' ' if c['id'] == 'C03' else '') + safe_txt + ' ' + KEEP + ' ' + END, '```', '']
     else:
         L += ['', '```', prompt(c), '```', '']
     return '\n'.join(L)
@@ -138,10 +140,13 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v15 (`prompts.md`; máximo 4 imágenes por toma). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v17 (`prompts.md`; máximo 4 imágenes por toma). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',
+         '## Bloque A en clips de 6 s (`piloto-bloque-a/clips-6s.md`, editor)', '',
+         'Se generan de uno en uno, en este orden, con 4 imágenes como máximo por toma. Sustituyen a C01–C04 para el piloto del bloque A. **A6-1 va primero:** no necesita ninguna imagen nueva.', '',
+         render_a6(A6[0]), *[render_a6(c) for c in A6[1:]], '---', '',
          f'## Los {len(CLIPS)} clips, en el orden del editor', '',
          f'**68 planos [VIDEO] en {len(CLIPS)} clips:** {sum(1 for c in CLIPS if len(c["rows"]) > 1)} clips dan {sum(len(c["rows"]) for c in CLIPS if len(c["rows"]) > 1)} planos y {sum(1 for c in CLIPS if len(c["rows"]) == 1)} planos van en su propio clip. **Golpes clave** (modelo mejor): {", ".join(KEY)}. Duración ideal: ' + ', '.join(f'{k}: {v} clips' for k, v in sorted(ideal.items(), key=lambda kv: int(kv[0].split()[0]))) + '.', '',
          '**Cómo están hechos:**',

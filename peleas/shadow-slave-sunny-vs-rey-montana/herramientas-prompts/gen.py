@@ -833,7 +833,7 @@ def render_comp(sh):
     ver = version(sid)
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `sunny-rey-{sid}` · {dur} s · {tagtxt}', '']
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
     L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}`' + (f' y el fotograma final `{archivo_fin(sid)}`' if c.get('fin') else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     imgs = c['imgs']
     ok = sum(1 for i in imgs if i[0] in APROB)
@@ -984,9 +984,98 @@ def render_rehacer():
          '| 7 | **Los 9 fotogramas**, abajo: `BA-P1`, `BA-P2`, `BA-P3`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P9` y `BA-P10`. **`BA-P4` v1 ya está aprobada** y no se rehace | Las que dice cada plano, numeradas (image 1, image 2…) | Abajo |', '',
          '**REF-67** (hoja de escala del bulto) queda **descartada**: la cubre la pose L1-1 de REF-68, con la silueta humana de escala. Su ID no se reutiliza.', '',
          '**Recorte de las poses:** de la hoja aprobada se recorta solo la pose que dice cada plano (`REF-NN · Lx-y`, la tabla «Qué pose usa cada plano» de `poses.md`) y se adjunta como imagen suelta. En los planos de video, el fotograma inicial y el final llevan las mismas imágenes y cambian solo la pose.', '',
+         '## Bloque A en clips de 6 s', '',
+         'El editor dividió el bloque A en clips de 6 s (`piloto-bloque-a/clips-6s.md`), que Luis genera de uno en uno. **A6-1 va primero:** no necesita ninguna imagen nueva. Los prompts de A6-2, A6-3 y A6-4 están en `clips-6s.md` y en `clips-video.md`, pendientes de sus imágenes.', '',
+         render_a6(A6[0]),
          '## Bloque A: fotogramas en composición (v13)', '',
          'Cada prompt empieza por «Generate a single image, not a grid or sheet.», numera las imágenes que se adjuntan (fichas, poses recortadas y fondo, en ese orden), pide mantener el vestuario, la escala y la dirección del movimiento según el eje, y lleva la luz del storyboard: en C1, la hoguera de frente contra la roca y la luna detrás de la cámara; en C2, contraluz de luna desde el abismo; en C3, azul de luna y naranja revuelto. Debajo de cada uno se conserva, plegada, la versión anterior (escena completa).', '',
          '**Entrega:** cada fotograma suelto, en PNG, a resolución completa, sin rótulos ni recortes, con el nombre que dice cada plano (`sunny-rey-BA-P1-v4.png`…); los fotogramas finales de los clips, con `-final` (`sunny-rey-BA-P9-v3-final.png`).', '']
     for sid in COMP_ORDEN:
         L += [render_shot(D[sid]).replace('### N.º', '### Fotograma · N.º', 1), '']
+    return '\n'.join(L)
+
+# ---- v17 · Prefijo del supervisor para C03 (revisiones.md, «Revisión · prueba de video 1», «Para el próximo intento»), copiado tal cual
+def _prefijo_c03():
+    t = open(os.path.join(R, 'peleas', 'shadow-slave-sunny-vs-rey-montana', 'revisiones.md')).read()
+    i = t.index('## Revisión · prueba de video 1')
+    m = re.search(r'Delante, añadir:\n +```\n +(.*?)\n +```', t[i:], re.S)
+    return m.group(1).strip()
+PREFIJO_C03 = _prefijo_c03()
+assert PREFIJO_C03.startswith('One single continuous shot') and PREFIJO_C03.endswith('full color throughout.')
+REY_OJOS = 'The monster is the Mountain King exactly as in the references: five milky white blind eyes in an arc with no pupils that never move, no ears, four arms: two long many-jointed upper arms ending in bone claws as long as swords, two shorter lower arms with grey almost human hands, about two and a half times the height of the men, the rock wall behind it.'
+
+# ---- v16 · Bloque A en clips de 6 s (piloto-bloque-a/clips-6s.md, editor). Máximo 4 imágenes por toma ----
+A6_END = 'Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech'
+def _f(r): return APROB[r][0].split(' ')[0].split('/')[-1]
+_CORP_SIN = CH['CORPULENTO-F1'][1].replace(' with dark stains along the tear', '')
+A6 = [
+ {'id': 'A6-1', 'estado': 'listo', 'planos': '`BA-P4` + `BA-P5`',
+  'imgs': [(f'`{archivo("BA-P4")}` · `BA-P4` v1, aprobada', 'the start frame: the low-angle close-up of the snow-covered mound of dirty fur with five milky white eyes, against the black rock wall'),
+           (f'REF-01 v5 · `{_f("REF-01")}`', 'the character sheet of the Mountain King: keep its design exactly'),
+           (f'REF-02 v1 · `{_f("REF-02")}`', 'the head detail sheet of the Mountain King: keep its five eyes and its mouth exactly'),
+           (f'REF-38 v1 · `{_f("REF-38")}`', 'the group sheet of the chained prisoners: keep their clothing and chains exactly')],
+  'pre': 'One single continuous shot, no cuts, the camera moves only as described below. ' + REY_OJOS + ' Prisoners fall and scatter in panic, soldiers on foot only, no riders, no horses. No impact flash; full color throughout.',
+  'body': ('6-second shot, one continuous camera move, no cuts. '
+   '0 to 2 seconds: start exactly on image 1. Five milky white pupil-less eyes open slowly, one after another, in the mound, snow crumbling off the fur around them; the eyes are blind and stay fixed, they never move; a slow push toward the eyes. '
+   '2 to 6 seconds: the camera pulls back and tilts up in one smooth move while the mound unfolds at the foot of the rock wall: short thick legs, a thin hunched torso, four arms spreading, two long many-jointed upper arms ending in long bone claws and two shorter lower arms with grey almost human hands, the joints cracking and unfolding one by one, snow and ice sliding off the matted fur, until it stands at full height, about four meters tall, about two and a half times the height of the prisoners, hunched, the long arms hanging, blotting out the rock and the night sky. In the foreground the chained prisoners of image 4 fall in panic over one another, dragged by the long iron chain, not in an orderly line; imperial soldiers on foot among them; no riders and no mounted horses. The monster does not roar or howl. '
+   'Camera: camera C1, from beside the bonfire toward the black rock wall, low angle; it starts as a close-up on the eyes and ends as a wide shot of the monster at full height in front of the rock wall; one continuous pull back and tilt up, no handheld shake. '
+   'Character: ' + CH['REY-F2'][1] + '. '
+   'Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame; the eyes bone white on black. ')},
+ {'id': 'A6-2', 'estado': 'pendiente de sus imágenes', 'planos': '`BA-P2`',
+  'imgs': [(f'`{archivo("BA-P2")}` · `BA-P2` {version("BA-P2")}, inicio, por generar', 'the start frame: Sunny standing rigid, looking up at the sky, on the stone platform of the camp'),
+           (f'`{archivo_fin("BA-P2")}` · `BA-P2` {version("BA-P2")}, final, por generar (opcional; si no se usa, la toma va con 3 imágenes)', 'the end frame: Sunny covering his face with his forearm as a chunk of ice shatters in front of him'),
+           (f'REF-03 v1 · `{_f("REF-03")}`', 'the character sheet of Sunny: keep his face, clothing and chains exactly'),
+           ('REF-12 v2 · `ref-12-campamento-hoguera-v2.png`', 'the empty camp: keep the rock ledge, the bonfire and the cart exactly')],
+  'pre': "One single continuous shot, static camera from the end of the paved road looking along the stone platform, no cuts, no zoom, no pan, no close-ups; only the camera shake on the impact. Soldiers on foot only, no riders, no horses. Sunny's feet stay out of frame. No impact flash; full color throughout.",
+  'body': ('6-second shot, no cuts. '
+   '0 to 1 second: start exactly on image 1; Sunny stands rigid, looking up; the first rocks and blocks of ice fall from the dark sky. '
+   '1 to 3 seconds: rocks and blocks of ice crash down on the camp and shatter into angular cube-shaped chunks; at about 2 seconds a chunk of ice the size of a torso shatters right in front of Sunny, he takes one step back and covers his face with his forearm; behind him the chained prisoners fall and drag each other down by the heavy chain; the long chain from his shackles runs out of the side of the frame toward the burly man. '
+   '3 to 6 seconds: he lowers his arm, crouched, looking toward the mountain wall, as the last debris settles. Imperial soldiers on foot shouting; no riders and no mounted horses. '
+   'Camera: camera C3, along the stone platform, low angle, medium shot, static, with a violent camera shake on the impact at 2 seconds. '
+   'Character: ' + CH['SUNNY-F1'][1] + ". Sunny's feet out of frame. "
+   'Light and color: moon blue and churning orange firelight. ')},
+ {'id': 'A6-3', 'estado': 'pendiente de sus imágenes', 'planos': '`BA-P9`',
+  'imgs': [(f'`{archivo("BA-P9")}` · `BA-P9` {version("BA-P9")}, inicio, por generar', 'the start frame: a fallen figure lying still face down, in silhouette against the moon'),
+           (f'`{archivo_fin("BA-P9")}` · `BA-P9` {version("BA-P9")}, final, por generar (opcional; si no se usa, la toma va con 3 imágenes)', 'the end frame: the figure half risen, dazed, head tilted, as a humanoid larval creature in silhouette'),
+           (f'REF-15 v5 · `{_f("REF-15")}`', 'the character sheet of the larval creature: keep its design exactly'),
+           (f'REF-36 v5 · `{_f("REF-36")}`', 'the character sheet of the burly man: keep the bald head, the grey tunic and the shackles exactly')],
+  'pre': 'One single continuous shot, locked-off static camera from the foot of the rock wall looking toward the bonfire and the abyss, no cuts, no zoom, no pan, no close-ups. Soldiers on foot only, no riders, no horses. No impact flash; full color throughout.',
+  'body': ('6-second shot, no cuts, nothing graphic. '
+   '0 to 1 second: start exactly on image 1; the fallen figure lies still, face down, a dark silhouette on the right of the frame. '
+   '1 to 5 seconds: a fallen figure changing shape in silhouette, becoming a humanoid larval creature, unsettling but not graphic: the back arches slowly, bone spikes rising along the spine as clear dark shapes, the hands lengthen into claws, the head turns in profile and opens into a jagged shape with needle-like teeth only hinted at the edge, and it slowly half rises, dazed, head tilted. Only the outline and the size change, never the inside; the bald head, the ragged grey tunic and the iron shackles with the chain stay the same. '
+   '5 to 6 seconds: it holds, swaying slightly, sluggish. Dark blurred figures flee in the background; no riders and no mounted horses. '
+   'Camera: camera C2, the reverse view from the foot of the rock wall toward the bonfire and the abyss, high angle, medium shot, static. '
+   'Characters: ' + _CORP_SIN + '; ' + CH['LARVA-F1'][1] + '. No liquids, no marks. '
+   'Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette, always backlit. ')},
+ {'id': 'A6-4', 'estado': 'pendiente de sus imágenes', 'planos': '`BA-P6` + `BA-P7`',
+  'imgs': [(f'`{archivo("BA-P6")}` · `BA-P6` {version("BA-P6")}, inicio, por generar', 'the start frame: the Mountain King raising one long arm in the background, Sunny crouched beside the burly man in the foreground'),
+           (f'REF-01 v5 · `{_f("REF-01")}`', 'the character sheet of the Mountain King, with its scale: keep its design exactly'),
+           (f'REF-02 v1 · `{_f("REF-02")}`', 'the head detail sheet of the Mountain King: keep its five eyes and its mouth exactly'),
+           (f'REF-36 v5 · `{_f("REF-36")}`', 'the character sheet of the burly man: completely bald, keep his clothing and chains exactly')],
+  'nota': 'Imágenes del supervisor (revisiones.md, «Revisión · prueba de video 1»). Sunny ya va en el fotograma inicial. El fotograma final (`' + archivo('BA-P7') + '`, L1-6 + L2-3) no cabe con estas 4: si el modelo lo admite, que el supervisor diga cuál de las 4 sale.',
+  'pre': PREFIJO_C03,
+  'body': ('6-second shot, no cuts, full color throughout. '
+   '0 to 1.5 seconds: start exactly on image 1; the long many-jointed arm rises slowly above the camp, the joints unfolding one by one. '
+   '1.5 to 2.5 seconds: the bone claw reaches the top at the upper left of the frame and holds; Sunny looks up, crouched, his weight on his right leg. '
+   '2.5 to 3.5 seconds: the claw sweeps down diagonally from the upper left to the lower right toward the burly man, a single-frame smear; Sunny throws himself to the right and toward the camera, pulling the chain with both hands. '
+   'At about 3.5 seconds, the moment of the stroke: the burly man in dark silhouette crosses between Sunny and the claw, a burst of snow powder hides the moment, the claw never touching anyone in frame. '
+   '3.5 to 4.5 seconds: snow powder fills the air, the chain snaps taut. '
+   '4.5 to 6 seconds: Sunny lands on the ground under the burly man lying over him in shadow, only his arm and head visible, nothing graphic. '
+   'Camera: camera C1, from the bonfire toward the black rock wall, low camera at hip height, locked-off static; no camera shake and no impact flash: FX-10 and FX-01 are added in editing. '
+   'Characters: ' + CH['REY-F2'][1] + '; ' + CH['SUNNY-F1'][1] + '; ' + CH['CORPULENTO-F1'][1] + ". Sunny on the right of the burly man. Sunny's feet out of frame. Imperial soldiers on foot in the background; no riders and no mounted horses. "
+   'Light and color: full color, churned orange bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. ')},
+]
+def a6_prompt(c):
+    head = ' '.join(f'Image {k} is ' + d + '.' for k, (_, d) in enumerate(c['imgs'], 1))
+    return (c['pre'] + ' ' if c.get('pre') else '') + head + ' ' + c['body'] + A6_END
+for _c in A6:
+    assert len(_c['imgs']) <= MAX_IMG
+def render_a6(c, h='###'):
+    L = [f'{h} {c["id"]} · {c["planos"]} · prompt de video, 6 s' + ('' if c['estado'] == 'listo' else f' · **{c["estado"]}**'), '',
+         '**Imágenes que se adjuntan** (máximo 4; la 1 es el fotograma inicial):', '']
+    for k, (lab, _) in enumerate(c['imgs'], 1):
+        L.append(f'{k}. {lab}')
+    if c.get('nota'):
+        L += ['', c['nota']]
+    L += ['', '```', a6_prompt(c), '```', '']
     return '\n'.join(L)
