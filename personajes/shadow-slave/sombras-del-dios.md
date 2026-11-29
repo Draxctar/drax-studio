@@ -94,7 +94,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano general del salón; contrapicado desde el altar
 - **Efectos:**
   - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
-  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
 - **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
 - **Prompt:** `black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns of a ruined black marble hall, coiling around the four arms and the legs of a huge hunched furred monster, never entering the circles of moonlight`
 - **Clip aprobado:** pendiente
@@ -106,11 +106,11 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Preparación / golpe / reposo:** el Rey sujeto en cruz / medio segundo de negro y silencio; tirón en direcciones opuestas / el Rey se rompe en tinta negra; las sombras vuelven al suelo
 - **Cámara:** contrapicado con sacudida; impact frame
 - **Efectos:**
-  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
 - **Sonido:** lo define sonido-voz (pista: tirón sordo, luego silencio).
-- **Prompt:** `the shadow tentacles pull the monster's limbs in opposite directions, the monster spread wide in silhouette breaking apart into scattering black ink, no gore`
+- **Prompt:** `the shadow tentacles pull the monster's limbs in opposite directions, the monster spread wide in silhouette breaking apart into scattering black ink, nothing graphic`
 - **Clip aprobado:** pendiente
 
 ## 13. Poderes
@@ -121,7 +121,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Ver fases y forma base (secciones 5 y 17).
 - **Efectos:**
   - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
-  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
 - **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
 - **Prompt:** `living shadows of a ruined black marble hall rising from the floor around circles of moonlight`
 - **Dónde:** Coreografía, bloque K
@@ -134,7 +134,7 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | ID | Efecto | Fragmento de prompt | Dónde lo usa |
 |---|---|---|---|
 | SS-FX-01 | Sombras vivas | `living shadows like black ink with violet edges` | SOMBRAS-G01, P01 |
-| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore` | SOMBRAS-G01, G02, P01 |
+| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic` | SOMBRAS-G01, G02, P01 |
 | FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | SOMBRAS-G02 |
 | FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SOMBRAS-G02 |
 

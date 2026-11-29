@@ -262,7 +262,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Algo se retuerce bajo la piel del cadáver; púas de hueso, músculos que se hinchan, garras, la cara que se abre en una boca de colmillos. Siempre en silueta o contraluz, sin gore.
 - **Efectos:** ninguno.
 - **Sonido:** lo define sonido-voz (pista: crujidos húmedos, chasquidos).
-- **Prompt:** `the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, no gore`
+- **Prompt:** `the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic`
 - **Dónde:** Coreografía, bloques A y C
 - **Estado:** Activo
 - **Clip aprobado:** pendiente
@@ -306,7 +306,7 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | REY-G01, G04, G06 |
 | FX-12 | Cadena que se tensa | `a heavy iron chain snapping taut, links vibrating, frost shaking off them` | REY-G09, G10 |
 | SS-FX-02 | Ojos del Rey en la oscuridad | `five milky pupil-less eyes glowing pale in the darkness` | REY-G02, G03, G04, G07, P03 |
-| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore` | lo recibe en REY-F4 (SOMBRAS-G01, G02) |
+| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic` | lo recibe en REY-F4 (SOMBRAS-G01, G02) |
 
 **Nunca en el Rey:** FX-04 (chispas al tocar su pelaje).
 

@@ -256,10 +256,10 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Su Núcleo de Alma despertó hace mucho y ha absorbido el poder de muchos enemigos: el Bloodbane no puede matarlo. Fuerza para romperle las costillas a Sunny de un golpe.
 - **Cómo se ve:** Sin brillos [◇]: se ve en lo que aguanta. Se dobla de espaldas a cámara, se recupera y se endereza.
 - **Efectos:**
-  - SS-FX-04 · Bloodbane: `small red berries crushed between fingers, dark red juice dripping into a leather canteen`; efecto: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor`
+  - SS-FX-09 · Efecto del veneno: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor`
 - **Sonido:** lo define sonido-voz (pista: arcadas fuera de cuadro, respiración que se recompone).
 - **Prompt:** `Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up`
-- **Dónde:** Coreografía, bloque I (la cueva). Del efecto SS-FX-04 solo va el **segundo fragmento** (la figura que se dobla)
+- **Dónde:** Coreografía, bloque I (la cueva)
 - **Estado:** Activo
 - **Clip aprobado:** pendiente
 
@@ -299,7 +299,7 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | FX-05 | Destello en la hoja | `a glint of light running along the blade` | HEROE-G03, G08 |
 | FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | HEROE-G07, G08, G09 |
 | FX-11 | Estela de brasas | `a burning brand spinning through the air, leaving a trail of glowing embers` | HEROE-G06 |
-| SS-FX-04 | Bloodbane | `small red berries crushed between fingers, dark red juice dripping into a leather canteen`; efecto: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor` | HEROE-P01 (segundo fragmento) |
+| SS-FX-09 | Efecto del veneno | `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor` | HEROE-P01 |
 
 **Nunca en Héroe:** FX-04 (chispas).
 
