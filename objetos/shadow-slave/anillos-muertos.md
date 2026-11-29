@@ -40,4 +40,4 @@ several mismatched dirty rings too big for his thin fingers, bronze, silver and 
 *Shadow Slave*, de Guiltythree: cap. 8. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-61): [`ref-61-anillos-muertos-v1.png`](referencias/ref-61-anillos-muertos-v1.png) | Aprobada con nota (2026-11-29): los anillos valen [✓ cap. 8]; el panel de quien lleva el collar no es Shifty: no usarlo como referencia de personaje |

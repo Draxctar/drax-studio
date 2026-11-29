@@ -105,12 +105,12 @@ fully clothed in a sleeveless dark grey tunic stretched tight across the shoulde
 
 **Descripción completa · fase 1**
 ```
-the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic and ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles
+the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles
 ```
 
 **Hoja de vistas**
 ```
-character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic clearly visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ## 18. Referencias
@@ -121,4 +121,4 @@ character turnaround sheet, single character only, [descripción completa fase 1
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png), figura de la derecha | 29 nov 2026 | Vale para cuerpo y cara; vestuario superado |
-| v2 | Hoja de vistas | — | Pendiente |
+| v2 | Hoja de vistas (REF-36) | 2026-11-29 | **Rehacer**: en la vista de espaldas la túnica está entera (lleva la espalda ensangrentada [✓ cap. 2]). Cuerpo, cara, grilletes y trapos están bien. La descripción completa y la hoja de §17 ya piden el desgarro |

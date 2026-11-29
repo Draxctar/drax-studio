@@ -39,7 +39,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 ### Fase 1 · Encadenado (cap. 2–4) · `SHIFTY-F1`
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Túnica | Túnica de prisionero | Pardo barro, mangas rotas a la altura del codo, rota en el costado derecho | [◇] (antes "sin mangas"; se cambia para no dejar brazos desnudos en los prompts) |
+| Túnica | Túnica de prisionero | Pardo barro, sin mangas, rota en el costado derecho | [◇] (fijada por la referencia aprobada REF-25) |
 | Pantalón | Pantalón raído | Pardo oscuro, a media pantorrilla | [◇] |
 | Pies | Trapos atados | Como los demás prisioneros | [◇] |
 | Grilletes | Grilletes de hierro con cadena corta | Unidos a la cadena larga, justo detrás de Sunny | [✓ cap. 2] |
@@ -50,7 +50,7 @@ Igual que la fase 1, sin grilletes [✓ cap. 5]. Muñecas envueltas en tela [◇
 ### Fase 3 · Anillos y arma, débil (cap. 8–10) · `SHIFTY-F3`
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Ropa | La de la fase 1, **sin abrigo** | Sigue con la túnica de mangas rotas: no buscó ropa de abrigo. Se envuelve con una manta raída de los muertos solo de noche [◇] | Sin abrigo [✓ cap. 8] |
+| Ropa | La de la fase 1, **sin abrigo** | Sigue con la túnica sin mangas: no buscó ropa de abrigo. Se envuelve con una manta raída de los muertos solo de noche [◇] | Sin abrigo [✓ cap. 8] |
 | Anillos | Anillos de los muertos | Varios en los dedos (que no le quedan) y el resto ensartados en un cordón al cuello | Anillos [✓ cap. 8]; cómo los lleva [◇]. Ver [anillos-muertos](../../objetos/shadow-slave/anillos-muertos.md) |
 | Arma | Arma de un soldado | **No se especifica** [✓ datos PDF §6]. El estudio le da una [espada corta imperial](../../objetos/shadow-slave/espada-corta-imperial.md) metida en el cinturón, sin vaina | [◇] |
 | Calzado | Trapos | Sigue con trapos | [◇] |
@@ -62,7 +62,7 @@ Igual que la fase 1, sin grilletes [✓ cap. 5]. Muñecas envueltas en tela [◇
 | Cicatriz fina | Ceja izquierda | Todas | [◇] |
 | Nariz torcida | — | Todas | [◇] |
 | Anillos que le bailan | Dedos | 3 | [◇] |
-| Antebrazos amoratados por el frío | Bajo las mangas rotas | 3 | [◇] (no tiene abrigo) |
+| Brazos amoratados por el frío | Brazos | 3 | [◇] (no tiene abrigo) |
 
 ## 7. Objetos y armas que lleva
 | Objeto | Cuándo | Ficha |
@@ -96,7 +96,7 @@ Color propio: **pardo barro** [◇].
 | Debilidad | Ojos hundidos, tiritando: la subida (cap. 10). |
 
 ## 10. Silueta y lenguaje corporal
-- **Silueta:** flaca, encorvada, brazos largos que asoman de las mangas rotas; cabeza siempre girada [◇].
+- **Silueta:** flaca, encorvada, brazos largos y flacos, sin mangas; cabeza siempre girada [◇].
 - Nervioso: no se queda quieto, se frota las manos, mira atrás. Se aparta de todo peligro; empuja solo si alguien empuja con él [◇].
 - En el cap. 10 arrastra los pies y se apoya en las rocas [◇].
 
@@ -168,32 +168,32 @@ Shifty: wiry, scrawny man of medium height, hunched forward with raised shoulder
 
 **Vestuario fase 1 · encadenado**
 ```
-fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows torn at the right side, ragged dark brown trousers to mid-calf, feet wrapped in dirty cloth rags, heavy iron shackles on both wrists joined by a short iron chain
+fully clothed in a sleeveless mud-brown tunic torn at the right side, ragged dark brown trousers to mid-calf, feet wrapped in dirty cloth rags, heavy iron shackles on both wrists joined by a short iron chain
 ```
 
 **Vestuario fase 2 · liberado**
 ```
-fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows torn at the right side, ragged dark brown trousers, feet wrapped in dirty cloth rags, wrists wrapped in cloth strips, soot on his arms
+fully clothed in a sleeveless mud-brown tunic torn at the right side, ragged dark brown trousers, feet wrapped in dirty cloth rags, wrists wrapped in cloth strips, soot on his arms
 ```
 
 **Vestuario fase 3 · anillos y arma, débil**
 ```
-fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no warm coat, his forearms reddened by cold below the torn sleeves, several mismatched gold and silver rings loose on his fingers and more rings strung on a cord around his neck, a short sword stuck through his rope belt without a scabbard, feet wrapped in cloth rags, grey sickly skin, deep dark circles, cracked lips, shivering
+fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no warm coat, his arms reddened by cold, several mismatched gold and silver rings loose on his fingers and more rings strung on a cord around his neck, a short sword stuck through his rope belt without a scabbard, feet wrapped in cloth rags, grey sickly skin, deep dark circles, cracked lips, shivering
 ```
 
 **Descripción completa · fase 1**
 ```
-Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain
+Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain
 ```
 
 **Descripción completa · fase 2**
 ```
-Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips
+Shifty: wiry scrawny man, hunched, narrow bony face, crooked nose, small darting light-brown eyes, unevenly shaved mousy-brown hair, patchy stubble, scar through the left eyebrow, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers, feet wrapped in cloth rags, wrists wrapped in cloth strips
 ```
 
 **Descripción completa · fase 3**
 ```
-Shifty: wiry scrawny man, hunched and shivering, grey sickly skin, deep dark circles, small darting light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags
+Shifty: wiry scrawny man, hunched and visibly weak, shivering, pallid grey sickly skin, sunken cheeks, deep dark circles, cracked lips, small dull light-brown eyes, unevenly shaved hair, patchy stubble, fully clothed in a sleeveless mud-brown tunic and ragged dark brown trousers with no coat, mismatched rings on his fingers and on a cord around his neck, a short sword stuck through his rope belt, feet wrapped in cloth rags
 ```
 
 **Hoja de vistas · fase 1**
@@ -214,7 +214,7 @@ character turnaround sheet, single character only, [descripción completa fase 3
 
 **Hoja de expresiones**
 ```
-character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a mud-brown tunic with ragged sleeves torn off at the elbows, six expressions in a grid: hostile snarl cursing, wide-eyed panic praying, gleeful open-mouthed joy, disgust and terror covering his mouth, greedy crooked grin, weak shivering with sunken eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a sleeveless mud-brown tunic, six expressions in a grid: hostile snarl cursing, wide-eyed panic praying, gleeful open-mouthed joy, disgust and terror covering his mouth, greedy crooked grin, weak shivering with sunken eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ## 18. Referencias
@@ -225,5 +225,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** para Shifty (se reutiliza para el esclavo corpulento) |
-| v2 | Hoja de vistas fase 1 | — | Pendiente |
-| v3 | Hoja de vistas fase 3 | — | Pendiente |
+| v2 | Hoja de vistas fase 1 (REF-25): [`ref-25-shifty-f1-v1.png`](referencias/ref-25-shifty-f1-v1.png) | 2026-11-29 | Aprobada (sirve para la fase 2 quitando los grilletes). Fija la túnica **sin mangas**: Higgsfield la aceptó, así que se vuelve a ese diseño |
+| v3 | Hoja de vistas fase 3 (REF-27) | 2026-11-29 | **Rehacer**: anillos, cordón y espada en el cinturón están bien, pero está tan sano como en la fase 1, sin piel gris, ojeras ni temblor (débil [✓ cap. 10]). El bloque de §17 ya está reforzado |
+| v4 | Hoja de expresiones (REF-64): [`ref-64-shifty-expresiones-v1.png`](referencias/ref-64-shifty-expresiones-v1.png) | 2026-11-29 | Aprobada |

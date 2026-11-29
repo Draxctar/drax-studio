@@ -98,4 +98,4 @@ creature turnaround sheet, single animal only, [descripción completa], front vi
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas | — | Pendiente (solo si hace falta) |
+| v1 | Hoja de vistas (REF-40): [`ref-40-caballo-blanco-heroe-v1.png`](referencias/ref-40-caballo-blanco-heroe-v1.png) | 2026-11-29 | Aprobada |

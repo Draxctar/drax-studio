@@ -40,4 +40,4 @@ a short thin black iron rod with a right-angle bent tip and a small ring at the 
 *Shadow Slave*, de Guiltythree: caps. 5–6; datos del PDF §3. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-53): [`ref-53-llave-grilletes-v1.png`](referencias/ref-53-llave-grilletes-v1.png) | Aprobada con nota (2026-11-29): la llave vale; la anilla sale más grande que la "anilla pequeña" de la ficha [◇]: en planos, mantenerla pequeña |

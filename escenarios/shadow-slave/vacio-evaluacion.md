@@ -8,7 +8,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
+| Referencia | **Fondo limpio aprobado con nota** (REF-48, 2026-11-29): [`ref-48-vacio-evaluacion-v1.png`](referencias/ref-48-vacio-evaluacion-v1.png). Nota: las galaxias tienen un tinte lavanda; en edición, bajar a plata fría `#DCE4F0` (aquí no hay violeta). |
 | Establishing | **Generar.** Prioridad media. |
 
 ## 2. En la obra
@@ -73,3 +73,4 @@ an endless black void filled with countless stars connected by thin threads of s
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio (REF-48): `referencias/ref-48-vacio-evaluacion-v1.png` | 2026-11-29 | Aprobada con nota (quitar el lavanda en edición) |

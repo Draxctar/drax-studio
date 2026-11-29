@@ -47,4 +47,4 @@ Héroe (caps. 2–3): `, held upright while riding`. Scholar (caps. 9–12): `, 
 *Shadow Slave*, de Guiltythree: caps. 2, 6, 9; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-57): [`ref-57-lanza-imperial-v1.png`](referencias/ref-57-lanza-imperial-v1.png) | Aprobada (2026-11-29); la tira sale verde oliva: corregir en color a `#3E6F64` |

@@ -92,4 +92,4 @@ creature turnaround sheet, single animal only, a heavy dark brown draft ox with 
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas | — | Pendiente (solo si hace falta) |
+| v1 | Hoja de vistas (REF-41): [`ref-41-bueyes-carro-v1.png`](referencias/ref-41-bueyes-carro-v1.png) | 2026-11-29 | Aprobada |

@@ -6,7 +6,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Hoja de objeto | Generada para BR-P8. Pendiente de revisión de Luis. |
+| Hoja de objeto | Generada para BR-P8 con la variante enfundada. Director de arte: **aprobada** (2026-11-29), falta el visto bueno de Luis. |
 
 ## 2. En la obra
 Héroe lleva un **cuchillo afilado**, con el que despieza a los bueyes para sacar carne [✓ cap. 8; datos finales §3] y afila su espada con una **piedra** junto al fuego [✓ cap. 8].
@@ -47,4 +47,4 @@ Junto al fuego (cap. 8): `, running a worn dark grey whetstone along his short s
 *Shadow Slave*, de Guiltythree: cap. 8. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | [REF-62.png](../../peleas/shadow-slave-sunny-vs-rey-montana/referencias-pendientes/REF-62.png) | Generada · pendiente de revisión de Luis |
+| v1 | [`ref-62-cuchillo-heroe-v1.png`](referencias/ref-62-cuchillo-heroe-v1.png) (original de Luis: [REF-62.png](../../peleas/shadow-slave-sunny-vs-rey-montana/referencias-pendientes/REF-62.png)) | Aprobada por el director de arte el 2026-11-29: mango de asta con dos remaches de bronce, funda de cuero con pasador para llevarla en horizontal y piedra gris oscura gastada en el centro, como pide la ficha [◇]. Falta el visto bueno de Luis |

@@ -45,4 +45,4 @@ prop design sheet, a heavy semicircular grey-brown long-haired fur cloak with th
 *Shadow Slave*, de Guiltythree: caps. 8, 12, 14. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-06): [`ref-06-capa-piel-botas-v1.png`](referencias/ref-06-capa-piel-botas-v1.png) | Aprobada (2026-11-29): capa de piel gris oscuro y botas de cuero [✓ cap. 8] |

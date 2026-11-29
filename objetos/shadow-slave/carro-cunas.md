@@ -51,4 +51,4 @@ the heavy wooden cart tipping backward over the edge of a black abyss, its rear 
 *Shadow Slave*, de Guiltythree: caps. 3, 6–7. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-13): [`ref-13-carro-cunas-v1.png`](referencias/ref-13-carro-cunas-v1.png) | Aprobada (2026-11-29): carro pesado de madera con dos cuñas bajo las ruedas traseras [✓ cap. 6] |

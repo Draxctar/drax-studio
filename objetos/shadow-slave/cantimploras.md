@@ -42,4 +42,4 @@ Solo la de Sunny: añadir `, an extra knot tied in its leather strap`.
 *Shadow Slave*, de Guiltythree: caps. 2, 8, 10, 13. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-59): [`ref-59-cantimploras-v1.png`](referencias/ref-59-cantimploras-v1.png) | Aprobada (2026-11-29): cantimploras de cuero con tapón [✓ cap. 8, 13] |

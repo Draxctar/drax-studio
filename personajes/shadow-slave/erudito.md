@@ -164,7 +164,7 @@ fully clothed in a knee-length slate blue-grey tunic cinched with a cord, ragged
 
 **Vestuario fase 3 · capa y arma**
 ```
-fully clothed in a knee-length slate blue-grey tunic and dark grey trousers under a short-haired dark grey fur cloak to mid-leg with its collar turned up to his ears, held closed with one hand like a court mantle, plain soldier's boots, leaning on a simple wooden spear with an iron head used as a walking staff
+fully clothed in a knee-length slate blue-grey tunic and dark grey trousers under a short-haired dark grey fur cloak to mid-leg with its collar turned up to his ears, held closed with one hand like a court mantle, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a simple wooden spear with an iron head used as a walking staff
 ```
 
 **Descripción completa · fase 1**
@@ -179,7 +179,7 @@ Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eye
 
 **Descripción completa · fase 3**
 ```
-Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a dark grey fur cloak with its collar turned up, held closed with one hand, plain soldier's boots, leaning on a wooden spear like a staff
+Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eyes, calculating half smile, dark brown hair with grey temples swept back, short neat stubble, fully clothed in a slate blue-grey tunic under a short-haired dark grey fur cloak reaching mid-leg with its collar turned up, held closed with one hand, wrists wrapped in cloth strips with no shackles or metal cuffs, plain soldier's boots, leaning on a wooden spear like a staff
 ```
 
 **Hoja de vistas · fase 1**
@@ -211,5 +211,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (edad, pelo, altura) |
-| v2 | Hoja de vistas fase 1 | — | Pendiente |
-| v3 | Hoja de vistas fase 3 | — | Pendiente |
+| v2 | Hoja de vistas fase 1 (REF-22): [`ref-22-erudito-f1-v1.png`](referencias/ref-22-erudito-f1-v1.png) | 2026-11-29 | Aprobada (sirve para la fase 2 quitando los grilletes) |
+| v3 | Hoja de vistas fase 3 (REF-24) | 2026-11-29 | **Rehacer**: lleva aros de hierro en las muñecas (los grilletes acaban en el cap. 5 [✓]) y la capa es de tela raída hasta los tobillos en vez de piel de pelo corto hasta media pierna [◇]. El bloque de §17 ya está corregido |
+| v4 | Hoja de expresiones (REF-63): [`ref-63-erudito-expresiones-v1.png`](referencias/ref-63-erudito-expresiones-v1.png) | 2026-11-29 | Aprobada |

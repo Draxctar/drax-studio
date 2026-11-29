@@ -87,3 +87,5 @@ looking down from a narrow carved path at a steep rockslide slope below, a large
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio (REF-34): [`ref-34-ladera-derrumbe-v1.png`](referencias/ref-34-ladera-derrumbe-v1.png) | 2026-11-29 | Aprobada con nota: bloques sueltos, hielo negro, losas rotas y la roca grande al pie [✓ cap. 9–10]; la roca sale gris medio: en edición, bajarla al negro `#1A1C22` |
+| v1 | Vista desde arriba, cap. 11 (REF-52): [`ref-52-ladera-derrumbe-desde-arriba-v1.png`](referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png) | 2026-11-29 | Aprobada: el sendero estrecho a un lado, la roca grande con manchas oscuras y ningún cuerpo [✓ cap. 11] |

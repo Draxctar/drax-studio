@@ -47,4 +47,4 @@ an iron chain noose locked with two iron shackles, the chain trailing back acros
 *Shadow Slave*, de Guiltythree: caps. 6–7; datos del PDF §3. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-18): [`ref-18-lazo-cadena-v1.png`](referencias/ref-18-lazo-cadena-v1.png) | Aprobada (2026-11-29): lazo de cadena para el golpe `SUNNY-G07` [✓ cap. 6–7] |

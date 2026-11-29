@@ -8,7 +8,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
+| Referencia | **Fondo limpio de noche aprobado con nota** (REF-46, 2026-11-29): [`ref-46-montana-negra-v1.png`](referencias/ref-46-montana-negra-v1.png). Fija la silueta (ver §3). Es luna llena: no sirve para el cap. 10. No se ve la cordillera más baja: el establishing la tiene que enseñar. |
 | Establishing de noche con luna | **Generar.** Prioridad media (fija la silueta que se repite en todo el video). |
 
 ## 2. En la obra
@@ -17,7 +17,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 - El viento es muy fuerte [✓ cap. 2].
 
 ## 3. Geografía y distribución
-- Silueta fija [◇]: un pico principal afilado y algo torcido a la izquierda, con **tres dientes** menores en la cresta derecha; la cordillera queda mucho más baja a los dos lados.
+- Silueta fija [◇], la de la referencia REF-46: un pico principal afilado que se curva hacia la derecha como un cuerno, con **tres dientes** menores en la cresta derecha; la cordillera queda mucho más baja a los dos lados.
 - De abajo arriba [◇]: camino empedrado en la ladera → campamento (claro con roca saliente) → sendero de los peregrinos → cueva → sendero alto → explanada de la cumbre con el templo.
 - El templo es un punto diminuto en la cima que solo se ve en el plano del cap. 14 [◇].
 
@@ -97,3 +97,4 @@ the same lone jagged black mountain by day, crooked peak with three smaller teet
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio de noche (REF-46): `referencias/ref-46-montana-negra-v1.png` | 2026-11-29 | Aprobada con nota (luna llena: no vale para el cap. 10) |

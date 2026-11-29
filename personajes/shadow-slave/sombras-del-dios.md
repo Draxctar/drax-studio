@@ -200,4 +200,4 @@ No lleva hoja de vistas ni de expresiones: no tiene cuerpo ni cara.
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de forma | — | Pendiente |
+| v1 | Hoja de forma (REF-16): [`ref-16-sombras-del-dios-v1.png`](../../personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png) | 2026-11-29 | Aprobada con nota: la viñeta 1 ya tiene borde violeta, así que no vale para `SOMBRAS-F1` (sombras quietas sin violeta); los círculos de luna salen lavanda y en edición van a plata `#DDE6F0` |

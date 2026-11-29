@@ -77,7 +77,7 @@ an empty shallow rock shelter under a black stone overhang with icicles, a small
 
 **Fondo limpio · vista abajo (visión de Sunny)**
 ```
-a view from a high rock shelter at night down onto a flat snowy stone platform on a mountainside far below, dark snow-covered shapes scattered across it, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon, no people
+a view from a high rock shelter at night down onto the mountain camp far below: a snowy clearing under a black rock overhang on a bare black mountainside, its outer edge dropping into a bottomless black abyss, a cold dead fire pit in the middle, dark snow-covered shapes scattered across it, no trees or forests anywhere, only black rock and snow, seen with unnatural clarity in cold desaturated blue-grey tones with no light source, thin crescent moon, no people
 ```
 
 ## 10. Referencias
@@ -87,3 +87,5 @@ a view from a high rock shelter at night down onto a flat snowy stone platform o
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio · refugio (REF-32): [`ref-32-refugio-roca-v1.png`](referencias/ref-32-refugio-roca-v1.png) | 2026-11-29 | Aprobada: saliente con carámbanos, hoguera pequeña, piedras sueltas al borde, luna creciente fina [✓ cap. 10] |
+| v1 | Fondo limpio · vista abajo (REF-33) | 2026-11-29 | **Rehacer**: abajo sale una meseta redonda que no es el campamento (claro bajo la roca saliente, al borde del abismo [✓ cap. 3, 10]), faltan los bultos bajo la nieve y las laderas tienen bosques (la montaña no tiene árboles [◇]). El bloque de §9 ya está corregido |

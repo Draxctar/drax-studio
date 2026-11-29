@@ -113,4 +113,4 @@ character lineup sheet, five different background figures side by side, [descrip
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de grupo | — | Pendiente |
+| v1 | Hoja de grupo (REF-38): [`ref-38-esclavos-caravana-v1.png`](referencias/ref-38-esclavos-caravana-v1.png) | 2026-11-29 | Aprobada |

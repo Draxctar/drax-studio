@@ -41,4 +41,4 @@ Las bayas aplastadas en la mano y el jugo en la cantimplora no van aquí: son [S
 *Shadow Slave*, de Guiltythree: caps. 3, 8, 13. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-60): [`ref-60-bloodbane-v1.png`](referencias/ref-60-bloodbane-v1.png) | Aprobada con nota (2026-11-29): bayas carmesí en la nieve [✓ cap. 3]; el arbusto principal sale demasiado grande para los 30–40 cm de la ficha [◇]: usar las variantes pequeñas de la hoja |

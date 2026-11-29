@@ -867,7 +867,7 @@ Reglas de la guía: los primeros 2 s muestran el pico (un impacto o una mirada);
 ### 8. Animática para la revisión 2
 Sigue el orden de `produccion/flujo.md`: la revisión 2 va después del storyboard y del director de arte, y antes de gastar en video. **El montaje con video no empieza hasta que la revisión 2 esté anotada en `registro.md`.**
 1. **Imágenes:**
-   - Luis genera primero las hojas REF-01 a REF-56 y después **solo las imágenes** de los 154 planos. Las 86 fijas ya son definitivas.
+   - Luis genera primero las hojas REF-01 a REF-64 de `prompts.md` v3 y después **solo las imágenes** de los 154 planos. Las 86 fijas ya son definitivas.
    - Las 68 imágenes de los planos [VIDEO] son el primer cuadro del paso de imagen a video, así que no se pierde ninguna.
    - Ningún video se genera todavía.
 2. **Montaje (editor):**

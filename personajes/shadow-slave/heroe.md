@@ -402,5 +402,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (vestuario y arma no cuadran con la novela) |
-| v2 | Hoja de vistas fase 1 | — | Pendiente |
-| v3 | Hoja de expresiones | — | Pendiente |
+| v2 | Hoja de vistas fase 1 (REF-07): [`ref-07-heroe-f1-v1.png`](referencias/ref-07-heroe-f1-v1.png) | 2026-11-29 | Aprobada con nota: la túnica sale verde oliva; corregir el tono a verde bronce `#3E6F64` en la propia referencia antes de subirla |
+| v3 | Hoja de expresiones (REF-21): [`ref-21-heroe-expresiones-v1.png`](referencias/ref-21-heroe-expresiones-v1.png) | 2026-11-29 | Aprobada con nota (el mismo verde oliva) |
+| — | Hojas de vistas fase 2 (REF-08) y fase 3 (REF-09) | — | Pendientes (no venían en el PDF de Luis) |

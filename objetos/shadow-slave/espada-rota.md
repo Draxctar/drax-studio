@@ -29,7 +29,7 @@ Mostrar el golpe; que Sunny la conserve.
 ## 8. Bloques de prompt para Higgsfield
 **Hoja de objeto**
 ```
-prop design sheet, a broken short sword snapped a hand's length above the bronze crossguard, jagged bright break edge, cord-wrapped grip and round bronze pommel, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, the same plain imperial short sword as the approved reference, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel, snapped a hand's length above the crossguard, jagged bright break edge, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 **Fragmento para planos** (el remate, siempre fuera de cuadro)
 ```
@@ -44,4 +44,4 @@ a broken imperial short sword snapped a hand's length above the bronze crossguar
 *Shadow Slave*, de Guiltythree: cap. 8; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-56) | **Rehacer** (2026-11-29): la guarda sale curva y no casa con la recta de la espada imperial (REF-55), y el muñón es demasiado largo (debe romperse a un palmo de la guarda [◇]). El bloque de §8 ya está corregido |

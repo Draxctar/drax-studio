@@ -62,4 +62,4 @@ heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a
 *Shadow Slave*, de Guiltythree: caps. 2–6; datos del PDF §3. Webcomic oficial (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-17): [`ref-17-grilletes-cadena-v1.png`](referencias/ref-17-grilletes-cadena-v1.png) | Aprobada (2026-11-29): grilletes de hierro y cadena principal [✓ cap. 2–3] |

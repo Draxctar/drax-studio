@@ -42,4 +42,4 @@ a small silver hand bell held between his fingers
 *Shadow Slave*, de Guiltythree: caps. 8, 13–14; datos del PDF §4. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-19): [`ref-19-campana-plata-v1.png`](referencias/ref-19-campana-plata-v1.png) | Aprobada con nota (2026-11-29): la campana de plata vale [✓ cap. 8]; la mano y la manga negra bordada del panel no son de Sunny: no usarlas como referencia de personaje |

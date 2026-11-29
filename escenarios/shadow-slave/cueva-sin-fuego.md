@@ -83,3 +83,5 @@ a completely dark small rock cave, only a narrow vertical crack of faint dark bl
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio · visión de Sunny (REF-31): [`ref-31-cueva-sin-fuego-vision-v1.png`](referencias/ref-31-cueva-sin-fuego-vision-v1.png) | 2026-11-29 | Aprobada con nota: la grieta de entrada y el azul gris desaturado están bien; la cueva parece mayor que 4 × 3 m [◇]: encuadrar cerrado para que se sienta pequeña [✓ cap. 12] |
+| v1 | Fondo limpio · negro de Héroe (REF-50): [`ref-50-cueva-sin-fuego-negro-v1.png`](referencias/ref-50-cueva-sin-fuego-negro-v1.png) | 2026-11-29 | Aprobada: negro total con un filo mínimo de luz en la grieta |

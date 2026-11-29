@@ -162,4 +162,4 @@ character turnaround sheet, single character only, [descripción completa fase 1
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas fase 1 | — | Pendiente |
+| v1 | Hoja de vistas fase 1, a caballo (REF-35): [`ref-35-veterano-latigo-v1.png`](referencias/ref-35-veterano-latigo-v1.png) | 2026-11-29 | Aprobada (el verde de la túnica y de la manta sale oliva: corregir a `#3E6F64` en edición, como el de Héroe) |

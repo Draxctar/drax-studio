@@ -135,4 +135,4 @@ character lineup sheet, three different imperial soldiers side by side, [descrip
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de grupo | — | Pendiente |
+| v1 | Hoja de grupo (REF-37): [`ref-37-soldados-imperiales-v1.png`](referencias/ref-37-soldados-imperiales-v1.png) | 2026-11-29 | Aprobada con nota: las lanzas no llevan la tira verde (en los planos, pegar el fragmento de [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md)); el verde sale oliva (corregir a `#3E6F64`); las capas pardas con capucha valen [◇] |

@@ -47,4 +47,4 @@ Sunny (caps. 8–9): `, in a plain leather scabbard at his hip`. Shifty (caps. 9
 *Shadow Slave*, de Guiltythree: caps. 2, 9; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v1 | Hoja de objeto (REF-55): [`ref-55-espada-corta-imperial-v1.png`](referencias/ref-55-espada-corta-imperial-v1.png) | Aprobada (2026-11-29): espada corta recta, guarda de bronce recta, empuñadura con cordel y pomo redondo [◇]. Es la base de la espada rota |

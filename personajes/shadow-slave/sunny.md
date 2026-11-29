@@ -525,7 +525,8 @@ Al pegar, sustituir `[descripción completa fase N]` y `[cuerpo y cara]` por el 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (vale como referencia de cara y pelo; el vestuario no cuadra con la novela) |
-| v2 | Hoja de vistas fase 1 | — | Pendiente |
-| v3 | Hoja de vistas fase 3 | — | Pendiente |
-| v4 | Hoja de vistas fase 4 | — | Pendiente |
-| v5 | Hoja de expresiones | — | Pendiente |
+| v2 | Hoja de vistas fase 1 (REF-03): [`ref-03-sunny-f1-v1.png`](referencias/ref-03-sunny-f1-v1.png) | 2026-11-29 | Aprobada |
+| v3 | Hoja de vistas fase 3 (REF-05): [`ref-05-sunny-f3-v1.png`](referencias/ref-05-sunny-f3-v1.png) | 2026-11-29 | Aprobada |
+| v4 | Hoja de vistas fase 4 (REF-14): [`ref-14-sunny-f4-v1.png`](referencias/ref-14-sunny-f4-v1.png) | 2026-11-29 | Aprobada con nota: se guarda **espejada**, porque la original apretaba el lado derecho y las costillas rotas son las izquierdas [✓ datos finales] |
+| v5 | Hoja de expresiones (REF-20): [`ref-20-sunny-expresiones-v1.png`](referencias/ref-20-sunny-expresiones-v1.png) | 2026-11-29 | Aprobada |
+| — | Hojas de vistas fase 0 (REF-42) y fase 2 (REF-04) | — | Pendientes (no venían en el PDF de Luis) |

@@ -72,32 +72,32 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Establishing · A · llegada de tarde**
 ```
-a narrow, flat, ancient pilgrims' path carved smoothly into the black rock of a jagged mountain, barely wide enough for two people, winding upward in long curves like the tail of a sleeping dragon, patches of snow covering it, a sheer drop on one side, grey afternoon light, strong wind, three small figures on it
+a narrow, flat, ancient pilgrims' path carved smoothly into the black rock of a jagged mountain, barely wide enough for two people, winding upward in long curves like the tail of a sleeping dragon, patches of snow covering it, a sheer drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light, strong wind, three small figures on it
 ```
 
 **Establishing · B · atardecer (cap. 12)** (el sol ya no se ve; la puesta llega después [✓ cap. 12])
 ```
-a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it
+a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it
 ```
 
 **Establishing · C · sendero bajo la luna**
 ```
-a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above
+a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above
 ```
 
 **Fondo limpio · A**
 ```
-an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, grey afternoon light, no people
+an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, grey afternoon light, no people
 ```
 
 **Fondo limpio · B**
 ```
-an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows, no people
+an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, the last cold blue light fading from the sky, no sun, deepening shadows, no people
 ```
 
 **Fondo limpio · C**
 ```
-an empty narrow flat path carved into black rock at night, open sky on one side, a pale bright moon, long hard shadows, still air, no people
+an empty narrow flat path carved into black rock at night, open sky on one side, the outer edge a smooth worn rounded lip flush with the path with no raised curb, no parapet and no railing, one continuous carved rock surface with no paving slabs, no trees or bushes, a pale bright moon, long hard shadows, still air, no people
 ```
 
 ## 10. Referencias
@@ -108,3 +108,4 @@ an empty narrow flat path carved into black rock at night, open sky on one side,
 |---|---|---|---|
 | v1 | Establishing A | — | Pendiente |
 | v2 | Establishing C | — | Pendiente |
+| v1 | Fondos limpios A (REF-28) y C (REF-30) | 2026-11-29 | **Rehacer los dos**: el borde lleva un bordillo alto de piedra que se lee como pretil (borde liso y sin pretil [◇]; plano y tallado [✓ cap. 11]), el suelo parece de losas y hay arbustos secos en la pared. Curvas, roca negra, luz y luna están bien. Los seis bloques de §9 ya están corregidos |

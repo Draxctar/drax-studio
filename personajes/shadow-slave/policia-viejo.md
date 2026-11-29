@@ -110,4 +110,4 @@ character turnaround sheet, single character only, [descripción completa], fron
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas | — | Pendiente |
+| v1 | Hoja de vistas (REF-39): [`ref-39-policia-viejo-v1.png`](referencias/ref-39-policia-viejo-v1.png) | 2026-11-29 | Aprobada (el uniforme sale casi negro; en edición se puede subir hacia el azul noche `#1E2A3A`) |

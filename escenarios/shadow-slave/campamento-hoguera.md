@@ -114,7 +114,7 @@ the same mountain camp at night after a massacre, the great bonfire still burnin
 
 **Fondo limpio · tras la masacre**
 ```
-the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows, no people
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows, no people
 ```
 
 **Tizón**
@@ -129,3 +129,5 @@ a thick burning branch pulled from a bonfire, glowing embers and a short flame a
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], bayas junto a la pared [✓ cap. 3] y luna del lado del abismo |
+| v1 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: hay manchas rojas de sangre en la nieve y en los bancos (no se enseña nada gráfico, y el rojo saturado es solo de las bayas), y faltan los bultos en silueta. El resto vale. El bloque de §9 ya está corregido |

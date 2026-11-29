@@ -122,3 +122,6 @@ a single block of polished black marble as wide as a bed, dry and spotless, worn
 |---|---|---|---|
 | v1 | Establishing exterior | — | Pendiente |
 | v2 | Establishing interior | — | Pendiente |
+| v1 | Exterior (REF-10): [`ref-10-templo-cima-exterior-v1.png`](referencias/ref-10-templo-cima-exterior-v1.png) | 2026-11-29 | Aprobada: ocho columnas de mármol negro, frontón con relieves, puertas rotas hacia dentro y escalinata con huesos [✓ cap. 14] |
+| v1 | Interior (REF-11): [`ref-11-templo-cima-interior-v1.png`](referencias/ref-11-templo-cima-interior-v1.png) | 2026-11-29 | Aprobada con nota: el salón sale redondo y los cinco círculos de luna repartidos, no en fila hacia el altar [◇]. Vale; en los planos del Rey avanzando, encadenar los círculos que queden en su camino |
+| v1 | Detalle del altar (REF-51): [`ref-51-templo-cima-altar-v1.png`](referencias/ref-51-templo-cima-altar-v1.png) | 2026-11-29 | Aprobada con nota: altar de un bloque, seco y limpio [✓]; hay que borrar en edición el anillo de luz que lo rodea (se lee como círculo mágico, y el altar queda fuera de los círculos de luna) |

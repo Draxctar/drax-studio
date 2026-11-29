@@ -8,7 +8,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia aprobada | **Ninguna.** La ficha anterior (piel gris pálida, manos huesudas, larvas en el cap. 5) contradecía la novela. |
+| Referencia aprobada | **Hoja de detalle de cabeza** (REF-02, 2026-11-29): [`ref-02-rey-de-la-montana-cabeza-v1.png`](referencias/ref-02-rey-de-la-montana-cabeza-v1.png). La hoja de vistas v1 (REF-01) se rehace: ver §18. La ficha anterior (piel gris pálida, manos huesudas, larvas en el cap. 5) contradecía la novela. |
 | Hoja de vistas (fase 2, desplegado) | **Generar.** **Prioridad 1 de todo el video.** |
 | Hoja de detalle de cabeza (cinco ojos, boca) | **Generar.** Prioridad alta. |
 | Fase 1 (bulto de nieve) y fase 4 (muerte en tinta) | Se sacan de la hoja de vistas con su bloque. |
@@ -385,7 +385,7 @@ the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-gr
 
 **Hoja de vistas · fase 2** (sin cadena, para que sirva a todas las fases)
 ```
-creature turnaround sheet, single creature only, [descripción completa fase 2], front view, three-quarter view, side view and back view, full body, a small plain human silhouette beside it for scale at less than half its height, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+creature turnaround sheet, single creature only, [descripción completa fase 2], front view, three-quarter view, side view and back view, full body, strongly hunched forward with a tall hump between the shoulders, each long upper arm bending at three separate elbow joints like an insect leg, short thick legs only a third of its total height, a plain human silhouette beside it for scale, the creature exactly two and a half times as tall as the human, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 **Hoja de detalle de cabeza** (en lugar de hoja de expresiones)
@@ -400,5 +400,5 @@ creature head detail sheet, single creature only, the Mountain King's head: broa
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 | Hoja de vistas fase 2 | — | Pendiente |
-| v2 | Hoja de detalle de cabeza | — | Pendiente |
+| v1 | Hoja de vistas fase 2 (REF-01) | 2026-11-29 | **Rehacer.** Ojos, pelaje, garras, manos, gusanos y babas están bien; usar esta imagen como referencia de imagen al rehacerla. Falla: (1) la escala, porque la silueta humana llega a un tercio y el Rey sale de unos 5 m (son 4 m, 2,5 Sunnys [✓ cap. 4]); (2) los brazos superiores tienen un solo codo ("muchas articulaciones" [✓ cap. 4]; tres codos [◇]); (3) no hay joroba y está casi erguido (torso encorvado [✓ cap. 4]; joroba [◇]). El bloque de §17 ya está corregido |
+| v1 | Hoja de detalle de cabeza (REF-02): `referencias/ref-02-rey-de-la-montana-cabeza-v1.png` | 2026-11-29 | Aprobada |

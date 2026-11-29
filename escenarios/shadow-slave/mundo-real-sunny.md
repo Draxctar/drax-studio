@@ -8,7 +8,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
+| Referencia | **A · parque aprobado** (REF-43, 2026-11-29): [`ref-43-mundo-real-sunny-parque-v1.png`](referencias/ref-43-mundo-real-sunny-parque-v1.png). **C · sala blindada aprobada con nota** (REF-44, 2026-11-29): [`ref-44-mundo-real-sunny-sala-blindada-v1.png`](referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png); el gris tira a lavanda: en edición, llevarlo al acero `#4A5560`. B · vestíbulo: sin referencia. |
 | Establishing shots (3 zonas) | **Generar** si el gancho queda en el montaje. Prioridad media. |
 
 ## 2. En la obra
@@ -105,3 +105,5 @@ an empty underground armored room with steel-plated walls, a round vault door, a
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing A y C | — | Pendiente |
+| v1 | Fondo limpio A · parque (REF-43): `referencias/ref-43-mundo-real-sunny-parque-v1.png` | 2026-11-29 | Aprobada |
+| v1 | Fondo limpio C · sala blindada (REF-44): `referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png` | 2026-11-29 | Aprobada con nota (quitar el lavanda en edición) |

@@ -60,12 +60,12 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Establishing**
 ```
-an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing, old half-fallen stone markers at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side
+an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, large irregular worn flagstones, plain weathered half-fallen stone markers without carvings at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side
 ```
 
 **Fondo limpio**
 ```
-an empty ancient snow-covered cobblestone road on a black mountainside at night, a sheer black rock wall on one side and a bottomless black abyss on the other, old stone markers at the edge, wind-blown snow, bright moonlight from the abyss side, no people
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
 ```
 
 ## 10. Referencias
@@ -75,3 +75,4 @@ an empty ancient snow-covered cobblestone road on a black mountainside at night,
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
+| v1 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: pretil de piedra a todo lo largo del borde (el borde va sin pretil [✓ cap. 2]); pared y abismo cambiados de lado; adoquines pequeños en vez de losas grandes; mojones con símbolos tallados. El bloque de §9 ya está corregido |
