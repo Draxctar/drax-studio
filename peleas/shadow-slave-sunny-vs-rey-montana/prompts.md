@@ -1,27 +1,12 @@
 # Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v6 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v7 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
-## Lo que falta generar
-
-**1 hoja por rehacer.** Las otras 63 ya están aprobadas (lista en «Estado de las hojas», abajo).
-
-> **Usa este prompt nuevo:** la ficha ya pide la docena de bultos alargados en silueta que faltaban en la v5.
-
-### REF-49 · Campamento · tras la masacre
-- **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio · tras la masacre»`.
-- **Adjuntar como referencia de imagen:** ninguna.
-- **La usan:** `BF-P10`, `BR-P1`, `BR-P8`.
-
-```
-the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, a dozen long low dark mounds the size of a lying person half buried in the snow, scattered across the whole platform and clustered at the edges of the firelight, each one a clear dark silhouette against the lit snow, shapeless with nothing showing, the high end of the clearing empty where a cart stood, deep shadows, no people
-```
-
-### Siguiente: generar las imágenes de los planos, empezando por un bloque completo para la animática
+## Siguiente: generar las imágenes de los planos, empezando por un bloque completo para la animática
 
 **Recomendado: Bloque A · El Rey cae (cap. 4), planos N.º 15 a 24** (10 planos, 32 s: 6 [VIDEO] y 4 [IMAGEN FIJA]). Por qué este:
 
-- Todas sus hojas están aprobadas (REF-01, REF-02, REF-03, REF-12, REF-15, REF-17, REF-20, REF-36, REF-37, REF-38); ningún plano espera a la REF-49.
+- Usa estas hojas, todas aprobadas: REF-01, REF-02, REF-03, REF-12, REF-15, REF-17, REF-20, REF-36, REF-37, REF-38.
 - Es la primera aparición del Rey con la hoja nueva (REF-01 v5): si la escala, los codos y la joroba aguantan en un plano real, el resto de la pelea va sobre seguro.
 - Mezcla de todo lo que tiene la pelea: plano general del campamento, primeros planos del Rey y de Sunny, multitud de prisioneros y soldados, y una muerte en silueta (`BA-P9`) para comprobar que el filtro la deja pasar.
 - Es un tramo corto, que basta para que el editor monte una animática de prueba con voz provisional antes de la revisión 2.
@@ -30,9 +15,9 @@ Solo la imagen fija de cada plano (bloque **Imagen**). Los clips de video de los
 
 ## Estado de las hojas
 
-Revisión del director de arte de la tanda v5 (29 nov 2026): **63 aprobadas** y **1 por rehacer** (arriba), de 64. No queda ninguna sin generar. Las notas de las que van «con nota» están en cada ficha.
+Revisión del director de arte de la tanda v6 (29 nov 2026): **64 de 64 aprobadas**. No queda ninguna por rehacer ni por generar. Las notas de las que van «con nota» están en cada ficha.
 
-### Aprobadas (63) · adjuntar este archivo, no volver a generar
+### Aprobadas (64) · adjuntar este archivo, no volver a generar
 
 | Hoja | Qué es | Archivo |
 |---|---|---|
@@ -84,6 +69,7 @@ Revisión del director de arte de la tanda v5 (29 nov 2026): **63 aprobadas** y 
 | REF-46 · con nota | Montaña negra | `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png` |
 | REF-47 | Montaña negra · de día (caps. 8–9) | `escenarios/shadow-slave/referencias/ref-47-montana-negra-dia-v3.png` |
 | REF-48 · con nota | Vacío de la evaluación | `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png` |
+| REF-49 · con nota | Campamento · tras la masacre | `escenarios/shadow-slave/referencias/ref-49-campamento-hoguera-tras-masacre-v6.png` |
 | REF-50 | Cueva sin fuego · sin visión (negro de Héroe) | `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png` |
 | REF-51 · con nota | Templo · detalle del altar | `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png` |
 | REF-52 | Ladera del derrumbe · vista desde arriba (cap. 11) | `escenarios/shadow-slave/referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png` |
@@ -100,7 +86,7 @@ Revisión del director de arte de la tanda v5 (29 nov 2026): **63 aprobadas** y 
 | REF-63 | Erudito (Scholar) · hoja de expresiones | `personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png` |
 | REF-64 | Shifty · hoja de expresiones | `personajes/shadow-slave/referencias/ref-64-shifty-expresiones-v1.png` |
 
-Planos con todas sus hojas ya aprobadas: **149** de 152 que llevan hojas.
+Planos con todas sus hojas ya aprobadas: **152** de 152 que llevan hojas.
 
 ## Resumen
 
@@ -624,7 +610,7 @@ an endless black void filled with countless stars connected by thin threads of s
 
 #### REF-49 · Campamento · tras la masacre
 - **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio · tras la masacre»`
-- **Estado:** **por rehacer** (prompt nuevo en «Lo que falta generar»; no adjuntar la v1 ni la v3 como hoja buena).
+- **Estado:** **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-49-campamento-hoguera-tras-masacre-v6.png`.
 - **La usan:** `BF-P10`, `BR-P1`, `BR-P8` (3 planos)
 
 ```
@@ -783,7 +769,7 @@ Cada plano: etiqueta, hojas que adjuntar, bloques copiados, nota 9:16 si va en v
 
 ### N.º 1 · `sunny-rey-B0-P1` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **aprobada** → `personajes/shadow-slave/referencias/ref-42-sunny-f0-v3.png`.
   - REF-43 (Mundo real · A, parque): **aprobada** → `escenarios/shadow-slave/referencias/ref-43-mundo-real-sunny-parque-v1.png`.
@@ -802,7 +788,7 @@ Medium shot, eye level, static: Sunny sitting hunched on a rusty peeling bench f
 
 ### N.º 2 · `sunny-rey-B0-P2` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **aprobada** → `personajes/shadow-slave/referencias/ref-42-sunny-f0-v3.png`.
   - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
@@ -821,7 +807,7 @@ Wide high-angle shot from above: Sunny strapped by padded straps on his wrists a
 
 ### N.º 3 · `sunny-rey-B0-P3` · 8 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-39 (Policía viejo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-39-policia-viejo-v1.png`.
   - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
@@ -839,7 +825,7 @@ Close-up, eye level: the old police officer glancing at the steel wristwatch on 
 
 ### N.º 4 · `sunny-rey-B0-P4` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-42 (Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)): **aprobada** → `personajes/shadow-slave/referencias/ref-42-sunny-f0-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -857,7 +843,7 @@ Close-up, eye level: Sunny strapped into the chair, eyes closed, falling asleep,
 
 ### N.º 5 · `sunny-rey-B0-P5` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar:** ninguna.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo).
 - **Narración / diálogo (storyboard):** H0.
@@ -876,7 +862,7 @@ Pure black frame, faint ancient runes barely visible in the center of the darkne
 
 ### N.º 6 · `sunny-rey-BL-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-45 (Camino empedrado): **aprobada** → `escenarios/shadow-slave/referencias/ref-45-camino-empedrado-v5.png`.
@@ -894,7 +880,7 @@ Detail shot, high angle, static: dark ink-like droplets falling onto the snow of
 
 ### N.º 7 · `sunny-rey-BL-P2` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (5 de 5 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -915,7 +901,7 @@ Medium shot framed from the knees up, side view: Sunny walking in a chained line
 
 ### N.º 8 · `sunny-rey-BL-P3` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (10 de 10 aprobadas):
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
@@ -940,7 +926,7 @@ Wide high-angle shot: the caravan climbing the black mountain at night, dozens o
 
 ### N.º 9 · `sunny-rey-BL-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -958,7 +944,7 @@ Close-up, eye level: Sunny staring at glowing runes hanging in the air in front 
 
 ### N.º 10 · `sunny-rey-BL-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
   - REF-58 (Objeto · látigo del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-58-latigo-veterano-v3.png`.
@@ -979,7 +965,7 @@ The veteran raises the whip high and snaps it down out of frame in one fast moti
 
 ### N.º 11 · `sunny-rey-BL-P6` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (5 de 5 aprobadas):
   - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
   - REF-40 (Caballo blanco de Héroe · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-40-caballo-blanco-heroe-v1.png`.
@@ -999,7 +985,7 @@ Medium shot, eye level: Hero on his white horse leaning down to offer his leathe
 
 ### N.º 12 · `sunny-rey-BL-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (6 de 6 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1020,7 +1006,7 @@ Wide shot, eye level: the camp at night under the overhanging rock, a great bonf
 
 ### N.º 13 · `sunny-rey-BL-P8` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -1038,7 +1024,7 @@ Extreme close-up of Sunny's eyes, eye level: a wary, calculating stare, somethin
 
 ### N.º 14 · `sunny-rey-BL-P9` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Visión de huesos».
@@ -1057,7 +1043,7 @@ Wide high-angle shot, static: the vision, the same camp clearing seen empty. Set
 
 ### N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (6 de 6 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1078,7 +1064,7 @@ Wide shot, eye level, static: calm before the attack, the bonfire, prisoners hud
 
 ### N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
@@ -1098,7 +1084,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 ### N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -1114,7 +1100,7 @@ Wide shot, low angle, static: a mound of dirty snow the size of a mounted rider 
 
 ### N.º 18 · `sunny-rey-BA-P4` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1135,7 +1121,7 @@ Five milky eyes open one after another in the mound, snow crumbling off the fur 
 
 ### N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -1154,7 +1140,7 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
 
 ### N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1176,7 +1162,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 
 ### N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -1198,7 +1184,7 @@ Sunny dives sideways, the claw falls in a single frame with a smear, one black a
 
 ### N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1216,7 +1202,7 @@ Wide shot, eye level, static: the camp in chaos, the monster in the background, 
 
 ### N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -1236,7 +1222,7 @@ The dark figure convulses and swells in silhouette, bone spikes push up along th
 
 ### N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -1258,7 +1244,7 @@ Close-up, eye level: Sunny not frozen, coldly reading the stunned larva in front
 
 ### N.º 25 · `sunny-rey-BB-P1` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1279,7 +1265,7 @@ The larva rises slowly from the snow, head hanging, joints clicking, the chain b
 
 ### N.º 26 · `sunny-rey-BB-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1300,7 +1286,7 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
 
 ### N.º 27 · `sunny-rey-BB-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1321,7 +1307,7 @@ Sunny loops the short chain over the larva's head and spins to put his back agai
 
 ### N.º 28 · `sunny-rey-BB-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1342,7 +1328,7 @@ Sunny bends sharply forward, the larva arches over his back, the chain snaps tau
 
 ### N.º 29 · `sunny-rey-BB-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -1363,7 +1349,7 @@ Sunny holds still with clenched teeth, trembling with effort; out of focus behin
 
 ### N.º 30 · `sunny-rey-BB-P6` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1380,7 +1366,7 @@ Wide shot, eye level, static: Sunny on his knees, the larva motionless in shadow
 
 ### N.º 31 · `sunny-rey-BB-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -1401,7 +1387,7 @@ Detail shot, high angle: only Sunny's hands trembling in the iron shackles, knuc
 
 ### N.º 32 · `sunny-rey-BC-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -1421,7 +1407,7 @@ Four dark shapes twist and rise in silhouette against the fire, spikes and claws
 
 ### N.º 33 · `sunny-rey-BC-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1442,7 +1428,7 @@ Shifty mutters a frantic prayer and stumbles back onto his backside, the larva c
 
 ### N.º 34 · `sunny-rey-BC-P3` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `LARVA-G01`; efectos `FX-02` (Smear), `FX-03` (Líneas de velocidad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
@@ -1461,7 +1447,7 @@ The larva springs forward claws first toward the camera, smear and speed lines; 
 
 ### N.º 35 · `sunny-rey-BC-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1482,7 +1468,7 @@ Hero blurs into frame and cuts once, a smear along the blade, one black and whit
 
 ### N.º 36 · `sunny-rey-BC-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -1503,7 +1489,7 @@ Hero flows through the larvae like a dance, three fast strokes in silhouette aga
 
 ### N.º 37 · `sunny-rey-BC-P6` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (6 de 6 aprobadas):
   - REF-07 (Héroe · hoja de vistas, fase 1 (HEROE-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-07-heroe-f1-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1523,7 +1509,7 @@ Wide shot, slight low angle, static: Hero standing among fallen larvae lying in 
 
 ### N.º 38 · `sunny-rey-BC-P7` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -1543,7 +1529,7 @@ The small iron key spins through the air and Sunny's hand snaps shut around it; 
 
 ### N.º 39 · `sunny-rey-BC-P8` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -1566,7 +1552,7 @@ His shaking fingers miss the keyhole twice, then the key turns and the shackle s
 
 ### N.º 40 · `sunny-rey-BC-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
@@ -1591,7 +1577,7 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
 
 ### N.º 41 · `sunny-rey-BD-P1` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
@@ -1612,7 +1598,7 @@ Arrows and spear points glance off the monster's fur as it sweeps through the so
 
 ### N.º 42 · `sunny-rey-BD-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1632,7 +1618,7 @@ The huge head lowers toward the camera, drool stretching in strings, the mouth o
 
 ### N.º 43 · `sunny-rey-BD-P3` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
@@ -1653,7 +1639,7 @@ The short grey hand closes on the spearman and flings him over the cliff edge in
 
 ### N.º 44 · `sunny-rey-BD-P4` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1671,7 +1657,7 @@ Wide shot, eye level, static: the platform with fallen figures in shadow, the mo
 
 ### N.º 45 · `sunny-rey-BD-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -1693,7 +1679,7 @@ Hero runs in and slashes at the monster, a smear along the blade; the camera tra
 
 ### N.º 46 · `sunny-rey-BD-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
@@ -1714,7 +1700,7 @@ The blade skids along the matted fur and slides off without a scratch, no sparks
 
 ### N.º 47 · `sunny-rey-BD-P7` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -1732,7 +1718,7 @@ Extreme close-up of Sunny's eyes, eye level: searching for another way out. Char
 
 ### N.º 48 · `sunny-rey-BD-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -1749,7 +1735,7 @@ Wide point-of-view shot, eye level: the heavy cart parked sideways at the high e
 
 ### N.º 49 · `sunny-rey-BD-P9` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -1772,7 +1758,7 @@ Medium shot and reverse shot, eye level: Hero meeting Sunny's eyes across the fi
 
 ### N.º 50 · `sunny-rey-BE-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
@@ -1793,7 +1779,7 @@ Two pairs of hands grip the rope handles and wrench the wooden wedges out from u
 
 ### N.º 51 · `sunny-rey-BE-P2` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
@@ -1813,7 +1799,7 @@ Both men strain against the cart, it creaks and barely moves; static camera. Kee
 
 ### N.º 52 · `sunny-rey-BE-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -1834,7 +1820,7 @@ Sunny's hands turn the key in a shackle on a motionless wrist in shadow and the 
 
 ### N.º 53 · `sunny-rey-BE-P4` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -1855,7 +1841,7 @@ He snaps the two shackles shut around the links of the broken chain end, forming
 
 ### N.º 54 · `sunny-rey-BE-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -1876,7 +1862,7 @@ Hero ducks between the swinging arms and rolls across the snow, claws slicing th
 
 ### N.º 55 · `sunny-rey-BE-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1895,7 +1881,7 @@ A sweeping arm knocks Hero through the air, he twists and lands on his feet in a
 
 ### N.º 56 · `sunny-rey-BE-P7` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -1916,7 +1902,7 @@ Hero yanks the burning brand from the fire and hurls it, shouting, the brand spi
 
 ### N.º 57 · `sunny-rey-BE-P8` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1936,7 +1922,7 @@ The head snaps toward the sound before the body moves, the five milky eyes stay 
 
 ### N.º 58 · `sunny-rey-BE-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -1957,7 +1943,7 @@ Sunny whirls the chain noose over his head faster and faster, the links whistlin
 
 ### N.º 59 · `sunny-rey-BE-P10` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1977,7 +1963,7 @@ The noose sails through the air in a long arc, the monster steps back at the las
 
 ### N.º 60 · `sunny-rey-BE-P11` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
@@ -1997,7 +1983,7 @@ The loop drops over the neck and cinches tight, the chain snaps taut and vibrate
 
 ### N.º 61 · `sunny-rey-BE-P12` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (5 de 5 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
@@ -2022,7 +2008,7 @@ The monster scrapes at the chain with its long claws and cannot grip it, the car
 
 ### N.º 62 · `sunny-rey-BF-P1` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
@@ -2041,7 +2027,7 @@ The heavy wheels creak and turn a few centimeters at a time, snow packing under 
 
 ### N.º 63 · `sunny-rey-BF-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2061,7 +2047,7 @@ Hero charges and slams into the leg, snow bursts, the monster staggers; speed li
 
 ### N.º 64 · `sunny-rey-BF-P3` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
@@ -2080,7 +2066,7 @@ The rear wheels slip over the edge and the cart tips back and rocks, balanced ov
 
 ### N.º 65 · `sunny-rey-BF-P4` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
@@ -2100,7 +2086,7 @@ The cart lurches and both men lose their footing and fall into the snow beside i
 
 ### N.º 66 · `sunny-rey-BF-P5` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2118,7 +2104,7 @@ Close-up, low angle: Sunny alone pressing his shoulder against the wood of the c
 
 ### N.º 67 · `sunny-rey-BF-P6` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** golpes/poderes `SUNNY-G08`; efectos `FX-01` (Impact frame); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
@@ -2137,7 +2123,7 @@ The rear wheel rolls over the edge and the whole cart tips past the point of bal
 
 ### N.º 68 · `sunny-rey-BF-P7` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
@@ -2156,7 +2142,7 @@ The cart tumbles into the dark void, the chain whipping after it, splinters brea
 
 ### N.º 69 · `sunny-rey-BF-P8` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2176,7 +2162,7 @@ The head snaps toward the sound, the five milky eyes stay fixed; quick reframe w
 
 ### N.º 70 · `sunny-rey-BF-P9` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
@@ -2195,13 +2181,13 @@ The chain snaps taut and yanks the monster off its feet and over the edge, rock 
 
 ### N.º 71 · `sunny-rey-BF-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar** (4 de 5 aprobadas):
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (5 de 5 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
-  - REF-49 (Campamento · tras la masacre): **por rehacer** (prompt nuevo en «Lo que falta generar»; no adjuntar la v1 ni la v3 como hoja buena).
+  - REF-49 (Campamento · tras la masacre): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-49-campamento-hoguera-tras-masacre-v6.png`.
 - **Bloques copiados:** fases `SUNNY-F2`, `HEROE-F2`, `SHIFTY-F2`, `ERUDITO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** H1, N10 (inicio).
 - **Duración:** 4 s.
@@ -2215,7 +2201,7 @@ Wide shot, eye level, static: the four survivors at the edge, framed from the kn
 
 ### N.º 72 · `sunny-rey-BF-P11` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2236,9 +2222,9 @@ Close-up, eye level: Sunny waiting for a message that does not come, empty air i
 
 ### N.º 73 · `sunny-rey-BR-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar** (2 de 3 aprobadas):
-  - REF-49 (Campamento · tras la masacre): **por rehacer** (prompt nuevo en «Lo que falta generar»; no adjuntar la v1 ni la v3 como hoja buena).
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-49 (Campamento · tras la masacre): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-49-campamento-hoguera-tras-masacre-v6.png`.
   - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
   - REF-56 (Objeto · espada rota del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-56-espada-rota-v5.png`.
 - **Bloques copiados:** fases `VETERANO-F2`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `objetos/shadow-slave/espada-rota.md` «Fragmento para planos».
@@ -2253,7 +2239,7 @@ Wide shot, eye level, static: the platform after the attack, still shapes out of
 
 ### N.º 74 · `sunny-rey-BR-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2271,7 +2257,7 @@ Close-up, eye level: Sunny holding the broken sword fragment, deciding. Characte
 
 ### N.º 75 · `sunny-rey-BR-P3` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2289,7 +2275,7 @@ Close-up, eye level: only Sunny's cold empty face, the act out of frame, the bla
 
 ### N.º 76 · `sunny-rey-BR-P4` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
@@ -2306,7 +2292,7 @@ Medium shot, eye level: glowing runes hanging in the air in front of Sunny. Char
 
 ### N.º 77 · `sunny-rey-BR-P5` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
@@ -2327,7 +2313,7 @@ Silver motes gather in the open palm and form the small bell, it rests a moment 
 
 ### N.º 78 · `sunny-rey-BR-P6` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-06 (Objeto · capa de piel y botas del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png`.
@@ -2350,7 +2336,7 @@ Sunny swings the heavy fur cloak over his shoulders, it settles too big around h
 
 ### N.º 79 · `sunny-rey-BR-P7` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
@@ -2367,9 +2353,9 @@ Medium shot, eye level: Sunny from behind, crouched beside the soldiers' leather
 
 ### N.º 80 · `sunny-rey-BR-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
-- **Referencias que adjuntar** (7 de 8 aprobadas):
-  - REF-49 (Campamento · tras la masacre): **por rehacer** (prompt nuevo en «Lo que falta generar»; no adjuntar la v1 ni la v3 como hoja buena).
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Referencias que adjuntar** (8 de 8 aprobadas):
+  - REF-49 (Campamento · tras la masacre): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-49-campamento-hoguera-tras-masacre-v6.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
@@ -2389,7 +2375,7 @@ Wide shot, eye level: nobody sleeps, Hero sharpening his short sword with a whet
 
 ### N.º 81 · `sunny-rey-BR-P9` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (6 de 6 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
@@ -2409,7 +2395,7 @@ Wide shot, high angle: at dawn the four climbing on foot up an icy unstable slop
 
 ### N.º 82 · `sunny-rey-BR-P10` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-55 (Objeto · espada corta imperial (la de Sunny, caps. 8–9)): **aprobada** → `objetos/shadow-slave/referencias/ref-55-espada-corta-imperial-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2430,7 +2416,7 @@ Detail shot, eye level: Sunny's hand laying the short sword down on a rock, too 
 
 ### N.º 83 · `sunny-rey-BG-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (5 de 5 aprobadas):
   - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2449,7 +2435,7 @@ Wide shot, eye level, static: night in the rock shelter, a small fire, Shifty as
 
 ### N.º 84 · `sunny-rey-BG-P2` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2466,7 +2452,7 @@ Extreme close-up of Sunny's eyes, eye level: seeing in the dark as if it were da
 
 ### N.º 85 · `sunny-rey-BG-P3` · 5 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2485,7 +2471,7 @@ Far below, the monster hauls itself up over the cliff edge onto the platform and
 
 ### N.º 86 · `sunny-rey-BG-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2501,7 +2487,7 @@ Wide shot, high angle, static: the monster hunched among the dark shapes on the 
 
 ### N.º 87 · `sunny-rey-BG-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2521,7 +2507,7 @@ His fingers brush the stone, it tips and drops away down the slope; static camer
 
 ### N.º 88 · `sunny-rey-BG-P6` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2542,7 +2528,7 @@ The head turns slowly toward the sound and holds, the five milky eyes never move
 
 ### N.º 89 · `sunny-rey-BG-P7` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -2558,7 +2544,7 @@ Wide shot, high angle, static: the monster returning to its meal as if it had se
 
 ### N.º 90 · `sunny-rey-BG-P8` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2576,7 +2562,7 @@ Close-up, eye level: Sunny understanding, a calculating unblinking stare. Charac
 
 ### N.º 91 · `sunny-rey-BG-P9` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (6 de 6 aprobadas):
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2596,7 +2582,7 @@ Wide shot, high angle: around midday the four climbing the steep icy slope, Shif
 
 ### N.º 92 · `sunny-rey-BG-P10` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
@@ -2616,7 +2602,7 @@ Shifty's footing slips on the ice and he falls backward with his arms flung out;
 
 ### N.º 93 · `sunny-rey-BG-P11` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
@@ -2635,7 +2621,7 @@ He tumbles down the slope in a spray of snow and loose stones; the camera tracks
 
 ### N.º 94 · `sunny-rey-BG-P12` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2654,7 +2640,7 @@ Wide shot, high angle, static: the empty slope and the wind, three small figures
 
 ### N.º 95 · `sunny-rey-BG-P13` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-28 (Sendero de los peregrinos · momento A (tarde)): **aprobada** → `escenarios/shadow-slave/referencias/ref-28-sendero-peregrinos-a-v5.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2672,7 +2658,7 @@ Wide shot, low angle: in the afternoon the three finding the pilgrims' path, Sch
 
 ### N.º 96 · `sunny-rey-BG-P14` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-28 (Sendero de los peregrinos · momento A (tarde)): **aprobada** → `escenarios/shadow-slave/referencias/ref-28-sendero-peregrinos-a-v5.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2691,7 +2677,7 @@ Close-up, eye level: Sunny looking back down the way they came, warning the othe
 
 ### N.º 97 · `sunny-rey-BG-P15` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-52 (Ladera del derrumbe · vista desde arriba (cap. 11)): **aprobada** → `escenarios/shadow-slave/referencias/ref-52-ladera-derrumbe-desde-arriba-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2713,7 +2699,7 @@ Wide shot, high angle: the three seen from behind peering over the edge, dark st
 
 ### N.º 98 · `sunny-rey-BH-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-24-erudito-f3-v5.png`.
   - REF-63 (Erudito (Scholar) · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png`.
@@ -2732,7 +2718,7 @@ Medium shot, eye level: Scholar speaking softly with a courteous half smile, ges
 
 ### N.º 99 · `sunny-rey-BH-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -2752,7 +2738,7 @@ Close-up, low angle: Hero listening perfectly still, then telling Scholar he kno
 
 ### N.º 100 · `sunny-rey-BH-P3` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-24-erudito-f3-v5.png`.
@@ -2774,7 +2760,7 @@ Hero vanishes from one spot and is beside Scholar in a blur, a glint running alo
 
 ### N.º 101 · `sunny-rey-BH-P4` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-24-erudito-f3-v5.png`.
@@ -2796,7 +2782,7 @@ The flat of the blade swings down and out of the bottom of the frame; camera sha
 
 ### N.º 102 · `sunny-rey-BH-P5` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2814,7 +2800,7 @@ Close-up, eye level: Sunny's face, the second crack off-frame, suppressed fear, 
 
 ### N.º 103 · `sunny-rey-BH-P6` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
@@ -2831,7 +2817,7 @@ Wide shot, high angle, static: small figures in the snow, Hero dragging Scholar 
 
 ### N.º 104 · `sunny-rey-BH-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2852,7 +2838,7 @@ Wide shot, eye level: Sunny alone on the path, terrible screams far away off-fra
 
 ### N.º 105 · `sunny-rey-BI-P1` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2869,7 +2855,7 @@ Wide shot, eye level, static: tall rocks beside the path, Sunny and Hero squeezi
 
 ### N.º 106 · `sunny-rey-BI-P2` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2887,7 +2873,7 @@ Wide shot, eye level, static: inside in total darkness, the two sitting facing e
 
 ### N.º 107 · `sunny-rey-BI-P3` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-50 (Cueva sin fuego · sin visión (negro de Héroe)): **aprobada** → `escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
@@ -2906,7 +2892,7 @@ Close-up, low angle: Hero confessing he means to kill him while he sleeps, a sac
 
 ### N.º 108 · `sunny-rey-BI-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
@@ -2925,7 +2911,7 @@ Close-up, eye level: Sunny watching him in the dark, no edge of light on him, li
 
 ### N.º 109 · `sunny-rey-BI-P5` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -2942,7 +2928,7 @@ Extreme close-up of Sunny's eyes, eye level: the card he has kept hidden. Charac
 
 ### N.º 110 · `sunny-rey-BI-P6` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-60 (Objeto · las bayas rojas (veneno)): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-60-bloodbane-v1.png`.
   - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
@@ -2961,7 +2947,7 @@ Detail shot, eye level, flashback: crimson berries crushed between Sunny's finge
 
 ### N.º 111 · `sunny-rey-BI-P7` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-59 (Objeto · cantimploras): **aprobada** → `objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
@@ -2979,7 +2965,7 @@ Detail shot, eye level, flashback: the row of leather flasks, one set apart with
 
 ### N.º 112 · `sunny-rey-BI-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -2999,7 +2985,7 @@ Medium shot, low angle: Hero rising to his feet, sword still sheathed, saying he
 
 ### N.º 113 · `sunny-rey-BI-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
@@ -3019,7 +3005,7 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
 
 ### N.º 114 · `sunny-rey-BI-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -3038,7 +3024,7 @@ Medium shot, low angle: Hero straightening up again, cold-eyed, surviving. Chara
 
 ### N.º 115 · `sunny-rey-BI-P11` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
@@ -3058,7 +3044,7 @@ Sunny twists and lunges toward the faint crack of the entrance; the camera follo
 
 ### N.º 116 · `sunny-rey-BI-P12` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3080,7 +3066,7 @@ He is hurled forward toward the camera and the rock wall, face twisted in silent
 
 ### N.º 117 · `sunny-rey-BI-P13` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3097,7 +3083,7 @@ Wide shot, eye level, static: Sunny on the ground against the wall, Hero standin
 
 ### N.º 118 · `sunny-rey-BI-P14` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3117,7 +3103,7 @@ Wide shot, eye level: Sunny coming out of the crack onto the path, hunched, his 
 
 ### N.º 119 · `sunny-rey-BJ-P1` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3133,7 +3119,7 @@ Wide shot, eye level, static: Sunny stopping on the path, out of breath. Charact
 
 ### N.º 120 · `sunny-rey-BJ-P2` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -3156,7 +3142,7 @@ Hero draws the short sword in one smooth pull, a glint runs along the blade, he 
 
 ### N.º 121 · `sunny-rey-BJ-P3` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3174,7 +3160,7 @@ Close-up, eye level: Sunny not answering, just breathing, exhausted. Characters:
 
 ### N.º 122 · `sunny-rey-BJ-P4` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3191,7 +3177,7 @@ Extreme close-up of Sunny's eyes, eye level: calculating, just before the Memory
 
 ### N.º 123 · `sunny-rey-BJ-P5` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3211,7 +3197,7 @@ Silver motes gather in the open palm and form the small bell; static camera. Kee
 
 ### N.º 124 · `sunny-rey-BJ-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3233,7 +3219,7 @@ Sunny shakes the bell once and a visible ring of sound ripples outward across th
 
 ### N.º 125 · `sunny-rey-BJ-P7` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
 - **Bloques copiados:** efectos `FX-08` (Anillo de sonido); escenario `escenarios/shadow-slave/montana-negra.md` «Establishing».
@@ -3248,7 +3234,7 @@ Extreme wide shot, eye level: the sound carrying away across the mountain, kilom
 
 ### N.º 126 · `sunny-rey-BJ-P8` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -3267,7 +3253,7 @@ Medium shot, eye level: Hero annoyed, demanding where he hid it and shouting at 
 
 ### N.º 127 · `sunny-rey-BJ-P9` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3288,7 +3274,7 @@ The bell dissolves into faint silver motes that drift away from the open palm; s
 
 ### N.º 128 · `sunny-rey-BJ-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3306,7 +3292,7 @@ Close-up, low angle, static: Sunny silent, holding his breath, lips sealed, noth
 
 ### N.º 129 · `sunny-rey-BJ-P11` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
@@ -3325,7 +3311,7 @@ Medium shot, eye level: Hero growing furious, demanding why he will not speak, d
 
 ### N.º 130 · `sunny-rey-BJ-P12` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3342,7 +3328,7 @@ Extreme close-up of Sunny's eyes, eye level: looking past Hero into the darkness
 
 ### N.º 131 · `sunny-rey-BJ-P13` · 2 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -3361,7 +3347,7 @@ Medium shot, low angle: Hero starting to say "What..."; behind him in the darkne
 
 ### N.º 132 · `sunny-rey-BJ-P14` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -3382,7 +3368,7 @@ Hero whirls with a smear of the blade, the sword sinks into the huge wrist as th
 
 ### N.º 133 · `sunny-rey-BJ-P15` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3401,7 +3387,7 @@ Wide shot, eye level: Sunny fleeing uphill, a small figure under the moon, Hero'
 
 ### N.º 134 · `sunny-rey-BK-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3418,7 +3404,7 @@ Extreme wide shot, low angle: the summit, Sunny small and hunched at the foot of
 
 ### N.º 135 · `sunny-rey-BK-P2` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3437,7 +3423,7 @@ Medium shot framed from the waist up, high angle: Sunny climbing the staircase a
 
 ### N.º 136 · `sunny-rey-BK-P3` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3458,7 +3444,7 @@ Beside Sunny the air ripples like heat haze and the snow swirls in a slow circle
 
 ### N.º 137 · `sunny-rey-BK-P4` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
@@ -3475,7 +3461,7 @@ Wide shot, eye level, static: inside the great hall, Sunny small at the entrance
 
 ### N.º 138 · `sunny-rey-BK-P5` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3492,7 +3478,7 @@ Medium shot, high angle: Sunny lying down on the altar, a single dry block of bl
 
 ### N.º 139 · `sunny-rey-BK-P6` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3510,7 +3496,7 @@ Close-up, overhead: Sunny lying on his back, eyes half open, frost on his eyelas
 
 ### N.º 140 · `sunny-rey-BK-P7` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
@@ -3528,7 +3514,7 @@ Wide shot, low angle: the monster's silhouette in the broken doorway, backlit by
 
 ### N.º 141 · `sunny-rey-BK-P8` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (4 de 4 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
@@ -3549,7 +3535,7 @@ The monster lumbers forward through the circles of moonlight, leaning on its lon
 
 ### N.º 142 · `sunny-rey-BK-P9` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G11`; efectos `SS-FX-06` (El altar absorbe); escenario `escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
@@ -3568,7 +3554,7 @@ A few dark droplets land on the marble and sink into the stone until the surface
 
 ### N.º 143 · `sunny-rey-BK-P10` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3586,7 +3572,7 @@ Medium shot, high angle: glowing runes hanging above the altar and Sunny. Charac
 
 ### N.º 144 · `sunny-rey-BK-P11` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
@@ -3605,7 +3591,7 @@ Extreme close-up of Sunny's eyes, eye level: the shadows of the hall starting to
 
 ### N.º 145 · `sunny-rey-BK-P12` · 3 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
@@ -3625,7 +3611,7 @@ The black shadows around the circles thicken and rise from the floor, their edge
 
 ### N.º 146 · `sunny-rey-BK-P13` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -3646,7 +3632,7 @@ Black ink tentacles with violet edges lash up from the floor and coil around the
 
 ### N.º 147 · `sunny-rey-BK-P14` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -3666,7 +3652,7 @@ Half a second of black, then the tentacles pull hard in opposite directions and 
 
 ### N.º 148 · `sunny-rey-BK-P15` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
@@ -3687,7 +3673,7 @@ Wide shot, eye level, static: the shadows lying still again, the last black ink 
 
 ### N.º 149 · `sunny-rey-BZ-P1` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3704,7 +3690,7 @@ Extreme wide shot, eye level: the endless void, Sunny small in silhouette at the
 
 ### N.º 150 · `sunny-rey-BZ-P2` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3722,7 +3708,7 @@ Medium shot, eye level: Sunny's silhouette among the silver threads, no moving s
 
 ### N.º 151 · `sunny-rey-BZ-P3` · 7 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo); escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
@@ -3739,7 +3725,7 @@ Detail shot, eye level: glowing runes filling the frame in the void. Set: an end
 
 ### N.º 152 · `sunny-rey-BZ-P4` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (2 de 2 aprobadas):
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
@@ -3757,7 +3743,7 @@ Close-up, eye level: Sunny's silhouette in profile, lips closed. Characters: Sun
 
 ### N.º 153 · `sunny-rey-BZ-P5` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar** (1 de 1 aprobadas):
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **Bloques copiados:** escenario `escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
@@ -3773,7 +3759,7 @@ Wide shot, eye level, static: the silver threads of the void. Set: an endless bl
 
 ### N.º 154 · `sunny-rey-BZ-P6` · 6 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar:** ninguna.
 - **Movimiento en edición:** No se genera en Higgsfield: tarjeta de crédito en negro hecha en edición («Shadow Slave», de Guiltythree).
 - **Formato:** vale igual en 16:9 y en 9:16 (es texto).

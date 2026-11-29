@@ -321,7 +321,7 @@ for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 
     row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
     assert row and 'Aprobada' in row[-1], (rid, ficha)
     APROB[rid] = (rel, 'con nota' in row[-1])
-REHACER = {'REF-49': ''}  # la única por rehacer tras la tanda v5 (2026-11-29); la ficha no pide imagen adjunta
+REHACER = {}  # ninguna: 64 de 64 aprobadas (2026-11-29)
 NO_GEN = []
 assert not (set(APROB) & set(REHACER))
 assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
@@ -362,7 +362,7 @@ def render_shot(sh):
     full = f'sunny-rey-{sid}'
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
-    L.append('- **Ficha:** plano v1 (storyboard) · prompts v6 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
+    L.append('- **Ficha:** plano v1 (storyboard) · prompts v7 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
     if refs:
         ok = sum(1 for r in refs if r in APROB)
         L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
@@ -465,24 +465,14 @@ def render_shots():
 assert len(S) == 154 and [x[0] for x in S] == list(range(1, 155))
 
 def render_falta():
-    n = len(REHACER)
-    L = ['## Lo que falta generar', '',
-         f'**{n} hoja por rehacer.** Las otras {len(APROB)} ya están aprobadas (lista en «Estado de las hojas», abajo).', '',
-         '> **Usa este prompt nuevo:** la ficha ya pide la docena de bultos alargados en silueta que faltaban en la v5.', '']
-    for rid in sorted(REHACER):
-        r = REFD[rid]
-        L.append(f'### {rid} · {r[2]}')
-        L.append(f'- **Fuente:** `{r[3]}`.')
-        L.append('- **Adjuntar como referencia de imagen:** ' + (REHACER[rid] if REHACER[rid] else 'ninguna.'))
-        L.append('- **La usan:** ' + ', '.join(f'`{u}`' for u in USE[rid]) + '.')
-        L += ['', '```', r[4], '```', '']
+    L = []
     sh = [x for x in S if x[1].startswith('BA-')]
     refs = sorted({r for x in sh for r in x[5]})
     assert all(r in APROB for r in refs)
     v = sum(1 for x in sh if x[3] == 'V')
-    L += ['### Siguiente: generar las imágenes de los planos, empezando por un bloque completo para la animática', '',
+    L += ['## Siguiente: generar las imágenes de los planos, empezando por un bloque completo para la animática', '',
           f'**Recomendado: Bloque A · El Rey cae (cap. 4), planos N.º {sh[0][0]} a {sh[-1][0]}** ({len(sh)} planos, {sum(x[2] for x in sh)} s: {v} [VIDEO] y {len(sh) - v} [IMAGEN FIJA]). Por qué este:', '',
-          '- Todas sus hojas están aprobadas (' + ', '.join(refs) + '); ningún plano espera a la REF-49.',
+          '- Usa estas hojas, todas aprobadas: ' + ', '.join(refs) + '.',
           '- Es la primera aparición del Rey con la hoja nueva (REF-01 v5): si la escala, los codos y la joroba aguantan en un plano real, el resto de la pelea va sobre seguro.',
           '- Mezcla de todo lo que tiene la pelea: plano general del campamento, primeros planos del Rey y de Sunny, multitud de prisioneros y soldados, y una muerte en silueta (`BA-P9`) para comprobar que el filtro la deja pasar.',
           '- Es un tramo corto, que basta para que el editor monte una animática de prueba con voz provisional antes de la revisión 2.', '',
@@ -491,7 +481,7 @@ def render_falta():
 
 def render_estado():
     L = ['## Estado de las hojas', '',
-         f'Revisión del director de arte de la tanda v5 (29 nov 2026): **{len(APROB)} aprobadas** y **{len(REHACER)} por rehacer** (arriba), de {len(REFS)}. No queda ninguna sin generar. Las notas de las que van «con nota» están en cada ficha.', '',
+         f'Revisión del director de arte de la tanda v6 (29 nov 2026): **{len(APROB)} de {len(REFS)} aprobadas**. No queda ninguna por rehacer ni por generar. Las notas de las que van «con nota» están en cada ficha.', '',
          f'### Aprobadas ({len(APROB)}) · adjuntar este archivo, no volver a generar', '',
          '| Hoja | Qué es | Archivo |', '|---|---|---|']
     for rid in sorted(APROB):
