@@ -9,12 +9,13 @@ cd peleas/shadow-slave-sunny-vs-rey-montana/herramientas-prompts
 python3 build.py
 ```
 
-Reescribe `../prompts.md`. Si existe `/mnt/project-files/drax-studio/`, escribe también allí `higgsfield-sunny-rey-montana.md`; si no, avisa y sigue. Vuelve a ejecutarlo cada vez que cambie una ficha o el storyboard. Después, pasa el filtro de palabras prohibidas sobre los prompts.
+Reescribe `../prompts.md` y `../clips-video.md`. Si existe `/mnt/project-files/drax-studio/`, escribe también allí `higgsfield-sunny-rey-montana.md` y `clips-video.md`; si no, avisa y sigue. Vuelve a ejecutarlo cada vez que cambie una ficha o el storyboard. Después, pasa el filtro de palabras prohibidas sobre los prompts.
 
 ## Archivos
 
 - `shots.py`: un plano por línea `s(...)`, en orden de montaje: acción en inglés, fases, golpes, escenario, objetos, efectos, luz y movimiento.
 - `gen.py`: qué bloque de cada ficha se copia para cada fase, escenario y objeto, las hojas de referencia y su orden, y cómo se compone cada plano.
+- `clips.py`: los 51 clips de video en el orden del editor (lee la tabla de `../presupuesto-video.md`), con los prompts propios de los 13 clips compartidos.
 - `build.py`: la cabecera (recuentos, reglas, pendientes) y la escritura de los dos archivos.
 - `blocks.py` y `sb.py`: leen los bloques de las fichas y la tabla del storyboard.
 

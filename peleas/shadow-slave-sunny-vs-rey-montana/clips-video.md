@@ -1,0 +1,768 @@
+# Clips de video · Sunny vs. el Rey de la Montaña
+
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v7 (`prompts.md`). Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
+
+## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)
+
+Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.
+
+### C03 · `BA-P6` + `BA-P7` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 20 `BA-P6` (2 s), N.º 21 `BA-P7` (1 s).
+- **Fotograma inicial:** la imagen de N.º 20 `sunny-rey-BA-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BA-P6` 0,5–2,5 s (la garra sube); `BA-P7` 1 s desde el cuadro de contacto (el corte cae ahí, FX-01 encima).
+- **Golpe clave** (modelo mejor): `BA-P7`.
+
+```
+The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+**Qué mirar**, por orden de importancia (la lista del editor para la primera prueba, en `presupuesto-video.md` §0, aplicada a este clip):
+
+1. **Fidelidad al fotograma inicial:**
+   - las caras, la ropa y las cadenas de Sunny (`SUNNY-F1`) y del corpulento no cambian a lo largo del clip, y el Rey (`REY-F2`) mantiene sus codos, su pelaje y sus garras;
+   - los grilletes no se funden con las muñecas;
+   - nadie gana ni pierde dedos.
+2. **Estilo:** la imagen sigue siendo anime oscuro de manhwa (línea limpia, sombras duras). Se descarta el modelo que la vuelva 3D, realista o "acuarelada".
+3. **Qué se mueve y qué no:**
+   - solo debe moverse lo que pide el prompt;
+   - la cámara no debe moverse sola;
+   - las figuras no deben patinar ni flotar;
+   - no debe aparecer gente nueva.
+4. **La oscuridad:** con la hoguera como única luz no debe haber ruido, parpadeo de la luz entre cuadros ni negros que se vuelvan grises.
+5. **El filtro:** que no aparezcan pies descalzos, sangre ni piel de más (las reglas de `prompts.md`).
+6. **Cuánto se puede usar:** cuántos segundos limpios da el clip después de quitar el arranque, y si el primer cuadro coincide con la imagen o salta. Aquí, además, que haya un cuadro de contacto claro: el editor monta `BA-P7` 1 s desde ese cuadro, con FX-01 encima.
+7. **Nitidez:** cómo se ve escalado a 1080p y con un recorte del 115 %.
+8. **Datos prácticos:**
+   - duraciones disponibles (4, 5, 6, 8 o 10 s) y precio por segundo;
+   - si se puede generar sin audio;
+   - cuánto tarda en generar.
+
+**Cómo se anota:** una línea por modelo en `registro.md`, con la nota de cada punto del 1 al 8 y la decisión: modelo barato, modelo de golpes clave o descartado. La anota el productor.
+
+---
+
+## Los 51 clips, en el orden del editor
+
+**68 planos [VIDEO] en 51 clips:** 13 clips dan 30 planos y 38 planos van en su propio clip. **Golpes clave** (modelo mejor): C02, C03, C07, C11, C27, C28, C33, C42, C46, C50. Duración ideal: 4 s: 32 clips, 5 s: 12 clips, 6 s: 3 clips, 8 s: 4 clips.
+
+**Cómo están hechos:**
+- Un único prompt por clip, en inglés y sin nada propio de un modelo, para pegarlo igual en los tres. Las duraciones van fuera del prompt: elige la ideal o la alternativa según el modelo.
+- Los clips de un solo plano usan el prompt de imagen a video de ese plano en `prompts.md`, sin cambios. Los 13 compartidos llevan un prompt que pide toda la acción de sus planos en el orden en que se montan, sin cambiar de cámara.
+- Todos terminan con: `Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech`. El audio que genere el modelo no se usa (ver `presupuesto-video.md` §4).
+- El fotograma inicial es siempre la imagen del primer plano del clip; se genera antes, con las hojas que se indican.
+
+### C01 · `BA-P2`
+
+- **Planos que salen de él:** N.º 16 `BA-P2` (2 s).
+- **Fotograma inicial:** la imagen de N.º 16 `sunny-rey-BA-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BA-P2` 0,5–2,5 s (se descarta el arranque).
+
+```
+Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C02 · `BA-P4` + `BA-P5` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 18 `BA-P4` (2 s), N.º 19 `BA-P5` (4 s).
+- **Fotograma inicial:** la imagen de N.º 18 `sunny-rey-BA-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 8 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BA-P4` 0,5–2,5 s, recortado al 120 % sobre los ojos; `BA-P5` 2,5–6,5 s, el despliegue entero.
+- **Golpe clave** (modelo mejor): `BA-P5`.
+
+```
+Five milky white pupil-less eyes open one after another in the snow-covered mound of fur, snow crumbling off the fur around them. Then, in one continuous move, the camera pulls back and tilts up as the mound unfolds and rises to full height, short thick legs, four arms spreading, joints cracking, snow sliding off the fur, until the monster blots out the moon. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C03 · `BA-P6` + `BA-P7` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 20 `BA-P6` (2 s), N.º 21 `BA-P7` (1 s).
+- **Fotograma inicial:** la imagen de N.º 20 `sunny-rey-BA-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BA-P6` 0,5–2,5 s (la garra sube); `BA-P7` 1 s desde el cuadro de contacto (el corte cae ahí, FX-01 encima).
+- **Golpe clave** (modelo mejor): `BA-P7`.
+
+```
+The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C04 · `BA-P9`
+
+- **Planos que salen de él:** N.º 23 `BA-P9` (4 s).
+- **Fotograma inicial:** la imagen de N.º 23 `sunny-rey-BA-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BA-P9` 0,5–4,5 s (se descarta el arranque).
+
+```
+The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C05 · `BB-P1`
+
+- **Planos que salen de él:** N.º 25 `BB-P1` (4 s).
+- **Fotograma inicial:** la imagen de N.º 25 `sunny-rey-BB-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BB-P1` 0,5–4,5 s (se descarta el arranque).
+
+```
+The larva rises slowly from the snow, head hanging, joints clicking, the chain between them pulling taut; handheld camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C06 · `BB-P2`
+
+- **Planos que salen de él:** N.º 26 `BB-P2` (3 s).
+- **Fotograma inicial:** la imagen de N.º 26 `sunny-rey-BB-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BB-P2` 0,5–3,5 s (se descarta el arranque).
+
+```
+Sunny circles the larva fast and low, the chain whipping around its body in loops; fast tracking camera following him, speed lines. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C07 · `BB-P3` + `BB-P4` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 27 `BB-P3` (3 s), N.º 28 `BB-P4` (1 s).
+- **Fotograma inicial:** la imagen de N.º 27 `sunny-rey-BB-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BB-P3` 0,5–3,5 s; `BB-P4` 1 s desde el tirón (cuadro de contacto).
+- **Golpe clave** (modelo mejor): `BB-P4`.
+
+```
+Sunny loops the short chain between his shackles over the larva's head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, one black and white impact frame. Static low camera until a sharp jolt on the pull. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C08 · `BB-P5`
+
+- **Planos que salen de él:** N.º 29 `BB-P5` (3 s).
+- **Fotograma inicial:** la imagen de N.º 29 `sunny-rey-BB-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BB-P5` 0,5–3,5 s (se descarta el arranque).
+
+```
+Sunny holds still with clenched teeth, trembling with effort; out of focus behind him the claws scrape the air, slow down and stop; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C09 · `BC-P1`
+
+- **Planos que salen de él:** N.º 32 `BC-P1` (3 s).
+- **Fotograma inicial:** la imagen de N.º 32 `sunny-rey-BC-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BC-P1` 0,5–3,5 s (se descarta el arranque).
+
+```
+Four dark shapes twist and rise in silhouette against the fire, spikes and claws growing; static camera, flickering firelight. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C10 · `BC-P2`
+
+- **Planos que salen de él:** N.º 33 `BC-P2` (3 s).
+- **Fotograma inicial:** la imagen de N.º 33 `sunny-rey-BC-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BC-P2` 0,5–3,5 s (se descarta el arranque).
+
+```
+Shifty mutters a frantic prayer and stumbles back onto his backside, the larva crouched in front of him; handheld camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C11 · `BC-P3` + `BC-P4` + `BC-P5` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 34 `BC-P3` (1 s), N.º 35 `BC-P4` (1 s), N.º 36 `BC-P5` (3 s).
+- **Fotograma inicial:** la imagen de N.º 34 `sunny-rey-BC-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+- **Duración:** ideal 6 s; alternativa 8 s.
+- **Tramo que monta el editor:** `BC-P3` 0,5–1,5 s, termina antes del contacto; `BC-P4` 1 s desde el tajo (contacto); `BC-P5` 2,5–5,5 s, la ráfaga.
+- **Golpe clave** (modelo mejor): `BC-P4`.
+
+```
+A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, one black and white impact frame, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C12 · `BC-P7`
+
+- **Planos que salen de él:** N.º 38 `BC-P7` (2 s).
+- **Fotograma inicial:** la imagen de N.º 38 `sunny-rey-BC-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BC-P7` 0,5–2,5 s (se descarta el arranque).
+
+```
+The small iron key spins through the air and Sunny's hand snaps shut around it; the camera follows the key. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C13 · `BC-P8`
+
+- **Planos que salen de él:** N.º 39 `BC-P8` (4 s).
+- **Fotograma inicial:** la imagen de N.º 39 `sunny-rey-BC-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BC-P8` 0,5–4,5 s (se descarta el arranque).
+
+```
+His shaking fingers miss the keyhole twice, then the key turns and the shackle springs open; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C14 · `BC-P9`
+
+- **Planos que salen de él:** N.º 40 `BC-P9` (3 s).
+- **Fotograma inicial:** la imagen de N.º 40 `sunny-rey-BC-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BC-P9` 0,5–3,5 s (se descarta el arranque).
+
+```
+Sunny turns the key in the other two pairs of shackles, the iron falls away, Shifty hops and dances with nervous joy; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C15 · `BD-P1`
+
+- **Planos que salen de él:** N.º 41 `BD-P1` (4 s).
+- **Fotograma inicial:** la imagen de N.º 41 `sunny-rey-BD-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BD-P1` 0,5–4,5 s (se descarta el arranque).
+
+```
+Arrows and spear points glance off the monster's fur as it sweeps through the soldiers; static wide camera, firelight flickering. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C16 · `BD-P2`
+
+- **Planos que salen de él:** N.º 42 `BD-P2` (2 s).
+- **Fotograma inicial:** la imagen de N.º 42 `sunny-rey-BD-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BD-P2` 0,5–2,5 s (se descarta el arranque).
+
+```
+The huge head lowers toward the camera, drool stretching in strings, the mouth opening; slow push-in; cut before contact. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C17 · `BD-P3`
+
+- **Planos que salen de él:** N.º 43 `BD-P3` (2 s).
+- **Fotograma inicial:** la imagen de N.º 43 `sunny-rey-BD-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BD-P3` 0,5–2,5 s (se descarta el arranque).
+
+```
+The short grey hand closes on the spearman and flings him over the cliff edge into darkness, silhouette only; camera shake. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C18 · `BD-P5` + `BD-P6`
+
+- **Planos que salen de él:** N.º 45 `BD-P5` (2 s), N.º 46 `BD-P6` (2 s).
+- **Fotograma inicial:** la imagen de N.º 45 `sunny-rey-BD-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BD-P5` 0,5–2,5 s; `BD-P6` 2,5–4,5 s, recortado al 120 % sobre la hoja.
+
+```
+Hero runs in and slashes at the monster with his short sword, a smear along the blade; the blade skids along the matted dirty yellowish-grey fur and slides off without a scratch, no sparks. The camera tracks with him and settles on the blade against the fur. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C19 · `BE-P1`
+
+- **Planos que salen de él:** N.º 50 `BE-P1` (3 s).
+- **Fotograma inicial:** la imagen de N.º 50 `sunny-rey-BE-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P1` 0,5–3,5 s (se descarta el arranque).
+
+```
+Two pairs of hands grip the rope handles and wrench the wooden wedges out from under the rear wheels; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C20 · `BE-P2`
+
+- **Planos que salen de él:** N.º 51 `BE-P2` (3 s).
+- **Fotograma inicial:** la imagen de N.º 51 `sunny-rey-BE-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P2` 0,5–3,5 s (se descarta el arranque).
+
+```
+Both men strain against the cart, it creaks and barely moves; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C21 · `BE-P3`
+
+- **Planos que salen de él:** N.º 52 `BE-P3` (3 s).
+- **Fotograma inicial:** la imagen de N.º 52 `sunny-rey-BE-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P3` 0,5–3,5 s (se descarta el arranque).
+
+```
+Sunny's hands turn the key in a shackle on a motionless wrist in shadow and the shackle opens; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C22 · `BE-P4`
+
+- **Planos que salen de él:** N.º 53 `BE-P4` (3 s).
+- **Fotograma inicial:** la imagen de N.º 53 `sunny-rey-BE-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P4` 0,5–3,5 s (se descarta el arranque).
+
+```
+He snaps the two shackles shut around the links of the broken chain end, forming a sliding loop; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C23 · `BE-P5` + `BE-P6`
+
+- **Planos que salen de él:** N.º 54 `BE-P5` (2 s), N.º 55 `BE-P6` (2 s).
+- **Fotograma inicial:** la imagen de N.º 54 `sunny-rey-BE-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BE-P5` 0,5–2,5 s; `BE-P6` 2,5–4,5 s.
+
+```
+Hero ducks between the four swinging arms and rolls across the snow, claws slicing the air above him, smear and speed lines. Then a sweeping arm knocks him through the air, he twists and lands back on his feet in a spray of snow. The camera follows him, camera shake on the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C24 · `BE-P7`
+
+- **Planos que salen de él:** N.º 56 `BE-P7` (2 s).
+- **Fotograma inicial:** la imagen de N.º 56 `sunny-rey-BE-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P7` 0,5–2,5 s (se descarta el arranque).
+
+```
+Hero yanks the burning brand from the fire and hurls it, shouting, the brand spinning away with a trail of embers; the camera tracks the throw. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C25 · `BE-P8`
+
+- **Planos que salen de él:** N.º 57 `BE-P8` (2 s).
+- **Fotograma inicial:** la imagen de N.º 57 `sunny-rey-BE-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P8` 0,5–2,5 s (se descarta el arranque).
+
+```
+The head snaps toward the sound before the body moves, the five milky eyes stay fixed and unfocused; quick reframe with the turn. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C26 · `BE-P9`
+
+- **Planos que salen de él:** N.º 58 `BE-P9` (3 s).
+- **Fotograma inicial:** la imagen de N.º 58 `sunny-rey-BE-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+  - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BE-P9` 0,5–3,5 s (se descarta el arranque).
+
+```
+Sunny whirls the chain noose over his head faster and faster, the links whistling, speed lines; the camera follows him slightly. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C27 · `BE-P10` + `BE-P11` + `BE-P12` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 59 `BE-P10` (2 s), N.º 60 `BE-P11` (1 s), N.º 61 `BE-P12` (4 s).
+- **Fotograma inicial:** la imagen de N.º 59 `sunny-rey-BE-P10` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 8 s; alternativa 10 s.
+- **Tramo que monta el editor:** `BE-P10` 0,5–2,5 s; `BE-P11` 1 s desde que el lazo toca el cuello, recortado al 115 %; `BE-P12` 3,5–7,5 s.
+- **Golpe clave** (modelo mejor): `BE-P11`.
+- **Nota:** Shifty, Scholar y el carro no salen en la imagen de `BE-P10`; el prompt los descubre al abrir el plano. Es el riesgo medio que anota el editor.
+
+```
+The chain noose sails through the air in a long arc toward the monster's ankle, like a fisherman's net, and the monster jerks back at the last instant; the camera follows the noose. The loop drops over the monster's neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame, sharp camera jolt. Then the camera holds wide: the monster scrapes clumsily at the chain around its neck with its long claws and cannot grip it, and the cart at the other end of the chain creaks an inch forward, Shifty and Scholar straining at it. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C28 · `BF-P1` + `BF-P3` + `BF-P6` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 62 `BF-P1` (3 s), N.º 64 `BF-P3` (3 s), N.º 67 `BF-P6` (1 s).
+- **Fotograma inicial:** la imagen de N.º 62 `sunny-rey-BF-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+- **Duración:** ideal 8 s; alternativa 10 s.
+- **Tramo que monta el editor:** `BF-P1` 0,5–3,5 s; `BF-P3` 4–7 s (mismo detalle, otro tramo); `BF-P6` 7–8 s: desde que la rueda vence (cuadro de contacto).
+- **Golpe clave** (modelo mejor): `BF-P6`.
+
+```
+Static detail of the heavy iron-rimmed cart wheels in the snow at the edge. The wheels creak and turn a few centimeters at a time, snow packing under the rims; then the rear wheels slip over the edge and the cart tips back and rocks, balanced over the void; at the very end the rear wheel rolls fully over the edge and the whole cart tips past the point of balance, one black and white impact frame, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C29 · `BF-P2`
+
+- **Planos que salen de él:** N.º 63 `BF-P2` (2 s).
+- **Fotograma inicial:** la imagen de N.º 63 `sunny-rey-BF-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BF-P2` 0,5–2,5 s (se descarta el arranque).
+
+```
+Hero charges and slams into the leg, snow bursts, the monster staggers; speed lines and camera shake on impact. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C30 · `BF-P4`
+
+- **Planos que salen de él:** N.º 65 `BF-P4` (2 s).
+- **Fotograma inicial:** la imagen de N.º 65 `sunny-rey-BF-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
+  - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BF-P4` 0,5–2,5 s (se descarta el arranque).
+
+```
+The cart lurches and both men lose their footing and fall into the snow beside it; handheld camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C31 · `BF-P7`
+
+- **Planos que salen de él:** N.º 68 `BF-P7` (3 s).
+- **Fotograma inicial:** la imagen de N.º 68 `sunny-rey-BF-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
+  - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BF-P7` 0,5–3,5 s (se descarta el arranque).
+
+```
+The cart tumbles into the dark void, the chain whipping after it, splinters breaking into cube-shaped chunks; the camera drops with it. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C32 · `BF-P8`
+
+- **Planos que salen de él:** N.º 69 `BF-P8` (2 s).
+- **Fotograma inicial:** la imagen de N.º 69 `sunny-rey-BF-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BF-P8` 0,5–2,5 s (se descarta el arranque).
+
+```
+The head snaps toward the sound, the five milky eyes stay fixed; quick reframe with the turn. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C33 · `BF-P9` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 70 `BF-P9` (2 s).
+- **Fotograma inicial:** la imagen de N.º 70 `sunny-rey-BF-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BF-P9` 2 s desde que la cadena se tensa.
+- **Golpe clave** (modelo mejor): `BF-P9`.
+
+```
+The chain snaps taut and yanks the monster off its feet and over the edge, rock and ice breaking into cubes; speed lines and camera shake. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C34 · `BR-P5`
+
+- **Planos que salen de él:** N.º 77 `BR-P5` (3 s).
+- **Fotograma inicial:** la imagen de N.º 77 `sunny-rey-BR-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BR-P5` 0,5–3,5 s (se descarta el arranque).
+
+```
+Silver motes gather in the open palm and form the small bell, it rests a moment and dissolves back into motes; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C35 · `BR-P6`
+
+- **Planos que salen de él:** N.º 78 `BR-P6` (4 s).
+- **Fotograma inicial:** la imagen de N.º 78 `sunny-rey-BR-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-06 (Objeto · capa de piel y botas del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png`.
+  - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BR-P6` 0,5–4,5 s (se descarta el arranque).
+
+```
+Sunny swings the heavy fur cloak over his shoulders, it settles too big around him, he ties the cord at his throat; static camera, framed from the waist up. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C36 · `BG-P3`
+
+- **Planos que salen de él:** N.º 85 `BG-P3` (5 s).
+- **Fotograma inicial:** la imagen de N.º 85 `sunny-rey-BG-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+- **Duración:** ideal 6 s; alternativa 8 s.
+- **Tramo que monta el editor:** `BG-P3` 0,5–5,5 s (se descarta el arranque).
+
+```
+Far below, the monster hauls itself up over the cliff edge onto the platform and crawls forward; static high camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C37 · `BG-P5`
+
+- **Planos que salen de él:** N.º 87 `BG-P5` (2 s).
+- **Fotograma inicial:** la imagen de N.º 87 `sunny-rey-BG-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BG-P5` 0,5–2,5 s (se descarta el arranque).
+
+```
+His fingers brush the stone, it tips and drops away down the slope; static camera; hold half a second of stillness after. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C38 · `BG-P6`
+
+- **Planos que salen de él:** N.º 88 `BG-P6` (3 s).
+- **Fotograma inicial:** la imagen de N.º 88 `sunny-rey-BG-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BG-P6` 0,5–3,5 s (se descarta el arranque).
+
+```
+The head turns slowly toward the sound and holds, the five milky eyes never move; static telephoto camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C39 · `BG-P10` + `BG-P11`
+
+- **Planos que salen de él:** N.º 92 `BG-P10` (2 s), N.º 93 `BG-P11` (2 s).
+- **Fotograma inicial:** la imagen de N.º 92 `sunny-rey-BG-P10` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
+  - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BG-P10` 0,5–2,5 s; `BG-P11` 2,5–4,5 s, termina antes del choque.
+
+```
+Shifty's footing slips on an icy rock and he falls backward with his arms flung out, then tumbles down the slope in a spray of snow and loose stones. Handheld camera tracking him with speed lines; the clip ends before he reaches the large boulder at the bottom. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C40 · `BH-P3` + `BH-P4`
+
+- **Planos que salen de él:** N.º 100 `BH-P3` (1 s), N.º 101 `BH-P4` (1 s).
+- **Fotograma inicial:** la imagen de N.º 100 `sunny-rey-BH-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
+  - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-24-erudito-f3-v5.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
+  - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BH-P3` 0,5–1,5 s; `BH-P4` 1 s desde que baja la hoja; el crujido cae en el corte.
+
+```
+Hero vanishes from one spot and is beside Scholar in a blur, a glint running along the drawn blade, speed lines. In the same gesture the flat of the blade swings down and out of the bottom of the frame; framed from the waist up, the leg never visible, Scholar in silhouette. Static camera, camera shake on the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C41 · `BI-P9`
+
+- **Planos que salen de él:** N.º 113 `BI-P9` (3 s).
+- **Fotograma inicial:** la imagen de N.º 113 `sunny-rey-BI-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BI-P9` 0,5–3,5 s (se descarta el arranque).
+
+```
+Hero suddenly doubles over with his face turned away from camera, his shoulders heaving, dark ink droplets hitting the stone; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C42 · `BI-P11` + `BI-P12` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 115 `BI-P11` (2 s), N.º 116 `BI-P12` (1 s).
+- **Fotograma inicial:** la imagen de N.º 115 `sunny-rey-BI-P11` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
+  - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BI-P11` 0,5–2,5 s; `BI-P12` 1 s desde el golpe (contacto).
+- **Golpe clave** (modelo mejor): `BI-P12`.
+
+```
+Sunny twists and lunges toward the faint crack of the entrance; the camera follows him. Then something unseen hits his back and hurls him forward toward the camera and the rock wall, face twisted in silent pain, one black and white impact frame, violent camera shake. Whoever hits him is never visible. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C43 · `BJ-P2`
+
+- **Planos que salen de él:** N.º 120 `BJ-P2` (4 s).
+- **Fotograma inicial:** la imagen de N.º 120 `sunny-rey-BJ-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
+  - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BJ-P2` 0,5–4,5 s (se descarta el arranque).
+
+```
+Hero draws the short sword in one smooth pull, a glint runs along the blade, he lowers it and speaks; static low camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C44 · `BJ-P5` + `BJ-P9`
+
+- **Planos que salen de él:** N.º 123 `BJ-P5` (2 s), N.º 127 `BJ-P9` (2 s).
+- **Fotograma inicial:** la imagen de N.º 123 `sunny-rey-BJ-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+- **Duración:** ideal 6 s; alternativa 8 s.
+- **Tramo que monta el editor:** `BJ-P5` 0,5–2,5 s (la campana aparece); `BJ-P9` el final del clip, 2 s (se deshace).
+
+```
+Static detail of Sunny's open palm. Silver motes gather in the palm and form the small silver bell; the bell rests still in the palm for most of the clip; at the end it dissolves into faint silver motes that drift away from the open palm. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C45 · `BJ-P6`
+
+- **Planos que salen de él:** N.º 124 `BJ-P6` (2 s).
+- **Fotograma inicial:** la imagen de N.º 124 `sunny-rey-BJ-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
+  - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BJ-P6` 0,5–2,5 s (se descarta el arranque).
+
+```
+Sunny shakes the bell once and a visible ring of sound ripples outward across the snow; static overhead camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C46 · `BJ-P14` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 132 `BJ-P14` (1 s).
+- **Fotograma inicial:** la imagen de N.º 132 `sunny-rey-BJ-P14` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BJ-P14` 1 s desde que la espada entra en la muñeca (contacto).
+- **Golpe clave** (modelo mejor): `BJ-P14`.
+
+```
+Hero whirls with a smear of the blade, the sword sinks into the huge wrist as the long arms close around him from behind, one black and white impact frame; silhouette only; sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C47 · `BK-P3`
+
+- **Planos que salen de él:** N.º 136 `BK-P3` (4 s).
+- **Fotograma inicial:** la imagen de N.º 136 `sunny-rey-BK-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BK-P3` 0,5–4,5 s (se descarta el arranque).
+
+```
+Beside Sunny the air ripples like heat haze and the snow swirls in a slow circle, then the disturbance drifts away and the wind stops; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C48 · `BK-P8`
+
+- **Planos que salen de él:** N.º 141 `BK-P8` (4 s).
+- **Fotograma inicial:** la imagen de N.º 141 `sunny-rey-BK-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
+- **Duración:** ideal 5 s; alternativa 6 s.
+- **Tramo que monta el editor:** `BK-P8` 0,5–4,5 s (se descarta el arranque).
+
+```
+The monster lumbers forward through the circles of moonlight, leaning on its long arms, head raised and sniffing; slow dolly back in front of it. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C49 · `BK-P9`
+
+- **Planos que salen de él:** N.º 142 `BK-P9` (3 s).
+- **Fotograma inicial:** la imagen de N.º 142 `sunny-rey-BK-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BK-P9` 0,5–3,5 s (se descarta el arranque).
+
+```
+A few dark droplets land on the marble and sink into the stone until the surface is spotless again; static camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C50 · `BK-P12` + `BK-P13` + `BK-P14` · **GOLPE CLAVE**
+
+- **Planos que salen de él:** N.º 145 `BK-P12` (3 s), N.º 146 `BK-P13` (2 s), N.º 147 `BK-P14` (2 s).
+- **Fotograma inicial:** la imagen de N.º 145 `sunny-rey-BK-P12` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
+  - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
+- **Duración:** ideal 8 s; alternativa 10 s.
+- **Tramo que monta el editor:** `BK-P12` 0,5–3,5 s, recortado al 115 %; `BK-P13` 3,5–5,5 s; `BK-P14` 1,5 s desde el tirón, después de los 12 fot. de negro que pone edición; la tinta que se disipa da la entrada de BK-P15.
+- **Golpe clave** (modelo mejor): `BK-P14`.
+- **Nota:** La imagen de `BK-P12` no lleva al Rey (solo las sombras y los círculos), y el editor recorta `BK-P12` al 115 % de este clip. Por eso el prompt pide un retroceso lento de cámara que lo descubra. **Editor:** si prefieres el plano fijo, que el fotograma inicial sea la imagen de `BK-P13` (N.º 146) y quito el retroceso.
+
+```
+The black shadows around the circles of moonlight thicken and rise from the floor, their edges rippling with a faint violet glow, while the camera pulls back slowly to show the monster standing in the hall. Black ink tentacles with violet edges lash up from the floor and coil around its four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, one black and white impact frame, camera shake on the pull. Static low camera otherwise. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+
+### C51 · `BL-P5`
+
+- **Planos que salen de él:** N.º 10 `BL-P5` (3 s).
+- **Fotograma inicial:** la imagen de N.º 10 `sunny-rey-BL-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+  - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
+  - REF-58 (Objeto · látigo del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-58-latigo-veterano-v3.png`.
+  - REF-45 (Camino empedrado): **aprobada** → `escenarios/shadow-slave/referencias/ref-45-camino-empedrado-v5.png`.
+- **Duración:** ideal 4 s; alternativa 5 s.
+- **Tramo que monta el editor:** `BL-P5` 0,5–3,5 s (se descarta el arranque).
+
+```
+The veteran raises the whip high and snaps it down out of frame in one fast motion, a smear along the whip, the horse shifts its weight, snow blowing sideways; static low-angle camera. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+```
+

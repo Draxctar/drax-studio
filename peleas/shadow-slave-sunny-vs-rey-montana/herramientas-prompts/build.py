@@ -85,3 +85,12 @@ if os.path.isdir(os.path.dirname(COPIA_LUIS)):
 else:
     print('aviso: no existe', os.path.dirname(COPIA_LUIS), '- no se escribe la copia de Luis')
 print('ok', v, f, vs, fs, len(REFS))
+
+# Clips de video (orden y duraciones del editor en ../presupuesto-video.md)
+import clips
+cbody = clips.render()
+open(os.path.join(HERE, '..', 'clips-video.md'), 'w').write(cbody)
+COPIA_CLIPS = '/mnt/project-files/drax-studio/clips-video.md'
+if os.path.isdir(os.path.dirname(COPIA_CLIPS)):
+    open(COPIA_CLIPS, 'w').write(cbody)
+print('clips', len(clips.CLIPS), 'golpes', len(clips.KEY))
