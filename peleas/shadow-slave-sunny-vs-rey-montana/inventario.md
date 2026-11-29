@@ -1,7 +1,7 @@
 # Inventario · Sunny vs. el Rey de la Montaña
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 1 a 15.
-Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` y `fuentes/personajes-segun-la-novela.md` (leídas del PDF, parte 01).
+Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md`, `fuentes/personajes-segun-la-novela.md` y `fuentes/datos-para-el-inventario.md` (leídas del PDF, parte 01). En este inventario, "datos §N" es la sección N de `datos-para-el-inventario.md`.
 
 **Marcas:**
 - `[✓ cap. N]`: lo dicen las notas verificadas.
@@ -15,10 +15,27 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 ## Capítulo por capítulo
 
 ### Cap. 1 · "Nightmare Begins" (pág. 31)
-**Momentos clave:** empieza la Primera Pesadilla [✓ cap. 1]. Lo que pasa antes de despertar en la montaña (Sunny en el mundo real, cómo lo elige el Hechizo): **falta leer en el PDF (cap. 1)**.
-- **Personajes:** Sunny: joven, frágil, piel pálida, ojeras, muy delgado y bajo, aparenta menos edad [✓ cap. 1]. Su ropa y su entorno en el mundo real: **falta leer en el PDF (cap. 1)**.
-- **Escenarios, objetos, sonidos:** **falta leer en el PDF (cap. 1)**.
-- Nota para el guionista: la narración N2 ("De las afueras. Sin nada") y la idea del "Hechizo de la Pesadilla" vienen del borrador; las notas no las confirman para este capítulo.
+**Momentos clave** (datos §1; para el video basta un gancho de 10–20 s):
+- Por la mañana, en una ciudad del futuro, en la zona rica: Sunny, sentado en un banco oxidado de un parque pequeño frente a una comisaría, se toma un café de verdad (de planta) en el que se gastó casi todos sus ahorros, porque cree que va a morir. Lo encuentra amarguísimo y se lo acaba. Tira el vaso, falla, lo recoge y lo echa bien [✓ cap. 1].
+- Entra a la comisaría y se entrega como portador del Hechizo de Pesadilla, según la "Tercera Directiva Especial"; lleva una semana con síntomas. El policía da la alarma de "Código Negro" [✓ cap. 1].
+- En el sótano lo atan a una silla que es mezcla de cama de hospital y aparato de tortura. Un policía viejo le explica las reglas: si muere, abrirá una puerta para que una Criatura de Pesadilla aparezca en el mundo real; le pide que no muera, o al menos no enseguida [✓ cap. 1].
+- Sunny dice que se llama Sunless porque nació durante un eclipse; tiene una hermana pequeña, Rain, que ya no vive con ellos; no tiene a nadie a quien avisar [✓ cap. 1].
+- Se duerme, todo se vuelve negro y la voz del Hechizo anuncia el comienzo de la Primera Prueba [✓ cap. 1].
+
+**Personajes:**
+- **Sunny:** ojeroso, flaco, pálido, con ropa barata; todos le parecen altísimos [✓ cap. 1]. Pobre, sin familia, no fue a la escuela [✓ cap. 1]. Qué ropa exactamente: no lo dice el texto [◇].
+- **Policía de la entrada:** cansado y de mal humor [✓ cap. 1].
+- **Policía viejo:** pelo gris, cara curtida, ojos severos, mira su reloj de pulsera [✓ cap. 1].
+- **Policías armados:** con rifles automáticos junto a las paredes [✓ cap. 1].
+- Los ricos que van a trabajar y lo miran raro [✓ cap. 1].
+
+**Escenarios:** parque pequeño con banco oxidado frente a la comisaría, en la zona rica de una ciudad del futuro [✓ cap. 1]. Comisaría con placas de blindaje en las paredes y nidos de torretas mal escondidos en el techo [✓ cap. 1]. Sótano: sala de paredes blindadas con puerta de bóveda [✓ cap. 1].
+
+**Objetos:** vaso de café (de planta, no sintético), papelera, silla-cama blindada con ataduras, rifles automáticos, reloj de pulsera [✓ cap. 1].
+
+**Efectos:** fundido a negro y voz del Hechizo [✓ cap. 1].
+
+**Sonidos:** alarma de "Código Negro" [✓ cap. 1], puerta de bóveda (`[◇]`), voz del Hechizo, "levemente familiar" [✓ cap. 1–2; datos §7].
 
 ### Cap. 2 (pág. 39) · La caravana en la montaña
 **Momentos clave:**
@@ -30,7 +47,7 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 - Contexto del mundo: los soldados son imperiales; el Imperio está protegido por el Dios de la Guerra y acaba de destruir el último templo del Dios de la Sombra [✓ cap. 2].
 
 **Personajes en escena:**
-- **Sunny:** túnica raída que casi no abriga; descalzo o casi, pies sangrando; grilletes de hierro en las dos muñecas, en carne viva; unido a una cadena larga con los demás [✓ cap. 2]. Espalda abierta y sangrando por el látigo [✓ cap. 2]. Marcas en la piel de esclavo de templo de nacimiento [✓ cap. 2]; cómo son y dónde: **falta leer en el PDF (cap. 2)**.
+- **Sunny:** túnica raída que casi no abriga; descalzo o casi, pies sangrando; grilletes de hierro en las dos muñecas, en carne viva; unido a una cadena larga con los demás [✓ cap. 2]. Espalda abierta y sangrando por el látigo [✓ cap. 2]. Marcas en la piel de esclavo de templo de nacimiento: solo las menciona Scholar una vez [✓ cap. 2]. Cómo son, de qué color y dónde están no lo dice el texto: lo decide el diseño, mejor algo discreto [◇] (datos §2).
 - **Héroe:** soldado joven, "no mucho mayor" que Sunny, muy guapo, aire noble [✓ cap. 2]. Caballo blanco, coraza de cuero sencilla, lanza, espada corta, cantimplora al cinto [✓ cap. 2]. Pelo, ojos y edad: no los dicen las notas (diseño `[◇]`).
 - **Scholar (Erudito):** alto, unos cuarenta años, delgado, "extrañamente guapo", aire de académico, voz suave [✓ cap. 2–3]. Su ropa en este punto: **falta leer en el PDF (cap. 2)**.
 - **Shifty:** ojos rápidos y desesperados; maldice todo el tiempo en un idioma que Sunny entiende sin conocerlo; va justo detrás de Sunny en la cadena [✓ cap. 2]. Amenaza a Sunny [✓ cap. 2]. Su cuerpo y su ropa: **falta leer en el PDF (cap. 2)**.
@@ -60,7 +77,7 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 **Objetos:** el **carro pesado** con comida, agua y carga, con la cadena principal amarrada a él [✓ cap. 3]. Bayas de Bloodbane [✓ cap. 3].
 
-**Poderes y efectos:** pantalla o voz del Hechizo con los Atributos [✓ cap. 3] (cómo se ve el mensaje: **falta leer en el PDF (cap. 2–3)**); visión en la oscuridad [✓ cap. 3].
+**Poderes y efectos:** el estado de Sunny (Aspecto y Atributos) aparece como runas brillantes en el aire, en un alfabeto antiguo que no conoce pero entiende; solo él las ve y las abre o cierra con el pensamiento [✓ cap. 2; datos §7]. Visión en la oscuridad [✓ cap. 3].
 
 **Sonidos:** hoguera, viento, voz suave de Scholar [✓ cap. 2–3].
 
@@ -95,11 +112,11 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 **Personajes:**
 - **Héroe:** ni una mancha de sangre ni de tierra en la armadura; rápido, ágil, fluido, "guerrero nato" [✓ cap. 5].
-- **Sunny:** recibe la llave [✓ cap. 5]. Si se quita sus grilletes y cuándo: **falta leer en el PDF (cap. 5)**. En el cap. 6 le quita los grilletes a un cadáver [✓ cap. 6], lo que sugiere que los suyos ya no sirven de lazo, pero no está confirmado.
+- **Sunny:** Héroe le lanza la llave; le cuesta un par de intentos, pero se abre los grilletes y siente el viento en las muñecas ensangrentadas. Después libera a Shifty y a Scholar [✓ cap. 5; datos §3]. **Desde aquí no lleva grilletes** [✓ cap. 5–6; datos §3]. Cada par de grilletes estaba fijado a un eslabón de la cadena, por eso sin llave nadie podía soltarse [✓ cap. 5].
 
 **Criaturas:** cuatro larvas [✓ cap. 5].
 
-**Objetos:** llave de los grilletes; espada de Héroe [✓ cap. 5].
+**Objetos:** llave de los grilletes: una barra corta y fina de hierro con la punta doblada [✓ cap. 5; datos §3]; grilletes abiertos; espada de Héroe [✓ cap. 5].
 
 **Golpes:** decapitación de una larva de un golpe; brazo arrancado [✓ cap. 5] (en prompts, fuera de cuadro o silueta).
 
@@ -117,7 +134,7 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 **Escenario:** la plataforma del campamento; el carro en el extremo alto, de lado para cortar el viento, frente hacia la pared y parte de atrás hacia el abismo [✓ cap. 6].
 
-**Objetos:** carro; dos cuñas de madera bajo las ruedas traseras [✓ cap. 6]; extremo roto de la cadena principal; grilletes sacados de un cadáver y cerrados sobre la cadena para hacer el lazo [✓ cap. 6]; tizón encendido [✓ cap. 6]; lanza del lancero [✓ cap. 6].
+**Objetos:** carro; dos cuñas de madera bajo las ruedas traseras [✓ cap. 6]; extremo roto de la cadena principal; grilletes sacados de un cadáver con la llave y cerrados sobre la cadena para hacer el lazo [✓ cap. 6; datos §3]; tizón encendido [✓ cap. 6]; lanza del lancero [✓ cap. 6].
 
 **Sonidos:** rugidos, gritos de Héroe, vómito de Shifty (fuera de cuadro), madera de las cuñas, cadena.
 
@@ -154,9 +171,9 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 **Escenario:** el campamento destrozado tras el ataque. Cómo queda: **falta leer en el PDF (cap. 8)**.
 
-**Objetos:** Campana de Plata: pequeña, se invoca y desaparece con el pensamiento, se oye a kilómetros [✓ cap. 8]; su forma y detalles: **falta leer en el PDF (cap. 8)**. Capa de piel, botas, trozo de espada rota, espada corta, cantimploras, Bloodbane, anillos de los muertos, piedra de afilar, cuchillo de Héroe [✓ cap. 8–9].
+**Objetos:** Campana de Plata: pequeña, de plata, cabe en la mano; su descripción dice que es el recuerdo de un hogar perdido hace mucho y que su sonido claro se oye a kilómetros [✓ cap. 8, 13; datos §4]. Su forma exacta (mango, cinta, adornos) no la dice el texto [◇]. Capa de piel, botas, trozo de espada rota, espada corta, cantimploras, Bloodbane, anillos de los muertos, piedra de afilar, cuchillo de Héroe [✓ cap. 8–9].
 
-**Poderes y efectos:** invocar y deshacer un Recuerdo [✓ cap. 8] (cómo se ve: **falta leer en el PDF (cap. 8)**); mensaje del Hechizo del primer humano muerto [✓ cap. 8, por la lista del cap. 15].
+**Poderes y efectos:** invocar y deshacer un Recuerdo: la Campana aparece de la nada en su mano y desaparece en el aire cuando deja de usarla [✓ cap. 8, 13; datos §4] (el aspecto del efecto es diseño: `SS-FX-08` [◇]); el Hechizo le susurra al oído [✓ cap. 8; datos §7]; mensaje del primer humano muerto [✓ cap. 8, por la lista del cap. 15].
 
 **Sonidos:** piedra de afilar, fuego, viento.
 
@@ -167,13 +184,15 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 - Shifty quiere abandonar a Sunny por "maldito" [✓ cap. 9].
 - El Rey tiene cinco núcleos de alma [✓ cap. 9].
 
-**Personajes:** Scholar con capa de piel recogida de los muertos y un arma de un soldado muerto (qué arma: **falta leer en el PDF (cap. 9)**) [✓ cap. 9]. Shifty con un arma de soldado (cuál: **falta leer en el PDF (cap. 9)**) [✓ cap. 9]. Sunny con capa y botas, sin la espada corta desde que escalan [✓ cap. 9]. Héroe: si sigue con caballo y lanza: **falta leer en el PDF (cap. 8–9)**.
+**Personajes:** Scholar con capa de piel recogida de los muertos y un arma de un soldado muerto [✓ cap. 9]. Shifty con un arma de soldado [✓ cap. 9]. El texto solo dice "las armas que recogieron de los soldados muertos" y ninguno las usa nunca; cuáles son lo decide el diseño entre las que usaban los soldados (lanza o espada) [◇] (datos §6). Sunny con capa y botas, sin la espada corta desde que escalan [✓ cap. 9]. Héroe: si sigue con caballo y lanza: **falta leer en el PDF (cap. 8–9)**.
 
 **Escenario:** el sendero de los peregrinos. Cómo es: **falta leer en el PDF (cap. 9)**.
 
 **Sonidos:** viento, pasos en nieve.
 
 ### Cap. 10 · "First Man Down" (pág. 88) · Muere Shifty; el Rey es ciego
+**Orden dentro del capítulo: pendiente de PDF (cap. 10).** Las notas ponen las dos cosas en el cap. 10: Shifty muere "durante la subida" y Sunny descubre la ceguera "de noche". No dicen cuál va primero ni si el Rey come a Shifty o a otros muertos. Lo lógico es subida de día y descubrimiento de noche, después de la muerte, pero eso es deducción, no texto. Hasta leerlo, el guion y la coreografía lo marcan [◇ pendiente de PDF]. La hora del cap. 11 (cuándo ven que el cuerpo desapareció) tampoco está en las notas.
+
 **Momentos clave:**
 - Shifty llevaba días débil (lo atribuían al mal de altura). En la subida resbala en una roca con hielo, cae de espaldas, rueda ladera abajo y muere al estrellarse contra una roca grande [✓ cap. 10]. La causa real (el Bloodbane) se revela en el cap. 13 [✓ cap. 13].
 - De noche: el Rey sobrevivió a la caída, volvió a subir trepando y se come a los muertos [✓ cap. 10].
@@ -224,7 +243,7 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 ### Cap. 14 · "Child of Shadows" (pág. 115) · La campana y el templo
 **Momentos clave:**
-- Sunny invoca la campana, la toca (se oye a kilómetros) y se queda callado y sin respirar [✓ cap. 13–14].
+- Sunny invoca la campana (aparece de la nada en su mano), la sacude y su sonido bonito, claro y "encantador" llena la noche; se queda callado y sin respirar [✓ cap. 13–14; datos §4].
 - Héroe sigue hablando: es el único ruido. El Rey lo atrapa por la espalda; Héroe se gira y su espada se clava en la muñeca del Rey, pero ya es tarde [✓ cap. 14]. Sunny huye mientras se oyen sus gritos [✓ cap. 14].
 - Sunny llega a la cima malherido y con hipotermia. Unos guardianes invisibles lo dejan pasar porque huelen la divinidad de su alma [✓ cap. 14].
 - Se acuesta en el altar de mármol negro. El Rey aparece en la entrada del templo, olfateando, y avanza hacia él [✓ cap. 14].
@@ -240,13 +259,14 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 **Escenarios:**
 - Sendero bajo la luna, donde suena la campana [✓ cap. 13–14].
-- La cima y el **templo**: entrada, salón con sombras, altar de mármol negro [✓ cap. 14]. Si es una ruina, si hay escaleras, cómo es por fuera, columnas, tamaño: **falta leer en el PDF (cap. 14)**. ⚠ El borrador dice "templo en ruinas" y "escaleras de mármol negro": las notas solo confirman el altar de mármol negro.
+- **Por fuera** (datos §5): en la cumbre, en una gran explanada de roca plana nevada, a la luz de la luna [✓ cap. 14]. Magnífico, como el palacio de un dios oscuro: columnas colosales, muros de mármol negro, relieves finos en el frontón y el friso [✓ cap. 14]. En ruinas: grietas, partes del techo derrumbadas por donde entra hielo y nieve, puertas altas rotas como aplastadas por un gigante [✓ cap. 14]. Escalinata; alrededor y en los escalones, miles de huesos de humanos y de monstruos, muertos a manos de los guardianes invisibles [✓ cap. 14]. Cuántas columnas o escalones y el estilo exacto (frontón y friso sugieren algo clásico): [◇].
+- **Por dentro:** gran salón; la luz de la luna cae en cascadas por los agujeros del techo y forma círculos plateados; las sombras rodean esos círculos sin tocarlos; suelo de nieve y hielo [✓ cap. 14]. Al fondo, el altar: un solo bloque de mármol negro, lo único sin nieve, seco y limpio, ancho como una cama [✓ cap. 14].
 
-**Objetos:** Campana de Plata [✓ cap. 14]; espada de Héroe en la muñeca del Rey [✓ cap. 14]; altar de mármol negro [✓ cap. 14].
+**Objetos:** Campana de Plata [✓ cap. 13–14]; espada de Héroe en la muñeca del Rey [✓ cap. 14]; altar de mármol negro [✓ cap. 14]; huesos de la escalinata [✓ cap. 14].
 
-**Poderes y efectos:** sonido de la campana a kilómetros [✓ cap. 8 y 14]; guardianes invisibles (cómo se nota su presencia: **falta leer en el PDF (cap. 14)**) [✓ cap. 14]; el altar absorbe la sangre [✓ cap. 14]; bendición del Dios de la Sombra: tentáculos de sombra que despedazan al Rey [✓ cap. 14]; mensajes del Hechizo [✓ cap. 14].
+**Poderes y efectos:** sonido de la campana a kilómetros [✓ cap. 8 y 14]; guardianes invisibles: uno "sin forma" se acerca a Sunny, nota el aroma de divinidad y se aparta, "triste y solitario" [✓ cap. 14; datos §5] (cómo se ve en imagen es diseño, `SS-FX-05` [◇]); el altar absorbe la sangre [✓ cap. 14]; bendición del Dios de la Sombra: tentáculos de sombra que despedazan al Rey [✓ cap. 14]; mensajes del Hechizo: la voz "resuena" en el templo oscuro [✓ cap. 14; datos §7].
 
-**Sonidos:** campana [✓ cap. 14], voz de Héroe, gritos de Héroe [✓ cap. 14], silencio total de Sunny, viento de la cima, olfateo del Rey [✓ cap. 14], tos de Sunny, sombras que tiran y desgarran, voz del Hechizo.
+**Sonidos:** campana [✓ cap. 13–14], voz de Héroe, gritos de Héroe [✓ cap. 14], silencio total de Sunny, viento de la cima, olfateo del Rey [✓ cap. 14], tos de Sunny, sombras que tiran y desgarran, voz del Hechizo.
 
 ### Cap. 15 · "Shadow Slave" (pág. 122) · La evaluación
 **Momentos clave:**
@@ -254,11 +274,11 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 - Recompensas: el Recuerdo **Puppeteer's Shroud** (rango Despertado, viene del Rey) [✓ cap. 15]; Nombre Verdadero **"Lost from Light"** [✓ cap. 15]; Aspecto **Shadow Slave**, rango Divino [✓ cap. 15]; habilidad innata **Vínculo de Sombra**: quien diga en voz alta su Nombre Verdadero lo controla, y por eso lo oculta [✓ cap. 15]. Evaluación "gloriosa", con un comentario sobre su traición [✓ cap. 15].
 - El despertar de sus poderes ya fuera de la pesadilla es el cap. 16 ("Rebirth"), fuera de este rango [✓ notas, §1].
 
-**Objetos:** Puppeteer's Shroud. Cómo se ve: **falta leer en el PDF (cap. 15)**.
-**Escenario:** dónde está Sunny durante la evaluación (sigue en el altar o es solo la voz del Hechizo): **falta leer en el PDF (cap. 15)**.
-**Efectos:** mensajes del Hechizo [✓ cap. 15].
-**Sonidos:** voz del Hechizo.
-- Defecto de Sunny: las notas no lo nombran en los caps. 1 a 15. **Falta leer en el PDF (cap. 15)**. No darlo por hecho en el video.
+**Objetos:** Puppeteer's Shroud: lo recibe aquí, pero no lo usa ni se describe en la pesadilla [✓ cap. 15; datos §4]. Es una armadura que se describe en el cap. 24 (hilos negros que lo envuelven; tela suave gris oscuro con brazales y hombreras de cuero negro mate; botas altas de suela blanda) [✓ cap. 24]. **Sunny no la lleva en el video.** Dato de fondo para el director de arte: en el cap. 24 Sunny deduce que el Rey de la Montaña era un Gusano Titiritero adulto, y por eso su criatura se llamaba "larva" [✓ cap. 24].
+**Escenario:** un vacío negro sin fin con muchísimas estrellas e hilos de luz plateada formando una red enorme, como constelaciones [✓ cap. 15; datos §7].
+**Efectos:** mensajes del Hechizo; en el texto van entre corchetes, en pantalla pueden ir como texto rúnico [✓ cap. 15; datos §7].
+**Sonidos:** la voz del Hechizo ya no es sutil: suena como si hablara el universo [✓ cap. 15; datos §7].
+- Defecto de Sunny: **no hay ninguno en la Primera Pesadilla.** Recibe **[Clear Conscience]** ("No puedes mentir") al final del cap. 16 y se revela en el cap. 17; con él llega la Habilidad **[Shadow Control]** (cap. 16) [✓ cap. 16, 17; datos §8]. Solo sirve como gancho final del video, fuera de la pelea.
 
 ---
 
@@ -279,6 +299,57 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 ---
 
+## Qué lleva cada uno y cuándo
+Continuidad de ropa, armas y objetos por tramo de capítulos. `[✓ cap. N]` lo dicen las notas; `[◇]` lo decide el diseño sin contradecir el texto; "pendiente de PDF" falta leerlo. Lo que no cambia de un tramo al siguiente se repite para que cada fila se pueda usar sola. Recordatorio del filtro: pies descalzos, sangre y heridas van en este registro, pero en los prompts se sugieren.
+
+### Sunny
+| Tramo | Ropa y estado | Armas | Objetos |
+|---|---|---|---|
+| Cap. 1 (mundo real) | Ropa barata; ojeroso, flaco, pálido [✓ cap. 1]. Qué prendas: [◇] | — | Vaso de café de planta [✓ cap. 1]; atado a la silla-cama blindada [✓ cap. 1] |
+| Caps. 2–4 | Túnica raída; descalzo o casi, pies sangrando; espalda abierta por el latigazo; muñecas en carne viva [✓ cap. 2]. Marcas de esclavo de templo [✓ cap. 2], cómo y dónde [◇] | — (contra la larva usa las cadenas [✓ cap. 4]) | **Grilletes de hierro** en las dos muñecas, unidos por una cadena corta y fina, fijados a un eslabón de la cadena larga de la caravana [✓ cap. 2, 4, 5; datos §3]. Forma de los grilletes [◇] |
+| Caps. 5–7 | Igual: túnica raída, descalzo, heridas [✓ cap. 2; nada cambia hasta el cap. 8]. Muñecas ensangrentadas [✓ cap. 5] | — | **Sin grilletes desde el cap. 5** [✓ cap. 5; datos §3]. La llave (barra corta de hierro con punta doblada) [✓ cap. 5]; la usa en el cap. 6 para abrir los grilletes de un cadáver [✓ cap. 6]. El lazo de cadena, caps. 6–7 [✓ cap. 6–7]. Si guarda la llave después: [◇] |
+| Cap. 8 | Más la **capa de piel** (manchada de sangre) y las **botas de cuero** del veterano [✓ cap. 8, 12] | **Trozo de espada rota**: lo usa una vez y lo tira [✓ cap. 8]. **Espada corta** desde aquí [✓ cap. 9: "durante un tiempo"]; de dónde la saca: pendiente de PDF (cap. 8) | **Campana de Plata**: no la lleva encima, la invoca y desaparece [✓ cap. 8, 13]. Su cantimplora, la única sin veneno [✓ cap. 8, 13] |
+| Cap. 9 | Túnica, capa de piel, botas [✓ cap. 8–9] | **Espada corta hasta que empiezan a escalar**; la deja porque pesa [✓ cap. 9] | Campana invocable; cantimplora [✓ cap. 8–9] |
+| Caps. 10–13 (hasta el golpe de Héroe) | Túnica, capa manchada de sangre, botas [✓ cap. 8, 12] | Ninguna [✓ cap. 9] | Campana invocable; cantimplora [✓ cap. 8] |
+| Caps. 13 (tras el golpe)–14 | Túnica y capa rotas y llenas de sangre; ojos hundidos; golpes y cortes; espuma de sangre en los labios; encorvado, sujetándose el lado izquierdo del pecho (costillas rotas); hipotermia [✓ cap. 13–14]. Botas: siguen [◇] | Ninguna | **Campana en la mano** solo mientras suena; luego desaparece [✓ cap. 13–14; datos §4] |
+| Cap. 15 | Recibe el Puppeteer's Shroud pero **no lo lleva puesto** [✓ cap. 15; datos §4] | — | — |
+
+### Héroe (Auro of the Nine)
+| Tramo | Ropa y estado | Armas | Objetos |
+|---|---|---|---|
+| Caps. 2–5 | **Coraza de cuero sencilla** [✓ cap. 2]; ni una mancha tras el primer ataque [✓ cap. 5]. Pelo, ojos: [◇] | **Lanza** y **espada corta** [✓ cap. 2]. Contra las larvas usa la espada [✓ cap. 5] | **Caballo blanco** [✓ cap. 2]; cantimplora al cinto [✓ cap. 2]; la llave, que le lanza a Sunny [✓ cap. 5] |
+| Caps. 6–7 | Coraza **sucia y rayada** al terminar, él ileso [✓ cap. 7] | Espada corta, que resbala en el pelaje del Rey [✓ cap. 6–7]. Lanza en esta pelea: pendiente de PDF (cap. 6) | **Tizón encendido** que le lanza al Rey [✓ cap. 6] |
+| Caps. 8–11 | Coraza sucia y rayada [✓ cap. 7] | Espada corta, que afila con una piedra junto al fuego; **cuchillo afilado** [✓ cap. 8]. Lanza y caballo después del cap. 5: pendiente de PDF (caps. 5–9) | Cantimplora (envenenada) [✓ cap. 8, 13]; piedra de afilar [✓ cap. 8] |
+| Cap. 12 | Igual | Espada corta: le rompe una pierna a Scholar con el plano de la hoja; primera noche que no la cuida [✓ cap. 12] | — |
+| Caps. 13–14 | Envenenado: vomita sangre pero sigue en pie [✓ cap. 13] | Espada corta: se la clava al Rey en la muñeca al morir [✓ cap. 14]. Si desenvaina antes de golpear a Sunny: pendiente de PDF (cap. 13) | — |
+
+### Scholar (Erudito)
+| Tramo | Ropa y estado | Armas | Objetos |
+|---|---|---|---|
+| Caps. 2–4 | Ropa: [◇] (pendiente de PDF, cap. 2) | — | Grilletes en la cadena de la caravana [✓ cap. 2, 5] |
+| Caps. 5–8 | Igual | — | Sin grilletes: lo libera Sunny en el cap. 5 [✓ cap. 5; datos §3]. Cantimplora (envenenada desde el cap. 8) [✓ cap. 8, 13] |
+| Caps. 9–12 | Más una **capa de piel** recogida de los muertos [✓ cap. 9] | **Un arma** de un soldado muerto; nunca la usa; cuál no lo dice el texto [✓ cap. 9; datos §6]. Cuál: [◇ lanza o espada] | Cantimplora [✓ cap. 8, 13] |
+| Cap. 12 | Piernas rotas, arrastrado camino abajo (fuera de cuadro) [✓ cap. 12] | — | — |
+
+### Shifty
+| Tramo | Ropa y estado | Armas | Objetos |
+|---|---|---|---|
+| Caps. 2–4 | Ropa y cuerpo: [◇] (pendiente de PDF, cap. 2) | — | Grilletes, justo detrás de Sunny en la cadena [✓ cap. 2] |
+| Caps. 5–7 | Igual | — | Sin grilletes: lo libera Sunny [✓ cap. 5; datos §3] |
+| Caps. 8–10 | **Sin ropa de abrigo nueva**: en vez de buscarla, les saca los anillos a los muertos [✓ cap. 8]. Débil y pálido [✓ cap. 10] | **Un arma** de soldado; nunca la usa; cuál no lo dice el texto [✓ cap. 9; datos §6]. Cuál: [◇ lanza o espada] | **Anillos de los muertos** [✓ cap. 8]; cantimplora (es el que más bebió) [✓ cap. 13] |
+
+### Otros
+| Personaje | Tramo | Qué lleva |
+|---|---|---|
+| Veterano (el del látigo) | Caps. 2–7 | **Látigo** [✓ cap. 2]; **capa de piel** y **botas de cuero** de oficial [✓ cap. 8]; una **espada**, que acaba rota [✓ datos §6] |
+| Veterano | Cap. 8 | Moribundo; Sunny le quita la capa y las botas [✓ cap. 8]. La espada rota es el trozo que usa Sunny [✓ cap. 8; datos §6] |
+| Lancero | Cap. 6 | **Lanza** [✓ cap. 6] |
+| Policía viejo | Cap. 1 | Pelo gris, **reloj de pulsera** [✓ cap. 1] |
+| Policías de la sala blindada | Cap. 1 | **Rifles automáticos** [✓ cap. 1] |
+| El Rey | Caps. 7–14 | Nada. Si conserva el lazo de cadena al cuello tras la caída: pendiente de PDF (cap. 10). La espada de Héroe en su muñeca tras el cap. 14: [◇] |
+
+---
+
 ## Otros choques con las notas que deben corregir otros puestos
 | Dónde | Qué dice hoy | Qué dicen las notas | Puesto |
 |---|---|---|---|
@@ -291,7 +362,7 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 | Storyboard 4 y N4 | Huesos al borde del camino | Es una visión de huesos bajo la nieve en el campamento [✓ cap. 2 y 3] | storyboard, guionista |
 | Storyboard 31–34 | Héroe rompe las piernas a Scholar y en el mismo momento desenvaina contra Sunny | Scholar cae en el cap. 12; la amenaza a Sunny es en la cueva, en el cap. 13, y Héroe le rompe las costillas de un golpe en la espalda [✓ cap. 12–13] | guionista, storyboard |
 | Storyboard 35–38 | La campana suena justo tras el veneno | Antes, Héroe golpea a Sunny y este huye al sendero bajo la luna [✓ cap. 13–14] | storyboard |
-| Storyboard 44 | Cadena rota en el altar | Sunny recibe la llave en el cap. 5; las notas no lo ponen encadenado en el templo [✓ cap. 5, 14] | storyboard |
+| Storyboard 44 | Cadena rota en el altar | Sunny se abre los grilletes en el cap. 5 y ya no los lleva [✓ cap. 5; datos §3] | storyboard |
 | Storyboard 18, `HEROE-G02` | Héroe bloquea un zarpazo con chispas | Las notas solo dicen que esquiva, rueda, lanza el tizón y que su espada resbala en el pelaje [✓ cap. 6–7]. El bloqueo no está confirmado | director-accion |
 | N2, Marketing | "Diecisiete años" | Casi 17: morirá antes de cumplirlos [✓ cap. 3] | guionista, marketing |
 
@@ -299,7 +370,9 @@ Puesto: investigador de la obra. Fuentes: `fuentes/notas-hechos-verificados.md` 
 
 ## Tabla resumen: qué ficha técnica hace falta
 
-Rutas de fichas propuestas (no existen todavía): personajes y criaturas en `personajes/shadow-slave/<slug>.md`; escenarios en `escenarios/shadow-slave/<slug>.md`; objetos en `objetos/shadow-slave/<slug>.md`; golpes y poderes como IDs dentro de la ficha del personaje o en `biblioteca/efectos.md`; sonidos en `biblioteca/sonidos.md` (no existe). Las rutas de escenarios, objetos y sonidos son propuesta: las confirma el productor.
+**Estado de las fichas:** esta tabla se escribió antes de la ronda del director de arte. Ya existen además `larva-rey-montana`, `esclavo-corpulento`, `veterano-latigo`, `soldados-imperiales`, `esclavos-caravana`, `caballo-blanco-heroe`, `bueyes-carro`, `policia-viejo` y `sombras-del-dios`, y en `biblioteca/efectos.md` los efectos `SS-FX-03` a `SS-FX-08` y `FX-11`, `FX-12`. Si una fila dice "Falta" y la ficha ya existe, manda la ficha.
+
+Rutas de fichas propuestas (las de escenarios, objetos y sonidos no existen todavía): personajes y criaturas en `personajes/shadow-slave/<slug>.md`; escenarios en `escenarios/shadow-slave/<slug>.md`; objetos en `objetos/shadow-slave/<slug>.md`; golpes y poderes como IDs dentro de la ficha del personaje o en `biblioteca/efectos.md`; sonidos en `biblioteca/sonidos.md` (no existe). Las rutas de escenarios, objetos y sonidos son propuesta: las confirma el productor.
 
 ### Personajes y criaturas (director-arte)
 | Elemento | Tipo | Caps. | Ficha | Slug propuesto / qué hacer |
@@ -320,14 +393,16 @@ Rutas de fichas propuestas (no existen todavía): personajes y criaturas en `per
 ### Escenarios (director-arte)
 | Elemento | Tipo | Caps. | Ficha | Slug propuesto |
 |---|---|---|---|---|
-| Mundo real de Sunny | Escenario | 1 | Falta; **falta leer en el PDF (cap. 1)** | `mundo-real-sunny` (solo si el guion lo usa) |
+| Parque y comisaría (banco oxidado; paredes blindadas, torretas en el techo) | Escenario | 1 | Falta [✓ cap. 1] | `comisaria` |
+| Sala blindada del sótano (puerta de bóveda, silla-cama) | Escenario | 1 | Falta [✓ cap. 1] | `sala-blindada` |
 | La montaña negra y la cordillera | Escenario | 2, 10 | Falta | `montana-negra` |
 | Camino empedrado nevado (pared a la derecha, abismo a la izquierda) | Escenario | 2 | Falta | `camino-empedrado` |
 | Campamento (claro, roca saliente, hoguera, plataforma, borde del abismo) | Escenario | 3–8 | Falta | `campamento-hoguera` |
 | Sendero de los peregrinos y ladera helada | Escenario | 9–11 | Falta; aspecto: **falta leer en el PDF (cap. 9)** | `sendero-peregrinos` |
 | Cueva sin fuego | Escenario | 12–13 | Falta; aspecto: **falta leer en el PDF (cap. 12)** | `cueva-sin-fuego` |
 | Sendero bajo la luna (la campana) | Escenario | 13–14 | Falta | `sendero-luna` (puede ser variante de `sendero-peregrinos`) |
-| Templo de la cima (entrada, salón, altar) | Escenario | 14–15 | Falta; exterior y estado: **falta leer en el PDF (cap. 14)** | `templo-cima` |
+| Templo de la cima (explanada, escalinata con huesos, columnas, ruinas, salón con círculos de luna, altar) | Escenario | 14 | Falta [✓ cap. 14; datos §5] | `templo-cima` |
+| Vacío de la evaluación (estrellas, red de hilos plateados) | Escenario | 15 | Falta [✓ cap. 15] | `vacio-evaluacion` (solo si el guion lo usa) |
 
 ### Objetos y armas (director-arte)
 | Elemento | Tipo | Caps. | Ficha | Slug propuesto |
@@ -347,11 +422,12 @@ Rutas de fichas propuestas (no existen todavía): personajes y criaturas en `per
 | Capa de piel y botas de cuero (del veterano, luego de Sunny) | Vestuario | 2, 8–14 | Falta | entran en `sunny.md` y `veterano-latigo` |
 | Trozo de espada rota | Arma | 8 | Falta | `espada-rota` |
 | Espada corta de Sunny | Arma | 8–9 | Falta | entra en `sunny.md` |
-| Campana de Plata (Recuerdo) | Objeto | 8, 13–14 | Parcial en `sunny.md` (solo nombre); forma: **falta leer en el PDF (cap. 8)** | `campana-plata` |
+| Campana de Plata (Recuerdo) | Objeto | 8, 13–14 | Parcial en `sunny.md`; pequeña, de plata, cabe en la mano [✓ cap. 8, 13]; forma exacta [◇] | `campana-plata` |
 | Anillos de los muertos (Shifty) | Objeto | 8 | Falta | entran en `shifty.md` |
-| Armas de Shifty y Scholar | Arma | 9 | Falta; cuáles: **falta leer en el PDF (cap. 9)** | entran en sus fichas |
+| Armas de Shifty y Scholar | Arma | 9–12 | Falta; el texto no dice cuáles (datos §6): diseño entre lanza y espada [◇] | entran en sus fichas |
+| Silla-cama blindada, rifles, reloj del policía, vaso de café | Objeto | 1 | Falta [✓ cap. 1] | entran en `sala-blindada`, `comisaria` y `policia-viejo` |
 | Altar de mármol negro | Objeto | 14 | Falta | entra en `templo-cima` |
-| Puppeteer's Shroud | Objeto | 15 | Falta; aspecto: **falta leer en el PDF (cap. 15)** | `puppeteers-shroud` (solo si el guion lo muestra) |
+| Puppeteer's Shroud | Objeto | 15 (descrito en el 24) | No hace falta para este video: Sunny no lo lleva [✓ cap. 15; datos §4] | — |
 
 ### Golpes, poderes y efectos (director-accion)
 | Elemento | Tipo | Caps. | Ficha | ID propuesto |
@@ -367,7 +443,7 @@ Rutas de fichas propuestas (no existen todavía): personajes y criaturas en `per
 | Child of Shadows (Héroe no lo siente en la oscuridad) | Poder | 3, 12 | Falta | `SUNNY-P03` |
 | Mark of Divinity (los guardianes lo dejan pasar) | Poder | 3, 14 | Falta | `SUNNY-P04` |
 | Fated | Atributo | 3 | Falta; sin efecto visible | `SUNNY-P05` (solo texto) |
-| Invocar y deshacer un Recuerdo (Campana) | Poder | 8, 14 | Falta | `SUNNY-P06` |
+| Invocar y deshacer un Recuerdo (Campana) | Poder | 8, 13–14 | Existe `SS-FX-08` | `SS-FX-08` (en lugar del `SUNNY-P06` que propuse) |
 | Control de sombras | Poder | fuera del rango (cap. 16) | Existe `SUNNY-P02`, ⚠ dice cap. 14 | `SUNNY-P02` (corregir, bloqueado en todo el video) |
 | Decapitar una larva / arrancar un brazo | Golpe | 5 | Falta | `HEROE-G04` |
 | Esquivar entre los brazos y rodar | Movimiento | 6 | Falta | `HEROE-G05` |
@@ -393,12 +469,12 @@ Rutas de fichas propuestas (no existen todavía): personajes y criaturas en `per
 | Ataque de la larva (salto, garras) | Golpe | 4–5 | Falta | `LARVA-G01` (en `larva-rey-montana`) |
 | Lluvia de rocas y hielo | Efecto | 4 | Existe `FX-06` (escombros en cubos) | `FX-06` |
 | Ojos del Rey en la oscuridad | Efecto | 4, 10, 14 | Existe `SS-FX-02` | `SS-FX-02` |
-| Mensajes del Hechizo | Efecto | 2–4, 8, 14–15 | Falta; cómo se ven: **falta leer en el PDF (cap. 2)** | `SS-FX-03` |
-| Veneno Bloodbane (debilidad, vómito de sangre sugerido) | Efecto | 8, 10, 13 | Falta | `SS-FX-04` |
+| Mensajes del Hechizo (runas brillantes que solo ve Sunny; voz) | Efecto | 1–4, 8, 14–15 | Existe `SS-FX-03` [✓ cap. 2; datos §7] | `SS-FX-03` |
+| Veneno Bloodbane (debilidad, vómito de sangre sugerido) | Efecto | 8, 10, 13 | Existe `SS-FX-04` | `SS-FX-04` |
 | Sonido de la campana a kilómetros | Efecto | 14 | Existe `FX-08` (anillo de sonido) | `FX-08` |
-| Guardianes invisibles | Efecto | 14 | Falta | `SS-FX-05` |
-| El altar absorbe la sangre | Efecto | 14 | Falta | `SS-FX-06` |
-| Bendición del Dios de la Sombra: tentáculos que despedazan | Poder | 14 | Parcial: `SS-FX-01` (sombras vivas) no recoge los tentáculos ni que tiren de brazos y piernas | `SS-FX-07` (o ampliar `SS-FX-01`) |
+| Guardianes invisibles | Efecto | 14 | Existe `SS-FX-05` | `SS-FX-05` |
+| El altar absorbe la sangre | Efecto | 14 | Existe `SS-FX-06` | `SS-FX-06` |
+| Bendición del Dios de la Sombra: tentáculos que despedazan | Poder | 14 | Existe `SS-FX-07` y la ficha `sombras-del-dios` | `SS-FX-07` |
 | Impact frame, smear, líneas de velocidad, chispas, destello, kagenashi, ojos antes de la idea, sacudida | Efecto | varios | Existen `FX-01`–`FX-05`, `FX-07`, `FX-09`, `FX-10` | reutilizar |
 
 ### Sonidos (sonido-voz)
@@ -427,23 +503,25 @@ No hay ficha de sonidos. Hoy solo existen la columna "Sonido" de `biblioteca/efe
 | Voz de Héroe en el silencio y sus gritos | 14 | Falta | `SS-SND-19` |
 | Tos de Sunny en el altar | 14 | Falta | `SS-SND-20` |
 | Sombras que atrapan y desgarran | 14 | Parcial en `SS-FX-01` ("suspiro grave al revés") | `SS-SND-21` |
-| Voz del Hechizo | 2–4, 8, 14–15 | Falta; si es voz o texto: **falta leer en el PDF (cap. 2)** | `SS-SND-22` |
+| Voz del Hechizo (levemente familiar; susurra; resuena en el templo; en el cap. 15, como si hablara el universo) | 1–4, 8, 14–15 | Falta [✓ datos §7] | `SS-SND-22` |
+| Alarma de "Código Negro" | 1 | Falta [✓ cap. 1] | `SS-SND-23` |
 
 ---
 
 ## Qué falta leer en el PDF (resumen)
 | Cap. | Qué |
 |---|---|
-| 1 | Todo el capítulo: el mundo real de Sunny y cómo entra en la Pesadilla |
-| 2 | Cómo son las marcas de esclavo de templo; ropa de Scholar y cuerpo de Shifty; cara del veterano; cuántos soldados y esclavos; cómo se ven o se oyen los mensajes del Hechizo |
+| 2 | Ropa de Scholar y cuerpo y ropa de Shifty; aspecto del esclavo corpulento; cara del veterano; cuántos soldados y esclavos hay |
 | 3 | Si los bueyes se ven vivos |
-| 5 | Si Sunny se quita sus grilletes con la llave |
-| 8 | Forma de la Campana de Plata y cómo se invoca a la vista; cómo queda el campamento |
-| 9 | Cómo es el sendero de los peregrinos; qué armas llevan Shifty y Scholar; qué pasa con el caballo y la lanza de Héroe |
-| 10 | Desde dónde ve Sunny al Rey comiendo |
+| 5–9 | Qué pasa con el caballo y la lanza de Héroe después del cap. 5 |
+| 8 | Cómo queda el campamento después del ataque; de dónde saca Sunny la espada corta |
+| 9 | Cómo es el sendero de los peregrinos |
+| 10 | **Orden del capítulo:** si Sunny descubre la ceguera antes o después de la muerte de Shifty, y si lo que come el Rey es Shifty; desde dónde lo ve Sunny; si el Rey conserva la cadena al cuello tras la caída |
+| 11 | A qué hora ven que el cuerpo de Shifty desapareció; cómo es el lugar de la caída |
 | 12 | Cómo es la cueva |
 | 13 | Si Héroe desenvaina antes del golpe |
-| 14 | Exterior del templo (ruina o no, escaleras, columnas); cómo se nota a los guardianes invisibles |
-| 15 | Cómo se ve el Puppeteer's Shroud; dónde está Sunny durante la evaluación; si se menciona su Defecto |
+| 14 | Qué dice Héroe mientras habla en el silencio |
+
+**Ya llegó (datos-para-el-inventario.md) y se quitó de esta lista:** el cap. 1 entero (§1); las marcas de esclavo (§2: el texto no las describe, son diseño); los grilletes (§3: se los quita en el cap. 5); la Campana y el Shroud (§4); el templo por fuera y por dentro y los guardianes (§5); las armas de Shifty y Scholar (§6: el texto no dice cuáles, son diseño); los mensajes del Hechizo (§7); el Defecto (§8: no hay en la pesadilla) y dónde está Sunny en la evaluación (§7: el vacío de estrellas).
 
 Crédito: *Shadow Slave*, de Guiltythree.
