@@ -4,6 +4,23 @@ Obra: *Shadow Slave*, de Guiltythree. Aliado que se vuelve traidor.
 
 **Estado:** Aprobado en Higgsfield (referencia grupal v1). Falta su hoja individual.
 
+## Fidelidad a la novela
+Lo que fija esta ficha, según de dónde sale:
+
+**✓ Confirmado con el PDF de la novela (caps. 1 a 15):**
+- Es atrapado por el Rey tras la campana, por ser el único que hace ruido (cap. 14 aprox.).
+
+**? De resúmenes, falta cotejar con el PDF:**
+- Se llama Auro de los Nueve y tiene núcleo despierto; aguanta el veneno.
+- Libera a Sunny y contiene al Rey en el carro.
+- Le rompe las piernas al Erudito y amenaza a Sunny.
+
+**◇ Diseño del estudio (la novela no lo dice o no se ha cotejado; se puede cambiar si el texto dice otra cosa):**
+- Pelo castaño claro, armadura de cuero con piezas de acero, capa roja, espada larga: de la referencia aprobada.
+- Estilo de esgrima y los tres golpes.
+
+Si el texto contradice algo de esta ficha, manda el texto: se corrige la ficha y se regenera la referencia.
+
 ## En la obra
 Joven soldado con núcleo despierto, más fuerte y resistente que los demás: aguanta el veneno. Sunny lo llama Héroe.
 
@@ -40,6 +57,52 @@ Se mueve como entrenado: guardia alta, pasos firmes, nunca resbala. Es lo contra
 - Armadura completa de placas: solo piezas sueltas.
 - Mostrar la captura por el Rey dentro de cuadro (va fuera de cuadro).
 
+## Estilo de pelea
+Esgrima de soldado entrenado: guardia alta, pasos firmes, golpes limpios y económicos. Aguanta lo que mataría a otro gracias a su núcleo despierto.
+
+## Golpes y movimientos
+Cada uno tiene un ID para citarlo desde los planos. Tiempos: preparación, golpe, reposo.
+
+### HEROE-G01 · Corte en arco
+- **Cuándo:** Abrir paso entre varios enemigos
+- **Preparación / golpe / reposo:** espada atrás, peso en la pierna / arco amplio / capa que se asienta
+- **Cámara:** contrapicado con travelling
+- **Efecto:** smear de la hoja
+- **Sonido:** acero cortando aire
+- **Prompt:** `Hero swings his longsword in a wide arc, sword smear, cape flaring`
+- **Usado en:** Sunny vs. el Rey de la Montaña, planos 17
+- **Clip aprobado:** pendiente
+
+### HEROE-G02 · Bloqueo y retroceso
+- **Cuándo:** Aguantar un golpe enorme
+- **Preparación / golpe / reposo:** espada en horizontal / choque con chispas doradas / resbala hacia atrás en la nieve
+- **Cámara:** plano medio con sacudida
+- **Efecto:** chispas doradas
+- **Sonido:** CLANG con cola de chispa
+- **Prompt:** `Hero blocks a huge blow with his longsword held horizontally, golden sparks, sliding back through the snow`
+- **Usado en:** Sunny vs. el Rey de la Montaña, planos 18
+- **Clip aprobado:** pendiente
+
+### HEROE-G03 · Desenvainar
+- **Cuándo:** Amenaza o traición
+- **Preparación / golpe / reposo:** mano en la empuñadura / saca la espada en un tirón / destello en la hoja
+- **Cámara:** primer plano contrapicado
+- **Efecto:** destello en la hoja
+- **Sonido:** acero
+- **Prompt:** `Hero draws his longsword in one motion, a glint running along the blade`
+- **Usado en:** Sunny vs. el Rey de la Montaña, planos 32
+- **Clip aprobado:** pendiente
+
+## Poderes
+
+### HEROE-P01 · Núcleo despierto
+- **Reglas:** Fuerza, resistencia y aguante superiores; sobrevive al veneno.
+- **Cómo se ve:** Sin efecto visible: se muestra con lo que aguanta, no con brillos.
+- **Sonido:** Ninguno
+- **Prompt:** no aplica
+- **Usado en:** planos 34
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
 ## Prompts para Higgsfield
 **Descripción fija** (va dentro de cada prompt de plano, tal cual):
 `Hero: young soldier, short light-brown hair, noble face, brown leather tunic with steel pauldrons, vambraces and greaves, dark red cape with a round clasp, straight longsword`
