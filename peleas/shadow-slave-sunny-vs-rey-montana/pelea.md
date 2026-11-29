@@ -697,12 +697,366 @@ Ver [`prompts.md`](prompts.md): un prompt de imagen y uno de video por plano, nu
 ---
 
 ## Montaje (Editor)
-Provisional: se completa cuando lleguen los planos generados.
-- Contexto (planos 1 a 6): 30 a 40 s, planos largos, fundidos.
-- Choque: cortes rápidos en 10, 13 a 15 y 21 a 25. Plano general de respiro tras cada ráfaga (16, 26).
-- Medio segundo de negro y silencio antes de 15, 24 y 43.
-- Bloque de subida (27 a 29): lento, deja respirar la ventisca.
-- Regenerar si algún plano muestra a Sunny con poderes de sombra antes del 42.
+**Lista de montaje v1 · 154 planos · 531,5 s (8 min 51,5 s).** Se basa en el plano a plano v1 del storyboard (154 planos, 524 s), en "Sonido y voz" v1 (guion de voz, mapa de silencios y hoja por plano) y en `prompts.md` v1: 68 planos [VIDEO] (170 s) y 86 planos [IMAGEN FIJA + movimiento en edición] (354 s), según la decisión de Luis. Sustituye a la lista vieja de 45 planos. Crédito: *Shadow Slave*, de Guiltythree.
+- **Ficha:** lista v1 · responsable editor · revisor supervisor-calidad · estado **pendiente**. Es provisional por dos motivos: aún no hay planos generados y la revisión 2 (animática) no está en el registro. Los tiempos se cierran con la animática (punto 8) y se vuelven a comprobar con los videos.
+- **Formato:** 16:9, 1920×1080, 24 fps; los cortes verticales van a 1080×1920 y 24 fps. "fot." quiere decir fotogramas a 24 fps. Los IDs se escriben sin el prefijo `sunny-rey-`.
+- **Origen:** las decisiones de montaje de esta sección son diseño del estudio [◇]. Ninguna cambia lo que pasa en la novela.
+
+### 1. Mapa de ritmo por bloque
+Tempo de corte: **lento** = planos de 4 s o más, con fundidos y movimiento en edición; **medio** = 3 a 4 s; **rápido** = ráfagas de planos de 1 a 2 s, solo cortes. Entre paréntesis va la duración de cada plano de la ráfaga. Después de cada ráfaga hay un plano general de 3 a 5 s para reubicar.
+
+| Tramo | Entra | Duración | Planos | Plano medio | Tempo | Cómo se corta |
+|---|---|---|---|---|---|---|
+| B0 · Gancho | 0:00,0 | 21 s | 5 | 4,2 s | Lento | Planos largos y fríos. D1 ocupa entero el plano más largo del tramo (B0-P3, 8 s). Corte a negro y, sobre el negro, solo la voz del Hechizo |
+| BL · Llegada | 0:21,0 | 40 s | 9 | 4,4 s | Lento | Narración seguida desde BL-P1 hasta BL-P4. El único corte seco es el látigo (BL-P5). La visión de los huesos entra con un fundido desaturado |
+| BA · El Rey cae | 1:01,0 | 32 s | 10 | 3,2 s | Lento → rápido | Calma P1–P3 (11 s). La ráfaga acelera en P4–P7 (2-4-2-1 s), con el silencio al final de P6 y el FX-01 en P7. P8 es el general de respiro (4 s). P9–P10 vuelven a lento para N7 |
+| BB · La larva | 1:33,0 | 24,5 s | 7 | 3,5 s | Rápido → lento | Ráfaga P2–P4 (3-3-1 s), con el silencio al final de P3 y el FX-01 en P4. Después dos planos largos de reacción: H5 sola y las manos (5,5 + 5 s) |
+| BC · Cuatro larvas y llave | 1:57,5 | 24 s | 9 | 2,7 s | Rápido | P3–P5 (1-1-3 s) son los dos cortes más rápidos del video, con el FX-01 en P4. P6 es el general (4 s). La llave va a ritmo medio (2-4-3 s) |
+| BD · El acero no sirve | 2:21,5 | 24 s | 9 | 2,7 s | Rápido → medio | Ráfaga P1–P3 (4-2-2 s) y general P4 (3 s). El tajo que resbala va en P5–P6 (2-2 s). P7–P9 preparan la idea al ritmo de N9 (2-4-3 s) |
+| BE · El lazo | 2:45,5 | 30 s | 12 | 2,5 s | Rápido, acelerando | Montaje alterno: el lazo (3-3-3-3 s), luego Héroe (2-2-2-2 s), luego el lanzamiento (3-2-1 s) con el silencio al final de P10 y el FX-01 en P11. P12 es el general (4 s). No hay narración en todo el bloque |
+| BF · El carro | 3:15,5 | 30 s | 11 | 2,7 s | Rápido → lento | 3-2-3-2 s, luego el silencio de P5 (3 s) y el golpe de P6 (1 s, FX-01). La caída (3-2-2 s) es el primer clímax. Cierra con dos planos largos de reacción (5 + 4 s) y un fundido |
+| BR · Respiro | 3:45,5 | 34 s | 10 | 3,4 s | Lento | Fijas largas con fundidos de 1 s. El remate (BR-P3) es un corte seco entre dos fijas (1,2 + 0,8 s) |
+| BG · La montaña cobra | 4:19,5 | 57 s | 15 | 3,8 s | Lento, con dos picos | La noche (P1–P8, 30,5 s) es lenta, con un pico corto en la piedra y la cabeza que gira (2-3 s); termina en un fundido al día. El resbalón es rápido (2-2 s) y va seguido de un general largo (5,5 s) y otro fundido |
+| BH · El cebo | 5:16,5 | 23 s | 7 | 3,3 s | Lento → seco → lento | El diálogo se sostiene (6-3 s). El golpe va en 1-1-2 s, sin FX-01. Después dos fijas de 5 s y un fundido |
+| BI · La cueva | 5:39,5 | 52,5 s | 14 | 3,75 s | Lento | La cueva va lenta (4-5-7-4 s). Los ojos (2 s) llevan a un corte a blanco. El flashback dura 4 + 6,5 s y sale con otro corte a blanco. La traición va en 3-3-4 s; luego una ráfaga mínima (2-1 s) con el FX-01 en P12 y el general (3 s) |
+| BJ · La campana | 6:32,0 | 46,5 s | 15 | 3,1 s | Lento → silencio en seco → golpe | Lento (3-4-6,5 s) hasta el corte total de la música. La campana va en 2-2-2-3-3 s. El silencio (P9–P13: 2-5-4-2-2 s) va todo en cortes secos y sin movimiento. El FX-01 de P14 dura 1 s y lo sigue el general (5 s) |
+| BK · El altar | 7:18,5 | 61 s | 15 | 4,1 s | Lento y grande → ráfaga final | Subida y amenaza en planos largos (6-3-4-5-4-3-5-4 s). La ofrenda dura 3-4-6 s. La ráfaga de las sombras va en 3-2-2 s, con negro y FX-01 en P14. Cierra con 7 s de silencio y un fundido a negro |
+| BZ · Consecuencia | 8:19,5 | 32 s | 6 | 5,3 s | El más lento | Empujes muy lentos. Termina con un fundido a negro y la tarjeta de crédito |
+| **Total** | | **531,5 s** | **154** | **3,45 s** | | |
+
+### 2. Tratamiento de las imágenes fijas (86 planos)
+Los movimientos salen de las notas de cámara de `prompts.md`. Las velocidades y curvas las fija el editor. Las fijas se amplían ×2 antes de moverlas, para que un empuje al 120 % no pierda nitidez.
+
+| Código | Movimiento | Velocidad | Curva | Planos |
+|---|---|---|---|---|
+| **E1** | Empuje lento: narración o lectura de una cara | 100 → 105–112 %, de 1 a 2 % por segundo | Entrada y salida suaves de 8 fot. El empuje no se detiene antes del corte | B0-P3, BL-P4, BA-P10, BC-P6, BF-P11, BR-P2, BG-P8, BG-P15, BI-P4, BI-P10, BJ-P3, BK-P7, BZ-P1, BZ-P4 (14) |
+| **E2** | Empuje imperceptible ("respiración") | 100 → 101–105 %, como mucho 0,8 % por segundo | Lineal, sin rampas: no se debe notar ni cuándo empieza ni cuándo acaba | BL-P1, BL-P6, BL-P7, BA-P1, BA-P3, BB-P6, BD-P4, BF-P5, BF-P10, BR-P8, BG-P4, BG-P14, BH-P1, BH-P2, BI-P3, BI-P8, BJ-P8, BJ-P11, BK-P5 (19) |
+| **E3** | Empuje rápido: FX-09, ojos antes de la idea | 100 → 120 % en 2 s (10 % por segundo) | Acelera hasta el final; el corte cae a la velocidad máxima | BL-P8, BD-P7, BG-P2, BI-P5, BJ-P4 · **BK-P11** al revés: 100 → 115 % en 2 s, frenando, y luego se sostiene 4 s bajo N22 (6) |
+| **G** | Grúa simulada | Escala de 104–112 % a 100 %, más un desplazamiento vertical del 4 al 6 % del alto | Frena al llegar | B0-P2 (baja), BL-P3, BR-P9, BG-P9, BG-P13, BK-P1 (6) |
+| **P** | Paneo o travelling simulado | Del 3 al 5 % del ancho por segundo; la deriva, como mucho 1 % por segundo | Lineal, con rampas de 6 fot. | B0-P1 (deriva), BL-P2, BD-P8, BH-P6, BI-P7, BI-P14, BK-P2 (vertical) (7) |
+| **X** | Parallax 2.5D (figura y fondo en capas) | Fondo al 1 % por segundo y figura al 3 % por segundo, en sentido contrario; como mucho un 6 % en total para que no se abran los bordes | Entrada y salida suaves | BZ-P2 (la órbita de `prompts.md`). Opcional [◇ editor]: BL-P3, BG-P13, BK-P1 y BK-P4, solo si la separación de capas sale limpia; si no, se queda el movimiento de `prompts.md` (1 + 4) |
+| **F** | Fija; a veces con una capa animada | 0 % | — | B0-P4 (viñeta a negro), B0-P5 (runas al 20 %), BL-P9, BA-P8 (sacudida de 4 fot.), BB-P7 (temblor de 1–2 px), BR-P1, BR-P4, BR-P7, BR-P10, BG-P1, BG-P7 (la imagen de BG-P4), BG-P12, BH-P5 (FX-10 en el crujido), BH-P7, BI-P1 (oscurecimiento), BI-P2, BI-P6, BI-P13, BJ-P1, BJ-P7 (anillo FX-08), **BJ-P10**, **BJ-P12**, BJ-P13, BJ-P15, BK-P4, BK-P6, BK-P10, BK-P15, BZ-P3, BZ-P5, BZ-P6 (tarjeta) (31) |
+| **D** | Dos fijas con un corte seco entre ellas | — | — | BD-P9 (plano y contraplano, 1,5 + 1,5 s) y BR-P3 (la cara 1,2 s y el trozo de espada en la nieve 0,8 s) (2) |
+
+- **Capas en edición:** las partículas (nieve, vaho, chispas, humo) van al 20–40 % de opacidad y se mueven solas; las runas (SS-FX-03) entran con un fundido de 1 s y pulsan despacio; los rótulos de BB-P6 y BZ-P3 van en español. En el silencio de la campana (BJ-P9 a BJ-P13) no hay ninguna capa: no se mueve nada.
+- **Imágenes anchas:** BL-P2, BD-P8 y BI-P7 recorren entre el 20 y el 25 % del ancho y necesitan una imagen de 21:9 o con el lienzo ampliado. Con una imagen de 16:9 el paneo obliga a escalar al 125 % y se ve blando.
+- **Duración alargada en montaje:** BL-P4, BB-P6, BF-P10, BF-P11, BG-P8, BG-P12, BI-P7, BJ-P3 y BK-P15 duran más que en el storyboard (ver el punto 4). Son fijas, así que no cuesta nada: el mismo movimiento se reparte en el tiempo nuevo.
+- **Planos de video (68):** de cada clip se usa el tramo del centro de la acción. No se usa cámara lenta, porque los videos de IA se deforman. Si a un clip le falta tiempo, se congela su último cuadro, como mucho 6 fot.
+
+### 3. Transiciones, impact frame FX-01 y el silencio de la campana
+- **Corte seco** en todas las uniones salvo estas:
+  - **Fundidos cruzados de 1 s**, centrados en el corte. Todos caen entre dos fijas, así que se hacen con las colas de las imágenes y no cambian la duración: BF-P11→BR-P1, BR-P8→BR-P9, BR-P10→BG-P1, BG-P8→BG-P9, BG-P12→BG-P13, BH-P7→BI-P1 y BJ-P15→BK-P1.
+  - **BL-P8→BL-P9:** fundido cruzado de 12 fot. que desatura la imagen (la visión de los huesos).
+  - **Negro:** B0-P4 se cierra en una viñeta hasta el negro; B0-P5 es negro (H0); BL-P1 entra con un fundido desde negro de 1 s. BK-P15 y BZ-P5 terminan con un fundido a negro de 1 s. BZ-P6 termina con un corte a negro.
+  - **Cortes a blanco** en BI-P5→BI-P6 y BI-P7→BI-P8: 4 fot. de blanco puro, sin fundido. Sustituyen a los 2 últimos fot. del plano que sale y a los 2 primeros del que entra, así que no añaden tiempo.
+- **Impact frame FX-01:** va en los ocho golpes que pide el storyboard. En el plano de preparación, los últimos 0,5 s llevan SND-01 (corte de sonido): BA-P6→**BA-P7**, BB-P3→**BB-P4**, BC-P3→**BC-P4**, BE-P10→**BE-P11**, BF-P5→**BF-P6**, BI-P11→**BI-P12**, BJ-P13→**BJ-P14**; el último, **BK-P14**, lleva su medio segundo de negro dentro del propio plano.
+  - El corte al plano del golpe cae en el cuadro de contacto. Los cuadros 1 y 2 de ese plano son el impact frame, hecho en edición a partir de ese cuadro: blanco y negro con alto contraste por umbral, siluetas negras sobre blanco en el primero e invertido en el segundo. En BK-P14 son 12 fot. de negro y luego 3 fot. de impact frame (negro, blanco, negro).
+  - Después vuelve el color con FX-10: una sacudida de 6 fot. en la dirección del golpe, con una amplitud del 4 % que decae. SND-02 suena en el mismo cuadro que el impact frame.
+  - Durante el SND-01 la imagen sigue: no se congela ni se ralentiza.
+  - El golpe del cebo (BH-P3 a BH-P5) no lleva FX-01: el SND-01 lo pone sonido al final de BH-P3, el crujido va en el corte a BH-P4 y BH-P5 lleva FX-10 sobre la fija.
+- **El silencio de la campana** (`BJ-P3` a `BJ-P14`):
+  - El corte de BJ-P3 a BJ-P4 es donde muere la música: corte seco, sin fundido de audio ni de imagen.
+  - De BJ-P4 a BJ-P8 (la campana), cortes normales.
+  - **De BJ-P9 a BJ-P13 van solo cortes secos.** No hay fundidos ni capas. BJ-P10 y BJ-P12 no se mueven nada y BJ-P11 lleva solo el empuje imperceptible.
+  - Cada corte cae 4 fot. después de que Héroe termine su frase, salvo en dos sitios: BJ-P10 se sostiene 1,6 s en silencio después de D7, y BJ-P12 son 2 s sin voz.
+  - En BJ-P13 los ojos del Rey aparecen en 6 fot. D9 ("Qué…") va de 0,9 a 1,4 s y se corta a media palabra; de 1,5 a 2,0 s suena SND-01; a los 2,0 s se corta en seco a BJ-P14, en el impact frame.
+  - El Rey no hace ningún ruido hasta BJ-P14.
+  - La narración no vuelve hasta N21 (BK-P1).
+
+### 4. Líneas que no caben en su plano
+J = la voz entra antes del corte, sobre el plano anterior; L = la voz sigue después del corte, sobre el plano siguiente. Ninguna solución pone narración encima de un golpe, de un FX-01 ni del silencio de la campana, y el narrador nunca se pisa con el Hechizo ni con un diálogo. Entre dos voces se deja al menos 0,3 s.
+
+| Línea | Dur. | Plano(s) | Solución |
+|---|---|---|---|
+| **N2** | 4,5 s | BL-P1, 4 s | **L de 1 s:** N2 entra a 0,5 s de BL-P1, durante el fundido desde negro, cuando H0 ya ha terminado. "Le tocaron cadenas" cae sobre BL-P2, Sunny encadenado. Eso retrasa N3 1,3 s (con su L sobre BL-P3) y N4 1,6 s. Se compensa alargando **BL-P4 de 4 a 6 s** (las runas: así da tiempo a leer "Esclavo del Templo"), y "Inútil" queda con 0,4 s de aire antes del latigazo de BL-P5 |
+| **N15** | 6 s | BH-P7, 5 s | **J de 1,5 s:** N15 entra a los 3,5 s de BH-P6, sobre Héroe arrastrando a Scholar: "En la montaña no había aliados" encima de la imagen que lo demuestra. Termina a los 4,5 s de BH-P7, y los gritos lejanos quedan solos 0,5 s antes del fundido. Encima del golpe (BH-P3 a BH-P5) no va ninguna voz |
+| **N16** | 5 s | BI-P4, 4 s | **Dos J encadenadas** (D12 dura 7 s y BI-P3 también): D12 entra a los 3,5 s de BI-P2 (J de 1,5 s), así que la voz de Héroe se oye en la oscuridad antes de verle la cara, y termina a los 5,5 s de BI-P3. N16 entra a los 5,8 s de BI-P3 (J de 1,2 s): "Una cueva sin fuego" va sobre Héroe ya callado y "Y Sunny sobraba" cae sobre la cara de Sunny en BI-P4. Termina a los 3,8 s y deja 0,2 s antes de los ojos (BI-P5). No hay que alargar ningún plano |
+| **N20** | 7 s | BJ-P3, 6 s | **J de 1 s** sobre BJ-P2: hay que elegir el tramo del clip en el que el desenvainado ocupa el primer segundo, para que D3 vaya de 0,8 a 2,8 s. N20 entra a los 3,0 s. Además **BJ-P3 pasa de 6 a 6,5 s**, para dejar 0,5 s de aire antes del corte de la música en BJ-P4. Si el clip no deja terminar D3 tan pronto, no hay J y BJ-P3 pasa a 7 s |
+| D1 ⚠ | 8 s | B0-P3, 8 s | Con el storyboard v1, cabe. Entra a 0,3 s y su cola sigue 0,3 s sobre B0-P4 (L), antes del SND-09 de B0-P4, que cae hacia 1 s |
+| N3 ⚠ | 7 s | BL-P2, 7 s | Cabe por duración. Va encadenada con N2 y N4 (ver N2) |
+| N8 ⚠ | 5 s | BB-P7, 5 s | Cabe, pero H5 llenaba BB-P6 sin dejar aire: **BB-P6 pasa de 5 a 5,5 s**, H5 entra a 0,3 s y N8 a 0,1 s de BB-P7. Su cola sigue 0,1 s sobre BC-P1 (L; los cadáveres que se retuercen no son un golpe) |
+| N11 ⚠ | 6 s | BR-P5–P6, 7 s | Cabe. Entra 0,3 s después de que H6 termine en BR-P4 |
+| N12 ⚠ | 7 s | BG-P8, 7 s | Cabe justa, pero BG-P8 sale con un fundido de 1 s al día. **BG-P8 pasa de 7 a 7,5 s**, para que "era ciego" termine antes de que empiece el fundido. No pasa al día (BG-P9) |
+| D12 ⚠ | 7 s | BI-P3, 7 s | Ver N16 |
+| N17 ⚠ | 9 s + 1 s | BI-P6–P7, 10 s | Cabe en duración, pero el corte a blanco se come la pausa de 1 s: **BI-P7 pasa de 6 a 6,5 s** |
+| N22 ⚠ | 5,5 s | BK-P11, 6 s | Cabe. Entra a 0,3 s, durante el empuje rápido, y termina con 0,2 s de aire |
+| H4 ⚠ | 7 s | BZ-P3, 7 s | Cabe. Su cola sigue 0,3 s sobre BZ-P4 (L) y N25 entra a 0,6 s de BZ-P4 |
+| N10 (editor) | 7 s + 1 s | BF-P10–P11, 7 s | **BF-P10 pasa de 4 a 5 s:** el primer segundo va solo con viento, mientras se espera el mensaje del Hechizo que no llega (H1). **BF-P11 pasa de 3 a 4 s** para la pausa de 1 s después de N10 |
+| N13 (editor) | 5 s | BG-P12, 5 s, con fundido | **BG-P12 pasa de 5 a 5,5 s** |
+| H3 + N23 (editor) | 4 + 2 s | BK-P15, 6 s, con fundido a negro | **BK-P15 pasa de 6 a 7 s** |
+| D4 + D5 (editor) | 3 s | BJ-P8, 3 s | **L encadenadas:** la cola de D5 sigue 0,3 s sobre BJ-P9, y D6 sigue 0,6 s sobre BJ-P10. Lo que se alarga es el silencio de BJ-P10, no la campana |
+| N7, D10, N18 (editor) | justas | BA-P10, BH-P1, BI-P10 | L de 0,2 a 0,3 s sobre el plano siguiente: BB-P1, BH-P2 (Héroe escuchando) y BI-P11. N18 debe terminar antes del SND-01 de los últimos 0,5 s de BI-P11 |
+
+### 5. Duración final estimada
+- **Fórmula:** 524 s del storyboard + 7,5 s alargados en las fijas (BL-P4 +2, BB-P6 +0,5, BF-P10 +1, BF-P11 +1, BG-P8 +0,5, BG-P12 +0,5, BI-P7 +0,5, BJ-P3 +0,5, BK-P15 +1) = **531,5 s, es decir, 8 min 51,5 s**.
+- **Lo que no suma:** los fundidos se hacen con las colas de las fijas, los cortes a blanco sustituyen fotogramas y el negro de BK-P14 ya está dentro del plano. La pantalla final de YouTube, si marketing la pide, va después de BZ-P6 y no está incluida.
+- **Margen:** ±10 s hasta que la animática con la voz provisional fije las pausas reales. Queda dentro del objetivo de 8 a 10 min y del cálculo del storyboard (de 8 min 50 s a 9 min 10 s).
+
+### 6. Cortes verticales 9:16
+Reglas de la guía: los primeros 2 s muestran el pico (un impacto o una mirada); un solo giro por corte; de 15 a 60 s.
+- **Mezcla y subtítulos:** la mezcla vertical es la de "Sonido y voz", y si el corte empieza en un golpe empieza con SND-02. Toda la voz va subtitulada y quemada en la imagen, fuera del 20 % de abajo y del 15 % de la derecha, porque ahí van los botones de TikTok y Shorts.
+- **Planos marcados "—":** solo entran reencuadrados siguiendo la acción dentro del 16:9 y quedan para revisar en la animática.
+- **Fijas en vertical:** conviene generarlas nativas en 9:16 (es el mismo prompt cambiando el final), porque recortarlas de 16:9 las amplía 1,78×. Esto lo decide Luis o el productor.
+- **Textos de gancho y de cierre:** los escribe marketing.
+- **"Video completo en el canal":** va en una tarjeta de 2 s al final de cada corte.
+
+**1 · El carro (tramo N.º 47–72) · 48 s**
+- **Gancho, 0:00–0:02:** BE-P11 (1 s: el lazo se cierra en el cuello, FX-01, entra directamente con SND-02), luego BD-P7 (1 s: los ojos de Sunny) con el texto de gancho.
+- **Orden:**
+  - BD-P8 (4 s, paneo por el carro, entra N9), BD-P9 (3 s, termina N9).
+  - BE-P1, BE-P3, BE-P4, BE-P7, BE-P8 y BE-P9 (2 s cada uno; BE-P9 termina con SND-01) y BE-P11 (1 s, en su sitio).
+  - BF-P1, BF-P2 y BF-P3 (2 s cada uno), BF-P5 (3 s, con SND-01), BF-P6 (1 s, FX-01), BF-P7 (2 s, reencuadre), BF-P8 (2 s) y BF-P9 (2 s, reencuadre).
+  - BF-P10 (3 s, reencuadre sobre Sunny y Héroe), BF-P11 (5 s).
+- **Cierre:** N10 entero sobre BF-P10 y BF-P11 ("Y el Hechizo… no dijo nada"), 1 s de viento y la tarjeta (2 s).
+
+**2 · El veneno (tramo N.º 98–118) · 49,5 s**
+- **Gancho, 0:00–0:02:** BI-P5 (2 s: los ojos de Sunny, "su carta guardada", empuje rápido) y corte a blanco de 4 fot. Más adelante BI-P5 no se repite: se pasa de BI-P4 a BI-P6 con el corte a blanco.
+- **Orden:** BH-P2 (3 s, D11), BH-P3 (1 s), BH-P4 (1 s), BH-P5 (2 s), BH-P7 (6,5 s, N15), BI-P3 (7 s, D12, con la J de N16), BI-P4 (4 s), BI-P6 (4 s) y BI-P7 (6,5 s, N17 y su pausa), BI-P8 (3 s, D2), BI-P9 (3 s), BI-P10 (4,5 s, N18).
+- **Cierre:** "Héroe / no era Shifty" sobre Héroe de pie en contrapicado, corte a negro y la tarjeta (2 s).
+- **Si marketing lo quiere en 50 s o menos:** este ya cabe. Para dejarlo en 46,5 s se quita BH-P2 (D11).
+
+**3 · La campana (tramo N.º 119–133, `BJ` entero) · 46,5 s**
+- **Gancho, 0:00–0:02:** BJ-P13 (2 s, sin voz: los cinco ojos lechosos detrás de Héroe, en silencio).
+- **Orden:**
+  - BJ-P2 (4 s, D3, J de N20), BJ-P3 (6,5 s), BJ-P4 (2 s, corte total de la música).
+  - BJ-P5, BJ-P6 (2 s cada uno), BJ-P7 (3 s; el anillo FX-08 se coloca en el centro del 9:16 porque se hace en edición), BJ-P8 (3 s).
+  - El silencio de BJ-P9 a BJ-P13 entero y con las mismas reglas que en el video largo (2-5-4-2-2 s), BJ-P14 (1 s, FX-01).
+  - BJ-P15 (4 s, reencuadre sobre la figura de Sunny).
+- **Cierre:** Sunny huye cuesta arriba bajo la luna, con los gritos de Héroe fuera de cuadro, y la tarjeta (2 s).
+
+**4 · El dios muerto (tramo N.º 134–154) · 48 s**
+- **Gancho, 0:00–0:02:** los 2 primeros segundos de BK-P11 (los ojos de Sunny con el primer violeta reflejado).
+- **Orden:** BK-P2 (3 s), BK-P5 (4 s), BK-P7 (5 s), BK-P8 (3 s, reencuadre sobre el Rey), BK-P9 (3 s), BK-P10 (4 s, H2), BK-P11 (6 s, N22), BK-P12 (3 s), BK-P13 (2 s), BK-P14 (2 s), BK-P15 (7 s, N23 y H3).
+- **N21 no entra:** la subida va sin narrador, con T5 y el viento.
+- **Cierre:** H3 ("Has matado a un tirano despierto, Rey de la Montaña") con un fundido a negro, y la tarjeta de BZ-P6 recortada a 4 s, con N26 y el crédito. En este corte la tarjeta de crédito hace también de "video completo en el canal".
+
+### 7. Crédito al autor
+- **Al principio:** un rótulo con "Basado en *Shadow Slave*, de Guiltythree", de 0:00,5 a 0:06,5, sobre B0-P1 y B0-P2. Va abajo y al centro, en blanco al 80 %, con entrada y salida de 12 fot. y dentro de la zona segura del 9:16.
+- **Al final:** BZ-P6 (8:45,5 a 8:51,5) es una tarjeta negra hecha en edición. "*Shadow Slave*" y "de Guiltythree" aparecen centrados, con un fundido de 12 fot., en el momento en que N26 los nombra, y se sostienen hasta el final. Debajo, en pequeño: "Todos los derechos de la obra pertenecen a su autor".
+- **En los cuatro verticales:** un rótulo pequeño, "Shadow Slave · Guiltythree", arriba de 0:00 a 0:03, y el crédito otra vez en la tarjeta final.
+
+### 8. Animática para la revisión 2
+Sigue el orden de `produccion/flujo.md`: la revisión 2 va después del storyboard y del director de arte, y antes de gastar en video. **El montaje con video no empieza hasta que la revisión 2 esté anotada en `registro.md`.**
+1. **Imágenes:**
+   - Luis genera primero las hojas REF-01 a REF-56 y después **solo las imágenes** de los 154 planos. Las 86 fijas ya son definitivas.
+   - Las 68 imágenes de los planos [VIDEO] son el primer cuadro del paso de imagen a video, así que no se pierde ninguna.
+   - Ningún video se genera todavía.
+2. **Montaje (editor):**
+   - **Base:** la misma lista de abajo, con sus tiempos.
+   - **Fijas:** las 86 llevan ya su tratamiento final (punto 2).
+   - **Planos de video:** los 68 van con su imagen y un movimiento provisional: sacudida FX-10 en los golpes, paneo del 5 % en los seguimientos y empuje E2 en el resto. Los ocho FX-01 ya se hacen desde la imagen, para probar el SND-01 y el SND-02.
+   - **Rótulos fijos en pantalla:** N.º, ID y versión arriba a la izquierda; código de tiempo arriba a la derecha; "VIDEO pendiente" en los 68 planos de video; subtítulos de toda la voz.
+3. **Sonido provisional (lo pone sonido-voz):** narración y diálogos de prueba al ritmo del guion de voz, los silencios del mapa, SND-01 y SND-02, y la música a su nivel. No es la mezcla final.
+4. **Archivos:**
+   - `sunny-rey-animatica-v1.mp4` (16:9) y `sunny-rey-verticales-animatica-v1.mp4` (los cuatro cortes seguidos).
+   - Son archivos de video grandes y no van en el repositorio: dónde se guardan lo decide el productor. Aquí solo se anota la versión.
+5. **Qué mira el supervisor de calidad:**
+   - que cada bloque siga su tempo (punto 1);
+   - que ninguna voz caiga en un golpe ni en el silencio de la campana, y que las J y L del punto 4 se entiendan;
+   - que los nueve planos alargados no sobren;
+   - que los verticales funcionen sin el video largo;
+   - y qué planos sobran.
+6. **Planos para decidir en la animática:**
+   - **Que se podrían quitar** si el video se siente largo: BL-P6, BR-P10, BG-P13 y BK-P6.
+   - **De video que podrían quedarse en fija**, para ahorrar: BE-P2, BE-P12, BF-P1, BF-P3, BR-P6 y BK-P3 (el aire ondulado del guardián se puede hacer con una distorsión en edición).
+   - Quitar un plano lo decide el supervisor; pasarlo de video a fija lo deciden Luis y el productor.
+7. **Al aprobar:** el productor lo anota en `registro.md`, Luis genera los 68 videos y el editor sustituye los planos de video uno a uno con el mismo ID. La versión del plano sube a v2.
+
+### Qué devuelvo a regenerar
+Todavía no ha llegado ningún plano generado. Cuando lleguen, cada plano se devuelve a Luis con su ID y el motivo, y su versión sube, si:
+- **Fases y continuidad:**
+  - no se respeta la fase de la ficha;
+  - Sunny lleva grilletes después de BC-P8, o capa y botas antes de BR-P6;
+  - Héroe lleva lanza o caballo fuera de BL-P3 y BL-P6;
+  - el Rey no lleva el lazo entre BE-P11 y BF-P9, lo lleva después, o no tiene la espada en la muñeca desde BJ-P14.
+- **El Rey:** sus cinco ojos se mueven (BE-P8, BF-P8, BG-P6, BJ-P13 y BK-P7 son los planos de más riesgo).
+- **Sombras y violeta:** hay cualquier sombra que se mueva antes de BK-P11 o alrededor de Sunny en BZ, o hay violeta antes del reflejo de BK-P11.
+- **Lo que no se muestra:** sale sangre visible, pies descalzos (de BA a BF), una muerte dentro de cuadro, o se ve a Héroe o su arma en BI-P12.
+- **Encuadre y defectos:**
+  - un plano marcado V no tiene la acción en el tercio central;
+  - en un video la cara se deforma, una mano tiene dedos de más, la cadena se funde con el cuerpo o algo patina;
+  - un clip no da al menos 24 fot. limpios en el pico. Esto afecta sobre todo a los planos de 1 s: BA-P7, BB-P4, BC-P3, BC-P4, BE-P11, BF-P6, BH-P3, BH-P4, BI-P12 y BJ-P14. De estos, el de más riesgo es BJ-P14, con la captura y la espada en un solo segundo.
+- **Imágenes anchas:** BL-P2, BD-P8 o BI-P7 llegan en 16:9 y no hay forma de ampliar el lienzo.
+
+### Lista de montaje
+Columnas:
+- **Entra:** código de tiempo de entrada.
+- **Dur.:** duración en el montaje; entre paréntesis, lo que se alarga respecto al storyboard.
+- **Tratamiento:** códigos del punto 2.
+- **Voz encima:** la voz que suena sobre el plano y cuándo entra (J y L del punto 4).
+- **Salida:** la transición al plano siguiente.
+
+| N.º | ID | Entra | Dur. | Tipo | Tratamiento | Voz encima | Salida |
+|---|---|---|---|---|---|---|---|
+| 1 | `B0-P1` | 0:00,0 | 3 s | Fija | P 2,5 % en 3 s (deriva) | N1 · rótulo de crédito | Corte |
+| 2 | `B0-P2` | 0:03,0 | 4 s | Fija | G 112→100 %, baja; capa alarma roja | N1 (final) | Corte |
+| 3 | `B0-P3` | 0:07,0 | 8 s | Fija | E1 100→110 % | D1 desde 0,3 s | Corte |
+| 4 | `B0-P4` | 0:15,0 | 3 s | Fija | F + viñeta a negro | cola de D1 (L 0,3 s) | Corte a negro |
+| 5 | `B0-P5` | 0:18,0 | 3 s | Fija | F negro + runas al 20 % (opc.) | H0 | Fundido desde negro a BL-P1, 1 s |
+| 6 | `BL-P1` | 0:21,0 | 4 s | Fija | E2 100→104 % + nieve y gotas | N2 desde 0,5 s | Corte |
+| 7 | `BL-P2` | 0:25,0 | 7 s | Fija | P 7 s, imagen ancha + vaho | cola de N2 (L 1 s) · N3 | Corte |
+| 8 | `BL-P3` | 0:32,0 | 6 s | Fija | G 106→100 %, sube (X opc.) | cola de N3 (L 1,3 s) · N4 | Corte |
+| 9 | `BL-P4` | 0:38,0 | 6 s (+2) | Fija | E1 100→110 % en 6 s + runas | N4 (final); 0,4 s de aire | Corte |
+| 10 | `BL-P5` | 0:44,0 | 3 s | Video | Clip | — | Corte |
+| 11 | `BL-P6` | 0:47,0 | 3 s | Fija | E2 100→104 % | — | Corte |
+| 12 | `BL-P7` | 0:50,0 | 5 s | Fija | E2 100→103 % + chispas | N5 (inicio) | Corte |
+| 13 | `BL-P8` | 0:55,0 | 2 s | Fija | E3 100→120 % | N5 | Fundido cruzado 12 fot., desatura |
+| 14 | `BL-P9` | 0:57,0 | 4 s | Fija | F, desaturada | N5 (final) + 1 s de pausa | Corte |
+| 15 | `BA-P1` | 1:01,0 | 5 s | Fija | E2 100→102 % + humo | N6 (acaba antes de las rocas) | Corte |
+| 16 | `BA-P2` | 1:06,0 | 2 s | Video | Clip | — | Corte |
+| 17 | `BA-P3` | 1:08,0 | 3 s | Fija | E2 100→103 % | — | Corte |
+| 18 | `BA-P4` | 1:11,0 | 2 s | Video | Clip | — | Corte |
+| 19 | `BA-P5` | 1:13,0 | 4 s | Video | Clip | — | Corte |
+| 20 | `BA-P6` | 1:17,0 | 2 s | Video | Clip · últimos 0,5 s en SND-01 | — | Corte |
+| 21 | `BA-P7` | 1:19,0 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 22 | `BA-P8` | 1:20,0 | 4 s | Fija | F + sacudida residual 4 fot. | — | Corte |
+| 23 | `BA-P9` | 1:24,0 | 4 s | Video | Clip | — | Corte |
+| 24 | `BA-P10` | 1:28,0 | 5 s | Fija | E1 100→112 % | N7 | Corte |
+| 25 | `BB-P1` | 1:33,0 | 4 s | Video | Clip | cola de N7 (L 0,3 s) | Corte |
+| 26 | `BB-P2` | 1:37,0 | 3 s | Video | Clip | — | Corte |
+| 27 | `BB-P3` | 1:40,0 | 3 s | Video | Clip · últimos 0,5 s en SND-01 | — | Corte |
+| 28 | `BB-P4` | 1:43,0 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 29 | `BB-P5` | 1:44,0 | 3 s | Video | Clip | — | Corte |
+| 30 | `BB-P6` | 1:47,0 | 5,5 s (+0,5) | Fija | E2 100→104 % en 5,5 s + runas | H5 desde 0,3 s | Corte |
+| 31 | `BB-P7` | 1:52,5 | 5 s | Fija | F + temblor 1–2 px | N8 | Corte |
+| 32 | `BC-P1` | 1:57,5 | 3 s | Video | Clip | cola de N8 (L 0,1 s) | Corte |
+| 33 | `BC-P2` | 2:00,5 | 3 s | Video | Clip | — | Corte |
+| 34 | `BC-P3` | 2:03,5 | 1 s | Video | Clip · últimos 0,5 s en SND-01 | — | Corte |
+| 35 | `BC-P4` | 2:04,5 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 36 | `BC-P5` | 2:05,5 | 3 s | Video | Clip | — | Corte |
+| 37 | `BC-P6` | 2:08,5 | 4 s | Fija | E1 100→105 % | — | Corte |
+| 38 | `BC-P7` | 2:12,5 | 2 s | Video | Clip | — | Corte |
+| 39 | `BC-P8` | 2:14,5 | 4 s | Video | Clip | — | Corte |
+| 40 | `BC-P9` | 2:18,5 | 3 s | Video | Clip | — | Corte |
+| 41 | `BD-P1` | 2:21,5 | 4 s | Video | Clip | — | Corte |
+| 42 | `BD-P2` | 2:25,5 | 2 s | Video | Clip | — | Corte |
+| 43 | `BD-P3` | 2:27,5 | 2 s | Video | Clip | — | Corte |
+| 44 | `BD-P4` | 2:29,5 | 3 s | Fija | E2 100→103 % | — | Corte |
+| 45 | `BD-P5` | 2:32,5 | 2 s | Video | Clip | — | Corte |
+| 46 | `BD-P6` | 2:34,5 | 2 s | Video | Clip | — | Corte |
+| 47 | `BD-P7` | 2:36,5 | 2 s | Fija | E3 100→120 % | N9 (inicio) | Corte |
+| 48 | `BD-P8` | 2:38,5 | 4 s | Fija | P 4 s, imagen ancha | N9 | Corte |
+| 49 | `BD-P9` | 2:42,5 | 3 s | Fija | 2 fijas 1,5 + 1,5 s, corte seco | N9 (final) | Corte |
+| 50 | `BE-P1` | 2:45,5 | 3 s | Video | Clip | — | Corte |
+| 51 | `BE-P2` | 2:48,5 | 3 s | Video | Clip | — | Corte |
+| 52 | `BE-P3` | 2:51,5 | 3 s | Video | Clip | — | Corte |
+| 53 | `BE-P4` | 2:54,5 | 3 s | Video | Clip | — | Corte |
+| 54 | `BE-P5` | 2:57,5 | 2 s | Video | Clip | — | Corte |
+| 55 | `BE-P6` | 2:59,5 | 2 s | Video | Clip | — | Corte |
+| 56 | `BE-P7` | 3:01,5 | 2 s | Video | Clip | — | Corte |
+| 57 | `BE-P8` | 3:03,5 | 2 s | Video | Clip | — | Corte |
+| 58 | `BE-P9` | 3:05,5 | 3 s | Video | Clip | — | Corte |
+| 59 | `BE-P10` | 3:08,5 | 2 s | Video | Clip · últimos 0,5 s en SND-01 | — | Corte |
+| 60 | `BE-P11` | 3:10,5 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 61 | `BE-P12` | 3:11,5 | 4 s | Video | Clip | — | Corte |
+| 62 | `BF-P1` | 3:15,5 | 3 s | Video | Clip | — | Corte |
+| 63 | `BF-P2` | 3:18,5 | 2 s | Video | Clip | — | Corte |
+| 64 | `BF-P3` | 3:20,5 | 3 s | Video | Clip | — | Corte |
+| 65 | `BF-P4` | 3:23,5 | 2 s | Video | Clip | — | Corte |
+| 66 | `BF-P5` | 3:25,5 | 3 s | Fija | E2 100→103 % · últimos 0,5 s en SND-01 | — | Corte |
+| 67 | `BF-P6` | 3:28,5 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 68 | `BF-P7` | 3:29,5 | 3 s | Video | Clip | — | Corte |
+| 69 | `BF-P8` | 3:32,5 | 2 s | Video | Clip | — | Corte |
+| 70 | `BF-P9` | 3:34,5 | 2 s | Video | Clip | — | Corte |
+| 71 | `BF-P10` | 3:36,5 | 5 s (+1) | Fija | E2 100→103 % en 5 s | 1 s de nada (H1) · N10 | Corte |
+| 72 | `BF-P11` | 3:41,5 | 4 s (+1) | Fija | E1 100→108 % en 4 s | N10 (final) + 1 s de pausa | Fundido 1 s |
+| 73 | `BR-P1` | 3:45,5 | 4 s | Fija | F + parpadeo de hoguera | — | Corte |
+| 74 | `BR-P2` | 3:49,5 | 3 s | Fija | E1 100→106 % | — | Corte |
+| 75 | `BR-P3` | 3:52,5 | 2 s | Fija | 2 fijas 1,2 + 0,8 s | — | Corte |
+| 76 | `BR-P4` | 3:54,5 | 5 s | Fija | F + runas | H6 | Corte |
+| 77 | `BR-P5` | 3:59,5 | 3 s | Video | Clip | N11 (inicio) | Corte |
+| 78 | `BR-P6` | 4:02,5 | 4 s | Video | Clip | N11 (final) | Corte |
+| 79 | `BR-P7` | 4:06,5 | 4 s | Fija | F total | — | Corte |
+| 80 | `BR-P8` | 4:10,5 | 3 s | Fija | E2 100→102 % | — | Fundido 1 s |
+| 81 | `BR-P9` | 4:13,5 | 4 s | Fija | G 106→100 %, sube | — | Corte |
+| 82 | `BR-P10` | 4:17,5 | 2 s | Fija | F | — | Fundido 1 s |
+| 83 | `BG-P1` | 4:19,5 | 4 s | Fija | F + brillo de fuego | — | Corte |
+| 84 | `BG-P2` | 4:23,5 | 2 s | Fija | E3 100→120 % | — | Corte |
+| 85 | `BG-P3` | 4:25,5 | 5 s | Video | Clip | — | Corte |
+| 86 | `BG-P4` | 4:30,5 | 4 s | Fija | E2 100→101 % | — | Corte |
+| 87 | `BG-P5` | 4:34,5 | 2 s | Video | Clip | — | Corte |
+| 88 | `BG-P6` | 4:36,5 | 3 s | Video | Clip | — | Corte |
+| 89 | `BG-P7` | 4:39,5 | 3 s | Fija | F (imagen de BG-P4) | — | Corte |
+| 90 | `BG-P8` | 4:42,5 | 7,5 s (+0,5) | Fija | E1 100→112 % en 7,5 s | N12 | Fundido 1 s |
+| 91 | `BG-P9` | 4:50,0 | 5 s | Fija | G 106→100 % + nieve | — | Corte |
+| 92 | `BG-P10` | 4:55,0 | 2 s | Video | Clip | — | Corte |
+| 93 | `BG-P11` | 4:57,0 | 2 s | Video | Clip | — | Corte |
+| 94 | `BG-P12` | 4:59,0 | 5,5 s (+0,5) | Fija | F + nieve, 5,5 s | N13 | Fundido 1 s |
+| 95 | `BG-P13` | 5:04,5 | 4 s | Fija | G 104→100 % (X opc.) | — | Corte |
+| 96 | `BG-P14` | 5:08,5 | 3 s | Fija | E2 100→104 % | N14 (inicio) | Corte |
+| 97 | `BG-P15` | 5:11,5 | 5 s | Fija | E1 100→110 % | N14 (final) | Corte |
+| 98 | `BH-P1` | 5:16,5 | 6 s | Fija | E2 100→105 % | D10 | Corte |
+| 99 | `BH-P2` | 5:22,5 | 3 s | Fija | E2 100→103 % | cola de D10 (L 0,2 s) · D11 | Corte |
+| 100 | `BH-P3` | 5:25,5 | 1 s | Video | Clip · SND-01 al final (sonido) | — | Corte |
+| 101 | `BH-P4` | 5:26,5 | 1 s | Video | Clip (el crujido en el corte, sin FX-01) | — | Corte |
+| 102 | `BH-P5` | 5:27,5 | 2 s | Fija | F + FX-10 en el crujido | — | Corte |
+| 103 | `BH-P6` | 5:29,5 | 5 s | Fija | P 4 % en 5 s | N15 entra a los 3,5 s (J 1,5 s) | Corte |
+| 104 | `BH-P7` | 5:34,5 | 5 s | Fija | F | N15 (final); 0,5 s de aire | Fundido 1 s |
+| 105 | `BI-P1` | 5:39,5 | 4 s | Fija | F + oscurecimiento | — | Corte |
+| 106 | `BI-P2` | 5:43,5 | 5 s | Fija | F total | D12 entra a los 3,5 s (J 1,5 s) | Corte |
+| 107 | `BI-P3` | 5:48,5 | 7 s | Fija | E2 100→104 % | D12 · N16 entra a los 5,8 s (J 1,2 s) | Corte |
+| 108 | `BI-P4` | 5:55,5 | 4 s | Fija | E1 100→108 % | N16 (final) | Corte |
+| 109 | `BI-P5` | 5:59,5 | 2 s | Fija | E3 100→120 % | — | Corte a blanco, 4 fot. |
+| 110 | `BI-P6` | 6:01,5 | 4 s | Fija | F, entra desde blanco | N17 (inicio) | Corte |
+| 111 | `BI-P7` | 6:05,5 | 6,5 s (+0,5) | Fija | P 6,5 s por la hilera | N17 (final) + 1 s de pausa | Corte a blanco, 4 fot. |
+| 112 | `BI-P8` | 6:12,0 | 3 s | Fija | E2 100→103 % | D2 | Corte |
+| 113 | `BI-P9` | 6:15,0 | 3 s | Video | Clip | — | Corte |
+| 114 | `BI-P10` | 6:18,0 | 4 s | Fija | E1 100→108 % | N18 | Corte |
+| 115 | `BI-P11` | 6:22,0 | 2 s | Video | Clip · últimos 0,5 s en SND-01 | cola de N18 (L 0,3 s) | Corte |
+| 116 | `BI-P12` | 6:24,0 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 117 | `BI-P13` | 6:25,0 | 3 s | Fija | F total | N19 entra a 1,2 s | Corte |
+| 118 | `BI-P14` | 6:28,0 | 4 s | Fija | P 5 % en 4 s | N19 (final) | Corte |
+| 119 | `BJ-P1` | 6:32,0 | 3 s | Fija | F + vaho | — | Corte |
+| 120 | `BJ-P2` | 6:35,0 | 4 s | Video | Clip (desenvainado en el primer segundo) | D3 · N20 entra a los 3 s (J 1 s) | Corte |
+| 121 | `BJ-P3` | 6:39,0 | 6,5 s (+0,5) | Fija | E1 100→110 % en 6,5 s | N20 (final); 0,5 s de aire | Corte seco: la música se corta |
+| 122 | `BJ-P4` | 6:45,5 | 2 s | Fija | E3 100→120 % | — | Corte |
+| 123 | `BJ-P5` | 6:47,5 | 2 s | Video | Clip | — | Corte |
+| 124 | `BJ-P6` | 6:49,5 | 2 s | Video | Clip | — | Corte |
+| 125 | `BJ-P7` | 6:51,5 | 3 s | Fija | F + anillo FX-08 | — | Corte |
+| 126 | `BJ-P8` | 6:54,5 | 3 s | Fija | E2 100→103 % | D4, D5 | Corte |
+| 127 | `BJ-P9` | 6:57,5 | 2 s | Video | Clip | cola de D5 (L 0,3 s) · D6 | Corte seco |
+| 128 | `BJ-P10` | 6:59,5 | 5 s | Fija | F total | cola de D6 (L 0,6 s) · D7; 1,6 s de silencio | Corte seco |
+| 129 | `BJ-P11` | 7:04,5 | 4 s | Fija | E2 100→103 % | D8 | Corte seco |
+| 130 | `BJ-P12` | 7:08,5 | 2 s | Fija | F total | — | Corte seco |
+| 131 | `BJ-P13` | 7:10,5 | 2 s | Fija | F + ojos en 6 fot. · últimos 0,5 s en SND-01 | D9 cortado | Corte seco tras SND-01 |
+| 132 | `BJ-P14` | 7:12,5 | 1 s | Video | Clip + FX-01 al entrar (2 fot.) + FX-10 | — | Corte |
+| 133 | `BJ-P15` | 7:13,5 | 5 s | Fija | F | — | Fundido 1 s |
+| 134 | `BK-P1` | 7:18,5 | 6 s | Fija | G 110→100 %, sube al frontón (X opc.) | N21 (inicio) | Corte |
+| 135 | `BK-P2` | 7:24,5 | 3 s | Fija | P vertical 3 s | N21 | Corte |
+| 136 | `BK-P3` | 7:27,5 | 4 s | Video | Clip | N21 (final) | Corte |
+| 137 | `BK-P4` | 7:31,5 | 5 s | Fija | F + nieve (X opc.) | — | Corte |
+| 138 | `BK-P5` | 7:36,5 | 4 s | Fija | E2 100→104 % | — | Corte |
+| 139 | `BK-P6` | 7:40,5 | 3 s | Fija | F total | — | Corte |
+| 140 | `BK-P7` | 7:43,5 | 5 s | Fija | E1 100→106 % | — | Corte |
+| 141 | `BK-P8` | 7:48,5 | 4 s | Video | Clip | — | Corte |
+| 142 | `BK-P9` | 7:52,5 | 3 s | Video | Clip | — | Corte |
+| 143 | `BK-P10` | 7:55,5 | 4 s | Fija | F + runas con eco | H2 | Corte |
+| 144 | `BK-P11` | 7:59,5 | 6 s | Fija | E3 100→115 % en 2 s, sostiene | N22 | Corte |
+| 145 | `BK-P12` | 8:05,5 | 3 s | Video | Clip | — | Corte |
+| 146 | `BK-P13` | 8:08,5 | 2 s | Video | Clip | — | Corte |
+| 147 | `BK-P14` | 8:10,5 | 2 s | Video | 12 fot. de negro + FX-01 (3 fot.) + FX-10 | — | Corte |
+| 148 | `BK-P15` | 8:12,5 | 7 s (+1) | Fija | F + tinta en máscara + runas, 7 s | N23 (2 s de nada) · H3 | Fundido a negro 1 s |
+| 149 | `BZ-P1` | 8:19,5 | 6 s | Fija | E1 100→106 % | N24 (inicio) | Corte |
+| 150 | `BZ-P2` | 8:25,5 | 5 s | Fija | X órbita 5 s | N24 (final) | Corte |
+| 151 | `BZ-P3` | 8:30,5 | 7 s | Fija | F + rótulo | H4 | Corte |
+| 152 | `BZ-P4` | 8:37,5 | 4 s | Fija | E1 100→106 % | cola de H4 (L 0,3 s) · N25 | Corte |
+| 153 | `BZ-P5` | 8:41,5 | 4 s | Fija | F + hilos en máscara | N25 (final) | Fundido a negro 1 s |
+| 154 | `BZ-P6` | 8:45,5 | 6 s | Edición | Tarjeta de crédito | N26 · crédito | Fin (corte a negro) |
+| | | **8:51,5** | **531,5 s** | | | | |
+
+### Avisos para otros puestos
+- **Sonido y voz:**
+  - con el storyboard v1, las líneas ⚠ D1, N3, N8, N11, N12, D12, N17, N22 y H4 ya caben (ver el punto 4); las que no caben son N2, N15, N16 y N20, y se resuelven aquí con J y L;
+  - conviene revisar que las J y L del punto 4 no pisen ningún ambiente que importe;
+  - también hay que poner la voz provisional de la animática.
+- **Artista de prompts:** BL-P2, BD-P8 y BI-P7 piden una "imagen ancha", pero sus prompts terminan en `16:9`; hacen falta en 21:9 o con el lienzo ampliado. Para BZ-P2 (parallax), si separar las capas en edición no sale limpio, hará falta un prompt de la figura y otro del fondo.
+- **Marketing:** "Publicación" sigue con los tres cortes de la numeración vieja. Aquí hay cuatro, con planos y tiempos; faltan los textos de gancho y de cierre, y decidir si hay pantalla final de YouTube después de BZ-P6.
+- **Productor:**
+  - no existe `registro.md` y la revisión 2 no está anotada;
+  - hay que decidir dónde se guardan los videos de la animática y del montaje;
+  - si las fijas de los verticales se generan nativas en 9:16;
+  - y qué hacer con los candidatos a pasar de video a fija (punto 8).
+- **Supervisor de calidad:** la revisión 2, sobre la animática del punto 8.
 
 ## Sonido y voz (Sonido y voz)
 **v1 · hoja de sonido y guion de voz final.** Sobre el plano a plano v1 (154 planos) del storyboard, el Esqueleto (N1–N26, D1–D12, H0–H6) y la Coreografía. Los sonidos se citan por ID de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el ambiente de cada lugar está en la sección 7 de su ficha de [`escenarios/shadow-slave/`](../../escenarios/README.md) y lo propio de cada personaje, en la sección 15 de su ficha. Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio. Crédito: *Shadow Slave*, de Guiltythree.
