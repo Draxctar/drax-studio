@@ -54,54 +54,190 @@ Crédito: *Shadow Slave*, de Guiltythree.
 ---
 
 ## Esqueleto (Guionista)
-**Idea central:** Sunny no puede ganarle en fuerza a nadie en esa montaña: ni al monstruo ni a los hombres. Cada giro lo gana con la cabeza, hasta que la montaña misma responde.
+**Idea central:** Sunny no puede ganarle en fuerza a nadie en esa montaña: ni al monstruo ni a los hombres. No sabe pelear, pero no se paraliza y usa lo que tiene a mano [✓ cap. 4]. Cada giro lo gana con la cabeza, y el último no lo gana él: un esclavo del templo se tiende en el altar de un dios muerto, y el dios responde [✓ cap. 14].
 
-1. **Llegada (contexto, 35 s):** chico de las afueras, encadenado en una montaña helada. Aspecto inútil. Huesos en el camino.
-2. **Enfrentamiento (qué está en juego):** el Tirano cae sobre el campamento. Morir aquí es morir de verdad. Los muertos se levantan como larvas.
+**Hilo de la sangre [◇]:** la sangre de Sunny en la nieve al empezar [✓ cap. 2]; el Bloodbane, que crece donde se derramó sangre humana y es el arma secreta [✓ cap. 3, 8, 13]; la sangre que el altar absorbe al final [✓ cap. 14]. En imagen siempre sugerida (fuera de cuadro, tinta negra), nunca explícita.
+
+Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` decisión de guion del estudio.
+
+0. **Gancho (cap. 1, 10 a 20 s), dentro de la Llegada:** Sunny se entrega él mismo en una comisaría como portador del Hechizo; lleva una semana con síntomas [✓ cap. 1]. En el sótano lo atan a una silla blindada, mitad cama de hospital y mitad aparato de tortura, tras una puerta de bóveda, con policías armados junto a las paredes [✓ cap. 1]. Un policía viejo de pelo gris le pide que no muera, o que no muera enseguida: si muere, se abre una puerta para que una Criatura de Pesadilla salga al mundo real, y el Despertado más cercano tardaría horas [✓ cap. 1]. Sunny se duerme; fundido a negro con la voz del Hechizo, que anuncia la Primera Prueba [✓ cap. 1]. Esto fija lo que está en juego: no solo su vida.
+1. **Llegada (contexto, 35 s aprox. tras el gancho):** una caravana de esclavos sube de noche una montaña negra; grilletes de hierro, pies sangrando, la espalda abierta por el látigo [✓ cap. 2]. Aspecto: Esclavo del Templo, "inútil" [✓ cap. 2]. En el campamento, junto a la hoguera, Sunny tiene una visión: huesos humanos bajo la nieve en ese mismo lugar [✓ cap. 2–3].
+2. **Enfrentamiento (qué está en juego):** el Rey de la Montaña cae del cielo entre rocas y hielo y se despliega [✓ cap. 4]. Un tirano. Parte de un zarpazo al esclavo corpulento, al que Sunny pone de escudo saltando de lado, y el cadáver se convierte en larva [✓ cap. 4]. Lo que está en juego: la vida (Sunny ya sabe que no va a cumplir los 17 [✓ cap. 3]) y la puerta que su muerte abriría en el mundo real [✓ cap. 1].
 3. **Choque**
-   - **Giro 1 · La cadena:** Sunny estrangula a la larva con la cadena rota. Primera vez que el esclavo mata.
-   - **Giro 2 · El carro:** en vez de huir, Sunny enrolla la cadena al cuello del Rey y lo despeñan con el carro. Ventaja para Sunny.
-   - **Giro 3 · La montaña cobra:** Shifty, débil por el veneno, resbala y cae por la ladera. Entre la ventisca, los ojos del Rey: sigue vivo y los caza. Vuelve el miedo.
-   - **Giro 4 · Traición (dos tercios):** el Erudito propone el cebo y Héroe le rompe las piernas y amenaza a Sunny. Revelación: Sunny ya había envenenado el agua. Ventaja para Sunny, pero Héroe aguanta.
-   - **Golpe final · La campana y el templo:** Sunny toca la campana y se queda callado. El Rey ciego atrapa a Héroe, el único que hace ruido. Sunny sube al templo; el Rey lo sigue por el olor y, junto al altar, las sombras de un dios muerto lo despedazan.
-4. **Consecuencia:** el esclavo del templo es ahora el Esclavo de las Sombras. Cierra con la sombra de Sunny moviéndose sola.
+   - **Giro 1 · La cadena (cap. 4):** la larva aún está aturdida. Sunny le enrolla la cadena larga para pegarle los brazos y la estrangula con la cadena corta de sus grilletes, espalda contra espalda [✓ cap. 4]. La presa mata por primera vez. *Ventaja: Sunny sobrevive a la primera embestida.* Después se levantan cuatro larvas más y Héroe las mata a todas; le lanza a Sunny la llave, y Sunny se abre los grilletes y libera a Shifty y a Scholar [✓ cap. 5]. Desde aquí Sunny va sin grilletes [✓ cap. 5–6].
+   - **Giro 2 · El lazo y el carro (caps. 6–7):** las espadas resbalan en el pelaje del Rey [✓ cap. 6–7]. Sunny mira el carro pesado, que tiene la cadena principal amarrada [✓ cap. 3, 6]. Plan: Shifty y Scholar quitan las cuñas y empujan; Sunny abre con la llave los grilletes de un cadáver y los cierra sobre el extremo roto de la cadena y hace un lazo [✓ cap. 6]. Héroe distrae al Rey: esquiva entre sus brazos, rueda, le lanza un tizón encendido [✓ cap. 6–7]. Sunny lanza el lazo desde lejos "como un pescador su red"; quería el tobillo, el Rey se echa atrás y el lazo le cae en el cuello [✓ cap. 6]. El carro va demasiado lento: Héroe choca contra una pierna del Rey para ganar tiempo [✓ cap. 7]. Las ruedas traseras se salen del borde y el carro queda balanceado; Shifty y Scholar caen, y Sunny lo empuja solo, con el hombro [✓ cap. 7]. La cadena se tensa y arrastra al Rey al abismo "como un muñeco de trapo" [✓ cap. 7]. *Ventaja: los humanos.* Pero el Hechizo calla: no ha muerto [✓ cap. 7–8].
+     - *Respiro y siembra (cap. 8):* Sunny remata al veterano del látigo, su primer humano, y recibe la Campana de Plata; se queda con su capa de piel y sus botas [✓ cap. 8]. Echa jugo de Bloodbane en todas las cantimploras menos la suya, "por si acaso" [✓ cap. 8]. **Se siembra sin explicar** [◇]: el público ve a Sunny junto a las cantimploras, no ve qué hace. Suben por el sendero de los peregrinos que conoce Scholar [✓ cap. 9].
+   - **Giro 3 · La montaña cobra (caps. 10–11):** Shifty, débil desde hace días (creen que es el mal de altura), resbala en una roca con hielo, rueda ladera abajo y muere contra una roca [✓ cap. 10]. Esa noche Sunny, que ve en la oscuridad, ve al Rey: volvió trepando y se come a los muertos; mira hacia el ruido de unas piedras y sigue comiendo como si no viera [✓ cap. 10]. Es ciego. Al día siguiente el cuerpo de Shifty ha desaparecido: los sigue [✓ cap. 11]. *Ventaja: el Rey.* La causa real de la muerte de Shifty se calla hasta el Giro 4 [◇].
+   - **Giro 4 · Traición y veneno (caps. 11–13) · dos tercios, revelación clave:**
+     1. Scholar propone hacer sangrar a Sunny y dejarlo de cebo [✓ cap. 11].
+     2. Héroe dice que sabe quién es, lo llama "Su Gracia", le rompe una pierna con el plano de la espada y la otra de un pisotón, y lo arrastra camino abajo como cebo. Gritos [✓ cap. 12]. Héroe sacrifica a Scholar, no a Sunny.
+     3. En una cueva sin fuego, Héroe confiesa: piensa matar a Sunny mientras duerma; tiene un deber sagrado [✓ cap. 12–13].
+     4. **Revelación:** Sunny le dice que lleva días envenenado. Las bayas rojas, todas las cantimploras menos la suya. Shifty, el que más bebió, no murió por la altura [✓ cap. 8, 13]. Héroe vomita sangre. *Ventaja: Sunny.*
+     5. **Contragiro:** Héroe sobrevive porque es un Despertado [✓ cap. 13] y, de un golpe en la espalda, le rompe las costillas a Sunny [✓ cap. 13–14]. *Ventaja: Héroe.* Sunny huye al sendero bajo la luna [✓ cap. 13–14].
+   - **Giro 5 · La campana (caps. 13–14):** La Campana de Plata, pequeña, aparece en su mano; Sunny la sacude una vez y su sonido claro llena la noche, se oye a kilómetros [✓ cap. 8, 13–14]. Luego se queda callado, sin respirar [✓ cap. 13–14]. Silencio. Héroe sigue hablando: es el único ruido [✓ cap. 14]. El Rey, ciego, lo atrapa por la espalda; Héroe se gira y le clava la espada en la muñeca, pero ya es tarde [✓ cap. 14]. Fuera de cuadro. Sunny huye mientras se oyen sus gritos [✓ cap. 14]. *Ventaja: Sunny usa al monstruo contra el hombre.*
+   - **Final · El altar (cap. 14):** Sunny llega a la cima malherido y con hipotermia: un templo en ruinas de columnas colosales y mármol negro, puertas altas rotas, y miles de huesos de humanos y de monstruos en la escalinata, los que mataron los guardianes invisibles [✓ cap. 14]. Uno de esos guardianes, sin forma, se le acerca, nota el aroma divino de su alma y se aparta [✓ cap. 14]. Los huesos de la visión del principio, ahora de verdad [◇ eco de guion]. Dentro, la luna cae por el techo roto en círculos de plata y las sombras los rodean sin tocarlos [✓ cap. 14]. Se tiende en el altar de un solo bloque de mármol negro, seco y ancho como una cama [✓ cap. 14]. El Rey aparece en la entrada del templo, olfateando, y avanza hacia él [✓ cap. 14]. Sunny tose espuma de sangre sobre el altar y el mármol la absorbe [✓ cap. 14]. El Hechizo: se ofreció en sacrificio; los dioses están muertos, pero él es un esclavo del templo [✓ cap. 14]. El Dios de la Sombra le manda una bendición: las sombras del salón se vuelven tentáculos, atrapan brazos y piernas del Rey, tiran en direcciones opuestas y lo despedazan [✓ cap. 14]. **No es un poder de Sunny:** él no hace nada, está tendido [✓ cap. 14; contexto]. En imagen: tinta negra, sin gore.
+4. **Consecuencia (cap. 15):** el Hechizo cuenta sus victorias: una larva, tres humanos dormidos, Auro of the Nine y el Rey de la Montaña [✓ cap. 15]. Recompensas: Aspecto **Shadow Slave**, rango Divino; Nombre Verdadero **Lost from Light**; Recuerdo **Puppeteer's Shroud**, que viene del Rey [✓ cap. 15]. El Nombre es un peligro: quien lo diga en voz alta lo controla, y por eso lo oculta [✓ cap. 15]. La evaluación ocurre en un vacío negro lleno de estrellas, con hilos de luz plateada como constelaciones, y la voz del Hechizo suena como si hablara el universo [✓ cap. 15]. **No** se muestra a Sunny usando sombras ni el Shroud puesto: sus poderes despiertan en el cap. 16, fuera del video [✓ cap. 16; datos §4].
+   - *Gancho final (opcional):* el precio llega después, en los caps. 16–17 (el Defecto). Solo se insinúa, sin nombrarlo ni mostrarlo [✓ cap. 16–17; ◇ cómo se cuenta].
 
-**Espejo de imagen:** abre con la cadena en la muñeca y la sombra quieta. Cierra con la cadena rota en el altar y la sombra viva.
+**Espejo de imagen [◇]:** abre con sangre de Sunny cayendo en la nieve, que nadie mira (pies sangrando, cap. 2). Cierra con su sangre sobre el mármol negro, que el altar absorbe: esta vez algo la recibe (cap. 14). Sin cadenas en el cierre: las notas no lo ponen encadenado en el templo [✓ cap. 5, 14].
+
+**Ritmo:** la revelación del veneno (N17) cae en la narración 17 de 26, a los dos tercios. Los golpes (estrangulamiento, lanzamiento del lazo, empujón del carro, golpe en la espalda, captura de Héroe, sombras) van sin voz.
 
 ### Narración (va en los respiros, nunca encima de los golpes)
 | # | Momento | Texto del narrador |
 |---|---|---|
-| N1 | Apertura | "A Sunny no le tocó un poder. Le tocaron cadenas." |
-| N2 | Contexto | "Diecisiete años. De las afueras. Sin nada. El Hechizo de la Pesadilla lo eligió igual." |
-| N3 | Contexto | "Su primera Pesadilla: una caravana de esclavos subiendo una montaña de hielo. Su Aspecto: Esclavo del Templo. Nadie apostaría por él." |
-| N4 | Huesos | "En el camino había huesos. Demasiados." |
-| N5 | Llega el Tirano | "Y esa noche, la montaña abrió los ojos." |
-| N6 | Regla | "En la Pesadilla, si mueres, mueres de verdad." |
-| N7 | Tras la larva | "El esclavo acababa de matar por primera vez. No sería la última." |
-| N8 | Antes del carro | "Huir era la muerte. El fuego era lo único que los mantenía vivos. Así que Sunny no huyó." |
-| N9 | Tras el carro | "Un Tirano, un carro y un precipicio. Parecía suficiente." |
-| N10 | Shifty | "No lo era. Y la montaña empezó a cobrar." |
-| N11 | Cebo | "En la montaña no había aliados. Solo gente que todavía no te había traicionado." |
-| N12 | Veneno | "Pero Sunny los había visto venir. Las bayas. El agua. Hacía horas." |
-| N13 | Héroe aguanta | "El veneno mató a los débiles. Héroe no era débil." |
-| N14 | Campana | "El Rey de la Montaña no veía. Pero oía. Así que Sunny dejó de existir." |
-| N15 | Templo | "Arriba esperaba un templo sin nombre. El Rey lo siguió por el olor. Y entró en la casa de un dios que llevaba siglos muerto." |
-| N16 | Altar | (silencio) |
-| N17 | Consecuencia | "Esa noche murió el Esclavo del Templo. Nació el Esclavo de las Sombras." |
-| N18 | Cierre | "Shadow Slave, de Guiltythree. Esto fue solo el comienzo." |
+| N1 | Gancho (comisaría) | "Sunny se entregó solo. Llevaba una semana con el Hechizo dentro." |
+| N2 | Apertura | "A Sunny no le tocó un poder. Le tocaron cadenas." |
+| N3 | Contexto | "Casi 17 años. Nada a su nombre. Y no iba a llegar a cumplir los 17." |
+| N4 | Contexto | "Su primera Pesadilla: una caravana de esclavos, de noche, subiendo una montaña negra. Su Aspecto: Esclavo del Templo. Inútil." |
+| N5 | Visión | "Junto al fuego, Sunny vio lo que iba a pasar. Huesos humanos. Bajo la nieve. Allí mismo." |
+| N6 | Llega el Tirano | "Y esa noche, algo cayó del cielo." |
+| N7 | Ante el Tirano | "Un Tirano. Sunny no sabía pelear. Pero no se quedó quieto." |
+| N8 | Tras la larva | "El esclavo acababa de matar por primera vez. No sería la última." |
+| N9 | Antes del carro | "El acero resbalaba en su pelaje. Así que Sunny miró el carro. Y la cadena." |
+| N10 | Tras el carro | "Un Tirano. Un carro. Un abismo. Y el Hechizo… no dijo nada." |
+| N11 | Campana | "Esa noche mató a su primer hombre. El Hechizo le dio una campana de plata." |
+| N12 | Shifty | "La montaña empezó a cobrar. Primero, Shifty." |
+| N13 | Ciego | "Esa noche, Sunny lo vio comer a los muertos. Nunca movía los ojos. El Rey era ciego." |
+| N14 | Los sigue | "Al amanecer, el cuerpo de Shifty ya no estaba. Los seguía." |
+| N15 | Cebo | "En la montaña no había aliados. Solo gente que todavía no te había traicionado." |
+| N16 | Cueva | "Una cueva sin fuego. Un deber sagrado. Y Sunny sobraba." |
+| N17 | Veneno | "Pero Sunny los había visto venir. Bayas rojas. Todas las cantimploras, menos la suya. Shifty no murió por la altura." |
+| N18 | Héroe aguanta | "El veneno mató a los débiles. Héroe no era débil." |
+| N19 | Huida | "Costillas rotas. Sangre en la boca. Le quedaba una campana." |
+| N20 | Campana | "El Rey de la Montaña no veía. Pero oía. Así que Sunny dejó de existir." |
+| N21 | Cima | "Arriba esperaba un templo en ruinas. Miles de huesos en sus escalones. Algo invisible guardaba la puerta. Olió en él algo divino. Y lo dejó pasar." |
+| N22 | Altar | "Los dioses estaban muertos. Pero él seguía siendo un esclavo del templo." |
+| N23 | Sombras | (silencio) |
+| N24 | Consecuencia | "Una larva. Tres hombres. Un Despertado. Un Tirano. Esa noche murió el Esclavo del Templo. Nació Shadow Slave." |
+| N25 | Gancho final | "Un nombre que nadie debe oír: Lost from Light. Y el Hechizo todavía no le había cobrado." |
+| N26 | Cierre | "Shadow Slave, de Guiltythree. Esto fue solo el comienzo." |
+
+**Voz del Hechizo y diálogo** (cómo suenan o se muestran lo decide sonido-voz; van en su propio tiempo, no se pisan con el narrador). La voz del Hechizo es "levemente familiar"; el estado de Sunny se ve como runas brillantes que solo él ve; en el templo la voz resuena, y en la evaluación suena como el universo [✓ cap. 2, 4, 14, 15; datos §7]:
+- D1, gancho, policía viejo (tras N1): le pide que no muera, o al menos no enseguida; si muere, se abre una puerta para una Criatura de Pesadilla en el mundo real [✓ cap. 1]. Texto exacto en español [◇, paráfrasis fiel]: "No mueras. Al menos, no enseguida. Si mueres, abres una puerta. Y algo sale por ella."
+- H0, gancho, sobre negro: la voz del Hechizo anuncia el comienzo de la Primera Prueba [✓ cap. 1]. Enlaza con N2.
+- H1, tras el carro: silencio del Hechizo (no hay mensaje de muerte) [✓ cap. 7–8].
+- H2, en el altar, tras la sangre: que Sunny se ofreció en sacrificio [✓ cap. 14]. N22 lo remata.
+- H3, tras las sombras: "Has matado a un tirano despierto, Rey de la Montaña." [✓ cap. 14]
+- H4, consecuencia: Aspecto Shadow Slave, rango Divino; Nombre Verdadero Lost from Light; Recuerdo Puppeteer's Shroud [✓ cap. 15]. Va entre N24 y N25.
+- Héroe, durante el silencio de la campana: llama a Sunny "niño" [✓ cap. 2: así lo llama]; el texto exacto que dice en el cap. 14 es [◇ pendiente de PDF].
 
 ---
 
 ## Coreografía (Director de acción)
-Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es preparación larga, golpe corto, reposo largo.
+Sigue los giros del Esqueleto. Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio, sin contradecir el texto.
 
-- **Bloque A · Caída sobre el campamento:** (1) rocas y hielo caen; (2) una garra de hueso cae sobre la fogata y lanza a los prisioneros; (3) los cinco ojos aparecen en la oscuridad, sobre la luz del fuego.
-- **Bloque B · La larva:** (1) el cadáver se retuerce y se abre; (2) la larva salta, Sunny cae de espaldas; (3) Sunny pasa la cadena rota por el cuello y aprieta hasta que deja de moverse. Reposo: manos temblando.
-- **Bloque C · El carro (escenario como arma):** (1) Héroe bloquea un zarpazo con la espada, chispas, retrocede en la nieve; (2) Sunny y Shifty patean las cuñas; el Erudito empuja; (3) Sunny salta, enrolla la cadena al cuello del Rey, la engancha al carro y se suelta en el último instante. Carro, cadena y Tirano caen al vacío. Reposo: silencio, viento.
-- **Bloque D · La subida:** sin intercambio físico. Shifty, débil, resbala en el hielo y cae por la ladera. Luego, ojos entre la ventisca.
-- **Bloque E · Traición:** (1) el Erudito señala a Sunny; (2) Héroe, sin aviso, le rompe las piernas al Erudito (un golpe seco, fuera de cuadro, solo el sonido); (3) Héroe se vuelve hacia Sunny y desenvaina. Revelación del veneno en flashback de color plano (kagenashi). Héroe se tambalea, pero se mantiene de pie.
-- **Bloque F · La campana:** (1) Sunny toca la campana: la onda de sonido se ve como un anillo en la nieve; (2) Sunny se queda inmóvil y callado; (3) el Rey gira hacia Héroe, el único que hace ruido, y lo atrapa (la captura fuera de cuadro). Sunny sube cuesta arriba.
-- **Bloque G · El templo:** (1) Sunny se arrastra por las escaleras de mármol negro y cae junto al altar; (2) la silueta del Rey entra al templo olfateando; (3) las sombras del templo se levantan y despedazan al Tirano junto al altar.
+**Reglas de la pelea**
+- **Sunny nunca gana un intercambio de fuerza** [✓ cap. 4: no sabe pelear]. Gana con la cabeza fría, la cadena, el entorno y el sonido: esquiva con un paso medido o poniendo a otro de escudo [✓ cap. 4]. No tiene ningún poder de sombra en todo el video [✓ cap. 14–16].
+- **Héroe** es rápido, fluido, "guerrero nato", de velocidad casi inhumana [✓ cap. 5, 12]. Lleva **espada corta** y coraza de cuero sencilla [✓ cap. 2]. Contra el Rey su acero no sirve: resbala en el pelaje [✓ cap. 6–7]. Ningún bloqueo con chispas: la novela no lo dice.
+- **El Rey** es ciego y caza por oído y olfato [✓ cap. 10, 14]. Lectura del estudio [◇, coherente con cap. 10]: en cada bloque el Rey va hacia lo que suena (gritos, tizón, carro, voz) y nunca hacia lo que calla. Garras de hueso largas como espadas en los brazos largos; manos cortas casi humanas para agarrar y aplastar; mordisco [✓ cap. 4, 6]. Sus garras son torpes para cosas finas [✓ cap. 7].
+- **Las sombras del final no son de Sunny:** son la bendición del Dios de la Sombra [✓ cap. 14]. Sunny está tendido y no hace nada. Tienen su propio prefijo, `SOMBRAS-`.
+- **Tiempos:** cada bloque es preparación larga, golpe corto (1 s o menos, con FX-01 en los golpes que deciden un giro y medio segundo de silencio antes), reposo largo donde entra la narración. Unos 3 movimientos grandes por bloque.
+- **Filtro de Higgsfield:** muertes, heridas y sangre siempre fuera de cuadro, en silueta o en tinta negra. Las marcas "(fuera de cuadro)" son obligatorias para storyboard y prompts.
+- **IDs:** golpes y poderes por personaje (`SUNNY-`, `HEROE-`, `REY-`, `LARVA-`, `SHIFTY-`, `ERUDITO-`, `SOMBRAS-`); efectos de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Las fichas de golpes se llenan en la parte 2 (cuando el director de arte termine las fichas de `personajes/`).
+
+El Gancho (cap. 1), la Llegada (caps. 2–3) y la Consecuencia (cap. 15) no tienen intercambios: los planifica el storyboard.
+
+### Bloque A · El Rey cae (cap. 4) · Enfrentamiento
+**Escenario como arma:** la cadena larga de la caravana, que une a Sunny con el esclavo corpulento que va delante [✓ cap. 4].
+- **Preparación (larga):** noche, gran hoguera en el claro bajo la roca saliente, esclavos en círculo; Sunny, de los débiles, por fuera del círculo [✓ cap. 3]. Viento. Cae una lluvia de rocas y hielo [✓ cap. 4] (FX-06, FX-10).
+1. **REY-G04 · Caída y despliegue** [✓ cap. 4]: un bulto de nieve sucia, del tamaño de un jinete montado, cae del cielo en medio del campamento. Quieto un instante. Luego se despliega: piernas cortas y gruesas, torso encorvado, cuatro brazos, cinco ojos lechosos (SS-FX-02). Unos 4 m [✓ cap. 4].
+2. **REY-G01 · Garra de hueso** contra **SUNNY-G06 · Paso de lado y escudo** [✓ cap. 4]: el brazo largo se alza (preparación larga, garra larga como una espada); Sunny salta de lado y el esclavo corpulento recibe el zarpazo. El golpe dura un cuadro (FX-02 en la garra, FX-01, FX-10). El cuerpo, fuera de cuadro o en silueta.
+3. **REY-P01 · Larvas** [✓ cap. 4]: algo se retuerce bajo la piel del cadáver; convulsiona; púas de hueso, músculos que se hinchan, uñas que se vuelven garras, la cara que se abre en una boca con demasiadas filas de colmillos como agujas; chasquidos. Sin gore: silueta y contraluz de la hoguera.
+- **Reposo (largo):** la larva está lenta y aturdida por la transformación [✓ cap. 4]. Sunny, en el suelo, no se paraliza: **SUNNY-G03 · Lectura del rival** (FX-09). Al fondo, el Rey sigue destrozando el campamento, desenfocado [◇]. Narración N7.
+
+### Bloque B · La larva (cap. 4) · Giro 1
+**Escenario como arma:** la cadena larga y la cadena corta de sus propios grilletes [✓ cap. 4].
+- **Preparación (larga):** Sunny sigue encadenado a la larva por la cadena de la caravana [✓ cap. 4: el corpulento iba delante de él en la cadena]. La larva se levanta despacio, chasqueando.
+1. **SUNNY-G01 · Presa de cadena, fase 1** [✓ cap. 4]: Sunny le da vueltas alrededor con la cadena larga y le pega los brazos al cuerpo. Movimiento rápido, agachado, por la espalda de la larva.
+2. **SUNNY-G01 · Presa de cadena, fase 2 (el golpe)** [✓ cap. 4]: pasa la cadena corta de sus grilletes por el cuello de la larva, se gira **espalda contra espalda** y se dobla hacia delante, usando su espalda de palanca: la larva queda arqueada sobre él. Medio segundo de silencio, tirón (FX-01, FX-12).
+3. **Agonía de la larva** [◇]: las púas y las garras arañan el aire, los pies de la larva patean la nieve, se apaga. Encuadre cerrado en la cara de Sunny, no en la larva.
+- **Reposo (largo):** el Hechizo habla (SS-FX-03): "dormant beast, Mountain King's Larva" [✓ cap. 4]; para Sunny, el sonido más hermoso que ha oído [✓ cap. 4]. Manos temblando, respiración [◇]. Narración N8.
+
+### Bloque C · Las cuatro larvas y la llave (cap. 5) · Giro 1, cierre
+**Escenario:** el campamento con cadáveres que se levantan [✓ cap. 5].
+- **Preparación (larga):** cuatro cadáveres más se retuercen (REY-P01). Shifty reza y se cae de culo frente a una larva [✓ cap. 5].
+1. **LARVA-G01 · Salto rápido** [✓ cap. 5: son muy rápidas]: una larva salta hacia los esclavos encadenados, garras por delante (FX-02, FX-03).
+2. **HEROE-G04 · Tajo que decapita** [✓ cap. 5]: Héroe entra en cuadro con **HEROE-P03 · Velocidad casi inhumana** y decapita a la larva de un golpe de espada corta. Silueta contra la hoguera, la cabeza fuera de cuadro (FX-02, FX-01).
+3. **HEROE-G04 · Ráfaga** [✓ cap. 5]: a otra le arranca un brazo y mata a todas. Montaje rápido de siluetas, fluido como un baile [◇ cómo se filma]; ningún plano muestra el corte.
+- **Reposo (largo):** Héroe, sin una mancha de sangre ni de tierra en la armadura [✓ cap. 5], le lanza a Sunny la llave (una barra corta de hierro con la punta doblada) [✓ cap. 5; datos §3]. Sunny falla un par de veces con la cerradura y se abre los grilletes; libera a Shifty y a Scholar; Shifty baila de alegría [✓ cap. 5]. **Desde aquí Sunny va sin grilletes** [✓ cap. 5–6].
+
+### Bloque D · El acero no sirve (cap. 6) · Giro 2, preparación
+**Escenario como arma:** el borde del abismo y la plataforma [✓ cap. 6].
+- **Preparación (larga):** el Rey arrasa a los soldados imperiales. Shifty vomita al verlo (fuera de cuadro) [✓ cap. 6].
+1. **REY-G05 · Mordisco** [✓ cap. 6]: parte a un esclavo de un mordisco. Fuera de cuadro: solo la cabeza que baja, la boca que babea, y el sonido.
+2. **REY-G06 · Mano corta que aplasta** [✓ cap. 6]: con uno de los brazos cortos, de dedos casi humanos, aplasta la cabeza de un lancero y lo tira al abismo. En silueta: la mano se cierra, la figura sale volando por el borde (FX-10).
+3. **HEROE-G11 · Tajo que resbala** contra **REY-P02 · Pelaje que para el acero** [✓ cap. 6–7]: Héroe tajea con la espada corta y la hoja resbala por el pelaje amarillento y gris sin hacer un rasguño. Sin chispas [◇: es pelaje, no hueso]; FX-02 en la hoja y un golpe sordo.
+- **Reposo (largo):** **SUNNY-G03 · Lectura del rival** (FX-09): Sunny mira el carro pesado al extremo alto de la plataforma, de lado, con la cadena principal amarrada y la trasera hacia el abismo [✓ cap. 3, 6]. Héroe cruza una mirada con él y entiende el plan [✓ cap. 6]. Narración N9.
+
+### Bloque E · El lazo (cap. 6) · Giro 2, golpe 1
+**Escenario como arma:** el carro, sus dos cuñas de madera, la cadena principal y los grilletes de un cadáver [✓ cap. 6]; la hoguera (el tizón) [✓ cap. 6].
+- **Preparación (larga), en montaje alterno [◇]:**
+  - Shifty y Scholar quitan las dos cuñas de las ruedas traseras y empujan el carro: **SHIFTY-G01 · Empuje bruto** y **ERUDITO-G01 · Empujar el carro** [✓ cap. 6].
+  - Sunny busca el extremo roto de la cadena, abre con la llave los grilletes de un cadáver y los cierra sobre la propia cadena: un lazo [✓ cap. 6]. Manos rápidas, detalle de los eslabones.
+1. **HEROE-G05 · Esquiva entre los brazos** [✓ cap. 6–7]: Héroe distrae al Rey a propósito. Se mete entre los cuatro brazos, rueda por el suelo, sale volando de un golpe y cae de pie (FX-02 en las garras, FX-03).
+2. **HEROE-G06 · Tizón encendido** [✓ cap. 6–7]: saca un tizón de la hoguera y se lo lanza al Rey gritándole que lo enfrente (FX-11). El Rey gira la cabeza hacia el grito (**REY-G02 · Giro hacia el sonido**) [◇ lectura del estudio].
+3. **SUNNY-G07 · Lazo de pescador (el golpe)** [✓ cap. 6]: desde lejos, Sunny voltea la cadena y la lanza "como un pescador su red" hacia el tobillo del Rey. **REY-G09 · Paso atrás**: el Rey se echa atrás en el último momento y el lazo le cae en el cuello [✓ cap. 6]. Medio segundo de silencio, el lazo se cierra (FX-01, FX-12).
+- **Reposo (corto, la tensión sigue):** el Rey lleva las garras al cuello; no consigue agarrar la cadena sin cortarse (**REY-G10 · Garras torpes**) [✓ cap. 7]. El carro apenas se mueve [✓ cap. 7].
+
+### Bloque F · El carro (cap. 7) · Giro 2, golpe 2
+**Escenario como arma:** carro, cadena, borde y abismo [✓ cap. 7]. Los cuatro bueyes del carro están muertos [✓ cap. 7].
+- **Preparación (larga):** el carro avanza muy lento; las ruedas crujen [✓ cap. 7].
+1. **HEROE-G07 · Embestida a la pierna** [✓ cap. 7]: Héroe se lanza con el hombro contra una de las piernas cortas y gruesas del Rey para desequilibrarlo y ganar tiempo (FX-03, FX-10). El Rey se tambalea, no cae.
+2. **SUNNY-G08 · Hombro contra el carro (el golpe)** [✓ cap. 7]: las ruedas traseras se salen del borde y el carro queda balanceado; Shifty y Scholar caen al suelo [✓ cap. 7]. Sunny, solo, apoya el hombro y empuja con todo el cuerpo, los pies resbalando en la nieve [◇ detalle]. Medio segundo de silencio y el carro vence (FX-01).
+3. **El abismo** [✓ cap. 7]: el carro cae; el Rey se gira hacia el ruido (REY-G02) [✓ cap. 10: solo reaccionó al carro cuando hizo ruido]; la cadena se tensa (FX-12) y lo arrastra por el borde "como un muñeco de trapo" (FX-03, FX-06, FX-10).
+- **Reposo (largo):** viento. El Hechizo calla (H1): no ha muerto [✓ cap. 7–8]. Héroe con la armadura sucia y rayada, ileso [✓ cap. 7]. Narración N10.
+
+### Respiro · Después de la caída (caps. 8–9) · sin intercambio
+- **SUNNY-G09 · Remate** [✓ cap. 8]: Sunny remata al veterano moribundo. Fuera de cuadro: solo la cara de Sunny y el sonido. Mensaje del Hechizo (SS-FX-03).
+- **SUNNY-P06 · Invocar un Recuerdo** [✓ cap. 8, 13]: la Campana de Plata, pequeña, aparece de la nada en su mano y se desvanece en el aire (SS-FX-08). Aquí solo se presenta; no suena [◇].
+- **Siembra del veneno** (SS-FX-04) [✓ cap. 8; ◇ cómo se esconde]: Sunny de espaldas junto a las cantimploras; no se ve qué hace.
+- Sunny se pone la capa de piel y las botas de cuero del veterano [✓ cap. 8]. Narración N11.
+
+### Bloque G · La montaña cobra (caps. 10–11) · Giro 3
+**Escenario como arma:** el hielo y la ladera (la montaña mata sola); la noche, donde solo Sunny ve [✓ cap. 10].
+- **Preparación (larga):** la subida por el sendero de los peregrinos [✓ cap. 9]. Shifty, pálido y débil (creen que es el mal de altura) [✓ cap. 10] (SS-FX-04, sin explicar).
+1. **SHIFTY-G02 · Resbalón** [✓ cap. 10]: pisa una roca con hielo, cae de espaldas y rueda ladera abajo. El choque contra la roca grande, fuera de cuadro (FX-10 y un golpe sordo). Narración N12.
+2. **REY-G07 · Trepar de vuelta** [✓ cap. 10]: de noche, con **SUNNY-P01 · Visión en la oscuridad**, Sunny ve al Rey, que volvió trepando el precipicio y come a los muertos (la comida, fuera de cuadro). Luna creciente fina, estrellas tenues [✓ cap. 10].
+3. **REY-G02 · Giro hacia el sonido** y **REY-P03 · Ciego** [✓ cap. 10]: caen unas piedras; el Rey gira la cabeza hacia el ruido, los cinco ojos no se mueven, y sigue comiendo como si no viera (SS-FX-02).
+- **Reposo (largo):** **SUNNY-G03 · Lectura del rival** (FX-09): Sunny entiende que es ciego. N13. Amanecer: el cuerpo de Shifty ya no está [✓ cap. 11]. N14.
+
+### Bloque H · El cebo (caps. 11–12) · Giro 4, pasos 1–2
+**Escenario:** el camino de bajada, por donde Héroe arrastra a Scholar [✓ cap. 12].
+- **Preparación (larga):** Scholar, con su voz suave, propone hacer sangrar a Sunny y dejarlo de cebo [✓ cap. 11]. Héroe escucha, quieto. Le dice que sabe quién es: "Su Gracia" [✓ cap. 12].
+1. **HEROE-P03 · Velocidad casi inhumana** [✓ cap. 12]: Héroe está junto a Scholar antes de que nadie lo vea moverse (FX-03).
+2. **HEROE-G08 · Plano de la espada y pisotón (el golpe)** [✓ cap. 12]: le rompe una pierna con el plano de la espada y la otra de un pisotón. Fuera de cuadro: solo el sonido, dos crujidos secos (FX-10).
+3. **El arrastre** [✓ cap. 12]: lo arrastra camino abajo como cebo. Plano general, figuras pequeñas en la nieve.
+- **Reposo (largo):** gritos terribles a lo lejos, fuera de cuadro [✓ cap. 12]. Narración N15.
+
+### Bloque I · La cueva (caps. 12–13) · Giro 4, pasos 3–5
+**Escenario como arma:** la oscuridad de una cueva sin fuego [✓ cap. 12–13], donde Sunny ve y Héroe no.
+- **Preparación (larga):** por primera vez, Héroe no cuida su espada [✓ cap. 12]. Normalmente siente presencias a oscuras (**HEROE-P02 · Sentir presencias**), pero no siente a Sunny: "como una sombra más" (**SUNNY-P03 · Child of Shadows**) [✓ cap. 12]. Héroe confiesa que piensa matarlo mientras duerma; tiene un deber sagrado [✓ cap. 12–13]. N16.
+1. **La revelación** [✓ cap. 8, 13]: Sunny le dice que lleva días envenenado. Flashback de las bayas rojas y las cantimploras (SS-FX-04, FX-07). N17.
+2. **HEROE-P01 · Núcleo despierto** [✓ cap. 13]: Héroe vomita sangre (sugerido: se dobla de espaldas a cámara, tinta oscura en la piedra; SS-FX-04) y se endereza. Sobrevive. N18.
+3. **HEROE-G09 · Golpe en la espalda (el golpe)** [✓ cap. 13–14]: Sunny intenta salir; un solo golpe en la espalda le rompe las costillas. Medio segundo de silencio (FX-01, FX-10). Si Héroe desenvaina antes: [◇ pendiente de PDF], no se muestra.
+- **Reposo (largo):** **SUNNY-G10 · Huida encorvada** [✓ cap. 13–14]: Sunny huye al sendero bajo la luna, encorvado, sujetándose el lado izquierdo del pecho [✓ cap. 14]. N19.
+
+### Bloque J · La campana (caps. 13–14) · Giro 5
+**Escenario como arma:** el silencio de la noche y el sonido, contra un cazador ciego [✓ cap. 10, 14].
+- **Preparación (larga):** sendero bajo la luna. Héroe viene detrás, hablando [✓ cap. 14]. Sunny invoca la campana: **SUNNY-P06** (SS-FX-08) [✓ cap. 13].
+1. **SUNNY-G05 · Cebo de sonido** [✓ cap. 13–14]: la sacude una vez; un sonido claro que se oye a kilómetros (FX-08). La campana se desvanece.
+2. **SUNNY-G04 · Silencio total** [✓ cap. 13–14]: Sunny se queda callado y deja de respirar. Primer plano fijo, nada se mueve. N20.
+3. **REY-G08 · Captura por la espalda** y **HEROE-G10 · Espada en la muñeca** [✓ cap. 14]: Héroe sigue hablando; es el único ruido. Una silueta enorme aparece detrás de él (REY-G02). Lo atrapa; Héroe se gira y clava la espada en la muñeca del Rey, pero ya es tarde. La captura, fuera de cuadro o en silueta (FX-01).
+- **Reposo (largo):** Sunny huye cuesta arriba (SUNNY-G10) mientras se oyen los gritos de Héroe, fuera de cuadro [✓ cap. 14].
+
+### Bloque K · El altar (cap. 14) · Final
+**Escenario como arma:** el templo del Dios de la Sombra: el altar de mármol negro y las sombras del salón [✓ cap. 14].
+- **Preparación (larga):** la cima, el templo en ruinas de mármol negro con columnas colosales, puertas altas rotas y miles de huesos en la escalinata [✓ cap. 14]. Sunny, con hipotermia, sube. Un guardián invisible, sin forma, se le acerca, nota el aroma divino de su alma y se aparta (**SUNNY-P04 · Mark of Divinity**, SS-FX-05) [✓ cap. 14]. N21. Dentro, la luna cae por el techo roto en círculos de plata y las sombras los rodean sin tocarlos [✓ cap. 14]. **SUNNY-G11 · Tendido en el altar** [✓ cap. 14]: se acuesta en el altar, seco y ancho como una cama.
+1. **REY-G03 · Olfateo** [✓ cap. 14]: el Rey aparece en la entrada, olfatea y avanza hacia el altar entre los círculos de luna. Silueta a contraluz (SS-FX-02).
+2. **La ofrenda** [✓ cap. 14]: Sunny tose espuma de sangre sobre el altar y el mármol la absorbe (SS-FX-06). La voz del Hechizo resuena en el templo (SS-FX-03, H2): se ofreció en sacrificio. N22.
+3. **SOMBRAS-G01 · Tentáculos que atrapan** y **SOMBRAS-G02 · Tirón en direcciones opuestas (el golpe)** [✓ cap. 14]: las sombras del salón se vuelven tentáculos, atrapan los brazos y las piernas del Rey y tiran en direcciones opuestas hasta despedazarlo. Medio segundo de negro y silencio; el tirón en tinta negra con borde violeta, sin gore (SS-FX-07, SS-FX-01, FX-01, FX-10). Sunny no se mueve.
+- **Reposo (largo):** silencio (N23). "Has matado a un tirano despierto, Rey de la Montaña" (H3) [✓ cap. 14]. Sunny inmóvil en el altar.
+
+### IDs que esta coreografía deja fuera
+- `SUNNY-G02` (salta al cuello, engancha la cadena y se suelta): **retirado**, contradice la novela [✓ cap. 6–7]. Lo sustituyen `SUNNY-G07` y `SUNNY-G08`.
+- `SUNNY-P02` (control de sombras): **bloqueado en todo el video**; despierta en el cap. 16 [✓ cap. 16]. `SUNNY-P05` (Fated) no tiene efecto visible y no se usa.
+- `HEROE-G01` (corte en arco con espada larga): no se usa; lo sustituye `HEROE-G04`. `HEROE-G02` (bloqueo con chispas): **retirado**, la novela no lo dice. `HEROE-G03` (desenvainar): en espera [◇ pendiente de PDF, cap. 13].
 
 ---
 

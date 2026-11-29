@@ -1,6 +1,6 @@
 # Shadow Slave · Primera Pesadilla: hechos verificados contra el texto
 
-Fuente: PDF de la novela (Guiltytree), parte 01 (págs. 1–1000). Resumen propio, sin copiar pasajes.
+Fuente: PDF de la novela (Guiltythree), parte 01 (págs. 1–1000). Resumen propio, sin copiar pasajes.
 
 ## Partes del PDF
 | Archivo | Páginas |
@@ -33,4 +33,4 @@ Fuente: PDF de la novela (Guiltytree), parte 01 (págs. 1–1000). Resumen propi
 - **El final**: el Hechizo dice que se ofreció en sacrificio, que los dioses están muertos pero que es un esclavo del templo. El **Dios de la Sombra** le manda una bendición: las sombras del salón se vuelven tentáculos, atrapan los brazos y las piernas del tirano, tiran de él en direcciones opuestas y **lo despedazan**. Mensaje: "Has matado a un tirano despierto, Rey de la Montaña." (cap. 14)
 - Lista de victorias del cap. 15: una larva, tres humanos dormidos, Auro of the Nine y el Rey de la Montaña. Aspecto: **Shadow Slave (rango Divino)**.
 
-Crédito: *Shadow Slave*, de Guiltytree.
+Crédito: *Shadow Slave*, de Guiltythree.

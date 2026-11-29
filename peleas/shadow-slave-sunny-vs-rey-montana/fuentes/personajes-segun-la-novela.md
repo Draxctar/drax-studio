@@ -1,6 +1,6 @@
 # Shadow Slave · Primera Pesadilla: lo que dice la novela de cada personaje
 
-Fuente: parte 01 del PDF (Guiltytree). Resumen propio, sin copiar pasajes. "Cap. X, pág. Y" se refiere a la página del PDF donde empieza el capítulo.
+Fuente: parte 01 del PDF (Guiltythree). Resumen propio, sin copiar pasajes. "Cap. X, pág. Y" se refiere a la página del PDF donde empieza el capítulo.
 Páginas: cap. 1 = 31 · 2 = 39 · 3 = 46 · 4 = 51 · 5 = 58 · 6 = 64 · 7 = 71 · 8 = 76 · 9 = 82 · 10 = 88 · 11 = 94 · 12 = 101 · 13 = 107 · 14 = 115 · 15 = 122.
 
 **Leyenda:** ✅ = lo dice el texto · ❌ = el texto no lo menciona (lo decide el diseño, sin contradecir lo demás).
@@ -114,4 +114,4 @@ Páginas: cap. 1 = 31 · 2 = 39 · 3 = 46 · 4 = 51 · 5 = 58 · 6 = 64 · 7 = 7
 - ✅ Cap. 12–13: en una cueva sin fuego, Hero admite que piensa matar a Sunny mientras duerma. Sunny le revela el veneno y Hero vomita sangre, pero sobrevive por ser un Despertado.
 - ✅ Cap. 13–14: Hero golpea a Sunny y le rompe las costillas. Sunny huye al sendero bajo la luna, invoca la campana, la toca y se queda callado y sin respirar. Hero sigue hablando y el Rey lo atrapa por detrás.
 
-Crédito: *Shadow Slave*, de Guiltytree.
+Crédito: *Shadow Slave*, de Guiltythree.
