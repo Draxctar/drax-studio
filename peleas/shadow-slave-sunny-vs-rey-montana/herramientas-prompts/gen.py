@@ -400,10 +400,11 @@ def render_refs():
         L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
         if note:
             L.append('- **' + note.split(':')[0] + ':**' + note.split(':', 1)[1])
-        L += ['', '```', prompt, '```', '']
         if title in RECHAZADOS:
             fecha, original = RECHAZADOS[title]
-            L += [f'**Prompt original · Rechazado por Higgsfield ({fecha}).** No usar: se guarda como registro. El de arriba es la variante segura, ya anotada en la ficha del objeto.', '```', original, '```', '']
+            L += ['', f'**Prompt original · Rechazado por Higgsfield ({fecha}).**', '```', original, '```',
+                  '', '**Variante vigente para generar**']
+        L += ['', '```', prompt, '```', '']
     return '\n'.join(L)
 
 def counts():

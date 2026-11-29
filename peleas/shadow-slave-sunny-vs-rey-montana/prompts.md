@@ -582,13 +582,15 @@ prop design sheet, a dozen mismatched dirty rings: bronze signet rings, plain si
 - **Fuente:** `objetos/shadow-slave/cuchillo-heroe.md §8`
 - **La usan:** `BR-P8` (1 planos)
 
-```
-prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
-```
-
-**Prompt original · Rechazado por Higgsfield (2026-11-29).** No usar: se guarda como registro. El de arriba es la variante segura, ya anotada en la ficha del objeto.
+**Prompt original · Rechazado por Higgsfield (2026-11-29).**
 ```
 prop design sheet, a straight single-edged knife with a razor-sharp bright blade, an antler handle with two bronze rivets and a horizontal leather sheath, next to a worn dark grey rectangular whetstone, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Variante vigente para generar**
+
+```
+prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-63 · Erudito (Scholar) · hoja de expresiones

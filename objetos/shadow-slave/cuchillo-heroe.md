@@ -27,14 +27,16 @@ Acero `#C2C8CE`, asta `#C9B89A`, piedra `#4E4F52`.
 Usar el cuchillo en un golpe que la novela no cuenta; mostrar el despiece (fuera de cuadro).
 
 ## 8. Bloques de prompt para Higgsfield
-**Hoja de objeto** (vigente desde 2026-11-29; REF-62 en prompts.md)
-```
-prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
-```
 **Prompt original · Rechazado por Higgsfield (2026-11-29).** No usar; se guarda solo como registro. El filtro saltó con "razor-sharp" y "blade" en un cuchillo.
 ```
 prop design sheet, a straight single-edged knife with a razor-sharp bright blade, an antler handle with two bronze rivets and a horizontal leather sheath, next to a worn dark grey rectangular whetstone, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+
+**Hoja de objeto** · Variante vigente para REF-62. Solo se usa en BR-P8 y puede generarse al final.
+```
+prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
 **Fragmento para planos**
 ```
 a small camp utility knife with an antler handle in a horizontal leather sheath at the back of his belt
