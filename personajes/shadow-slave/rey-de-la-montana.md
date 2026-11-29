@@ -139,7 +139,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** SND-01 → SND-03 (la garra parte el aire) + SND-02 + SND-13 (el golpe, en silueta).
+- **Sonido:** SND-01 → SND-03 (la garra parte el aire) + SND-02 + SND-13 (el golpe, en silueta) → SS-SND-08 (aullido, después del impacto, BA-P8) [✓ cap. 4].
 - **Prompt:** `the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, the target hidden in silhouette`
 - **Clip aprobado:** pendiente
 
@@ -171,14 +171,14 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Origen:** [✓ cap. 4]
 - **Fase de vestuario:** `REY-F1` → `REY-F2`
 - **Dónde:** Coreografía, bloque A (el Rey cae)
-- **Preparación / golpe / reposo:** lluvia de rocas y hielo sobre el campamento / un bulto de nieve sucia, del tamaño de un jinete montado, cae del cielo y se queda quieto un instante / se despliega: piernas cortas, torso encorvado, cuatro brazos, cinco ojos
+- **Preparación / golpe / reposo:** lluvia de rocas y hielo sobre el campamento / un bulto de nieve sucia, del tamaño de un jinete montado, cae del cielo **justo entre la caravana y la pared de la montaña** (no en el centro del campamento) [✓ cap. 4] y se queda quieto un instante / se despliega: piernas cortas, torso encorvado, cuatro brazos, cinco ojos
 - **Cámara:** contrapicado; sacudida en la caída; inclinación hacia arriba en el despliegue
 - **Efectos:**
   - FX-06 · Escombros en cubos: `debris breaking into angular cube-shaped chunks of ice and rock`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** SS-SND-07 + SND-06 (rocas y hielo) → silencio con el bulto quieto → SS-SND-31 (los ojos) → SS-SND-25 + SS-SND-08 (se despliega, aullido).
-- **Prompt:** `a hunched mound like dirty snow, the size of a mounted rider, crashes down from the night sky into a mountain camp amid falling rocks and ice, then unfolds into a towering four-armed furred monster`
+- **Sonido:** SS-SND-07 + SND-06 (rocas y hielo) → silencio con el bulto quieto → SS-SND-31 (los ojos) → SS-SND-25 (se despliega, sin voz). El aullido (SS-SND-08) no va aquí: llega después del zarpazo al corpulento, en BA-P8 [✓ cap. 4].
+- **Prompt:** `a hunched mound like dirty snow, the size of a mounted rider, crashes down from the night sky between a column of chained prisoners and the black mountain rock wall, amid falling rocks and ice, then unfolds into a towering four-armed furred monster`
 - **Clip aprobado:** pendiente
 
 ### REY-G05 · Mordisco
@@ -316,7 +316,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es ciego y caza p
 | ID | Qué | Cuándo | Golpes y poderes |
 |---|---|---|---|
 | SS-SND-31 | Presencia (grave sordo) | Los ojos aparecen o gira la cabeza; nunca en el silencio de la campana | G02, P03 |
-| SS-SND-08 | Voz: aullido, gruñido, rugido | Despliegue, lazo, caída, captura de Héroe | G04, G08, G10 |
+| SS-SND-08 | Voz: aullido, gruñido, rugido | Aullido después del zarpazo al corpulento (BA-P8), no al desplegarse [✓ cap. 4]; lazo, caída, captura de Héroe | G01, G08, G10 |
 | SS-SND-25 | Peso | Articulaciones, trepar, pasos | G03, G04, G07 |
 | SS-SND-15 | Olfateo | Templo [✓ cap. 14] | G03 |
 | SS-SND-37 | Mordisco | [✓ cap. 6] | G05 |

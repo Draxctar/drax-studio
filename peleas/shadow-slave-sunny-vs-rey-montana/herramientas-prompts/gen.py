@@ -328,12 +328,12 @@ NO_GEN = []
 for _r in REHACER: APROB.pop(_r, None)
 assert not (set(APROB) & set(REHACER))
 assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
-NOTA_CUCHILLO = 'REF-62'  # aprobada por el director de arte; la ficha dice que falta el visto bueno de Luis
+NOTA_CUCHILLO = None  # REF-62 (cuchillo enfundado) aprobada también por Luis según registro.md (2026-11-29)
 
 def estado(rid):
     if rid in APROB:
         rel, nota = APROB[rid]
-        extra = ' (falta el visto bueno de Luis)' if rid == NOTA_CUCHILLO else (' con nota' if nota else '')
+        extra = ' con nota' if nota else ''
         return f'**aprobada**{extra} → `{rel}`'
     if rid in REHACER:
         return '**por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena)'
@@ -408,6 +408,13 @@ SAFE = {
  'BG-P15': {'action': 'wide shot, high angle: the three seen from behind peering over the edge, the rocks far below dark and empty',
             'set_sub': [(' with dark stains on the nearby rocks', '')], 'light': 'grey afternoon'},
 }
+SAFE['BA-P3'] = {
+ 'head_main': '**Imagen** · v2 (sitio corregido por el storyboard: entre la caravana y la pared, vol. 01 cap. 4). Es la vigente.',
+ 'head_alt': '**Imagen · variante v2b, un solo estado** (archivo `sunny-rey-BA-P3-v2b.png`). Base: la variante de Luis en `produccion/contextos/piloto-bloque-a.md` (rama `mejora/agentes-contexto-calidad-v2`, «BA-P3 · Un solo estado de imagen» [◇]), con el sitio nuevo, los prisioneros de la v2 y el bloque actual del campamento. Quita la caída y el despliegue de `REY-G04` y `REY-F1`: el bulto plegado, quieto. Pendiente de storyboard y director de arte; úsala si la v2 sale con el monstruo desplegado o en varias poses.',
+ 'action': 'wide shot, low angle, single still frame: a huge folded mound of dirty snow-covered fur, the size of a rider on horseback, resting motionless right between the caravan and the rock wall of the mountain, to one side of the fire circle near Sunny, chained prisoners frozen in fear at the edges of the firelight around it, small, half in shadow, seen from the waist up behind benches and drifted snow',
+ 'char_block': {'REY-F1': 'the mound: the body remains fully folded, crusted with ice, with the tip of one long bone claw showing; the fall has finished; no unfolding or standing pose'},
+ 'no_action': True,
+}
 for _sid in ['BB-P1', 'BB-P2', 'BB-P3', 'BB-P4', 'BB-P5', 'BB-P6', 'BC-P2', 'BC-P3', 'BC-P5']:
     SAFE[_sid] = {'char_block': LARVA_B}
 SAFE['BC-P5']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in black ink')]
@@ -480,7 +487,9 @@ def render_shot(sh):
             sf = ov.get('char_suffix', {})
             ch.append(t + (', ' + sf[cs[0]] if cs[0] in sf else ''))
         if ch: parts.append('Characters: ' + '; '.join(ch) + '.')
-        if ov.get('action_txt'):
+        if ov.get('no_action'):
+            pass
+        elif ov.get('action_txt'):
             parts.append('Action: ' + ov['action_txt'] + '.')
         elif mvs:
             at = '; '.join(MV[m] for m in mvs)
@@ -505,11 +514,11 @@ def render_shot(sh):
     sv = SAFE.get(sid)
     if sv:
         ver = version(sid)
-        L += ['', f'**Imagen** · {ver} · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura {ver}b de debajo.', '```', img, '```']
+        L += ['', sv.get('head_main', f'**Imagen** · {ver} · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura {ver}b de debajo.'), '```', img, '```']
         merged = dict(base); merged.update(sv)
         for k in ('char_textsub',):
             merged[k] = base.get(k, []) + sv.get(k, [])
-        L += ['', f'**Imagen · variante segura {ver}b** (archivo `sunny-rey-{sid}-{ver}b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.', '```', compose(merged, st_raw), '```']
+        L += ['', sv.get('head_alt', f'**Imagen · variante segura {ver}b** (archivo `sunny-rey-{sid}-{ver}b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.'), '```', compose(merged, st_raw), '```']
     else:
         L += ['', '**Imagen**', '```', img, '```']
     if tag == 'V':
@@ -600,7 +609,7 @@ def render_estado():
          '| Hoja | Qué es | Archivo |', '|---|---|---|']
     for rid in sorted(APROB):
         rel, nota = APROB[rid]
-        extra = ' · falta el visto bueno de Luis' if rid == NOTA_CUCHILLO else (' · con nota' if nota else '')
+        extra = ' · con nota' if nota else ''
         L.append(f'| {rid}{extra} | {REFD[rid][2]} | `{rel}` |')
     full = [x for x in S if x[5] and all(r in APROB for r in x[5])]
     L += ['', f'Planos con todas sus hojas ya aprobadas: **{len(full)}** de {sum(1 for x in S if x[5])} que llevan hojas.', '']

@@ -75,7 +75,7 @@ s(16,'BA-P2',2,'V',True,['REF-09','REF-32'],
   ['PRISIONEROS-F1'],[],'CAMP_F',[],['FX-06','FX-10'],'moon blue and churning orange firelight',
   'Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. ' + K)
 s(17,'BA-P3',3,'F',False,['REF-01','REF-09','REF-32'],
-  'wide shot, low angle, static: a hunched mound of dirty snow-covered fur as tall as a rider on horseback sitting perfectly still in the middle of the camp beside the bonfire, chained prisoners frozen in fear at the edges of the firelight around it, small, half in shadow, seen from the waist up behind benches and drifted snow',
+  'wide shot, low angle, static: a hunched mound of dirty snow-covered fur as tall as a rider on horseback sitting perfectly still right between the caravan and the rock wall of the mountain, to one side of the fire circle near Sunny, chained prisoners frozen in fear at the edges of the firelight around it, small, half in shadow, seen from the waist up behind benches and drifted snow',
   ['REY-F1','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'churned firelight from below, smoke',
   'Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).')
 s(18,'BA-P4',2,'V',True,['REF-02','REF-01'],
