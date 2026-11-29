@@ -1,6 +1,6 @@
 # Clips de video · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v7 (`prompts.md`). Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v8 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
 
 ## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)
 
@@ -9,7 +9,7 @@ Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con 
 ### C03 · `BA-P6` + `BA-P7` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 20 `BA-P6` (2 s), N.º 21 `BA-P7` (1 s).
-- **Fotograma inicial:** la imagen de N.º 20 `sunny-rey-BA-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BA-P6-v2.png`, la imagen de N.º 20 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -19,7 +19,7 @@ Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con 
 - **Golpe clave** (modelo mejor): `BA-P7`.
 
 ```
-The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, full color throughout, the burly man's figure in dark silhouette at the moment of the hit, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 **Qué mirar**, por orden de importancia (la lista del editor para la primera prueba, en `presupuesto-video.md` §0, aplicada a este clip):
@@ -60,7 +60,7 @@ The long many-jointed arm rises slowly above the camp, joints unfolding one by o
 ### C01 · `BA-P2`
 
 - **Planos que salen de él:** N.º 16 `BA-P2` (2 s).
-- **Fotograma inicial:** la imagen de N.º 16 `sunny-rey-BA-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BA-P2-v1.png`, la imagen de N.º 16 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -73,7 +73,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 ### C02 · `BA-P4` + `BA-P5` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 18 `BA-P4` (2 s), N.º 19 `BA-P5` (4 s).
-- **Fotograma inicial:** la imagen de N.º 18 `sunny-rey-BA-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BA-P4-v1.png`, la imagen de N.º 18 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 8 s; alternativa 6 s.
@@ -87,7 +87,7 @@ Five milky white pupil-less eyes open one after another in the snow-covered moun
 ### C03 · `BA-P6` + `BA-P7` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 20 `BA-P6` (2 s), N.º 21 `BA-P7` (1 s).
-- **Fotograma inicial:** la imagen de N.º 20 `sunny-rey-BA-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BA-P6-v2.png`, la imagen de N.º 20 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -97,13 +97,13 @@ Five milky white pupil-less eyes open one after another in the snow-covered moun
 - **Golpe clave** (modelo mejor): `BA-P7`.
 
 ```
-The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, full color throughout, the burly man's figure in dark silhouette at the moment of the hit, the blow itself hidden. Static camera until a camera shake in the direction of the hit. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C04 · `BA-P9`
 
 - **Planos que salen de él:** N.º 23 `BA-P9` (4 s).
-- **Fotograma inicial:** la imagen de N.º 23 `sunny-rey-BA-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BA-P9-v2.png`, la imagen de N.º 23 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Duración:** ideal 5 s; alternativa 6 s.
@@ -116,7 +116,7 @@ The dark figure convulses and swells in silhouette, bone spikes push up along th
 ### C05 · `BB-P1`
 
 - **Planos que salen de él:** N.º 25 `BB-P1` (4 s).
-- **Fotograma inicial:** la imagen de N.º 25 `sunny-rey-BB-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BB-P1-v1.png`, la imagen de N.º 25 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -130,7 +130,7 @@ The larva rises slowly from the snow, head hanging, joints clicking, the chain b
 ### C06 · `BB-P2`
 
 - **Planos que salen de él:** N.º 26 `BB-P2` (3 s).
-- **Fotograma inicial:** la imagen de N.º 26 `sunny-rey-BB-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BB-P2-v1.png`, la imagen de N.º 26 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -144,7 +144,7 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
 ### C07 · `BB-P3` + `BB-P4` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 27 `BB-P3` (3 s), N.º 28 `BB-P4` (1 s).
-- **Fotograma inicial:** la imagen de N.º 27 `sunny-rey-BB-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BB-P3-v1.png`, la imagen de N.º 27 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -153,13 +153,13 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
 - **Golpe clave** (modelo mejor): `BB-P4`.
 
 ```
-Sunny loops the short chain between his shackles over the larva's head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, one black and white impact frame. Static low camera until a sharp jolt on the pull. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Sunny loops the short chain between his shackles over the larva's head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, full color throughout. Static low camera until a sharp jolt on the pull. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C08 · `BB-P5`
 
 - **Planos que salen de él:** N.º 29 `BB-P5` (3 s).
-- **Fotograma inicial:** la imagen de N.º 29 `sunny-rey-BB-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BB-P5-v1.png`, la imagen de N.º 29 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
@@ -173,7 +173,7 @@ Sunny holds still with clenched teeth, trembling with effort; out of focus behin
 ### C09 · `BC-P1`
 
 - **Planos que salen de él:** N.º 32 `BC-P1` (3 s).
-- **Fotograma inicial:** la imagen de N.º 32 `sunny-rey-BC-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P1-v1.png`, la imagen de N.º 32 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -186,7 +186,7 @@ Four dark shapes twist and rise in silhouette against the fire, spikes and claws
 ### C10 · `BC-P2`
 
 - **Planos que salen de él:** N.º 33 `BC-P2` (3 s).
-- **Fotograma inicial:** la imagen de N.º 33 `sunny-rey-BC-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P2-v1.png`, la imagen de N.º 33 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-25 (Shifty · hoja de vistas, fase 1 (sirve para F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-25-shifty-f1-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -200,20 +200,20 @@ Shifty mutters a frantic prayer and stumbles back onto his backside, the larva c
 ### C11 · `BC-P3` + `BC-P4` + `BC-P5` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 34 `BC-P3` (1 s), N.º 35 `BC-P4` (1 s), N.º 36 `BC-P5` (3 s).
-- **Fotograma inicial:** la imagen de N.º 34 `sunny-rey-BC-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P3-v1.png`, la imagen de N.º 34 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
 - **Duración:** ideal 6 s; alternativa 8 s.
 - **Tramo que monta el editor:** `BC-P3` 0,5–1,5 s, termina antes del contacto; `BC-P4` 1 s desde el tajo (contacto); `BC-P5` 2,5–5,5 s, la ráfaga.
 - **Golpe clave** (modelo mejor): `BC-P4`.
 
 ```
-A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, one black and white impact frame, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, full color throughout, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C12 · `BC-P7`
 
 - **Planos que salen de él:** N.º 38 `BC-P7` (2 s).
-- **Fotograma inicial:** la imagen de N.º 38 `sunny-rey-BC-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P7-v1.png`, la imagen de N.º 38 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -226,7 +226,7 @@ The small iron key spins through the air and Sunny's hand snaps shut around it; 
 ### C13 · `BC-P8`
 
 - **Planos que salen de él:** N.º 39 `BC-P8` (4 s).
-- **Fotograma inicial:** la imagen de N.º 39 `sunny-rey-BC-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P8-v1.png`, la imagen de N.º 39 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
@@ -241,7 +241,7 @@ His shaking fingers miss the keyhole twice, then the key turns and the shackle s
 ### C14 · `BC-P9`
 
 - **Planos que salen de él:** N.º 40 `BC-P9` (3 s).
-- **Fotograma inicial:** la imagen de N.º 40 `sunny-rey-BC-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BC-P9-v1.png`, la imagen de N.º 40 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
@@ -256,7 +256,7 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
 ### C15 · `BD-P1`
 
 - **Planos que salen de él:** N.º 41 `BD-P1` (4 s).
-- **Fotograma inicial:** la imagen de N.º 41 `sunny-rey-BD-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BD-P1-v1.png`, la imagen de N.º 41 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
@@ -271,7 +271,7 @@ Arrows and spear points glance off the monster's fur as it sweeps through the so
 ### C16 · `BD-P2`
 
 - **Planos que salen de él:** N.º 42 `BD-P2` (2 s).
-- **Fotograma inicial:** la imagen de N.º 42 `sunny-rey-BD-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BD-P2-v1.png`, la imagen de N.º 42 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -284,7 +284,7 @@ The huge head lowers toward the camera, drool stretching in strings, the mouth o
 ### C17 · `BD-P3`
 
 - **Planos que salen de él:** N.º 43 `BD-P3` (2 s).
-- **Fotograma inicial:** la imagen de N.º 43 `sunny-rey-BD-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BD-P3-v1.png`, la imagen de N.º 43 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
@@ -298,7 +298,7 @@ The short grey hand closes on the spearman and flings him over the cliff edge in
 ### C18 · `BD-P5` + `BD-P6`
 
 - **Planos que salen de él:** N.º 45 `BD-P5` (2 s), N.º 46 `BD-P6` (2 s).
-- **Fotograma inicial:** la imagen de N.º 45 `sunny-rey-BD-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BD-P5-v1.png`, la imagen de N.º 45 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -313,7 +313,7 @@ Hero runs in and slashes at the monster with his short sword, a smear along the 
 ### C19 · `BE-P1`
 
 - **Planos que salen de él:** N.º 50 `BE-P1` (3 s).
-- **Fotograma inicial:** la imagen de N.º 50 `sunny-rey-BE-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P1-v1.png`, la imagen de N.º 50 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
@@ -327,7 +327,7 @@ Two pairs of hands grip the rope handles and wrench the wooden wedges out from u
 ### C20 · `BE-P2`
 
 - **Planos que salen de él:** N.º 51 `BE-P2` (3 s).
-- **Fotograma inicial:** la imagen de N.º 51 `sunny-rey-BE-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P2-v1.png`, la imagen de N.º 51 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
@@ -341,7 +341,7 @@ Both men strain against the cart, it creaks and barely moves; static camera. Kee
 ### C21 · `BE-P3`
 
 - **Planos que salen de él:** N.º 52 `BE-P3` (3 s).
-- **Fotograma inicial:** la imagen de N.º 52 `sunny-rey-BE-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P3-v1.png`, la imagen de N.º 52 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
@@ -355,7 +355,7 @@ Sunny's hands turn the key in a shackle on a motionless wrist in shadow and the 
 ### C22 · `BE-P4`
 
 - **Planos que salen de él:** N.º 53 `BE-P4` (3 s).
-- **Fotograma inicial:** la imagen de N.º 53 `sunny-rey-BE-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P4-v1.png`, la imagen de N.º 53 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
@@ -369,7 +369,7 @@ He snaps the two shackles shut around the links of the broken chain end, forming
 ### C23 · `BE-P5` + `BE-P6`
 
 - **Planos que salen de él:** N.º 54 `BE-P5` (2 s), N.º 55 `BE-P6` (2 s).
-- **Fotograma inicial:** la imagen de N.º 54 `sunny-rey-BE-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P5-v1.png`, la imagen de N.º 54 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -383,7 +383,7 @@ Hero ducks between the four swinging arms and rolls across the snow, claws slici
 ### C24 · `BE-P7`
 
 - **Planos que salen de él:** N.º 56 `BE-P7` (2 s).
-- **Fotograma inicial:** la imagen de N.º 56 `sunny-rey-BE-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P7-v1.png`, la imagen de N.º 56 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
@@ -397,7 +397,7 @@ Hero yanks the burning brand from the fire and hurls it, shouting, the brand spi
 ### C25 · `BE-P8`
 
 - **Planos que salen de él:** N.º 57 `BE-P8` (2 s).
-- **Fotograma inicial:** la imagen de N.º 57 `sunny-rey-BE-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P8-v1.png`, la imagen de N.º 57 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -410,7 +410,7 @@ The head snaps toward the sound before the body moves, the five milky eyes stay 
 ### C26 · `BE-P9`
 
 - **Planos que salen de él:** N.º 58 `BE-P9` (3 s).
-- **Fotograma inicial:** la imagen de N.º 58 `sunny-rey-BE-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P9-v1.png`, la imagen de N.º 58 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
@@ -424,7 +424,7 @@ Sunny whirls the chain noose over his head faster and faster, the links whistlin
 ### C27 · `BE-P10` + `BE-P11` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 59 `BE-P10` (2 s), N.º 60 `BE-P11` (1 s).
-- **Fotograma inicial:** la imagen de N.º 59 `sunny-rey-BE-P10` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P10-v1.png`, la imagen de N.º 59 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
@@ -433,13 +433,13 @@ Sunny whirls the chain noose over his head faster and faster, the links whistlin
 - **Golpe clave** (modelo mejor): `BE-P11`.
 
 ```
-The chain noose sails through the air in a long arc toward the monster's ankle, like a fisherman's net, and the monster jerks back at the last instant; the camera follows the noose. Then the loop drops over the monster's neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+The chain noose sails through the air in a long arc toward the monster's ankle, like a fisherman's net, and the monster jerks back at the last instant; the camera follows the noose. Then the loop drops over the monster's neck and cinches tight, the chain snaps taut and vibrates, full color throughout, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C27b · `BE-P12`
 
 - **Planos que salen de él:** N.º 61 `BE-P12` (4 s).
-- **Fotograma inicial:** la imagen de N.º 61 `sunny-rey-BE-P12` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BE-P12-v1.png`, la imagen de N.º 61 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
@@ -455,20 +455,20 @@ The monster scrapes at the chain with its long claws and cannot grip it, the car
 ### C28 · `BF-P1` + `BF-P3` + `BF-P6` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 62 `BF-P1` (3 s), N.º 64 `BF-P3` (3 s), N.º 67 `BF-P6` (1 s).
-- **Fotograma inicial:** la imagen de N.º 62 `sunny-rey-BF-P1` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P1-v1.png`, la imagen de N.º 62 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Duración:** ideal 8 s; alternativa 10 s.
 - **Tramo que monta el editor:** `BF-P1` 0,5–3,5 s; `BF-P3` 4–7 s (mismo detalle, otro tramo); `BF-P6` 7–8 s: desde que la rueda vence (cuadro de contacto).
 - **Golpe clave** (modelo mejor): `BF-P6`.
 
 ```
-Static detail of the heavy iron-rimmed cart wheels in the snow at the edge. The wheels creak and turn a few centimeters at a time, snow packing under the rims; then the rear wheels slip over the edge and the cart tips back and rocks, balanced over the void; at the very end the rear wheel rolls fully over the edge and the whole cart tips past the point of balance, one black and white impact frame, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Static detail of the heavy iron-rimmed cart wheels in the snow at the edge. The wheels creak and turn a few centimeters at a time, snow packing under the rims; then the rear wheels slip over the edge and the cart tips back and rocks, balanced over the void; at the very end the rear wheel rolls fully over the edge and the whole cart tips past the point of balance, full color throughout, sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C29 · `BF-P2`
 
 - **Planos que salen de él:** N.º 63 `BF-P2` (2 s).
-- **Fotograma inicial:** la imagen de N.º 63 `sunny-rey-BF-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P2-v1.png`, la imagen de N.º 63 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -481,7 +481,7 @@ Hero charges and slams into the leg, snow bursts, the monster staggers; speed li
 ### C30 · `BF-P4`
 
 - **Planos que salen de él:** N.º 65 `BF-P4` (2 s).
-- **Fotograma inicial:** la imagen de N.º 65 `sunny-rey-BF-P4` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P4-v1.png`, la imagen de N.º 65 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
@@ -495,7 +495,7 @@ The cart lurches and both men lose their footing and fall into the snow beside i
 ### C31 · `BF-P7`
 
 - **Planos que salen de él:** N.º 68 `BF-P7` (3 s).
-- **Fotograma inicial:** la imagen de N.º 68 `sunny-rey-BF-P7` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P7-v1.png`, la imagen de N.º 68 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-46 (Montaña negra): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-46-montana-negra-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -508,7 +508,7 @@ The cart tumbles into the dark void, the chain whipping after it, splinters brea
 ### C32 · `BF-P8`
 
 - **Planos que salen de él:** N.º 69 `BF-P8` (2 s).
-- **Fotograma inicial:** la imagen de N.º 69 `sunny-rey-BF-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P8-v1.png`, la imagen de N.º 69 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -521,7 +521,7 @@ The head snaps toward the sound, the five milky eyes stay fixed; quick reframe w
 ### C33 · `BF-P9` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 70 `BF-P9` (2 s).
-- **Fotograma inicial:** la imagen de N.º 70 `sunny-rey-BF-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BF-P9-v1.png`, la imagen de N.º 70 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -535,7 +535,7 @@ The chain snaps taut and yanks the monster off its feet and over the edge, rock 
 ### C34 · `BR-P5`
 
 - **Planos que salen de él:** N.º 77 `BR-P5` (3 s).
-- **Fotograma inicial:** la imagen de N.º 77 `sunny-rey-BR-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BR-P5-v1.png`, la imagen de N.º 77 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -548,7 +548,7 @@ Silver motes gather in the open palm and form the small bell, it rests a moment 
 ### C35 · `BR-P6`
 
 - **Planos que salen de él:** N.º 78 `BR-P6` (4 s).
-- **Fotograma inicial:** la imagen de N.º 78 `sunny-rey-BR-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BR-P6-v1.png`, la imagen de N.º 78 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-06 (Objeto · capa de piel y botas del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-06-capa-piel-botas-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
@@ -562,7 +562,7 @@ Sunny swings the heavy fur cloak over his shoulders, it settles too big around h
 ### C36 · `BG-P3`
 
 - **Planos que salen de él:** N.º 85 `BG-P3` (5 s).
-- **Fotograma inicial:** la imagen de N.º 85 `sunny-rey-BG-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BG-P3-v1.png`, la imagen de N.º 85 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Duración:** ideal 6 s; alternativa 8 s.
@@ -575,7 +575,7 @@ Far below, the monster hauls itself up over the cliff edge onto the platform and
 ### C37 · `BG-P5`
 
 - **Planos que salen de él:** N.º 87 `BG-P5` (2 s).
-- **Fotograma inicial:** la imagen de N.º 87 `sunny-rey-BG-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BG-P5-v1.png`, la imagen de N.º 87 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-32 (Refugio de roca): **aprobada** → `escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -588,7 +588,7 @@ His fingers brush the stone, it tips and drops away down the slope; static camer
 ### C38 · `BG-P6`
 
 - **Planos que salen de él:** N.º 88 `BG-P6` (3 s).
-- **Fotograma inicial:** la imagen de N.º 88 `sunny-rey-BG-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BG-P6-v1.png`, la imagen de N.º 88 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
@@ -602,7 +602,7 @@ The head turns slowly toward the sound and holds, the five milky eyes never move
 ### C39 · `BG-P10` + `BG-P11`
 
 - **Planos que salen de él:** N.º 92 `BG-P10` (2 s), N.º 93 `BG-P11` (2 s).
-- **Fotograma inicial:** la imagen de N.º 92 `sunny-rey-BG-P10` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BG-P10-v1.png`, la imagen de N.º 92 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
 - **Duración:** ideal 5 s; alternativa 6 s.
@@ -615,7 +615,7 @@ Shifty's footing slips on an icy rock and he falls backward with his arms flung 
 ### C40 · `BH-P3` + `BH-P4`
 
 - **Planos que salen de él:** N.º 100 `BH-P3` (1 s), N.º 101 `BH-P4` (1 s).
-- **Fotograma inicial:** la imagen de N.º 100 `sunny-rey-BH-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BH-P3-v1.png`, la imagen de N.º 100 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-24 (Erudito (Scholar) · hoja de vistas, fase 3): **aprobada** → `personajes/shadow-slave/referencias/ref-24-erudito-f3-v5.png`.
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
@@ -630,7 +630,7 @@ Hero vanishes from one spot and is beside Scholar in a blur, a glint running alo
 ### C41 · `BI-P9`
 
 - **Planos que salen de él:** N.º 113 `BI-P9` (3 s).
-- **Fotograma inicial:** la imagen de N.º 113 `sunny-rey-BI-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BI-P9-v1.png`, la imagen de N.º 113 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -643,7 +643,7 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
 ### C42 · `BI-P11` + `BI-P12` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 115 `BI-P11` (2 s), N.º 116 `BI-P12` (1 s).
-- **Fotograma inicial:** la imagen de N.º 115 `sunny-rey-BI-P11` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BI-P11-v1.png`, la imagen de N.º 115 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -651,13 +651,13 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
 - **Golpe clave** (modelo mejor): `BI-P12`.
 
 ```
-Sunny twists and lunges toward the faint crack of the entrance; the camera follows him. Then something unseen hits his back and hurls him forward toward the camera and the rock wall, face twisted in silent pain, one black and white impact frame, violent camera shake. Whoever hits him is never visible. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Sunny twists and lunges toward the faint crack of the entrance; the camera follows him. Then something unseen hits his back and hurls him forward toward the camera and the rock wall, face twisted in silent pain, full color throughout, violent camera shake. Whoever hits him is never visible. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C43 · `BJ-P2`
 
 - **Planos que salen de él:** N.º 120 `BJ-P2` (4 s).
-- **Fotograma inicial:** la imagen de N.º 120 `sunny-rey-BJ-P2` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BJ-P2-v1.png`, la imagen de N.º 120 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
@@ -672,7 +672,7 @@ Hero draws the short sword in one smooth pull, a glint runs along the blade, he 
 ### C44 · `BJ-P5` + `BJ-P9`
 
 - **Planos que salen de él:** N.º 123 `BJ-P5` (2 s), N.º 127 `BJ-P9` (2 s).
-- **Fotograma inicial:** la imagen de N.º 123 `sunny-rey-BJ-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BJ-P5-v1.png`, la imagen de N.º 123 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Duración:** ideal 6 s; alternativa 8 s.
@@ -685,7 +685,7 @@ Static detail of Sunny's open palm. Silver motes gather in the palm and form the
 ### C45 · `BJ-P6`
 
 - **Planos que salen de él:** N.º 124 `BJ-P6` (2 s).
-- **Fotograma inicial:** la imagen de N.º 124 `sunny-rey-BJ-P6` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BJ-P6-v1.png`, la imagen de N.º 124 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
@@ -700,7 +700,7 @@ Sunny shakes the bell once and a visible ring of sound ripples outward across th
 ### C46 · `BJ-P14` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 132 `BJ-P14` (1 s).
-- **Fotograma inicial:** la imagen de N.º 132 `sunny-rey-BJ-P14` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BJ-P14-v1.png`, la imagen de N.º 132 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
@@ -709,13 +709,13 @@ Sunny shakes the bell once and a visible ring of sound ripples outward across th
 - **Golpe clave** (modelo mejor): `BJ-P14`.
 
 ```
-Hero whirls with a smear of the blade, the sword sinks into the huge wrist as the long arms close around him from behind, one black and white impact frame; silhouette only; sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Hero whirls with a smear of the blade, the sword sinks into the huge wrist as the long arms close around him from behind, full color throughout; silhouette only; sharp camera jolt. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C47 · `BK-P3`
 
 - **Planos que salen de él:** N.º 136 `BK-P3` (4 s).
-- **Fotograma inicial:** la imagen de N.º 136 `sunny-rey-BK-P3` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BK-P3-v1.png`, la imagen de N.º 136 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-10 (Templo de la cima · exterior): **aprobada** → `escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Duración:** ideal 5 s; alternativa 6 s.
@@ -728,7 +728,7 @@ Beside Sunny the air ripples like heat haze and the snow swirls in a slow circle
 ### C48 · `BK-P8`
 
 - **Planos que salen de él:** N.º 141 `BK-P8` (4 s).
-- **Fotograma inicial:** la imagen de N.º 141 `sunny-rey-BK-P8` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BK-P8-v1.png`, la imagen de N.º 141 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
@@ -743,7 +743,7 @@ The monster lumbers forward through the circles of moonlight, leaning on its lon
 ### C49 · `BK-P9`
 
 - **Planos que salen de él:** N.º 142 `BK-P9` (3 s).
-- **Fotograma inicial:** la imagen de N.º 142 `sunny-rey-BK-P9` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BK-P9-v1.png`, la imagen de N.º 142 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BK-P9` 0,5–3,5 s (se descarta el arranque).
@@ -755,7 +755,7 @@ A few dark droplets land on the marble and sink into the stone until the surface
 ### C50b · `BK-P12`
 
 - **Planos que salen de él:** N.º 145 `BK-P12` (3 s).
-- **Fotograma inicial:** la imagen de N.º 145 `sunny-rey-BK-P12` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BK-P12-v1.png`, la imagen de N.º 145 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
@@ -768,7 +768,7 @@ The black shadows around the circles thicken and rise from the floor, their edge
 ### C50 · `BK-P13` + `BK-P14` · **GOLPE CLAVE**
 
 - **Planos que salen de él:** N.º 146 `BK-P13` (2 s), N.º 147 `BK-P14` (2 s).
-- **Fotograma inicial:** la imagen de N.º 146 `sunny-rey-BK-P13` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BK-P13-v1.png`, la imagen de N.º 146 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
@@ -777,13 +777,13 @@ The black shadows around the circles thicken and rise from the floor, their edge
 - **Golpe clave** (modelo mejor): `BK-P14`.
 
 ```
-Black ink tentacles with violet edges lash up from the floor and coil around the monster's four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, one black and white impact frame, camera shake on the pull. Static low camera otherwise. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Black ink tentacles with violet edges lash up from the floor and coil around the monster's four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, full color throughout, camera shake on the pull. Static low camera otherwise. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C51 · `BL-P5`
 
 - **Planos que salen de él:** N.º 10 `BL-P5` (3 s).
-- **Fotograma inicial:** la imagen de N.º 10 `sunny-rey-BL-P5` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
+- **Fotograma inicial:** `sunny-rey-BL-P5-v1.png`, la imagen de N.º 10 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-35 (Veterano del látigo · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-35-veterano-latigo-v1.png`.
   - REF-58 (Objeto · látigo del veterano): **aprobada** → `objetos/shadow-slave/referencias/ref-58-latigo-veterano-v3.png`.
   - REF-45 (Camino empedrado): **aprobada** → `escenarios/shadow-slave/referencias/ref-45-camino-empedrado-v5.png`.

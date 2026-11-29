@@ -3,14 +3,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 COPIA_LUIS = '/mnt/project-files/drax-studio/higgsfield-sunny-rey-montana.md'  # fuera del repositorio; se escribe solo si la carpeta existe
 import gen
-from gen import S, REFS, counts, render_refs, render_shots, render_estado, render_falta
+from gen import S, REFS, counts, render_refs, render_shots, render_estado, render_rehacer
 v, f, vs, fs = counts()
 vids = ', '.join(f'`{x[1]}`' for x in S if x[3] == 'V')
 
-ESTADO = render_falta() + '\n' + render_estado()
+ESTADO = render_rehacer() + '\n' + render_estado()
 HEAD = f'''# Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v7 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v8 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
 {ESTADO}
 ## Resumen
@@ -33,17 +33,21 @@ Hojas de referencia: **{len(REFS)}** (`REF-01` a `REF-{len(REFS):02d}`), en el o
 - **Reutilizar antes de crear:** cada prompt copia tal cual, sin parafrasear, la «Descripción completa» de la fase de cada personaje, el `Prompt` del golpe o poder, el fragmento del efecto, el bloque del escenario y el fragmento del objeto. Cada plano dice qué IDs copia.
 - **Únicos ajustes mecánicos** (no reescriben ni añaden texto propio dentro de un bloque):
   1. En las hojas, `[descripción completa fase N]`, `[cuerpo y cara]` y `[descripción completa]` se sustituyen por ese bloque de la misma ficha, como manda cada ficha.
-  2. Los bloques «Fondo limpio» terminan en `no people`; en un plano con personajes se quita esa última cláusula. En las hojas de referencia se deja.
+  2. Los bloques «Fondo limpio» terminan en `no people`; en un plano con personajes se quita esa última cláusula. En las hojas de referencia se deja. En el campamento, los planos con personajes copian el bloque «Con gente», nunca el «Fondo limpio».
   3. Algunos bloques «Objetos» juntan dos objetos separados por `;`: el plano copia solo la parte que sale en cuadro (por ejemplo, la espada de Héroe sin la lanza).
-  4. Las variantes que las fichas mandan añadir se añaden con su texto exacto: `SUNNY-F3` + espada (caps. 8–9), `HEROE-F1` + lanza (solo caps. 2–3), `REY-F2` + lazo y quemadura (desde el lazo), `REY-F3` + espada en la muñeca (cap. 14).
+  4. Las variantes que las fichas mandan añadir se añaden con su texto exacto: `SUNNY-F3` + espada (caps. 8–9), `HEROE-F1` + lanza (solo caps. 2–3), `REY-F2` + lazo y quemadura (desde el lazo), `REY-F3` + espada en la muñeca (cap. 14), `SOLDADOS-F1` + «a pie, en el campamento» (desde que acampan, cap. 3) o + «a caballo» (la subida, cap. 2).
+  5. En los planos v2 del bloque A se aplican tal cual los cambios del supervisor de calidad (`revisiones.md`, «Prompts corregidos»). En `BA-P7` se quita además el «impact frame» del bloque del golpe `REY-G01`, porque la imagen va en color.
 - **Estilo fijo al final de cada prompt:** `{gen.STYLE}, 16:9`.
+- **FX-01 (impact frame):** en los 8 planos que lo llevan (`BA-P7`, `BB-P4`, `BC-P4`, `BE-P11`, `BF-P6`, `BI-P12`, `BJ-P14` y `BK-P14`) la imagen y el video van **en color**; el fragmento del FX-01 no entra en el prompt. El blanco y negro lo pone el editor sobre el cuadro de contacto.
+- **Archivos:** cada plano se entrega suelto en PNG, con su ID y su versión: `sunny-rey-BA-P1-v1.png`; las rehechas, `-v2`. Cada plano dice el nombre de su archivo.
 - **9:16:** en los planos que el storyboard marca vertical (V) se indica cómo sacar el vertical.
 - **Filtro de Higgsfield:** ningún prompt lleva edades ni las palabras prohibidas (lista en la ficha de Sunny, sección 16); se dice «prisoners», nunca la otra palabra; nadie va desvestido ni con los pies al aire; las muertes y heridas fuertes van fuera de cuadro, en silueta o como tinta negra. Sunny no usa ningún poder de sombra: las sombras del cap. 14 son la bendición del dios (`SOMBRAS-*`, `SS-FX-01`, `SS-FX-07`). No se usan `HEROE-G01`, `HEROE-G02`, `SUNNY-G02` ni `FX-04`. `SS-FX-04` (las bayas) solo sale en `BI-P6`; el veneno en Héroe es `SS-FX-09`.
 - **Hojas aprobadas:** cada plano dice, hoja por hoja, si está aprobada y con qué archivo del repositorio. Adjunta ese archivo en lugar de volver a generarla. Las que traen «Nota de la ficha» se pueden sacar de la fase anterior si esa ya está aprobada: respétalo antes de gastar en una hoja nueva.
 
 ## Pendientes que no son de este puesto
 
-- **Supervisor de calidad / productor:** la revisión 2 (animática) todavía no está registrada; estos prompts sirven para montarla con imágenes fijas antes de gastar en video.
+- **Director de arte:** el bloque del golpe `REY-G01` (`rey-de-la-montana.md`) dice «impact frame». En `BA-P7` se quita a mano para que la imagen salga en color; conviene quitarlo de la ficha.
+- **Editor y sonido-voz:** la animática del bloque A con voz provisional, en cuanto Luis entregue las 10 imágenes sueltas (revisión 2, pendiente).
 
 ---
 
@@ -69,8 +73,8 @@ Copia de trabajo para Luis de `peleas/shadow-slave-sunny-vs-rey-montana/prompts.
 
 ## Cómo usarlo
 
-1. **Las 64 hojas están aprobadas** y tienen archivo en el repositorio: no se vuelven a generar. Empieza por el paso siguiente, arriba del todo: las imágenes del Bloque A para la animática.
-2. **Luego, cada plano** (Parte 2), en orden de montaje: abre el generador de imagen, adjunta las hojas que dice «Referencias que adjuntar», pega el bloque **Imagen** tal cual y genera. Guarda la imagen con el ID del plano (`sunny-rey-BA-P7.png`).
+1. **Primero, «Bloque A: rehacer»** (arriba del todo): regenera `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10` con los prompts v2 (y `BA-P9` si lo regeneras) y entrega **las 10 imágenes del bloque A sueltas**, en PNG y a resolución completa. Las 64 hojas están aprobadas y tienen archivo en el repositorio: no se vuelven a generar.
+2. **Luego, cada plano** (Parte 2), en orden de montaje: abre el generador de imagen, adjunta las hojas que dice «Referencias que adjuntar», pega el bloque **Imagen** tal cual y genera. Guarda la imagen suelta en PNG con el nombre que dice «Archivo que entrega Luis»: el ID del plano y su versión (`sunny-rey-BA-P1-v1.png`; las rehechas, `-v2`).
 3. **Después, según la etiqueta:**
    - **[VIDEO]** ({v} planos): pasa a imagen a video con esa imagen como primer fotograma y pega el bloque **Imagen a video**. Si el clip mínimo del modelo es más largo que el plano, genera el más corto y el editor lo recorta.
    - **[IMAGEN FIJA + movimiento en edición]** ({f} planos): no se anima en Higgsfield. La imagen va al editor con la nota de movimiento que trae el plano.

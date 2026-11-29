@@ -94,27 +94,32 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Establishing**
 ```
-a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, warm orange firelight against cold blue moonlit snow
+a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, no tents, warm orange firelight against cold blue moonlit snow
 ```
 
-**Fondo limpio**
+**Con gente** (el escenario de **todos los planos con personajes** en el campamento, caps. 3–7; los personajes y su número los pone el plano)
 ```
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight, no people
+a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, no tents, warm firelight and cold moonlight
+```
+
+**Fondo limpio** (solo para la hoja de referencia REF-12 y para fondos sin personajes; **nunca** en un plano con personajes: su "empty" y su "no people" vacían el plano)
+```
+an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, no tents, warm firelight and cold moonlight, no people
 ```
 
 **Visión de huesos**
 ```
-the same snowy clearing seen cold and desaturated, scattered pale bones half buried in snow, no fire light, still air
+the same snowy clearing seen cold and desaturated, scattered pale bones half buried in snow, no tents, no fire light, still air
 ```
 
 **Variante · tras la masacre (caps. 7–8)**
 ```
-the same mountain camp at night after a massacre, the great bonfire still burning with dancing shadows, many areas in deep darkness, dark shapes scattered across the platform half covered by snow and seen only as silhouettes, the heavy cart gone, four small figures sitting with their backs to the fire staring into the dark, nothing graphic
+the same mountain camp at night after a massacre, the great bonfire still burning with dancing shadows, many areas in deep darkness, dark shapes scattered across the platform half covered by snow and seen only as silhouettes, the heavy cart gone, no tents, four small figures sitting with their backs to the fire staring into the dark, nothing graphic
 ```
 
 **Fondo limpio · tras la masacre**
 ```
-the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, a dozen long low dark mounds the size of a lying person half buried in the snow, scattered across the whole platform and clustered at the edges of the firelight, each one a clear dark silhouette against the lit snow, shapeless with nothing showing, the high end of the clearing empty where a cart stood, deep shadows, no people
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, a dozen long low dark mounds the size of a lying person half buried in the snow, scattered across the whole platform and clustered at the edges of the firelight, each one a clear dark silhouette against the lit snow, shapeless with nothing showing, the high end of the clearing empty where a cart stood, no tents, deep shadows, no people
 ```
 
 **Tizón**

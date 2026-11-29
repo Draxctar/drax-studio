@@ -115,7 +115,18 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Cuerpo, vestuario y descripción completa**
 ```
-imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with dark olive green saddle blankets
+imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip
+```
+Detrás de la descripción va siempre una de estas dos variantes; nunca la descripción sola:
+
+**Variante · a caballo** (`SOLDADOS-F1` en la subida, cap. 2, y la llegada al campamento, cap. 3, antes de desmontar [✓ cap. 2–3])
+```
+, riding dark bay horses with dark olive green saddle blankets
+```
+
+**Variante · a pie, en el campamento** (`SOLDADOS-F1` desde que acampan, cap. 3, y en todo el ataque, caps. 4–7: cuidan a los caballos al acampar y desde el ataque los caballos no se vuelven a ver [✓ cap. 3; datos finales §3]. Es la de BA-P1, BD-P1 y BD-P3 y la de cualquier plano en el campamento)
+```
+, standing on foot, holding spears, no horses
 ```
 
 **El lancero**
@@ -125,7 +136,7 @@ an imperial spearman: weathered soldier in a plain brown leather cuirass over a 
 
 **Hoja de grupo**
 ```
-character lineup sheet, three different imperial soldiers side by side, [descripción completa], front view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+character lineup sheet, three different imperial soldiers side by side, [descripción completa][variante a caballo], front view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ## 18. Referencias

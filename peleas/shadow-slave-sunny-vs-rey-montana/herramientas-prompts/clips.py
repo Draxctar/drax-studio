@@ -2,7 +2,7 @@
 # Los planos de un solo clip reutilizan el prompt de imagen a video de shots.py.
 # Los clips compartidos llevan un prompt propio que pide toda la acción en orden (lo pide el editor en su §3).
 import os, re
-from gen import S, REFD, estado
+from gen import S, REFD, estado, archivo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRES = os.path.join(HERE, '..', 'presupuesto-video.md')
@@ -12,18 +12,18 @@ KEEP = 'Keep character designs identical to the reference image.'
 # Prompts de los clips compartidos (en inglés, sin depender del modelo, en el orden de los planos)
 SHARED = {
  'C02': 'Five milky white pupil-less eyes open one after another in the snow-covered mound of fur, snow crumbling off the fur around them. Then, in one continuous move, the camera pulls back and tilts up as the mound unfolds and rises to full height, short thick legs, four arms spreading, joints cracking, snow sliding off the fur, until the monster blots out the moon.',
- 'C03': 'The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only, the blow itself hidden. Static camera until a camera shake in the direction of the hit.',
- 'C07': 'Sunny loops the short chain between his shackles over the larva\'s head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, one black and white impact frame. Static low camera until a sharp jolt on the pull.',
- 'C11': 'A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, one black and white impact frame, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him.',
+ 'C03': 'The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw falls in a single frame with a smear, full color throughout, the burly man\'s figure in dark silhouette at the moment of the hit, the blow itself hidden. Static camera until a camera shake in the direction of the hit.',
+ 'C07': 'Sunny loops the short chain between his shackles over the larva\'s head and spins to put his back against its back; a held beat. Then Sunny bends sharply forward, the larva arches over his back in silhouette, the chain snaps taut and vibrates, full color throughout. Static low camera until a sharp jolt on the pull.',
+ 'C11': 'A larva springs forward claws first toward the chained prisoners, smear and speed lines. Before it lands, Hero blurs into frame and cuts once, a smear along the blade, full color throughout, the creature drops out of frame. Then Hero flows on through the other larvae like a dance, three fast strokes in silhouette against the bonfire, shapes dropping out of frame. The camera jolts on the cut, then tracks with him.',
  'C18': 'Hero runs in and slashes at the monster with his short sword, a smear along the blade; the blade skids along the matted dirty yellowish-grey fur and slides off without a scratch, no sparks. The camera tracks with him and settles on the blade against the fur.',
  'C23': 'Hero ducks between the four swinging arms and rolls across the snow, claws slicing the air above him, smear and speed lines. Then a sweeping arm knocks him through the air, he twists and lands back on his feet in a spray of snow. The camera follows him, camera shake on the hit.',
- 'C27': 'The chain noose sails through the air in a long arc toward the monster\'s ankle, like a fisherman\'s net, and the monster jerks back at the last instant; the camera follows the noose. Then the loop drops over the monster\'s neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame, sharp camera jolt.',
- 'C28': 'Static detail of the heavy iron-rimmed cart wheels in the snow at the edge. The wheels creak and turn a few centimeters at a time, snow packing under the rims; then the rear wheels slip over the edge and the cart tips back and rocks, balanced over the void; at the very end the rear wheel rolls fully over the edge and the whole cart tips past the point of balance, one black and white impact frame, sharp camera jolt.',
+ 'C27': 'The chain noose sails through the air in a long arc toward the monster\'s ankle, like a fisherman\'s net, and the monster jerks back at the last instant; the camera follows the noose. Then the loop drops over the monster\'s neck and cinches tight, the chain snaps taut and vibrates, full color throughout, sharp camera jolt.',
+ 'C28': 'Static detail of the heavy iron-rimmed cart wheels in the snow at the edge. The wheels creak and turn a few centimeters at a time, snow packing under the rims; then the rear wheels slip over the edge and the cart tips back and rocks, balanced over the void; at the very end the rear wheel rolls fully over the edge and the whole cart tips past the point of balance, full color throughout, sharp camera jolt.',
  'C39': 'Shifty\'s footing slips on an icy rock and he falls backward with his arms flung out, then tumbles down the slope in a spray of snow and loose stones. Handheld camera tracking him with speed lines; the clip ends before he reaches the large boulder at the bottom.',
  'C40': 'Hero vanishes from one spot and is beside Scholar in a blur, a glint running along the drawn blade, speed lines. In the same gesture the flat of the blade swings down and out of the bottom of the frame; framed from the waist up, the leg never visible, Scholar in silhouette. Static camera, camera shake on the hit.',
- 'C42': 'Sunny twists and lunges toward the faint crack of the entrance; the camera follows him. Then something unseen hits his back and hurls him forward toward the camera and the rock wall, face twisted in silent pain, one black and white impact frame, violent camera shake. Whoever hits him is never visible.',
+ 'C42': 'Sunny twists and lunges toward the faint crack of the entrance; the camera follows him. Then something unseen hits his back and hurls him forward toward the camera and the rock wall, face twisted in silent pain, full color throughout, violent camera shake. Whoever hits him is never visible.',
  'C44': 'Static detail of Sunny\'s open palm. Silver motes gather in the palm and form the small silver bell; the bell rests still in the palm for most of the clip; at the end it dissolves into faint silver motes that drift away from the open palm.',
- 'C50': 'Black ink tentacles with violet edges lash up from the floor and coil around the monster\'s four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, one black and white impact frame, camera shake on the pull. Static low camera otherwise.',
+ 'C50': 'Black ink tentacles with violet edges lash up from the floor and coil around the monster\'s four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, full color throughout, camera shake on the pull. Static low camera otherwise.',
 }
 NOTAS = {}
 
@@ -62,7 +62,7 @@ def render_clip(c):
     planos = ', '.join(f'N.º {r[1]} `{r[2]}` ({r[3]})' for r in c['rows'])
     L = [f'### {c["id"]} · ' + ' + '.join(f'`{r[2]}`' for r in c['rows']) + (' · **GOLPE CLAVE**' if key else ''), '']
     L.append(f'- **Planos que salen de él:** {planos}.')
-    L.append(f'- **Fotograma inicial:** la imagen de N.º {first[0]} `sunny-rey-{first[1]}` (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:')
+    L.append(f'- **Fotograma inicial:** `{archivo(first[1])}`, la imagen de N.º {first[0]} (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:')
     for rid in first[5]:
         L.append(f'  - {rid} ({REFD[rid][2]}): {estado(rid)}.')
     L.append(f'- **Duración:** ideal {c["ideal"]}; alternativa {c["alt"]}.')
@@ -104,7 +104,7 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v7 (`prompts.md`). Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v8 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',

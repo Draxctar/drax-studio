@@ -140,7 +140,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
 - **Sonido:** SND-01 → SND-03 (la garra parte el aire) + SND-02 + SND-13 (el golpe, en silueta).
-- **Prompt:** `the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette`
+- **Prompt:** `the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, the target hidden in silhouette`
 - **Clip aprobado:** pendiente
 
 ### REY-G02 · Giro hacia el sonido

@@ -38,7 +38,7 @@ s(7,'BL-P2',5,'F',True,['REF-03','REF-30','REF-21','REF-14','REF-38'],
   'Travelling lateral simulado: paneo lento de izquierda a derecha sobre una imagen ancha en 7 s. Vaho y nieve en partículas.')
 s(8,'BL-P3',6,'F',False,['REF-32','REF-31','REF-06','REF-34','REF-29','REF-19','REF-39','REF-38','REF-49','REF-50'],
   'wide high-angle shot: the caravan climbing the black mountain at night, dozens of prisoners on one long chain, riders in ancient-style armor, Hero on his white horse holding a spear, the veteran officer on horseback, Scholar among the chained',
-  ['PRISIONEROS-F1','SOLDADOS-F1','HEROE-F1','CABALLO-F1','VETERANO-F1','ERUDITO-F1'],[],'CAMINO_E+MONT_E',['LANZA','LATIGO'],[],'bright high moon, cold silver, snow flying from the crests',
+  ['PRISIONEROS-F1','SOLDADOS-F1C','HEROE-F1','CABALLO-F1','VETERANO-F1','ERUDITO-F1'],[],'CAMINO_E+MONT_E',['LANZA','LATIGO'],[],'bright high moon, cold silver, snow flying from the crests',
   'Grúa simulada: escala de 106 % a 100 % con inclinación hacia arriba en 6 s. Nieve de las crestas en partículas.')
 s(9,'BL-P4',4,'F',True,['REF-03','REF-17'],
   'close-up, eye level: Sunny staring at glowing runes hanging in the air in front of his face that only he can see',
@@ -67,16 +67,16 @@ s(14,'BL-P9',4,'F',False,['REF-09'],
 
 # ---------------- BA · El Rey cae ----------------
 s(15,'BA-P1',5,'F',False,['REF-09','REF-03','REF-32','REF-30','REF-31','REF-14'],
-  'wide shot, eye level, static: calm before the attack, the bonfire, prisoners huddled together against the wind, Sunny and the burly man chained side by side among them',
+  'wide shot, eye level, static: calm before the attack, the bonfire, chained prisoners huddled in a circle around the fire, Sunny and the burly man chained side by side at the cold outer edge of the circle on the abyss side, far from the warmth, their legs hidden in deep shadow and drifted snow, two imperial soldiers standing on foot by the cart holding spears',
   ['SUNNY-F1','PRISIONEROS-F1','CORPULENTO-F1','SOLDADOS-F1'],[],'CAMP_E',['GRIL'],[],'calm bonfire, high moon',
   'Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.')
 s(16,'BA-P2',2,'V',True,['REF-09','REF-32'],
   'medium shot, low angle: a shower of rocks and ice crashing down on the camp, prisoners shielding their heads',
   ['PRISIONEROS-F1'],[],'CAMP_F',[],['FX-06','FX-10'],'moon blue and churning orange firelight',
   'Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. ' + K)
-s(17,'BA-P3',3,'F',False,['REF-01','REF-09'],
-  'wide shot, low angle, static: a mound of dirty snow the size of a mounted rider sitting perfectly still in the middle of the camp',
-  ['REY-F1'],['REY-G04'],'CAMP_F',[],[],'churned firelight from below, smoke',
+s(17,'BA-P3',3,'F',False,['REF-01','REF-09','REF-32'],
+  'wide shot, low angle, static: a hunched mound of dirty snow-covered fur as tall as a rider on horseback sitting perfectly still in the middle of the camp beside the bonfire, chained prisoners frozen in fear at the edges of the firelight around it, small, half in shadow, seen from the waist up behind benches and drifted snow',
+  ['REY-F1','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'churned firelight from below, smoke',
   'Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).')
 s(18,'BA-P4',2,'V',True,['REF-02','REF-01'],
   'close-up, low angle: five milky white pupil-less eyes opening in the snow-covered mound of fur',
@@ -87,20 +87,20 @@ s(19,'BA-P5',4,'V',False,['REF-01','REF-09'],
   ['REY-F2'],['REY-G04'],'CAMP_F',[],[],'silhouette: moon behind it, bonfire light from below',
   'The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it covers the moon. ' + K)
 s(20,'BA-P6',2,'V',True,['REF-01','REF-03','REF-30','REF-14'],
-  'medium shot, low angle: one long many-jointed arm rising high with a bone claw as long as a sword, Sunny in the foreground chained to the burly man',
+  'medium shot framed from the knees up, low angle: one long many-jointed arm rising high above the camp with a bone claw as long as a sword, Sunny in the foreground chained by the wrists to the burly man, both looking up at the claw, their feet out of frame',
   ['REY-F2','SUNNY-F1','CORPULENTO-F1'],['REY-G01'],'CAMP_F',['GRIL'],[],'firelight backlight',
   'The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. ' + K)
 s(21,'BA-P7',1,'V',True,['REF-03','REF-30','REF-14','REF-01'],
-  'medium shot, eye level: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette',
-  ['SUNNY-F1','CORPULENTO-F1'],['SUNNY-G06','REY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-02','FX-10'],'black and white impact frame',
-  'Sunny dives sideways, the claw falls in a single frame with a smear, one black and white impact frame on the hit, silhouettes only; camera shake in the direction of the hit. ' + K)
+  'medium shot, eye level, framed from the waist up: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette, full color',
+  ['SUNNY-F1','CORPULENTO-F1'],['SUNNY-G06','REY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-02','FX-10'],'full color, churned orange firelight backlight against cold blue moonlit snow',
+  'Sunny dives sideways, the claw falls in a single frame with a smear, full color throughout, the burly man\'s figure in dark silhouette at the moment of the hit; camera shake in the direction of the hit. ' + K)
 s(22,'BA-P8',4,'F',False,['REF-09','REF-03','REF-01','REF-32'],
   'wide shot, eye level, static: the camp in chaos, the monster in the background, Sunny on the ground beside a still body in deep shadow, his legs hidden in churned snow',
   ['SUNNY-F1','REY-F2','PRISIONEROS-F1'],[],'CAMP_F',['GRIL'],[],'churned firelight, moon behind the monster',
   'Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.')
 s(23,'BA-P9',4,'V',True,['REF-12','REF-09'],
-  'medium shot, high angle: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit',
-  ['LARVA-F1'],['REY-P01'],'CAMP_F',[],[],'campfire backlight, bile yellow on the rim of the silhouette',
+  'medium shot, high angle looking down: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit',
+  ['LARVA-F1'],['REY-P01'],'CAMP_F',[],[],'campfire backlight, a sickly bile-yellow rim light on the silhouette',
   'The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. ' + K)
 s(24,'BA-P10',5,'F',True,['REF-03','REF-17','REF-01'],
   'close-up, eye level: Sunny not frozen, coldly reading the stunned larva in front of him, the monster wrecking the camp out of focus in the background',
@@ -122,8 +122,8 @@ s(27,'BB-P3',3,'V',True,['REF-03','REF-12','REF-14'],
   'Sunny loops the short chain over the larva\'s head and spins to put his back against its back; static low camera, ends on a held beat. ' + K)
 s(28,'BB-P4',1,'V',True,['REF-03','REF-12','REF-14'],
   'medium shot, low angle: Sunny bending sharply forward, the larva arched over his back in silhouette, the chain pulled tight',
-  ['SUNNY-F1','LARVA-F1'],['SUNNY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-12'],'black and white impact frame',
-  'Sunny bends sharply forward, the larva arches over his back, the chain snaps taut and vibrates, one black and white impact frame; sharp jolt of the camera. ' + K)
+  ['SUNNY-F1','LARVA-F1'],['SUNNY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-12'],'full color, orange firelight backlight against cold blue moonlit snow',
+  'Sunny bends sharply forward, the larva arches over his back, the chain snaps taut and vibrates, full color throughout; sharp jolt of the camera. ' + K)
 s(29,'BB-P5',3,'V',True,['REF-03','REF-17','REF-12'],
   'close-up, eye level: Sunny\'s face straining, teeth clenched, neck tense; behind him and out of focus, spikes and claws scraping the air',
   ['SUNNY-F1','LARVA-F1'],[],'CAMP_F',['GRIL'],[],'orange light on his face',
@@ -152,8 +152,8 @@ s(34,'BC-P3',1,'V',True,['REF-12'],
   'The larva springs forward claws first toward the camera, smear and speed lines; the camera jolts. ' + K)
 s(35,'BC-P4',1,'V',True,['REF-06','REF-12','REF-46'],
   'medium shot, low angle: Hero bursting into frame and cutting down the leaping larva with one stroke, both in silhouette against the bonfire, the head out of frame',
-  ['HEROE-F1','LARVA-F2'],['HEROE-G04','HEROE-P03'],'CAMP_F',['ESPADA_H'],['FX-01','FX-02'],'black and white impact frame',
-  'Hero blurs into frame and cuts once, a smear along the blade, one black and white impact frame, the creature drops out of frame; sharp camera jolt. ' + K)
+  ['HEROE-F1','LARVA-F2'],['HEROE-G04','HEROE-P03'],'CAMP_F',['ESPADA_H'],['FX-01','FX-02'],'full color, bonfire backlight, warm orange against the cold blue night',
+  'Hero blurs into frame and cuts once, a smear along the blade, full color throughout, the creature drops out of frame; sharp camera jolt. ' + K)
 s(36,'BC-P5',3,'V',True,['REF-06','REF-12','REF-46'],
   'medium shot, low angle: Hero moving fluidly like a dance through the other larvae, silhouettes only, no cut visible',
   ['HEROE-F1','LARVA-F2'],['HEROE-G04'],'CAMP_F',['ESPADA_H'],['FX-02'],'firelight backlight',
@@ -256,8 +256,8 @@ s(59,'BE-P10',2,'V',False,['REF-15','REF-01','REF-03'],
   'The noose sails through the air in a long arc, the monster steps back at the last instant; the camera follows the noose. ' + K)
 s(60,'BE-P11',1,'V',True,['REF-01','REF-15'],
   'medium shot, low angle: the chain noose dropping over the monster\'s neck and pulling tight',
-  ['REY-F2L'],['SUNNY-G07'],'CAMP_F',['LAZO'],['FX-01','FX-12'],'black and white impact frame',
-  'The loop drops over the neck and cinches tight, the chain snaps taut and vibrates, one black and white impact frame; sharp camera jolt. ' + K)
+  ['REY-F2L'],['SUNNY-G07'],'CAMP_F',['LAZO'],['FX-01','FX-12'],'full color, firelight from below against the black abyss',
+  'The loop drops over the neck and cinches tight, the chain snaps taut and vibrates, full color throughout; sharp camera jolt. ' + K)
 s(61,'BE-P12',4,'V',False,['REF-01','REF-15','REF-10','REF-21','REF-19'],
   'wide shot, eye level: the monster clawing clumsily at the chain around its neck, Shifty and Scholar straining at the cart, which barely moves',
   ['REY-F2L','SHIFTY-F2','ERUDITO-F2'],['REY-G10'],'CAMP_F',['LAZO'],[],'firelight from the front, abyss behind',
@@ -286,8 +286,8 @@ s(66,'BF-P5',3,'F',True,['REF-03','REF-17','REF-10'],
   'Fija, medio segundo de silencio. Empuje imperceptible (100 % a 103 %).')
 s(67,'BF-P6',1,'V',True,['REF-10'],
   'detail shot, eye level: the rear wheel turning over the edge, the cart giving way',
-  [],['SUNNY-G08'],'CAMP_F',['CARRO_BAL'],['FX-01'],'black and white impact frame',
-  'The rear wheel rolls over the edge and the whole cart tips past the point of balance, one black and white impact frame; sharp camera jolt. ' + K)
+  [],['SUNNY-G08'],'CAMP_F',['CARRO_BAL'],['FX-01'],'full color, firelight on the wheel against the black of the abyss',
+  'The rear wheel rolls over the edge and the whole cart tips past the point of balance, full color throughout; sharp camera jolt. ' + K)
 s(68,'BF-P7',3,'V',False,['REF-10','REF-39'],
   'wide shot, high angle: the cart falling into the void dragging the chain behind it',
   [],[],'MONT_F',['CARRO_BAL'],['FX-03','FX-06'],'black and moonlight',
@@ -490,8 +490,8 @@ s(115,'BI-P11',2,'V',True,['REF-04','REF-25'],
   'Sunny twists and lunges toward the faint crack of the entrance; the camera follows him; half a second of silence at the end. ' + K)
 s(116,'BI-P12',1,'V',True,['REF-04','REF-11','REF-17'],
   'close-up from in front of Sunny, eye level: something hits his back and throws him toward the rock wall, Hero and whatever he hits with never visible',
-  ['SUNNY-F3','SUNNY-F4'],['HEROE-G09'],'CUEVA_V',[],['FX-01','FX-10'],'black and white impact frame',
-  'He is hurled forward toward the camera and the rock wall, face twisted in silent pain, one black and white impact frame; violent camera shake. ' + K)
+  ['SUNNY-F3','SUNNY-F4'],['HEROE-G09'],'CUEVA_V',[],['FX-01','FX-10'],'full color, the cold blue grey of the cave',
+  'He is hurled forward toward the camera and the rock wall, face twisted in silent pain, full color throughout; violent camera shake. ' + K)
 s(117,'BI-P13',3,'F',False,['REF-25','REF-11','REF-06'],
   'wide shot, eye level, static: Sunny on the ground against the wall, Hero standing as a silhouette in the black',
   ['SUNNY-F4','HEROE-F3'],[],'CUEVA_V',[],[],'blue-grey, Hero in black',
@@ -556,8 +556,8 @@ s(131,'BJ-P13',2,'F',True,['REF-06','REF-01','REF-02'],
   'Fija. Los ojos del fondo entran con un fundido rápido (6 fotogramas); medio segundo de silencio.')
 s(132,'BJ-P14',1,'V',True,['REF-06','REF-01','REF-46'],
   'medium shot, low angle: Hero spinning with his sword at full speed and driving it into the monster\'s wrist, but the monster has already seized him from behind, silhouette',
-  ['HEROE-F3','REY-F3S'],['REY-G08','HEROE-G10','HEROE-P03'],'SEN_C_F',['ESPADA_H'],['FX-01','FX-02'],'black and white impact frame',
-  'Hero whirls with a smear of the blade, the sword sinks into the huge wrist as the long arms close around him from behind, one black and white impact frame; silhouette only; sharp camera jolt. ' + K)
+  ['HEROE-F3','REY-F3S'],['REY-G08','HEROE-G10','HEROE-P03'],'SEN_C_F',['ESPADA_H'],['FX-01','FX-02'],'full color, cold moonlight on black rock',
+  'Hero whirls with a smear of the blade, the sword sinks into the huge wrist as the long arms close around him from behind, full color throughout; silhouette only; sharp camera jolt. ' + K)
 s(133,'BJ-P15',5,'F',False,['REF-24','REF-11'],
   'wide shot, eye level: Sunny fleeing uphill, a small figure under the moon, Hero\'s screams off-frame',
   ['SUNNY-F4'],['SUNNY-G10'],'SEN_C_E',[],[],'pale moon',
@@ -618,8 +618,8 @@ s(146,'BK-P13',2,'V',True,['REF-13','REF-01','REF-08'],
   'Black ink tentacles with violet edges lash up from the floor and coil around the four arms and legs; static low camera. ' + K)
 s(147,'BK-P14',2,'V',True,['REF-13','REF-01'],
   'wide shot, low angle: the tentacles pulling the monster\'s limbs in opposite directions, its silhouette breaking apart into black ink',
-  ['SOMBRAS-F3','REY-F4'],['SOMBRAS-G02'],'TEM_INT_F',[],['FX-01','SS-FX-07','FX-10'],'black and white impact frame, ink with violet edges',
-  'Half a second of black, then the tentacles pull hard in opposite directions and the silhouette bursts into scattering black ink, one black and white impact frame; camera shake. ' + K)
+  ['SOMBRAS-F3','REY-F4'],['SOMBRAS-G02'],'TEM_INT_F',[],['FX-01','SS-FX-07','FX-10'],'full color, black ink with violet edges in cold moonlight',
+  'Half a second of black, then the tentacles pull hard in opposite directions and the silhouette bursts into scattering black ink, full color throughout; camera shake. ' + K)
 s(148,'BK-P15',6,'F',False,['REF-08','REF-13','REF-11'],
   'wide shot, eye level, static: the shadows lying still again, the last black ink fading away, the circles of moonlight untouched, Sunny motionless on the altar, glowing runes in the air',
   ['SOMBRAS-F4','SUNNY-F4'],[],'TEM_INT_F',[],['SS-FX-03'],'circles of moonlight and black',
