@@ -4,7 +4,14 @@
 
 Índice del productor, al 29 nov 2026. **No copia nada:** solo enlaza a donde vive cada entrega. **No aprueba nada:** las aprobaciones están en [`registro.md`](../registro.md) y el detalle de las revisiones en [`revisiones.md`](../revisiones.md).
 
-**Estado: piloto abierto.** La revisión 2 del tramo no está cerrada, porque falta la animática con voz provisional. No se ha generado ningún video.
+**Estado: piloto abierto.** La revisión 2 del tramo no está cerrada. Según la "Revisión 2 · piloto" de [`revisiones.md`](../revisiones.md):
+- **Aprobadas:** REF-12 v2, con nota, y `BA-P4` v1.
+- **Por rehacer:** `BA-P1`, `BA-P2`, `BA-P3`, `BA-P5`, `BA-P6` y `BA-P9`.
+- **Faltan por llegar:** las v2b de `BA-P7`, `BA-P8` y `BA-P10`.
+
+Después falta la animática con voz provisional. No se ha generado ningún video.
+
+> **Lección del piloto:** la revisión se hace **siempre sobre el PNG original, nunca sobre una hoja de contacto**. P2, P5 y P9 se aprobaron mirando una hoja de contacto que no tenía los mismos PNG, y hubo que retirar la aprobación.
 
 > **Trabajo de otra rama.** Una parte del material viene de la rama de Luis `mejora/agentes-contexto-calidad-v2` (commit `d0783c9`). Ahí, su otro asistente registró varias cosas:
 > - la REF-12 v2 candidata;
@@ -23,7 +30,7 @@
 
 | Especialista | Entrega | Dónde vive | Estado |
 | --- | --- | --- | --- |
-| **Investigador** | Hechos del bloque A | **Tabla de hechos de `BA-P1` a `BA-P10` con cita y página del Vol 01: [`investigacion.md`](investigacion.md)** (v1, pendiente de revisión del supervisor). Por capítulo: [`inventario.md`](../inventario.md), "Cap. 3 (pág. 46) · El campamento" y "Cap. 4 · "Mountain King" (pág. 51) · El ataque y la larva". Notas leídas del PDF: [`fuentes/notas-hechos-verificados.md`](../fuentes/notas-hechos-verificados.md) y [`fuentes/personajes-segun-la-novela.md`](../fuentes/personajes-segun-la-novela.md). Citas con página del Vol 01: [`revisiones.md`](../revisiones.md), "Verificación contra el volumen 01" (círculo, soldados, corpulento, larva; págs. 16–18) | **Parcial.** Los hechos están, pero las fuentes de `fuentes/` paginan por otro PDF: la "parte 01", con el cap. 4 en la pág. 51. **Falta** una tabla de hechos del bloque A con cita del Vol 01 (cap. 3, págs. 15–17, y cap. 4, págs. 18–20). El Vol 01 en español, de LatamNovels, está en `/mnt/project-files/Shadow Slave Vol 01.pdf`. Los 12 volúmenes están en el [Drive de Luis](https://drive.google.com/drive/folders/1uFekCLbLcrRgioYf-1LXKiWAqWcuvcfC) |
+| **Investigador** | Hechos del bloque A | **Tabla de hechos de `BA-P1` a `BA-P10` con cita y página del Vol 01: [`investigacion.md`](investigacion.md)** (v1, pendiente de revisión del supervisor). Por capítulo: [`inventario.md`](../inventario.md), "Cap. 3 (pág. 46) · El campamento" y "Cap. 4 · "Mountain King" (pág. 51) · El ataque y la larva". Notas leídas del PDF: [`fuentes/notas-hechos-verificados.md`](../fuentes/notas-hechos-verificados.md) y [`fuentes/personajes-segun-la-novela.md`](../fuentes/personajes-segun-la-novela.md). Citas con página del Vol 01: [`revisiones.md`](../revisiones.md), "Verificación contra el volumen 01" (círculo, soldados, corpulento, larva; págs. 16–18) | **Hecho, pendiente de revisión.** Las fuentes de `fuentes/` paginan por otro PDF, la "parte 01" (cap. 4 en la pág. 51); la tabla nueva cita el Vol 01. El Vol 01 en español, de LatamNovels, está en `/mnt/project-files/Shadow Slave Vol 01.pdf`. Los 12 volúmenes están en el [Drive de Luis](https://drive.google.com/drive/folders/1uFekCLbLcrRgioYf-1LXKiWAqWcuvcfC) |
 | **Guionista** | N6, N7 y diálogos | [`pelea.md`](../pelea.md), "Esqueleto (Guionista)", tabla "Narración": N6 y N7. Tiempos de voz en "Sonido y voz", "Guion de voz final" | **Hecho.** El bloque A **no tiene diálogos**: Sunny no habla y la única voz es el narrador (N6 en `BA-P1` y N7 en `BA-P10`) |
 | **Director de acción** | Coreografía del bloque | [`pelea.md`](../pelea.md), "Coreografía (Director de acción)", "Bloque A · El Rey cae (cap. 4) · Enfrentamiento". Golpes: REY-G04, REY-G01 contra SUNNY-G06, REY-P01 y SUNNY-G03 | Hecho; aprobada en la revisión 1 |
 | **Storyboard** | Filas `BA-P1` a `BA-P10` | [`pelea.md`](../pelea.md), "Plano a plano (Storyboard)", "Bloque A · El Rey cae (cap. 4) · Enfrentamiento · Ventaja: el Rey · 10 planos · 32 s" | Plano v1; estado de cada plano en "Imágenes" |
@@ -43,7 +50,7 @@ Son las que citan los prompts de `BA-P1` a `BA-P10` en [`prompts.md`](../prompts
 | REF-01 | Rey · vistas, fase 2 | v5 | Aprobada con nota | [`ref-01-rey-de-la-montana-f2-v5.png`](../../../personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png) | P3–P8, P10 |
 | REF-02 | Rey · cabeza | v1 | Aprobada | [`ref-02-rey-de-la-montana-cabeza-v1.png`](../../../personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png) | P4 |
 | REF-03 | Sunny · fase 1 encadenado | v1 | Aprobada | [`ref-03-sunny-f1-v1.png`](../../../personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png) | P1, P6–P8, P10 |
-| REF-12 | Campamento de la hoguera | v1 en el repo; v2 por rehacer; **v2 candidata** [rama de Luis] | v1 aprobada, pero ya no vale por las bayas. **v2 por rehacer** en `prompts.md`. La v2 candidata no está revisada | [`ref-12-campamento-hoguera-v1.png`](../../../escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png). La v2 candidata, en la [carpeta de candidatos de Drive](https://drive.google.com/drive/folders/19d7cPQyFzDe-mxxdf1l-tEqMS6Us4USk) | Planta del campamento: la adjuntan casi todos |
+| REF-12 | Campamento de la hoguera | **v2** [hecha en la rama de Luis] | **Aprobada con nota** ("Revisión 2 · piloto"). Sustituye a la v1, que ya no vale por las bayas. `prompts.md` todavía la da "por rehacer": lo actualiza el artista de prompts | La v2 está en la [carpeta de candidatos de Drive](https://drive.google.com/drive/folders/19d7cPQyFzDe-mxxdf1l-tEqMS6Us4USk) y todavía no en el repo. La v1, sustituida, está en [`ref-12-campamento-hoguera-v1.png`](../../../escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png) | Planta del campamento: la adjuntan casi todos |
 | REF-15 | Larva · vistas | v5 | Aprobada con nota | [`ref-15-larva-rey-montana-v5.png`](../../../personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png) | P9 |
 | REF-17 | Grilletes y cadena | v1 | Aprobada | [`ref-17-grilletes-cadena-v1.png`](../../../objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png) | P1, P6, P7 |
 | REF-20 | Sunny · expresiones | v1 | Aprobada | [`ref-20-sunny-expresiones-v1.png`](../../../personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png) | P10 |
@@ -55,22 +62,22 @@ La columna "Planos" es orientativa; manda la lista "Referencias que adjuntar" de
 
 ## Imágenes
 
-El estado aprobado o por rehacer es el de [`registro.md`](../registro.md) (verificación contra el volumen 01). Dónde están los archivos:
+El estado es el de [`registro.md`](../registro.md), línea "Revisión 2 · piloto del bloque A". Esa revisión se hizo sobre los PNG originales, a tamaño completo. Dónde están los archivos:
 - **Las v1:** en el [Drive de Luis, "Bloque A - v1 - pendiente de revision"](https://drive.google.com/drive/folders/1_UhIdpG1vZ1foymRbqBBgNUEMsqKPdzf). Son 10 PNG de 1672 × 941. Luis los numera `P01`, pero los IDs no cambian.
-- **Los candidatos:** son [rama de Luis] y ningún agente de este estudio los ha revisado.
+- **Las v2 y v2b:** se hicieron en la rama de Luis.
 
-| Plano | v1 | Estado de la v1 | Candidato [rama de Luis] | Falta |
-| --- | --- | --- | --- | --- |
-| `BA-P1` | `sunny-rey-BA-P01-v1.png` | Rehacer | v2, hecho con la herramienta de imágenes del chat, no con Higgsfield; está en Drive | Revisión del supervisor |
-| `BA-P2` | `sunny-rey-BA-P02-v1.png` | Aprobada | — | Aclarar BA-QA-01 (salen jinetes) |
-| `BA-P3` | `sunny-rey-BA-P03-v1.png` | Rehacer | v2, herramienta del chat; está en Drive | Revisión del supervisor |
-| `BA-P4` | `sunny-rey-BA-P04-v1.png` | Aprobada con nota | — | — |
-| `BA-P5` | `sunny-rey-BA-P05-v1.png` | Aprobada | — | Aclarar BA-QA-01 (jinetes; el Rey sale mucho más grande que en P6) |
-| `BA-P6` | `sunny-rey-BA-P06-v1.png` | Rehacer | v2, herramienta del chat; está en Drive | Revisión; BA-QA-02 (eje Sunny y corpulento) |
-| `BA-P7` | `sunny-rey-BA-P07-v1.png` | Rehacer, en color | v2b, de Higgsfield, 1344 × 752 | Copiarlo a Drive y revisarlo; BA-QA-02 |
-| `BA-P8` | `sunny-rey-BA-P08-v1.png` | Rehacer (el corpulento no se reconoce) | v2b, de Higgsfield, 1344 × 752 | Copiarlo a Drive y revisarlo; BA-QA-03 (escala) |
-| `BA-P9` | `sunny-rey-BA-P09-v1.png` | Aprobada con nota (rehacerla es opcional) | — | Aclarar BA-QA-01 (jinetes) |
-| `BA-P10` | `sunny-rey-BA-P10-v1.png` | Rehacer | v2b, de Higgsfield, 1344 × 752 | Copiarlo a Drive y revisarlo; BA-QA-04 |
+| Plano | Versión revisada | Estado | Siguiente |
+| --- | --- | --- | --- |
+| `BA-P1` | v2 (herramienta del chat, no Higgsfield) | **Rehacer** | v3, con los cambios de `revisiones.md`; BA-QA-02 confirmado (Sunny cambia de lado respecto a P6) |
+| `BA-P2` | v1 | **Rehacer**: se retira la aprobación, que se había dado sobre la hoja de contacto. Salen jinetes | v2 sin jinetes y sin Sunny en cuadro |
+| `BA-P3` | v2 (herramienta del chat) | **Rehacer**: el bulto sale en medio del claro | v3, al pie de la pared de roca |
+| `BA-P4` | v1 | **Aprobada** | — |
+| `BA-P5` | v1 | **Rehacer**: se retira la aprobación. Hay jinetes y el Rey sale a 4–5 alturas, cuando la meta es 2,5 (BA-QA-01) | v2 |
+| `BA-P6` | v2 (herramienta del chat) | **Rehacer** | v3; BA-QA-02 |
+| `BA-P7` | v1 | Rehacer (en color). **La v2b no ha llegado** | Que Luis entregue el PNG v2b original y se revise |
+| `BA-P8` | v1 | Rehacer (el corpulento no se reconoce). **La v2b no ha llegado** | Ídem; BA-QA-03 (escala) |
+| `BA-P9` | v1 | **Rehacer**: se retira la aprobación con nota. Sale un jinete y fallan otras dos cosas | v2 |
+| `BA-P10` | v1 | Rehacer. **La v2b no ha llegado** | Ídem; BA-QA-04 |
 
 **Preanimática** [rama de Luis]:
 - MP4 de 32,00 s, 1280 × 720 y 24 fps, solo con fijas.
@@ -85,20 +92,20 @@ El estado aprobado o por rehacer es el de [`registro.md`](../registro.md) (verif
 
 | # | Criterio | Estado | Evidencia |
 | --- | --- | --- | --- |
-| 1 | Historia fiel a la novela | **Parcial** | El texto se cumple: revisión 1 aprobada y la coreografía y las filas BA verificadas contra el Vol 01 (`revisiones.md`). En las imágenes, 6 de 10 v1 están por rehacer y los candidatos no están revisados. Falta la tabla de hechos con página del Vol 01 (investigador) |
-| 2 | Personajes reconocibles entre planos | **Pendiente** | `BA-P8` v1 se rehace porque el corpulento no se reconoce. Siguen abiertos BA-QA-02 (Sunny y el corpulento cambian de lado entre P6, P7 y P8) y BA-QA-03 [rama de Luis] |
-| 3 | Escenarios y escalas consistentes | **Pendiente** | REF-12 v2, la planta del campamento, está por rehacer y la candidata no está revisada. BA-QA-01: jinetes en P2, P5 y P9 v1, y el Rey de P5 más grande que el de P6; choca con la aprobación de esos planos y lo tiene que aclarar el supervisor |
+| 1 | Historia fiel a la novela | **Parcial** | El texto se cumple: revisión 1 aprobada y la coreografía y las filas BA verificadas contra el Vol 01 (`revisiones.md`). La tabla de hechos con página del Vol 01 ya está en [`investigacion.md`](investigacion.md), pendiente de revisión. En las imágenes, solo `BA-P4` y REF-12 v2 son fieles ("Revisión 2 · piloto"): 6 planos se rehacen y 3 v2b no han llegado |
+| 2 | Personajes reconocibles entre planos | **No cumple** (supervisor, "Revisión 2 · piloto", 2026-11-29) | Revisado con los 8 PNG a tamaño completo. **Bien:** el Rey tiene 4 brazos y 5 ojos lechosos en P4, P5 y P6; el corpulento calvo se reconoce en P1, P2, P5 y P6; los grilletes con la cadena corta, en P1, P2, P5 y P6. **Mal:** en `BA-P1` v2 hay un doble de Sunny (el prisionero joven de pelo negro que recibe agua); la larva de `BA-P9` v1 tiene pelo largo y sale del corpulento calvo; y **BA-QA-02 se confirma**: con el mismo fondo, Sunny está a la derecha del corpulento en P1 v2 y a la izquierda en P6 v2. P7, P8 y P10 v2b no han llegado. Detalle en [`revisiones.md`](../revisiones.md), "Revisión 2 · piloto" |
+| 3 | Escenarios y escalas consistentes | **No cumple** (supervisor, "Revisión 2 · piloto", 2026-11-29) | **Bien:** REF-12 v2 está **aprobada con nota** (bayas en la nieve, carro de lado con la trasera al abismo, sin tiendas), y la planta se mantiene en P1 v2, P3 v2 y P6 v2 (pared con roca saliente a la izquierda, abismo y carro a la derecha, luna sobre el abismo). **Mal:** **BA-QA-01 se confirma**: hay jinetes en P2 (2), P5 (2) y P9 (1), cuando en el campamento los soldados van a pie (Vol 01 cap. 3 pág. 16). El Rey mide unas 4–5 alturas humanas en P5 y unas 1,5 en P6 (la meta es 2,5; REF-01). En P3 v2 el bulto cae en medio del claro, no entre la caravana y la pared (cap. 4 pág. 18). La aprobación anterior de P2, P5 y P9 se dio sobre la hoja de contacto, que no son estos PNG, y queda retirada |
 | 4 | Prompts completos y reutilizables | **Parcial** | `prompts.md` v10 tiene los 10 planos con imagen y movimiento o video, las referencias que adjuntar, los bloques copiados por ID y las variantes seguras v2b. Falta decidir las propuestas de `BA-P3` y `BA-P10` [rama de Luis] y cerrar REF-12 v2 |
-| 5 | PNG individuales sin rótulos | **Parcial** | Las 10 v1 están sueltas, a 1672 × 941 y no a 1920 × 1080. Las v2b son de 1344 × 752 y no están copiadas a Drive. Que no lleven rótulos exige ver los archivos. El editor todavía no tiene los PNG en su entorno y tiene que decir si esas resoluciones le sirven |
+| 5 | PNG individuales sin rótulos | **Parcial** (supervisor, "Revisión 2 · piloto", 2026-11-29) | **Comprobado en 8 de 11 archivos:** `ref-12-campamento-hoguera-v2`, `BA-P1` v2, P2 v1, P3 v2, P4 v1, P5 v1, P6 v2 y P9 v1 son PNG sueltos, RGB, de 1672 × 941, sin rótulos, textos ni marcas de agua (revisados a tamaño completo). **Faltan** `BA-P7`, `BA-P8` y `BA-P10` v2b (1344 × 752, según la rama de Luis), que no han llegado. Ninguno llega a 1920 × 1080: el editor tiene que confirmar si le sirven, porque las fijas se amplían ×2 (Montaje §2) |
 | 6 | Material organizado en Drive y GitHub | **Parcial** | En Drive están la v1, los candidatos y la carpeta Animatica; faltan las copias de las 3 v2b, el MP4 y el ZIP. En GitHub, la producción está en `pelea-sunny-rey-montana` y las entregas de Luis en `mejora/agentes-contexto-calidad-v2`, sin juntar. El índice de este piloto es este archivo |
 | 7 | Cero créditos adicionales | **Cumplido**, según el informe de la rama de Luis | Ese informe dice: "Saldo antes: 10 créditos. Saldo después: 10 créditos" para las 3 v2b, que se generaron con `use_unlim=true`. P1, P3 y P6 v2 no salen de Higgsfield. Ningún agente de este estudio lo ha verificado, y no se ha generado ningún video |
 
 ## Lo que falta
 
-1. **Investigador:** una tabla de hechos del bloque A con cita del Vol 01 (cap. 3, págs. 15–17, y cap. 4, págs. 18–20).
-2. **Luis:** copiar a Drive las v2b de P7, P8 y P10, el MP4 y el ZIP, y dejar los PNG donde el editor pueda abrirlos.
-3. **Supervisor de calidad:** revisar REF-12 v2 y los 6 candidatos por ID y versión, y aclarar BA-QA-01 contra la aprobación de P2, P5 y P9.
-4. **Storyboard y director de acción:** resolver el eje de P6, P7 y P8 (BA-QA-02).
+1. **Supervisor de calidad:** revisar [`investigacion.md`](investigacion.md).
+2. **Luis:** entregar los PNG originales v2b de P7, P8 y P10 y copiarlos a Drive junto con el MP4 y el ZIP. Regenerar P1, P2, P3, P5, P6 y P9 con los cambios de prompt de "Revisión 2 · piloto", que el artista de prompts pasa a `prompts.md`, donde también pone REF-12 v2 como aprobada. Dejar los PNG donde el editor pueda abrirlos.
+3. **Supervisor de calidad:** revisar cada imagen nueva **sobre su PNG original**, nunca sobre una hoja de contacto.
+4. **Storyboard y director de acción:** fijar el eje de Sunny y el corpulento entre P1, P6, P7 y P8 (BA-QA-02, confirmado).
 5. **Storyboard y artista de prompts:** decidir las propuestas de `BA-P3` y `BA-P10`.
 6. **Luis:** decidir quién pone la voz provisional. Después, sonido-voz graba N6 y N7 y el editor monta la animática.
 7. **Supervisor de calidad:** cerrar la revisión 2 del tramo, que registra el productor. Hasta entonces, ningún video.

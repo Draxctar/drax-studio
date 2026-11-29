@@ -23,20 +23,22 @@ Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de
 ```
               PARED DE ROCA (con la ROCA SALIENTE encima, como un techo parcial)
    ┌──────────────────────────────────────────────────────────────┐
-   │                      ┌────── CARRO ──────┐  ← extremo alto   │
-   │                      │frente→pared       │                   │
-   │                      │trasera→abismo     │                   │
-   │        círculo de prisioneros  ●HOGUERA●   └─ cuñas           │
-   │   * bloodbane *      (Sunny y Shifty fuera del círculo,       │
-   │ * camino entra ↑ *    del lado del abismo)                     │
+   │ * bloodbane *   SUELO LIBRE (aquí cae el Rey)  ┌── CARRO ──┐ │
+   │                                                │frente→    │ │
+ camino → * Sunny y Shifty (borde del círculo,      │  pared    │ │
+ entra │     del lado de la pared)                  │trasera→   │ │
+   │                                                │  abismo   │ │
+   │        círculo de prisioneros  ●HOGUERA●       └─ cuñas ───┘ │
+   │                                    ← extremo alto: el carro → │
    └──────────────── BORDE DEL ABISMO ─────────────────────────────┘
+                         ABISMO
    * bloodbane: esparcida en la nieve donde acaba el empedrado y empiezan
      las rocas, a pocos pasos de Sunny y Shifty, y a lo largo del camino [✓ cap. 3]
-                         ABISMO
 ```
 - Claro: unos 25 × 12 m [◇]. La roca saliente cubre la mitad de la pared [✓ roca saliente; tamaño ◇].
 - El carro, en el extremo alto (el más alejado de la entrada del camino), a unos 4 m del borde [✓ extremo alto, trasera al abismo; distancia ◇].
-- Sunny se sienta por fuera del círculo, **del lado del abismo**, de espaldas al frío [✓ por fuera; lado ◇].
+- Sunny se sienta en el **borde del círculo del lado de la pared**, por fuera, lejos del calor, con Shifty al lado [✓ cap. 3: por fuera; ✓ cap. 4: lado]. El Rey cae «justo entre la caravana y la pared de la montaña» y Sunny es de los más cercanos al monstruo [✓ cap. 4, pág. 18]. **No** del lado del abismo.
+- **Suelo libre** entre el círculo y la pared: nieve pisada, sin bancos ni carga, de unos 5 m de ancho [ancho ◇]. Es donde cae el Rey [✓ cap. 4]; en todos los planos del campamento tiene que quedar despejado.
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
@@ -88,7 +90,8 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
 - Carro en el centro o de frente al abismo: está de lado, frente a la pared, trasera al abismo [✓ cap. 6].
 - Huesos fuera de la visión.
 - Bueyes vivos en el cap. 6–7 [✓ cap. 7].
-- Sunny dentro del círculo del fuego [✓ cap. 3].
+- Sunny dentro del círculo del fuego [✓ cap. 3], o del lado del abismo: está en el borde del lado de la pared [✓ cap. 4].
+- Gente, bancos o carga entre el círculo y la pared: ese suelo queda libre para la caída del Rey [✓ cap. 4].
 - Que la hoguera ilumine el abismo: el abismo es negro siempre.
 
 ## 9. Bloques de prompt para Higgsfield
@@ -96,17 +99,17 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Establishing**
 ```
-a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, small low bushes with red berries scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm orange firelight against cold blue moonlit snow
+a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a wide strip of open trampled snow between the circle and the rock wall, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, small low bushes with red berries scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm orange firelight against cold blue moonlit snow
 ```
 
 **Con gente** (el escenario de **todos los planos con personajes** en el campamento, caps. 3–7; los personajes y su número los pone el plano)
 ```
-a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight
+a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight
 ```
 
 **Fondo limpio** (solo para la hoja de referencia REF-12 y para fondos sin personajes; **nunca** en un plano con personajes: su "empty" y su "no people" vacían el plano)
 ```
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, warm firelight and cold moonlight, no people
+an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, warm firelight and cold moonlight, no people
 ```
 
 **Visión de huesos**
@@ -138,6 +141,7 @@ a thick burning branch pulled from a bonfire, glowing embers and a short flame a
 | v1 | Establishing | — | Pendiente |
 | v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], ~~bayas junto a la pared [✓ cap. 3]~~ (error: ver v2) y luna del lado del abismo |
 | v2 · prompt | Fondo limpio (REF-12) | 2026-11-29 | **Rehacer** (sustituye a la v1 cuando se apruebe): las bayas de la v1 están junto a la pared, y en la novela están esparcidas en la nieve a pocos pasos de Sunny y Shifty, donde acaba el empedrado y empiezan las rocas, y a lo largo del camino [✓ cap. 3]. La REF-12 es la planta que copian todos los planos del campamento, así que con la v1 el error pasaría a cada plano. Prompt v2: el bloque **Fondo limpio** de §9 (ya corregido). Mantener de la v1 la roca saliente, la hoguera, el carro de lado con la trasera al abismo y la luna llena del lado del abismo. La referencia del **objeto** es la REF-60 de [bloodbane](../../objetos/shadow-slave/bloodbane.md), que sigue vigente |
+| v2 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v2.png`](referencias/ref-12-campamento-hoguera-v2.png) | 2026-11-29 | **Aprobada con nota, vigente** (supervisor, revisiones.md, «Revisión 2 · piloto»; sustituye a la v1). Tiene la roca saliente con carámbanos, la hoguera, el carro de lado en el extremo alto con la trasera al abismo [✓ cap. 3 pág. 16; cap. 6], la luna del lado del abismo, el claro sin nadie y sin tiendas, y las bayas en matas pequeñas esparcidas por la nieve [✓ cap. 3 pág. 17]. **Notas:** a) queda una mata pequeña al pie de la pared, junto a la leña, aunque el prompt pide la pared sin plantas; se puede dejar. b) Entre la hoguera y la pared queda poco suelo libre, porque la hoguera está casi debajo de la roca saliente: en P3 el storyboard tiene que encuadrar el hueco entre el círculo y la pared, donde cae el Rey [✓ cap. 4] |
 | v1 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: hay manchas rojas de sangre en la nieve y en los bancos (no se enseña nada gráfico, y el rojo saturado es solo de las bayas), y faltan los bultos en silueta. El resto vale. El bloque de §9 ya está corregido |
 | v3 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9. REF-12 v3 es igual a la v1: sigue vigente la v1 |
 | v5 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: el rojo ya no está y la hoguera, la roca saliente y el extremo vacío del carro están bien, pero solo hay tres o cuatro montículos pequeños que se leen como piedras, no como los cuerpos de la masacre [✓ cap. 7–8: todos muertos menos cuatro]. El bloque de §9 ya pide una docena de bultos alargados en silueta |

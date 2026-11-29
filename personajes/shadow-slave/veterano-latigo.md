@@ -140,9 +140,14 @@ fully clothed in a heavy grey-brown fur cloak to mid-calf tied at the throat wit
 a coiled braided leather whip; a plain imperial short sword with a bronze crossguard
 ```
 
-**Descripción completa · fase 1**
+**Descripción completa · fase 1 · a caballo** (solo la subida, cap. 2, y la llegada al campamento, cap. 3, antes de desmontar [✓ cap. 2–3])
 ```
 the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a dark olive green saddle blanket
+```
+
+**Descripción completa · fase 1 · a pie, en el campamento** (desde que acampan, cap. 3, y en el ataque, caps. 4–7: grita a los esclavos que vayan a la pared [✓ cap. 4, pág. 18]; los caballos se cuidan al acampar y no se vuelven a ver [✓ cap. 3; datos finales §3])
+```
+the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a coiled leather whip on his hip, a short sword at his side, standing on foot, dismounted
 ```
 
 **Fase 2 · tendido, en silueta** (`VETERANO-F2`; siempre fuera de cuadro o en silueta [✓ cap. 8; tratamiento ◇])

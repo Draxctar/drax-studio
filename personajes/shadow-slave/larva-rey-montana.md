@@ -40,6 +40,7 @@ Lleva los restos de la ropa del muerto.
 |---|---|---|---|
 | Ropa | Túnica raída del esclavo corpulento | Reventada por la hinchazón y las púas | [◇] |
 | Grilletes | Los del esclavo corpulento | Siguen en las muñecas; la cadena larga sigue enganchada | Iba en la cadena delante de Sunny [✓ cap. 4]; grilletes en la larva [◇] |
+| Cabeza | Calva, como el esclavo corpulento | Para que se reconozca de quién sale (REF-36) | Sale del corpulento [✓ cap. 4]; calvo [◇, ficha del corpulento] |
 | Estado | Lenta, aturdida | Movimientos torpes, cabeza que cuelga | [✓ cap. 4] |
 
 ### Fase 2 · Las cuatro larvas rápidas (cap. 5) · `LARVA-F2`
@@ -158,7 +159,7 @@ wearing the torn remains of a brown leather cuirass and a dark olive green tunic
 
 **Descripción completa · fase 1**
 ```
-a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
+a larva creature: hulking human-shaped monster, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
 ```
 
 **Descripción completa · fase 2**

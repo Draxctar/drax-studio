@@ -59,7 +59,8 @@ CH = {
  'SHIFTY-F2': (SRC('shifty'), B(P+'shifty.md', 'Descripción completa · fase 2')),
  'SHIFTY-F3': (SRC('shifty'), B(P+'shifty.md', 'Descripción completa · fase 3')),
  'CORPULENTO-F1': (SRC('esclavo-corpulento'), B(P+'esclavo-corpulento.md', 'Descripción completa · fase 1')),
- 'VETERANO-F1': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Descripción completa · fase 1')),
+ 'VETERANO-F1': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Descripción completa · fase 1 · a caballo')),
+ 'VETERANO-F1P': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Descripción completa · fase 1 · a pie, en el campamento')),
  'VETERANO-F2': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Fase 2 · tendido, en silueta')),
  'SOLDADOS-F1': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Variante · a pie, en el campamento')),
  'SOLDADOS-F1C': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Variante · a caballo')),
@@ -70,7 +71,7 @@ CH = {
 }
 CHNAME = {'SUNNY-F3S': 'SUNNY-F3 + espada corta (caps. 8–9)', 'HEROE-F1L': 'HEROE-F1 + lanza (solo caps. 2–3)',
           'REY-F2L': 'REY-F2 + lazo y quemadura (desde el lazo, cap. 6)', 'REY-F3S': 'REY-F3 + espada en la muñeca (cap. 14)',
-          'LANCERO': 'SOLDADOS-F1 · el lancero', 'SOLDADOS-F1': 'SOLDADOS-F1 · a pie, en el campamento', 'SOLDADOS-F1C': 'SOLDADOS-F1 · a caballo'}
+          'LANCERO': 'SOLDADOS-F1 · el lancero', 'SOLDADOS-F1': 'SOLDADOS-F1 · a pie, en el campamento', 'SOLDADOS-F1C': 'SOLDADOS-F1 · a caballo', 'VETERANO-F1': 'VETERANO-F1 · a caballo', 'VETERANO-F1P': 'VETERANO-F1 · a pie, en el campamento'}
 
 # ---------- sets ----------
 def ES(f): return 'escenarios/shadow-slave/' + f + '.md'
@@ -203,7 +204,7 @@ REFS = [
  ('REF-27', 13, 'Refugio de roca · vista abajo (la plataforma)', ES('refugio-roca') + ' §9 «Fondo limpio · vista abajo (visión de Sunny)»', sheet(E+'refugio-roca.md', 'Fondo limpio · vista abajo (visión de Sunny)')),
  ('REF-28', 13, 'Ladera del derrumbe', ES('ladera-derrumbe') + ' §9 «Fondo limpio»', sheet(E+'ladera-derrumbe.md', 'Fondo limpio')),
  ('REF-29', 14, 'Veterano del látigo · hoja de vistas', SRC('veterano-latigo') + ' §17 «Hoja de vistas»',
-  sheet(P+'veterano-latigo.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'veterano-latigo.md', 'Descripción completa · fase 1')})),
+  sheet(P+'veterano-latigo.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'veterano-latigo.md', 'Descripción completa · fase 1 · a caballo')})),
  ('REF-30', 14, 'Prisionero corpulento · hoja de vistas', SRC('esclavo-corpulento') + ' §17 «Hoja de vistas»',
   sheet(P+'esclavo-corpulento.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'esclavo-corpulento.md', 'Descripción completa · fase 1')})),
  ('REF-31', 14, 'Soldados imperiales · hoja de grupo', SRC('soldados-imperiales') + ' §17 «Hoja de grupo»',
@@ -323,7 +324,10 @@ for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 
     row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
     assert row and 'Aprobada' in row[-1], (rid, ficha)
     APROB[rid] = (rel, 'con nota' in row[-1])
-REHACER = {'REF-12': 'la v1 (`escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`), para mantener la roca saliente, la hoguera, el carro de lado con la trasera al abismo y la luna llena del lado del abismo; las bayas, como en REF-60.'}  # REF-12 v2 (2026-11-29): las bayas, esparcidas en la nieve
+REHACER = {}  # REF-12 v2 aprobada con nota en la revisión 2 · piloto (2026-11-29)
+# Aprobadas en revisiones.md cuyo PNG todavía no está en referencias/: se adjunta el archivo de Luis
+APROB_EXT = {'REF-12': ('ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)', True)}
+APROB.update(APROB_EXT)
 NO_GEN = []
 for _r in REHACER: APROB.pop(_r, None)
 assert not (set(APROB) & set(REHACER))
@@ -360,23 +364,27 @@ def set_text(k):
         cites.append(f'`{src}` «{lab}»')
     return '; '.join(txts), cites
 
+EJE = 'Camera from the bonfire toward the rock wall of the mountain; Sunny on the right of the burly man.'
 # ---- v2 de la revisión 2 parcial (supervisor-calidad, revisiones.md «Prompts corregidos»). La acción, la luz y el video van en shots.py ----
 V2 = {
- 'BA-P1': {'extra': "No riders and no horses in the camp. Sunny's feet out of frame."},
- 'BA-P3': {},
- 'BA-P6': {'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, the bone claw poised above them, campfire backlight, the blow not yet falling',
+ 'BA-P1': {'ver': 'v3', 'extra': "No riders and no horses in the camp. Sunny's feet out of frame. Every prisoner is linked by the long iron chain. Only one young man with messy black hair in the scene: Sunny; the other prisoners are older, grey-haired, bearded or hooded."},
+ 'BA-P2': {'ver': 'v2', 'extra': "Sunny's feet out of frame."},
+ 'BA-P3': {'ver': 'v3'},
+ 'BA-P5': {'ver': 'v2'},
+ 'BA-P6': {'ver': 'v3', 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, the bone claw poised above them, campfire backlight, the blow not yet falling',
            'extra': "The stains along the tear of the burly man's tunic almost black, no red."},
- 'BA-P7': {},
+ 'BA-P7': {'extra': EJE},
  'BA-P8': {'char_suffix': {'CORPULENTO-F1': 'lying still, face down, seen as a dark shape in shadow'},
-           'extra': 'The only bald man in the scene is the one lying still; every other prisoner has hair. The snow clean and trampled, with no stains and no red anywhere.'},
+           'extra': "Camera from the bonfire toward the rock wall of the mountain; Sunny on the right of the burly man's body. " + 'The only bald man in the scene is the one lying still; every other prisoner has hair. The snow clean and trampled, with no stains and no red anywhere.'},
  'BA-P10': {'extra': 'The snow behind him clean, white and trampled, with no stains and no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with bone claws, five milky eyes, at the far end of the stone platform. No tents in the camp.'},
- 'BA-P9': {'set_sub': [('a night camp in a clearing', 'a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing')], 'opcional': True},
+ 'BA-P9': {'char_suffix': {'LARVA-F1': 'no hair'}, 'extra': 'No riders, no horses, no calm soldiers watching.', 'set_sub': [('a night camp in a clearing', 'a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing')], 'opcional': True},
 }
-V2_ORDEN = ['BA-P1', 'BA-P3', 'BA-P6', 'BA-P7', 'BA-P8', 'BA-P10', 'BA-P9']
+V2_ORDEN = ['BA-P1', 'BA-P2', 'BA-P3', 'BA-P5', 'BA-P6', 'BA-P9']
+V2_PEND = ['BA-P7', 'BA-P8', 'BA-P10']
 # ---- Variantes seguras (2026-11-29): el generador bloqueó por violencia algunos rehaceres del bloque A.
 # Regla del estudio: el prompt vigente se deja como está, marcado «Posible rechazo del filtro», y debajo va la variante segura (v2b o v1b).
 # Misma escena y misma fidelidad a la novela; violencia fantástica sugerida: el impacto se intuye por el polvo de nieve, el movimiento y la reacción.
-LARVA_SAFE = 'a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, '
+LARVA_SAFE = 'a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, '
 LARVA_B = {
  'LARVA-F1': LARVA_SAFE + 'wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging',
  'LARVA-F2': LARVA_SAFE + 'wearing ragged clothing, crouched low on all fours, fast and tense',
@@ -387,10 +395,10 @@ SAFE = {
            'action_txt': 'Sunny dives sideways out of the path of a huge descending bone claw in silhouette, the claw never touching anyone in frame, a burst of snow powder and the jerk of the chain showing the force of the blow, campfire backlight',
            'char_textsub': NO_STAINS,
            'motion': 'Sunny dives sideways, a long bone claw in silhouette sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the chain jerks taut; full color throughout; camera shake in the direction of the blow. Keep character designs identical to the reference image.'},
- 'BA-P8': {'action': "wide shot, eye level, static: the camp in chaos after the attack, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the burly man lying motionless, face down, half in shadow, about one and a half meters from him, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow, the monster far away at the opposite end of the stone platform among fleeing prisoners, the moon behind it",
+ 'BA-P8': {'action': "wide shot, eye level, static: the camp in chaos after the attack, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the burly man lying motionless, face down, half in shadow, about one and a half meters from him, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow, the monster at the foot of the rock wall in the background among fleeing prisoners, the moon behind it",
            'char_suffix': {'CORPULENTO-F1': 'lying motionless, face down, half in shadow'},
            'char_textsub': NO_STAINS,
-           'extra': 'The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled.'},
+           'extra': "Camera from the bonfire toward the rock wall of the mountain; Sunny on the right of the burly man's body. " + 'The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled.'},
  'BA-P10': {'action': 'close-up, eye level: Sunny not frozen, coldly studying something just out of frame in front of him, the monster looming out of focus in the far background',
             'extra': 'The snow behind him clean, white and trampled. No marks on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with long bone claws in silhouette, five milky eyes, at the far end of the stone platform. No tents in the camp.'},
  'BA-P9': {'action': 'medium shot, high angle looking down: a fallen figure in a ragged tunic rising in silhouette against the firelight, becoming a humanoid larval creature, unsettling but not graphic, a crest of bone spikes and long claws as clear dark shapes, always backlit',
@@ -409,11 +417,15 @@ SAFE = {
             'set_sub': [(' with dark stains on the nearby rocks', '')], 'light': 'grey afternoon'},
 }
 SAFE['BA-P3'] = {
- 'head_main': '**Imagen** · v2 (sitio corregido por el storyboard: entre la caravana y la pared, vol. 01 cap. 4). Es la vigente.',
- 'head_alt': '**Imagen · variante v2b, un solo estado** (archivo `sunny-rey-BA-P3-v2b.png`). Base: la variante de Luis en `produccion/contextos/piloto-bloque-a.md` (rama `mejora/agentes-contexto-calidad-v2`, «BA-P3 · Un solo estado de imagen» [◇]), con el sitio nuevo, los prisioneros de la v2 y el bloque actual del campamento. Quita la caída y el despliegue de `REY-G04` y `REY-F1`: el bulto plegado, quieto. Pendiente de storyboard y director de arte; úsala si la v2 sale con el monstruo desplegado o en varias poses.',
- 'action': 'wide shot, low angle, single still frame: a huge folded mound of dirty snow-covered fur, the size of a rider on horseback, resting motionless right between the caravan and the rock wall of the mountain, to one side of the fire circle near Sunny, chained prisoners frozen in fear at the edges of the firelight around it, small, half in shadow, seen from the waist up behind benches and drifted snow',
+ 'head_main': '**Imagen** · v3 (al pie de la pared, entre la pared y el borde del círculo; prompt del supervisor, revisión 2 · piloto). Es la vigente.',
+ 'head_alt': '**Imagen · variante v3b, un solo estado** (archivo `sunny-rey-BA-P3-v3b.png`). Base: la variante de Luis en `produccion/contextos/piloto-bloque-a.md` (rama `mejora/agentes-contexto-calidad-v2`, «BA-P3 · Un solo estado de imagen» [◇]), con el sitio de la v3 y el bloque actual del campamento. Quita la caída y el despliegue de `REY-G04` y `REY-F1`: el bulto plegado, quieto. Pendiente de storyboard y director de arte; úsala si la v3 sale con el monstruo desplegado o en varias poses.',
+ 'action': 'wide shot, low angle, single still frame: a huge folded mound of dirty snow-covered fur, the size of a rider on horseback, resting motionless at the foot of the rock wall under the overhanging ledge, in the strip of ground between the wall and the outer edge of the circle of chained prisoners, looking toward the rock wall of the mountain, the bonfire and the cart to one side, prisoners frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound',
  'char_block': {'REY-F1': 'the mound: the body remains fully folded, crusted with ice, with the tip of one long bone claw showing; the fall has finished; no unfolding or standing pose'},
  'no_action': True,
+}
+SAFE['BA-P6'] = {
+ 'action': 'medium shot framed from the knees up, low angle: the Mountain King towering over Sunny and the burly man, two and a half times their height, one long many-jointed arm raised high, a long bone claw in silhouette held up against the night sky, Sunny on the right of the burly man as in the previous shot, both facing the monster and looking up, the rock wall of the mountain behind the monster, their feet out of frame',
+ 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, a long bone claw in silhouette held up in the air, campfire backlight, nothing falling yet',
 }
 for _sid in ['BB-P1', 'BB-P2', 'BB-P3', 'BB-P4', 'BB-P5', 'BB-P6', 'BC-P2', 'BC-P3', 'BC-P5']:
     SAFE[_sid] = {'char_block': LARVA_B}
@@ -422,7 +434,7 @@ SAFE['BC-P4']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in
 for _v in SAFE.values():
     _v['char_textsub'] = NO_STAINS
 
-def version(sid): return 'v2' if sid in V2 else 'v1'
+def version(sid): return V2[sid].get('ver', 'v2') if sid in V2 else 'v1'
 def archivo(sid): return f'sunny-rey-{sid}-{version(sid)}.png'
 FX_EDICION = 'FX-01'  # el impact frame en blanco y negro lo pone el editor: la imagen y el video van en color
 
@@ -432,9 +444,9 @@ def render_shot(sh):
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
     v2 = V2.get(sid)
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v10 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2 parcial' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v11 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
-        L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}` (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
+        L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}`' + (f' (o `sunny-rey-{sid}-{version(sid)}b.png` si usa la variante)' if sid in SAFE else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     if refs:
         ok = sum(1 for r in refs if r in APROB)
         L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
@@ -618,8 +630,12 @@ def render_estado():
 def render_rehacer():
     D = {x[1]: x for x in S}
     L = ['## Bloque A: rehacer', '',
-         'Revisión 2 parcial del supervisor de calidad, con su verificación contra el volumen 01 (`revisiones.md`): **6 imágenes por rehacer** (`BA-P1`, `BA-P3`, `BA-P6`, `BA-P7`, `BA-P8` y `BA-P10`) y `BA-P9` opcional, solo si se regenera. Ya llevan los prompts corregidos (imagen **v2**) y los bloques nuevos del director de arte: soldados a pie, campamento «Con gente» sin tiendas y las bayas esparcidas en la nieve donde acaba el empedrado. Las otras tres (`BA-P2`, `BA-P4` y `BA-P5`) están aprobadas y se quedan en v1. Antes, rehaz la hoja **REF-12 v2** (en «Estado de las hojas»): es la planta del campamento que adjuntan estos planos.', '',
-         '**Entrega:** cada plano suelto, en PNG, a resolución completa, tal como sale de Higgsfield y sin rótulos ni recortes, con su ID y su versión: `sunny-rey-BA-P1-v1.png` … `sunny-rey-BA-P10-v1.png`; las rehechas, `-v2` (`sunny-rey-BA-P1-v2.png`). La `BA-P7` v1 en blanco y negro también se entrega suelta: el editor la usa como FX-01. Una hoja de contacto no sirve ni para la fija final ni como primer cuadro del video.', '']
+         'Revisión 2 · piloto del supervisor de calidad (`revisiones.md`), sobre los PNG sueltos de Luis. **Rehacer con los prompts nuevos:** `BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2. **Aprobadas:** `BA-P4` v1 y la hoja REF-12 v2 (con nota). **Sin entregar todavía:** `BA-P7`, `BA-P8` y `BA-P10` (v2 o su variante segura v2b), abajo. Todos siguen el eje nuevo del storyboard: la cámara mira desde la hoguera hacia la pared de roca y Sunny va siempre a la derecha del corpulento; el Rey cae y se despliega al pie de la pared.', '',
+         '**Entrega:** cada plano suelto, en PNG, a resolución completa, sin rótulos ni recortes, con el nombre de la versión nueva que dice cada plano (`sunny-rey-BA-P1-v3.png`, `sunny-rey-BA-P2-v2.png`…); si sale la variante segura, con la `b` (`sunny-rey-BA-P6-v3b.png`). Las revisiones se hacen sobre estos PNG, nunca sobre una hoja de contacto.', '']
     for sid in V2_ORDEN:
         L += [render_shot(D[sid]).replace('### N.º', '### Rehacer · N.º', 1), '']
+    L += ['### Pendientes de entrega (no cambian de versión)', '',
+          '`BA-P7` y `BA-P8` llevan ahora la frase del eje en su v2 y su v2b. `BA-P10` es el contraplano de Sunny y no cambia.', '']
+    for sid in V2_PEND:
+        L += [render_shot(D[sid]).replace('### N.º', '### Entregar · N.º', 1), '']
     return '\n'.join(L)
