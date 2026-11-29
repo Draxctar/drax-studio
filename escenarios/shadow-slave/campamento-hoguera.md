@@ -57,7 +57,7 @@ Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de
 | Caps. 6–7 · el carro | La hoguera queda a la espalda del carro: el Rey, junto al borde, iluminado de frente por el fuego y recortado contra el negro del abismo. Alto contraste | Viento fuerte |
 | Caps. 7–8 · después | Masacre: cuerpos por toda la plataforma y cadáveres de larvas (siempre fuera de foco, en sombra o bajo la nieve). **La hoguera sigue encendida** y las sombras bailan; muchas zonas en sombra profunda. Nadie duerme: los cuatro de espaldas al fuego mirando la oscuridad [✓ cap. 7–8; datos finales §7] | Viento |
 | Cap. 9 · salida | Primera luz gris del amanecer [✓ salen al amanecer] | Calma, humo |
-| Cap. 10 · noche del Rey | Vista **desde arriba**, desde el refugio de roca: la plataforma vacía de vivos, a oscuras, el Rey entre los cadáveres (ver [sendero-peregrinos](sendero-peregrinos.md), momento C) [✓ cap. 10] | Calma helada |
+| Cap. 10 · noche del Rey | Vista **desde arriba**, desde el [refugio de roca](refugio-roca.md): la plataforma vacía de vivos, a oscuras, el Rey entre los cadáveres de esclavos [✓ cap. 10; datos finales §1] | Calma helada |
 
 ## 6. Color
 | Uso | Hex |
@@ -95,6 +95,16 @@ an empty night camp in a clearing on a black mountainside, an overhanging black 
 **Visión de huesos**
 ```
 the same snowy clearing seen cold and desaturated, human ribs and skulls half buried under the snow, no fire light, still air
+```
+
+**Variante · tras la masacre (caps. 7–8)**
+```
+the same mountain camp at night after a massacre, the great bonfire still burning with dancing shadows, many areas in deep darkness, dark shapes scattered across the platform half covered by snow and seen only as silhouettes, the heavy cart gone, four small figures sitting with their backs to the fire staring into the dark, nothing graphic
+```
+
+**Fondo limpio · tras la masacre**
+```
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow, scattered dark shapes half buried in snow at the edges of the light, the high end of the clearing empty where a cart stood, deep shadows, no people
 ```
 
 **Tizón**

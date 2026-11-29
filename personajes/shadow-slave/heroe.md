@@ -12,7 +12,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Hoja de vistas fase 1 (impecable) | **Regenerar.** Prioridad alta. |
 | Fase 2 (sucio y rayado) y fase 3 (envenenado) | Se derivan de la hoja de la fase 1 con su bloque de vestuario. Generar hoja de la fase 2 si los planos de cerca lo necesitan. |
 | Hoja de expresiones | **Generar.** |
-| Caballo blanco | Ficha aparte: [caballo-blanco-heroe](caballo-blanco-heroe.md). |
+| Caballo blanco | Ficha aparte: [caballo-blanco-heroe](caballo-blanco-heroe.md). Solo caps. 2–3. |
 
 ## 2. En la obra
 - Soldado imperial joven, "no mucho mayor" que Sunny [✓ cap. 2]. **Muy guapo**, aire digno y noble, como el protagonista de un drama histórico [✓ cap. 2]; rasgos perfectos [✓ cap. 12].
@@ -47,7 +47,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Cinturón | Cinturón de cuero | Lleva la espada corta a la izquierda, la cantimplora a la derecha y el cuchillo a la espalda | Cantimplora al cinto [✓ cap. 2]; distribución [◇] |
 | Guantes | Ninguno | Manos desnudas, limpias | [◇] |
 | Capa | **Ninguna** | — | La novela no le da capa [◇]; así no se confunde con la capa de piel de Sunny |
-| Lanza | Lanza de soldado | **Solo en el cap. 2**, a caballo | [✓ cap. 2]; desde el ataque pelea solo con la espada [✓ datos finales §3] |
+| Lanza | Lanza de soldado | **Solo caps. 2–3**: a caballo en la subida y junto a él al acampar | Lanza y caballo [✓ cap. 2], caballos cuidados al acampar [✓ cap. 3]; lanza en el campamento [◇]; desde el ataque (cap. 4) pelea solo con la espada [✓ datos finales §3] |
 
 Estado: **sin una mancha de sangre ni de tierra** [✓ cap. 5].
 
@@ -58,7 +58,7 @@ Igual que la fase 1, salvo:
 | Coraza | La misma | Rayada con tres arañazos paralelos en el peto, barro y hollín en los bordes | Sucia y rayada [✓ cap. 7]; arañazos [◇] |
 | Túnica | La misma | Manchada de ceniza, un roto en la manga izquierda | [◇] |
 | Cara y manos | Él sigue ileso | Algo de hollín en la mejilla; ni un corte | Ileso [✓ cap. 7] |
-| Lanza y caballo | Ya no (desde el cap. 5) | Sube a pie y escalando | No se vuelven a mencionar [✓ datos finales §3] |
+| Lanza y caballo | Ya no (desde el ataque, cap. 4) | Va a pie; sube a pie y escalando | No se vuelven a mencionar [✓ datos finales §3] |
 
 ### Fase 3 · Envenenado (cap. 13–14) · `HEROE-F3`
 Igual que la fase 2, salvo:
@@ -81,12 +81,12 @@ Igual que la fase 2, salvo:
 | Objeto | Cuándo | Ficha |
 |---|---|---|
 | Espada corta | Siempre | [espada-corta-heroe](../../objetos/shadow-slave/espada-corta-heroe.md) |
-| Lanza | Solo cap. 2, a caballo | [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md) |
+| Lanza | Solo caps. 2–3 | [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md) |
 | Cuchillo afilado (despieza los bueyes) y piedra de afilar | Cap. 8 en adelante | [cuchillo-heroe](../../objetos/shadow-slave/cuchillo-heroe.md) |
 | Cantimplora (envenenada desde el cap. 8) | Siempre, al cinto | [cantimploras](../../objetos/shadow-slave/cantimploras.md) |
 | Llave de los grilletes | Cap. 5 (se la lanza a Sunny) | [llave-grilletes](../../objetos/shadow-slave/llave-grilletes.md) |
 | Tizón encendido | Cap. 6 | [campamento-hoguera](../../escenarios/shadow-slave/campamento-hoguera.md#tizón) |
-| Caballo blanco | Solo cap. 2 | [caballo-blanco-heroe](caballo-blanco-heroe.md) |
+| Caballo blanco | Solo caps. 2–3 | [caballo-blanco-heroe](caballo-blanco-heroe.md) |
 
 ## 8. Color
 Color propio de Héroe: **verde bronce imperial y cuero** [◇]. El verde es el color del Imperio en este video (lo llevan todos los soldados); Héroe lo lleva limpio. No usa rojo: el rojo saturado es del Bloodbane.
@@ -114,7 +114,7 @@ Color propio de Héroe: **verde bronce imperial y cuero** [◇]. El verde es el 
 | Sorpresa | Ojos muy abiertos, girándose: cuando el Rey lo atrapa (cap. 14, fuera de cuadro o en silueta). |
 
 ## 10. Silueta y lenguaje corporal
-- **Silueta:** recta y limpia, hombros cuadrados, la espada corta en la cadera; a caballo, la lanza vertical [◇].
+- **Silueta:** recta y limpia, hombros cuadrados, la espada corta en la cadera; en los caps. 2–3, a caballo con la lanza vertical; desde el ataque, siempre a pie [◇; a pie ✓ datos finales §3].
 - Se mueve como entrenado: pasos firmes, fluidos, nunca resbala; es lo contrario de Sunny [✓ cap. 5 "fluido"; resto ◇].
 - En reposo: espalda recta, manos quietas, la espada al alcance [◇].
 - Envenenado: sigue de pie; solo se le nota en una mano apoyada en la roca [◇].
@@ -203,7 +203,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Fase de vestuario:** `HEROE-F2`
 - **Dónde:** Coreografía, bloque H (el cebo)
 - **Preparación / golpe / reposo:** oye a Scholar proponer el cebo; lo llama "Su Gracia"; saca la espada (HEROE-G03) / le rompe una pierna con el plano de la hoja y la otra de un pisotón / lo arrastra camino abajo
-- **Cámara:** se corta antes del impacto: solo el sonido; plano general del arrastre, figuras pequeñas
+- **Cámara:** se corta antes del impacto: solo el sonido; plano general del arrastre, figuras pequeñas. **Sin FX-01** [◇ decisión del director de acción]: el impact frame del Giro 4 es el de HEROE-G09
 - **Efectos:**
   - FX-05 · Destello en la hoja: `a glint of light running along the blade`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
@@ -312,7 +312,7 @@ Lo completa sonido-voz.
 - Sangre o tierra en la armadura antes del cap. 6 [✓ cap. 5].
 - Heridas en Héroe tras la pelea del carro: está ileso [✓ cap. 7].
 - Chispas cuando su espada toca el pelaje del Rey: resbala [✓ cap. 6–7].
-- Caballo o lanza después del cap. 2: desde el ataque pelea solo con la espada [✓ datos finales §3].
+- Caballo o lanza desde el ataque (cap. 4): va a pie y pelea solo con la espada [✓ datos finales §3].
 - Espada desenvainada en el golpe de la cueva: no se dice con qué golpea; desenvaina **después**, en el sendero, al pedirle a Sunny sus últimas palabras [✓ cap. 13; datos finales §4].
 - La captura por el Rey y su muerte dentro de cuadro: fuera de cuadro o silueta.
 - En prompts: edad, "teen", sangre, vómito.
@@ -342,7 +342,7 @@ same scratched leather cuirass and stained bronze-green tunic with a dark stain 
 
 **Objetos**
 ```
-a plain imperial short sword with a simple bronze crossguard and a freshly sharpened bright edge; a simple wooden spear with an iron leaf-shaped head, only in the mounted shots of the first night
+a plain imperial short sword with a simple bronze crossguard and a freshly sharpened bright edge; a simple wooden spear with an iron leaf-shaped head, only in the arrival and camp shots before the attack
 ```
 
 **Descripción completa · fase 1** (la que se pega en los planos)

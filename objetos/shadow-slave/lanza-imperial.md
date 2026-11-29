@@ -9,7 +9,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Hoja de objeto | **Generar.** Prioridad baja. |
 
 ## 2. En la obra
-- Héroe lleva una **lanza** [✓ cap. 2]; solo aparece en el cap. 2, y desde el ataque pelea solo con la espada [✓ datos finales §3].
+- Héroe lleva una **lanza** [✓ cap. 2]; la lleva en los caps. 2–3 (con el caballo); desde el ataque (cap. 4) va a pie y pelea solo con la espada [✓ datos finales §3].
 - Los soldados muertos usaban lanzas; el Rey aplasta a un **lancero** [✓ cap. 6; datos §6].
 - Scholar carga un arma de un soldado muerto, sin especificar [✓ cap. 9]: el estudio le da una lanza que usa de bastón [◇].
 
@@ -22,7 +22,7 @@ Madera clara oscurecida por las manos, hierro mate; la de Héroe, limpia [◇].
 ## 5. Quién lo lleva y cuándo
 | Quién | Cuándo |
 |---|---|
-| Héroe | Solo cap. 2, a caballo [✓ datos finales §3] |
+| Héroe | Caps. 2–3, a caballo y al acampar [✓ cap. 2; datos finales §3] |
 | Soldados, lancero | Caps. 2–6 |
 | Scholar | Caps. 9–12, como bastón [◇] |
 

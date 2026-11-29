@@ -29,11 +29,11 @@ Caras curtidas, barbas cortas, cascos no (no se mencionan) [◇]: pelo corto, al
 ### Fase 1 · Escolta (cap. 2–6) · `SOLDADOS-F1`
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Coraza | Coraza de cuero sencilla | Igual que la de Héroe, más gastada | [✓ cap. 2] (la de Héroe); igual para todos [◇] |
+| Coraza | Armadura de cuero de estilo antiguo | Coraza de cuero endurecido como la de Héroe, de corte antiguo (peto y espaldar con faldar de tiras de cuero), más gastada | Armaduras de estilo antiguo [✓ cap. 2], de cuero [✓ cap. 8]; corte [◇] |
 | Túnica | Túnica imperial | **Verde bronce oscuro**, el color del Imperio en el estudio | [◇] |
 | Capucha o bufanda | Lana | Pardo oscuro | [◇] |
 | Botas | Cuero marrón | Sencillas | [◇] |
-| Caballos | Caballos pardos y oscuros con manta verde bronce | Van a caballo | [✓ cap. 2]; colores [◇] |
+| Caballos | Caballos pardos y oscuros con manta verde bronce | Son jinetes en la subida (cap. 2) y cuidan a los caballos al acampar (cap. 3); desde el ataque no se vuelven a ver | [✓ cap. 2–3; datos finales §3]; colores [◇] |
 | Armas | Lanza y espada corta; algunos arco | Ver objetos | Lanzas y espadas [✓ cap. 6; datos §6]; arcos por las flechas [✓ cap. 4] |
 
 ### Fase 2 · Muertos (cap. 4–7)
@@ -108,7 +108,7 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Cuerpo, vestuario y descripción completa**
 ```
-imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in plain hardened brown leather cuirasses over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets
+imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark bronze-green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying wooden spears with iron leaf-shaped heads and short swords at the hip, riding dark bay horses with bronze-green saddle blankets
 ```
 
 **El lancero**

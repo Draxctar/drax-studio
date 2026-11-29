@@ -13,8 +13,10 @@ Un escenario por ficha, separado de las peleas, para que la geografía, la luz y
 | [Mundo real: banco y comisaría](shadow-slave/mundo-real-sunny.md) | 1 | Parque · vestíbulo · sala blindada | Generar si hay gancho |
 | [Montaña negra](shadow-slave/montana-negra.md) | 2–14 | Silueta fija; noche, día, luna creciente | Generar |
 | [Camino empedrado](shadow-slave/camino-empedrado.md) | 2 | Subida de la caravana | Generar |
-| [Campamento de la hoguera](shadow-slave/campamento-hoguera.md) | 3–8 | Noche tranquila · visión de huesos · ataque · carro · después (incluye el tizón) | Generar (prioridad alta) |
-| [Sendero de los peregrinos](shadow-slave/sendero-peregrinos.md) | 9–14 | Subida · ladera helada · noche del Rey · sendero bajo la luna | Generar |
+| [Campamento de la hoguera](shadow-slave/campamento-hoguera.md) | 3–8, 10 | Noche tranquila · visión de huesos · ataque · carro · tras la masacre (hoguera aún encendida) · visto desde el refugio (incluye el tizón) | Generar (prioridad alta) |
+| [Refugio de roca](shadow-slave/refugio-roca.md) | 10 | La guardia: el Rey ciego visto desde arriba | Generar |
+| [Ladera del derrumbe](shadow-slave/ladera-derrumbe.md) | 9–11 | Escalada · caída de Shifty · vista desde el sendero | Generar |
+| [Sendero de los peregrinos](shadow-slave/sendero-peregrinos.md) | 11–14 | Llegada · Scholar · sendero bajo la luna (campana) | Generar |
 | [Cueva sin fuego](shadow-slave/cueva-sin-fuego.md) | 12–13 | Visión de Sunny / lo que ve Héroe | Generar |
 | [Templo de la cima](shadow-slave/templo-cima.md) | 14 | Exterior, guardián, salón, altar, bendición | Generar (prioridad alta) |
 | [Vacío de la evaluación](shadow-slave/vacio-evaluacion.md) | 15 | Evaluación | Generar |

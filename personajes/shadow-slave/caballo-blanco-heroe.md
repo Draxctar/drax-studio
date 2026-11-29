@@ -1,6 +1,6 @@
 # El caballo blanco de Héroe
 
-Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, solo cap. 2. Criatura de fondo.
+Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–3. Criatura de fondo.
 Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
 
 ---
@@ -12,7 +12,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Hoja de vistas | **Generar** solo si el storyboard lo pone en un plano cercano. Prioridad baja. |
 
 ## 2. En la obra
-- Héroe monta un **caballo blanco** [✓ cap. 2]. Los soldados cuidan a los caballos al acampar [✓ cap. 3]. **No se vuelve a mencionar** después; los supervivientes suben a pie [✓ datos finales §3]. El estudio no lo muestra después del cap. 3.
+- Héroe monta un **caballo blanco** [✓ cap. 2]. Los soldados cuidan a los caballos al acampar [✓ cap. 3]. **No se vuelve a mencionar** después; los supervivientes suben a pie [✓ datos finales §3]. El estudio lo muestra en la subida (cap. 2) y atado junto al campamento (cap. 3); desde el ataque (cap. 4), nunca más [◇].
 
 ## 3. Cuerpo y proporciones
 Caballo de guerra mediano, unos 1,60 m a la cruz [◇]; con Héroe montado, la cabeza de Héroe queda a unos 2,5 m: la misma altura aproximada que el bulto del Rey plegado ("del tamaño de un jinete a caballo", cap. 4) [◇].
@@ -71,7 +71,7 @@ Lo completa sonido-voz.
 
 ## 16. No hacer
 - Caballo de otro color.
-- El caballo después del cap. 3, en el ataque o en la subida [✓ datos finales §3].
+- El caballo desde el ataque (cap. 4) en adelante: Héroe va a pie [✓ datos finales §3].
 - Su muerte dentro de cuadro.
 
 ## 17. Bloques de prompt para Higgsfield

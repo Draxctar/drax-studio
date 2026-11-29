@@ -171,7 +171,7 @@ the deep black shadows around the circles of moonlight thickening and rising fro
 
 **Fase 3 · tentáculos**
 ```
-dozens of black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns, coiling twice around each of the four arms and the legs of a huge hunched furred monster and pulling them in opposite directions, the monster in silhouette breaking apart into black ink, no gore
+dozens of black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns, coiling twice around each of the four arms and the legs of a huge hunched furred monster and pulling them in opposite directions, the monster in silhouette breaking apart into black ink, nothing graphic
 ```
 
 **Hoja de forma**

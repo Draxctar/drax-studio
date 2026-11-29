@@ -351,7 +351,7 @@ Añadir solo desde el cap. 14: `, a short sword buried to the crossguard in the 
 
 **Fase 4 · muerte** (solo en el plano final)
 ```
-the Mountain King seized by tentacles of black shadow with violet edges pulling its four arms and legs in opposite directions, its body breaking apart into black ink silhouettes, no gore
+the Mountain King seized by tentacles of black shadow with violet edges pulling its four arms and legs in opposite directions, its body breaking apart into black ink silhouettes, nothing graphic
 ```
 
 **Objetos**
