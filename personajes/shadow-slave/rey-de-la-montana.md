@@ -352,7 +352,7 @@ the Mountain King: a hunched four-meter-tall monster covered in thick matted dir
 a huge folded mound of dirty snow-covered fur the size of a rider on horseback, crusted with ice, the tip of one long bone claw showing, falling among a shower of rocks and ice
 ```
 
-**Hoja de escala del bulto (REF-67, opcional)** (`REY-F1`; solo se genera si `sunny-rey-BA-P3` v3 vuelve a sacar el bulto más pequeño que «tan alto como un jinete montado» [✓ cap. 4, pág. 18])
+**Hoja de escala del bulto (REF-67, descartada: no se genera)** (la cubre la pose L1-1 de la hoja de poses REF-68; se deja el bloque solo como historial)
 ```
 creature scale sheet, single creature only, a huge folded mound of dirty snow-covered fur crusted with ice, the tip of one long bone claw showing, resting perfectly still on the ground, beside it for scale a flat plain grey silhouette of a rider on horseback exactly as tall as the mound and a flat plain grey silhouette of a standing man reaching to less than half its height, front view and side view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
@@ -409,4 +409,5 @@ creature head detail sheet, single creature only, the Mountain King's head: broa
 | v1 | Hoja de detalle de cabeza (REF-02): `referencias/ref-02-rey-de-la-montana-cabeza-v1.png` | 2026-11-29 | Aprobada, **vigente** (la v3 es la misma imagen) |
 | v3 | Hoja de vistas fase 2 (REF-01) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró): escala de unos 3 alturas humanas, un solo codo, sin joroba. Generar con el bloque corregido de §17 |
 | v5 | Hoja de vistas fase 2 (REF-01): [`ref-01-rey-de-la-montana-f2-v5.png`](referencias/ref-01-rey-de-la-montana-f2-v5.png) | 2026-11-29 | **Aprobada con nota, vigente**: cuatro brazos, los superiores con varias articulaciones ("muchas articulaciones" [✓ cap. 4]), torso encorvado con joroba en el perfil [◇], cinco ojos lechosos, pelaje, gusanos y babas. Mide unas 2,7 alturas humanas en vez de 2,5 [✓ cap. 4: 4 m]: en los planos con Sunny, respetar 2,5 |
-| v1 · prompt | Hoja de escala del bulto, fase 1 (REF-67) | 2026-11-29 | **Opcional, no generada**: solo si `BA-P3` v3 vuelve a fallar en el tamaño del bulto (bloque en §17) |
+| v1 · prompt | Hoja de escala del bulto, fase 1 (REF-67) | 2026-11-29 | **Descartada, no se genera**: el bulto y su escala los cubre la pose L1-1 de la REF-68, con la silueta humana de escala. El ID no se reutiliza |
+| v1 · por generar | Hoja de poses del bloque A, L1 «se despliega y ataca» (REF-68) | 2026-11-29 | **Por generar.** 6 poses (L1-1 a L1-6) de [`poses.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md), con la cámara C1, el formato de «Hoja de poses» de [`produccion/inventario-visual.md`](../../produccion/inventario-visual.md), REF-01 v5 y REF-02 como referencias de imagen y `REY-F1` → `REY-F2`. **Escala:** el bulto (L1-1, L1-2) mide unas 1,4 siluetas (tan alto como un jinete montado [✓ cap. 4, pág. 18]); de pie (L1-4 a L1-6), 2,5 siluetas. Archivo: `ref-68-rey-de-la-montana-poses-ba-v1.png` |

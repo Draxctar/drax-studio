@@ -167,6 +167,22 @@ a larva creature: hulking human-shaped monster, bald head, unevenly swollen musc
 a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense
 ```
 
+**Hoja de poses L4 · metamorfosis sin nada gráfico** (REF-71; va en la línea de la variante segura v2b de `sunny-rey-BA-P9`)
+
+Se lee **solo por el contorno**. Es una silueta negra contra la luna, y en ella cambian la forma y el tamaño, nunca el interior. Reglas:
+- **Contraluz en las cinco poses.** No se ve piel, carne ni el interior de nada. Los gusanos bajo la piel no salen en esta hoja.
+- **Lo que no cambia, para que se reconozca:** la cabeza calva, la túnica gris raída (puesta en las cinco poses: nunca desnudo) y los grilletes con la cadena, que sale siempre hacia el mismo lado. Es lo que une al corpulento con la larva.
+- **Lo que cambia, por pasos:**
+  - L4-1: un bulto tendido, quieto.
+  - L4-2: la espalda arqueada.
+  - L4-3: las púas asoman en la línea de la espalda como formas oscuras, y las manos se alargan en garras.
+  - L4-4: la cabeza, **de perfil y en silueta**, se abre en una forma dentada; solo se intuyen los colmillos en el borde, sin boca abierta hacia cámara.
+  - L4-5: medio incorporado, cabeza ladeada.
+  - El tamaño crece un poco en cada pose, contra la silueta humana de escala.
+- **Nada se rompe en cuadro.** Las púas y las garras «crecen» o «se alargan», nunca «revientan» ni «desgarran». Sin líquidos, sin manchas, sin heridas, sin restos.
+- **Palabras que no van en el prompt:** corpse, flesh, tearing, ripping, bursting, splitting skin, blood, gore, wound, rotting. **Sí van:** `a fallen figure`, `changing shape in silhouette`, `becoming a humanoid larval creature, unsettling but not graphic`, `bone spikes rising as clear dark shapes`, `nothing graphic`.
+- **Si el filtro bloquea L4-4:** se genera la hoja sin esa pose (4 poses) y el storyboard y el editor deciden si el clip va de L4-3 a L4-5. La boca solo se ve en el clip de P9, en silueta.
+
 **Hoja de vistas**
 ```
 creature turnaround sheet, single creature only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
@@ -182,3 +198,4 @@ creature turnaround sheet, single creature only, [descripción completa fase 1],
 | v1 | Hoja de vistas (REF-15) | 2026-11-29 | **Rehacer**: la piel sale malva o lavanda (el violeta es solo de las sombras; la larva es gris cadavérico `#8E8A80`) y las garras no son negras. Cuerpo, púas, boca vertical, gusanos, grilletes y túnica están bien: usarla como referencia de forma. El bloque de §17 ya está corregido |
 | v3 | Hoja de vistas (REF-15) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró), con la piel malva y las garras sin negro. Generar con el bloque de §17 (`ash-grey skin`) |
 | v5 | Hoja de vistas (REF-15): [`ref-15-larva-rey-montana-v5.png`](referencias/ref-15-larva-rey-montana-v5.png) | 2026-11-29 | **Aprobada con nota, vigente**: piel gris sin malva, garras negras, púas, boca vertical, gusanos, grilletes y túnica reventada [✓ cap. 4]. La piel tira a caqui: en color, llevarla hacia `#8E8A80` para que no se confunda con el oliva del Imperio |
+| v1 · por generar | Hoja de poses del bloque A, L4 «el cadáver se vuelve larva» (REF-71) | 2026-11-29 | **Por generar, la última del bloque** (es la de más riesgo con el filtro). 5 poses (L4-1 a L4-5) de [`poses.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md), con la cámara C2, en picado y a contraluz de luna, con el formato de «Hoja de poses» de [`produccion/inventario-visual.md`](../../produccion/inventario-visual.md). Poses 1–2: `CORPULENTO-F1` (REF-36); poses 3–5: `LARVA-F1` (REF-15). Cómo tiene que leerse: ver «Hoja de poses L4 · metamorfosis sin nada gráfico» en §17. Archivo: `ref-71-larva-rey-montana-poses-ba-v1.png` |

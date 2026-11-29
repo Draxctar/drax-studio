@@ -53,7 +53,7 @@ No hay poses aprobadas en ninguna ficha de `personajes/shadow-slave/`; solo hay 
 
 - **Personaje y ficha:** Sunny, REF-03 (SUNNY-F1) con grilletes y cadena REF-17. El corpulento (REF-36 v5) sale en la hoja solo como bulto en sombra al que va enganchada la cadena; no es el personaje de la hoja.
 - **Ángulo de la hoja:** C1, cámara baja (a la altura de la cadera), cuerpo entero. Vale para P6 (contrapicado suave) y P7 (normal) sin cambiar de cámara.
-- **Movimiento en el eje:** Sunny a la derecha del corpulento; el salto va hacia la derecha del encuadre y un poco hacia cámara. La cadena corta sale de su grillete hacia la izquierda, hacia el corpulento. Pies fuera de cuadro o tapados por la nieve y la sombra en todas las poses.
+- **Movimiento en el eje:** Sunny a la derecha del corpulento; el salto va hacia la derecha del encuadre y un poco hacia cámara. La cadena corta sale de su grillete hacia la izquierda, hacia el corpulento. En la hoja (REF-69), los pies de Sunny van envueltos en trapos, como en REF-03, en todas las poses; en el fotograma final quedan fuera de cuadro o tapados por la nieve y la sombra [◇, propuesta del director de arte].
 
 | Pose | Lo que dice el cuerpo | Marca |
 |---|---|---|

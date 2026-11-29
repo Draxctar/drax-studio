@@ -21,7 +21,7 @@ Las cantidades de abajo son un **máximo**, no un mínimo. Cada lámina o foto q
 |---|---|---|
 | Lámina de vistas: cuerpo en 4 vistas (frente, 3/4, perfil y espalda) | 1 por **fase de vestuario** | Siempre, para todo personaje con nombre o que se vea en un plano medio o más cerca. Va antes del primer plano en que salga esa fase |
 | Lámina de cara: expresiones | 1, con unas 6 expresiones de frente | Solo para los principales con primeros planos de cara en el guion. Los **3 ángulos** solo se añaden si algún primer plano va de perfil o en 3/4 |
-| Lámina de poses típicas | 1, con 4 poses | Solo si la coreografía repite una postura propia del personaje (una guardia, un gesto de poder) en 3 planos o más |
+| Hoja de poses de una acción | 1 por acción, con 4 a 6 poses | En el **fotograma compuesto** (ver «Hoja de poses»), una por cada acción que el director de acción defina en el bloque. Sustituye a la antigua lámina de 4 poses típicas |
 | Lámina de detalle | 1 (cabeza, mano, arma natural) | Solo si hay un primer plano de esa parte y la lámina de vistas no la resuelve a ese tamaño |
 | Lámina de escala | 1, con una silueta humana al lado | Solo para criaturas o personajes cuyo tamaño da la novela y que comparten plano con humanos |
 | Secundario menor | 1 lámina con cuerpo y cara | Siempre que tenga un papel en un plano. Un grupo de figuras de fondo (prisioneros, soldados) lleva una sola hoja de grupo con 3 a 5 figuras |
@@ -55,8 +55,37 @@ Las cantidades de abajo son un **máximo**, no un mínimo. Cada lámina o foto q
 ### 5. Escena y plano
 | Qué | Cantidad | Cuándo aplica |
 |---|---|---|
-| Boceto por plano real | 1 | Es la **fila del storyboard** (encuadre, ángulo, eje y luz) más la imagen v1 del plano. No se dibuja un boceto aparte |
+| Boceto por plano real | 1 | Es la **fila del storyboard** (encuadre, ángulo, eje y luz) más la tabla «qué pose usa cada plano» del director de acción. No se dibuja un boceto aparte |
+| Fotograma final | 1 por plano | Junta **tres referencias**: la ficha del personaje (lámina de vistas), la pose recortada de su hoja de poses y el fondo vacío de la cámara (ver «Hoja de poses») |
 | Luz, ambiente y composición | 0 aparte | Los resuelven la biblia visual (luz por acto) y la tabla de luz de la ficha del escenario. Una foto de luz solo hace falta si un acto tiene una luz que ninguna REF resuelve |
+
+## Hoja de poses (fotograma compuesto)
+**Método de Luis (29 nov 2026).** Ya no se generan escenas con los personajes dentro. Se generan por separado:
+1. los **entornos vacíos**, uno por posición de cámara (fondo sin gente);
+2. las **fichas de personaje** (las láminas de vistas que ya hay);
+3. las **hojas de poses**.
+
+Cada fotograma final junta tres referencias: **ficha + pose recortada + fondo**. Las acciones y sus poses las define el director de acción (en `piloto-<bloque>/poses.md` o en la coreografía). El director de arte da los ID y fija el formato.
+
+**ID.** Cada hoja es una lámina más: lleva su `REF-NN` de la numeración de la obra y una fila en la ficha del personaje principal de la hoja (y en la del otro, si sale uno). Las poses se citan como `REF-NN · L1-3` (hoja y pose del director de acción). Archivo: `ref-NN-<personaje>-poses-<bloque>-vN.png`, en la carpeta `referencias/` de la ficha.
+
+**Formato visual (obligatorio en todas las hojas):**
+| Regla | Qué quiere decir |
+|---|---|
+| Fondo neutro sin escenario | Gris plano y liso. Sin suelo dibujado, sin nieve, sin cielo y sin objetos del lugar, salvo los que lleva el personaje (cadena, grilletes). Sin sombras proyectadas, para que la pose se recorte limpia |
+| Mismo ángulo en todas las poses | La cámara de la hoja (C1, C2 o C3 del escenario: altura, picado o contrapicado, distancia) es la misma de la primera a la última pose. Nada de cambiar de plano ni de lado |
+| Luz de la cámara de destino | La luz es la del fondo donde se va a pegar la pose, y es la misma en toda la hoja. Por ejemplo, en C1, la hoguera de frente y desde abajo; en C2, contraluz de luna. Así el recorte encaja sin repintar |
+| Poses separadas | En fila, de izquierda a derecha y en el orden de la acción, con aire entre una y otra. **Ninguna pose toca ni tapa a otra**, y ninguna se sale del cuadro. Si una pose tiene dos figuras (por ejemplo, Sunny y el corpulento), las dos forman una sola unidad: pueden tocarse entre sí, pero no con otra unidad |
+| Sin texto | Sin números, rótulos, flechas, rejillas ni marcas de agua. El número de cada pose está en la ficha, no en la imagen |
+| Vestuario igual que la ficha | La fase de vestuario de la lámina de vistas aprobada (pelo, ropa, grilletes, cadena, estado), idéntica en todas las poses |
+| Escala marcada | Una **silueta humana gris y plana**, de pie y de frente, de 1,75 m, en el borde izquierdo, a la misma altura de suelo que las poses y sin tocarlas. Con ella se comprueban la altura de cada pose y la proporción con el fondo |
+| Formato | 16:9, PNG suelto a resolución completa, sin recortar |
+| Filtro | Las mismas reglas que todas las láminas: todos vestidos, sin pies descalzos, sin sangre ni gore, y las muertes y metamorfosis en silueta |
+
+**Bloque de formato** (va al final del prompt de cada hoja, antes del estilo común):
+```
+pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows
+```
 
 ## Cómo se pide una lámina nueva
 1. Comprobar que no existe (paso 1 de «Cómo trabajamos»).

@@ -1,27 +1,59 @@
 # Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v12 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v13 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v13: método de Luis en el bloque A (entornos, personajes y poses por separado; cada fotograma junta ficha + pose recortada + fondo); hojas de poses REF-68 a REF-71 en la Parte 1, por generar, con el bloque de formato de `produccion/inventario-visual.md` y las poses de `piloto-bloque-a/poses.md`; REF-67 descartada; orden de generación del inventario v3 (REF-65, REF-66, REF-68 a REF-71 y después los 9 fotogramas); `BA-P1` a `BA-P10`, menos `BA-P4` v1 (aprobada), reescritos en composición, con las imágenes numeradas, la pose del fotograma inicial y la del final en los de video, y la versión anterior conservada debajo de cada plano. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
 ## Orden de generación del bloque A
 
-1. **Primero, los dos fondos nuevos del bloque A**, sin gente, cada uno con **REF-12 v2** (`ref-12-campamento-hoguera-v2.png`) adjunta como referencia de imagen. Sus prompts están en la Parte 1, grupo «6 · Campamento y carro», copiados tal cual de `escenarios/shadow-slave/campamento-hoguera.md` §9:
-   - **REF-65** · fondo C1, desde la hoguera hacia la pared: lo adjuntan `BA-P1` y `BA-P3` a `BA-P8`.
-   - **REF-66** · fondo C2, contraplano hacia el abismo: lo adjuntan `BA-P9` y `BA-P10`.
-2. **Después, los planos**, en el orden de «Bloque A: rehacer» (abajo), cada uno con el fondo que le toca según la columna Escenario del storyboard: C1 = REF-65, C2 = REF-66 y C3 = REF-12 v2 (`BA-P2`). No generes un plano C1 o C2 hasta que su fondo esté aprobado.
-3. **Opcional:** REF-67 (hoja de escala del bulto, Parte 1, grupo «1 · Rey de la Montaña»), solo si `BA-P3` v3 vuelve a sacar el bulto más pequeño que un jinete montado.
+Método de Luis (`produccion/inventario-visual.md`, «Hoja de poses»; `piloto-bloque-a/inventario.md` v3): los entornos, los personajes y las poses se generan por separado, y cada fotograma junta tres referencias, **ficha + pose recortada + fondo vacío**. Cada lámina pasa por el supervisor sobre su PNG antes de generar la siguiente.
 
-## Bloque A: rehacer
+| # | Lámina | Adjuntar como referencia de imagen | Prompt |
+|---|---|---|---|
+| 1 | **REF-65** · fondo C1, desde la hoguera hacia la pared (`BA-P1`, `BA-P3` a `BA-P8`) | REF-12 v2 | Parte 1, grupo 6 |
+| 2 | **REF-66** · fondo C2, contraplano hacia el abismo (`BA-P9`, `BA-P10`) | REF-12 v2 | Parte 1, grupo 6 |
+| 3 | **REF-68** · hoja de poses L1, el Rey se despliega y ataca (6 poses) | REF-01 v5 y REF-02 | Parte 1, grupo 1 |
+| 4 | **REF-69** · hoja de poses L2, Sunny encadenado al corpulento (5 poses; los pies de Sunny con trapos, como en REF-03) | REF-03, REF-36 y REF-17 | Parte 1, grupo 2 |
+| 5 | **REF-70** · hoja de poses L3, Sunny bajo la lluvia de rocas (4 poses) | REF-03 y REF-17 | Parte 1, grupo 2 |
+| 6 | **REF-71** · hoja de poses L4, el cadáver se vuelve larva (5 poses; la última, por el riesgo con el filtro; tiene variante de 4 poses) | REF-36 y REF-15 v5 | Parte 1, grupo 8 |
+| 7 | **Los 9 fotogramas**, abajo: `BA-P1`, `BA-P2`, `BA-P3`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P9` y `BA-P10`. **`BA-P4` v1 ya está aprobada** y no se rehace | Las que dice cada plano, numeradas (image 1, image 2…) | Abajo |
 
-Revisión 2 · piloto del supervisor de calidad (`revisiones.md`), sobre los PNG sueltos de Luis. **Rehacer con los prompts nuevos:** `BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2. **Aprobadas:** `BA-P4` v1 y la hoja REF-12 v2 (con nota). **Sin entregar todavía:** `BA-P7`, `BA-P8` y `BA-P10` (v2 o su variante segura v2b), abajo. Todos siguen el eje nuevo del storyboard: la cámara mira desde la hoguera hacia la pared de roca y Sunny va siempre a la derecha del corpulento; el Rey cae y se despliega al pie de la pared. **Luz del storyboard (v12):** en C1, la hoguera de frente contra la roca negra y la luna detrás de la cámara, fuera de cuadro, con solo un filo frío; en C2, contraluz de luna desde el abismo.
+**REF-67** (hoja de escala del bulto) queda **descartada**: la cubre la pose L1-1 de REF-68, con la silueta humana de escala. Su ID no se reutiliza.
 
-**Entrega:** cada plano suelto, en PNG, a resolución completa, sin rótulos ni recortes, con el nombre de la versión nueva que dice cada plano (`sunny-rey-BA-P1-v3.png`, `sunny-rey-BA-P2-v2.png`…); si sale la variante segura, con la `b` (`sunny-rey-BA-P6-v3b.png`). Las revisiones se hacen sobre estos PNG, nunca sobre una hoja de contacto.
+**Recorte de las poses:** de la hoja aprobada se recorta solo la pose que dice cada plano (`REF-NN · Lx-y`, la tabla «Qué pose usa cada plano» de `poses.md`) y se adjunta como imagen suelta. En los planos de video, el fotograma inicial y el final llevan las mismas imágenes y cambian solo la pose.
 
-### Rehacer · N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
+## Bloque A: fotogramas en composición (v13)
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+Cada prompt empieza por «Generate a single image, not a grid or sheet.», numera las imágenes que se adjuntan (fichas, poses recortadas y fondo, en ese orden), pide mantener el vestuario, la escala y la dirección del movimiento según el eje, y lleva la luz del storyboard: en C1, la hoguera de frente contra la roca y la luna detrás de la cámara; en C2, contraluz de luna desde el abismo; en C3, azul de luna y naranja revuelto. Debajo de cada uno se conserva, plegada, la versión anterior (escena completa).
+
+**Entrega:** cada fotograma suelto, en PNG, a resolución completa, sin rótulos ni recortes, con el nombre que dice cada plano (`sunny-rey-BA-P1-v4.png`…); los fotogramas finales de los clips, con `-final` (`sunny-rey-BA-P9-v3-final.png`).
+
+### Fotograma · N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P1-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (4 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 3** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 4** · ficha: REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - **image 5** · pose recortada **REF-69 · L2-1**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `PRISIONEROS-F1`, `SOLDADOS-F1 · a pie, en el campamento`.
+- **Narración / diálogo (storyboard):** N6.
+- **Duración:** 5 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the character sheet of the burly man (REF-36); image 3 is the group sheet of the chained prisoners (REF-38); image 4 is the group sheet of the imperial soldiers (REF-37); image 5 is the cropped pose REF-69 · L2-1 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 5, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the prisoners of image 3 pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers of image 4 on foot walking among the prisoners handing out water. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, short swords at the hip, standing on foot and holding wooden spears with iron leaf-shaped heads, dismounted. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny short and slight next to the huge burly man, the prisoners and soldiers at the same human scale; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man, the chain running from Sunny to the left toward him. Light and color: calm bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. No riders and no horses in the camp. Sunny's feet out of frame. Every prisoner is linked by the long iron chain. Only one young man with messy black hair in the scene: Sunny; the other prisoners are older, grey-haired, bearded or hooded. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P1-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (5 de 6 aprobadas):
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -38,9 +70,40 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 **Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.
 
-### Rehacer · N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
+  - **image 4** · fondo: REF-12 (Campamento de la hoguera): **aprobada** con nota → `ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)`.
+- **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
+- **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-70 · L3-1 of Sunny; image 4 is the empty camp REF-12 v2 (camera C3: from the end of the paved road, along the stone platform). Medium shot, low angle: Sunny in the pose of image 3, standing rigid and looking up at the sky, as a shower of rocks and ice crashes down on the camp; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Effects: debris breaking into angular cube-shaped chunks of ice and rock. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny at human scale among the prisoners, the chunks of ice and rock up to the size of a torso; keep the direction of movement along the axis: camera along the stone platform; Sunny steps back toward the far end of the frame, the long chain from his shackles running out of the side of the frame toward the burly man. Light and color: moon blue and churning orange firelight. Sunny's feet out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P2-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-70 · L3-3 of Sunny; image 4 is the empty camp REF-12 v2 (camera C3: from the end of the paved road, along the stone platform). Medium shot, low angle: Sunny in the pose of image 3, one step back, covering his face with his forearm as a chunk of ice the size of a torso shatters in front of him; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Effects: debris breaking into angular cube-shaped chunks of ice and rock. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny at human scale among the prisoners, the chunks of ice and rock up to the size of a torso; keep the direction of movement along the axis: camera along the stone platform; Sunny steps back toward the far end of the frame, the long chain from his shackles running out of the side of the frame toward the burly man. Light and color: moon blue and churning orange firelight. Sunny's feet out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** con nota → `ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)`.
@@ -60,13 +123,34 @@ Medium shot, low angle: a shower of rocks and ice crashing down on the camp, cha
 Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. Keep character designs identical to the reference image.
 ```
 
-### Rehacer · N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P3-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-68 · L1-1**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 4** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `REY-F1`, `PRISIONEROS-F1`. En `REY-F1` se quita «falling among a shower of rocks and ice»: la pose es un bulto quieto.
+- **Duración:** 3 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-1 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle, single still frame: the folded mound of image 3, resting motionless at the foot of the rock wall under the overhanging ledge, in the strip of open snow between the wall and the outer edge of the circle of chained prisoners, the bonfire and the cart to one side; the prisoners of image 2 frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound; the body fully folded, no unfolding or standing pose. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: a huge folded mound of dirty snow-covered fur the size of a rider on horseback, crusted with ice, the tip of one long bone claw showing; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: the mound as tall as a rider on horseback, about one and a half times the height of the prisoners; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the mound fills the foot of the wall, the rock wall fills the background. Light and color: churned bonfire light from the front and from below against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow, smoke. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P3-v3.png` (o `sunny-rey-BA-P3-v3b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (2 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `REY-F1`, `PRISIONEROS-F1`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Duración:** 3 s.
@@ -83,13 +167,44 @@ Wide shot, low angle, single still frame: a huge folded mound of dirty snow-cove
 
 **Movimiento en edición:** Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).
 
-### Rehacer · N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P5-v3.png` y el fotograma final `sunny-rey-BA-P5-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-68 · L1-3**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 4** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Poses (`poses.md`):** fotograma inicial **REF-68 · L1-3**; fotograma final **REF-68 · L1-4** (mismas imágenes, cambiando solo la pose).
+- **Clip:** En el clip C02 (con `BA-P4`) el fotograma inicial es la imagen de `BA-P4` v1 (L1-2) y el final, este fotograma final (L1-4).
+- **Bloques copiados:** fases `REY-F2`, `PRISIONEROS-F1`.
+- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-3 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, half unfolded, the long limbs opening, snow sliding off the fur, the torso still folded; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: standing, the monster is about two and a half times the height of the prisoners near it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the monster rises vertically from the foot of the wall. Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P5-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-4 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, standing at full height, hunched on short thick legs, the long arms hanging, blotting out the rock and the night sky; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: standing, the monster is about two and a half times the height of the prisoners near it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the monster rises vertically from the foot of the wall. Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it blots out the night sky. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P5-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (2 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `PRISIONEROS-F1`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
@@ -104,16 +219,44 @@ Wide shot, low angle: at the foot of the rock wall, the mound unfolds into the f
 The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it blots out the night sky. Keep character designs identical to the reference image.
 ```
 
-### Rehacer · N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P6-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · pose recortada **REF-68 · L1-5**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 3** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 4** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 5** · pose recortada **REF-69 · L2-2**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Clip:** Fotograma inicial del clip C03 (con `BA-P7`); el final del clip es la imagen de `BA-P7` (L1-6 + L2-3).
+- **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the cropped pose REF-68 · L1-5 of the Mountain King; image 3 is the character sheet of Sunny (REF-03); image 4 is the character sheet of the burly man (REF-36); image 5 is the cropped pose REF-69 · L2-2 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Medium shot framed from the knees up, low angle: in the background the Mountain King in the pose of image 2, at the foot of the rock wall, one long many-jointed arm raised high above its head, the long bone claw held up at the upper left in silhouette against the night sky, the blow not yet falling; in the foreground Sunny and the burly man in the pose of image 5, Sunny crouched with his head raised toward the monster, his weight on his right leg, about to jump, the burly man beside him; their feet out of frame. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster two and a half times the height of Sunny and the burly man; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man; the claw will come down diagonally from the upper left toward the burly man, and Sunny will jump to the right and toward the camera. Light and color: bonfire light from the front and from below, the black rock wall behind, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. The stains along the tear of the burly man's tunic almost black, no red. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P6-v3.png` (o `sunny-rey-BA-P6-v3b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (4 de 5 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `REY-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -133,51 +276,45 @@ Medium shot framed from the knees up, low angle: the Mountain King towering over
 The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. Keep character designs identical to the reference image.
 ```
 
-### Rehacer · N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2, opcional: solo si se regenera) · revisor supervisor-calidad · estado pendiente.
-- **Archivo que entrega Luis:** `sunny-rey-BA-P9-v2.png` (o `sunny-rey-BA-P9-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (1 de 2 aprobadas):
-  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
-- **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
+### Fotograma · N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P7-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
+- **Imágenes que adjuntar, en este orden** (3 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 3** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 4** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 5** · pose recortada **REF-69 · L2-3**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Clip:** Fotograma final del clip C03: el cuadro de contacto. El inicio del clip es la imagen de `BA-P6` (L1-5 + L2-2).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`; efectos `FX-02` (Smear), `FX-10` (Sacudida de cámara), `FX-01` (Impact frame) **en edición, no va en el prompt**.
+- **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
-- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+- **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
-**Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
+**Imagen · v3**
 ```
-Medium shot, high angle looking down: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit. Characters: a larva creature: hulking human-shaped monster, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, no hair. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
-```
-
-**Imagen · variante segura v2b** (archivo `sunny-rey-BA-P9-v2b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.
-```
-Medium shot, high angle looking down: a fallen figure in a ragged tunic rising in silhouette against the firelight, becoming a humanoid larval creature, unsettling but not graphic, a crest of bone spikes and long claws as clear dark shapes, always backlit. Characters: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, no hair. Action: a dark figure in a ragged tunic slowly changing shape in silhouette against a campfire, a crest of bone spikes rising along the spine, becoming a humanoid larval creature, nothing graphic. Set: a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the cropped pose REF-68 · L1-6 of the Mountain King; image 3 is the character sheet of Sunny (REF-03); image 4 is the character sheet of the burly man (REF-36); image 5 is the cropped pose REF-69 · L2-3 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Medium shot, eye level, framed from the waist up, full color: Sunny and the burly man in the pose of image 5, Sunny in mid-air thrown sideways to the right, pulling the chain with both hands, the burly man as a dark silhouette crossing between him and the monster; behind them the Mountain King in the pose of image 2, its long bone claw in silhouette already swept down past the burly man, the torso turned with the swing; a burst of snow powder hides the moment, the claw never touching anyone in frame. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Effects: smear frames, stretched motion blur shapes along the swing; camera shake in the direction of the hit. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster two and a half times the height of Sunny and the burly man; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the claw sweeps diagonally from the upper left down to the right; Sunny on the right of the burly man, jumping to the right and toward the camera. Light and color: full color, churned orange bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
 ```
-The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
+Sunny dives sideways, the claw falls in a single frame with a smear, full color throughout, the burly man's figure in dark silhouette at the moment of the hit; camera shake in the direction of the hit. Keep character designs identical to the reference image.
 ```
 
-**Imagen a video · variante segura v2b** (con la imagen v2b)
-```
-The dark figure stirs and slowly grows larger in silhouette, a crest of bone spikes rises along the spine, the long claws take shape; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
-```
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
 
-### Pendientes de entrega (no cambian de versión)
 
-`BA-P7` y `BA-P8` llevan ahora la frase del eje en su v2 y su v2b. `BA-P10` es el contraplano de Sunny y no cambia.
-
-### Entregar · N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
-
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P7-v2.png` (o `sunny-rey-BA-P7-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
 - **Referencias que adjuntar** (4 de 5 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `SUNNY-G06`, `REY-G01`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -203,12 +340,36 @@ Sunny dives sideways, the claw falls in a single frame with a smear, full color 
 Sunny dives sideways, a long bone claw in silhouette sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the chain jerks taut; full color throughout; camera shake in the direction of the blow. Keep character designs identical to the reference image.
 ```
 
-### Entregar · N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P8-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (4 de 7 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 3** · pose recortada **REF-69 · L2-5**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 4** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 5** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 6** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 7** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`, `PRISIONEROS-F1`.
+- **Duración:** 4 s.
+
+**Imagen · v3**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the character sheet of the burly man (REF-36); image 3 is the cropped pose REF-69 · L2-5 of Sunny chained to the burly man; image 4 is the character sheet of the Mountain King (REF-01); image 5 is the cropped pose REF-68 · L1-6 of the Mountain King; image 6 is the group sheet of the chained prisoners (REF-38); image 7 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, eye level, static: the camp in chaos after the attack; in the foreground Sunny and the burly man in the pose of image 3, Sunny on the ground on his elbows, chained, dragging himself to the right, about one and a half meters away from the burly man lying motionless, face down, in deep shadow on his left, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow; in the background the Mountain King in the pose of image 5, small against the black rock at the foot of the wall, among the fleeing prisoners of image 6. Place everything into the empty background of image 7, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, lying motionless, face down, seen as a dark shape in shadow; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster in the background still two and a half times the height of the prisoners around it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man's body, the monster at the foot of the wall. Light and color: churned bonfire light lighting the monster from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled, with no red anywhere. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P8-v2.png` (o `sunny-rey-BA-P8-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (4 de 5 aprobadas):
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -228,15 +389,101 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
 
 **Movimiento en edición:** Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.
 
-### Entregar · N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
+</details>
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+### Fotograma · N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P9-v3.png` y el fotograma final `sunny-rey-BA-P9-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 2** · ficha: REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - **image 3** · pose recortada **REF-71 · L4-1**: REF-71 (Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-36 y REF-15 v5 como referencia de imagen).
+  - **image 4** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Poses (`poses.md`):** fotograma inicial **REF-71 · L4-1**; fotograma final **REF-71 · L4-5** (mismas imágenes, cambiando solo la pose).
+- **Bloques copiados:** fases `CORPULENTO-F1`, `LARVA-F1`. En el fotograma final, `LARVA-F1` va con el bloque de la variante segura y el corpulento sin manchas, según §17 de la ficha de la larva.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the burly man (REF-36); image 2 is the character sheet of the larva (REF-15); image 3 is the cropped pose REF-71 · L4-1 of the fallen figure; image 4 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Medium shot, high angle looking down: a fallen figure in the pose of image 3, lying still face down as a dark silhouette on the trampled snow on the right of the frame, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, lying still, face down. Keep each character's outfit exactly as in their character sheet; keep the scale: the figure at the size of the burly man, slightly larger once half risen; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; the figure on the right of the frame, Sunny out of frame on the left; it rises slowly and vertically. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. The bald head, the ragged grey tunic and the iron shackles with the chain stay the same from the first frame to the last. No liquids, no marks. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P9-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the burly man (REF-36); image 2 is the character sheet of the larva (REF-15); image 3 is the cropped pose REF-71 · L4-5 of the fallen figure; image 4 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Medium shot, high angle looking down: the same figure in the pose of image 3, half risen, slow and dazed, head tilted, as a dark silhouette on the right of the frame, becoming a humanoid larval creature, unsettling but not graphic, bone spikes rising along the spine as clear dark shapes, long claws as clear dark shapes, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Keep each character's outfit exactly as in their character sheet; keep the scale: the figure at the size of the burly man, slightly larger once half risen; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; the figure on the right of the frame, Sunny out of frame on the left; it rises slowly and vertically. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. The bald head, the ragged grey tunic and the iron shackles with the chain stay the same from the first frame to the last. No liquids, no marks. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The fallen figure stirs in silhouette, its back arches, a crest of bone spikes rises along the spine as clear dark shapes, the hands lengthen into claws, and it slowly half rises, head tilted, nothing graphic; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
+- **Archivo que entrega Luis:** `sunny-rey-BA-P9-v2.png` (o `sunny-rey-BA-P9-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Referencias que adjuntar** (1 de 2 aprobadas):
+  - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+
+**Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
+```
+Medium shot, high angle looking down: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit. Characters: a larva creature: hulking human-shaped monster, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, no hair. Action: the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic. Set: a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · variante segura v2b** (archivo `sunny-rey-BA-P9-v2b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.
+```
+Medium shot, high angle looking down: a fallen figure in a ragged tunic rising in silhouette against the firelight, becoming a humanoid larval creature, unsettling but not graphic, a crest of bone spikes and long claws as clear dark shapes, always backlit. Characters: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, no hair. Action: a dark figure in a ragged tunic slowly changing shape in silhouette against a campfire, a crest of bone spikes rising along the spine, becoming a humanoid larval creature, nothing graphic. Set: a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
+```
+
+**Imagen a video · variante segura v2b** (con la imagen v2b)
+```
+The dark figure stirs and slowly grows larger in silhouette, a crest of bone spikes rises along the spine, the long claws take shape; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
+```
+
+</details>
+
+### Fotograma · N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
+
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P10-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 5 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - **image 3** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 4** · pose recortada **REF-68 · L1-4**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 5** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`.
+- **Narración / diálogo (storyboard):** N7.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 5 s.
+
+**Imagen · v3**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the expression sheet of Sunny (use the cold calculating expression) (REF-20); image 3 is the character sheet of the Mountain King (REF-01); image 4 is the cropped pose REF-68 · L1-4 of the Mountain King; image 5 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying something just out of frame to the right; far in the background, out of focus, the Mountain King in the pose of image 4 as a dark silhouette wrecking the far end of the stone platform. Place everything into the empty background of image 5, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster small in the far background but clearly huge against the bonfire; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; Sunny on the left of the frame, on the left of the burly man's body out of frame. Light and color: orange bonfire light on his face, cold moon backlight from the abyss behind him. The snow behind him clean, white and trampled, with no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with long bone claws. No tents in the camp. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Empuje lento de 100 % a 112 % en 5 s.
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P10-v2.png` (o `sunny-rey-BA-P10-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (3 de 4 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N7.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -254,9 +501,11 @@ Close-up, eye level: Sunny not frozen, coldly studying something just out of fra
 
 **Movimiento en edición:** Empuje lento de 100 % a 112 % en 5 s.
 
+</details>
+
 ## Estado de las hojas
 
-**64 de 67 aprobadas**, **2 por generar** (REF-65, REF-66, con REF-12 v2 como referencia de imagen), **1 opcional** (REF-67) y **0 por rehacer**. Las notas de las que van «con nota» están en cada ficha.
+**64 de 70 aprobadas**, **6 por generar** (REF-65, REF-66, REF-68, REF-69, REF-70, REF-71; cada una dice qué referencia de imagen lleva) y la REF-67 descartada. Las notas de las que van «con nota» están en cada ficha.
 
 ### Aprobadas (64) · adjuntar este archivo, no volver a generar
 
@@ -341,7 +590,7 @@ Planos con todas sus hojas ya aprobadas: **143** de 152 que llevan hojas.
 
 Planos [VIDEO]: `BL-P5`, `BA-P2`, `BA-P4`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P9`, `BB-P1`, `BB-P2`, `BB-P3`, `BB-P4`, `BB-P5`, `BC-P1`, `BC-P2`, `BC-P3`, `BC-P4`, `BC-P5`, `BC-P7`, `BC-P8`, `BC-P9`, `BD-P1`, `BD-P2`, `BD-P3`, `BD-P5`, `BD-P6`, `BE-P1`, `BE-P2`, `BE-P3`, `BE-P4`, `BE-P5`, `BE-P6`, `BE-P7`, `BE-P8`, `BE-P9`, `BE-P10`, `BE-P11`, `BE-P12`, `BF-P1`, `BF-P2`, `BF-P3`, `BF-P4`, `BF-P6`, `BF-P7`, `BF-P8`, `BF-P9`, `BR-P5`, `BR-P6`, `BG-P3`, `BG-P5`, `BG-P6`, `BG-P10`, `BG-P11`, `BH-P3`, `BH-P4`, `BI-P9`, `BI-P11`, `BI-P12`, `BJ-P2`, `BJ-P5`, `BJ-P6`, `BJ-P9`, `BJ-P14`, `BK-P3`, `BK-P8`, `BK-P9`, `BK-P12`, `BK-P13`, `BK-P14`.
 
-Hojas de referencia: **67** (`REF-01` a `REF-67`), en el orden de prioridad del director de arte.
+Hojas de referencia: **70** (`REF-01` a `REF-71`; la `REF-67` está descartada y su ID no se reutiliza), en el orden de prioridad del director de arte.
 
 ## Cómo están hechos
 
@@ -353,6 +602,7 @@ Hojas de referencia: **67** (`REF-01` a `REF-67`), en el orden de prioridad del 
   3. Algunos bloques «Objetos» juntan dos objetos separados por `;`: el plano copia solo la parte que sale en cuadro (por ejemplo, la espada de Héroe sin la lanza).
   4. Las variantes que las fichas mandan añadir se añaden con su texto exacto: `SUNNY-F3` + espada (caps. 8–9), `HEROE-F1` + lanza (solo caps. 2–3), `REY-F2` + lazo y quemadura (desde el lazo), `REY-F3` + espada en la muñeca (cap. 14), `SOLDADOS-F1` se copia entero en uno de sus dos bloques: «a pie, en el campamento» (desde que acampan, cap. 3) o «a caballo» (la subida, cap. 2).
   5. En los planos v2 del bloque A se aplican tal cual los cambios del supervisor de calidad (`revisiones.md`, «Prompts corregidos»).
+  6. Bloque A en composición (v13): los fotogramas no copian el bloque del escenario (el fondo es la imagen adjunta); en `REY-F1` se quita «falling among a shower of rocks and ice» porque la pose es un bulto quieto; en REF-71 y en el final de `BA-P9`, `LARVA-F1` va con el bloque de la variante segura y el corpulento sin manchas, como manda §17 de la ficha de la larva.
 - **Estilo fijo al final de cada prompt:** `dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9`.
 - **FX-01 (impact frame):** en los 8 planos que lo llevan (`BA-P7`, `BB-P4`, `BC-P4`, `BE-P11`, `BF-P6`, `BI-P12`, `BJ-P14` y `BK-P14`) la imagen y el video van **en color**; el fragmento del FX-01 no entra en el prompt. El blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **Variantes seguras (v2b, v1b):** en los planos marcados «Posible rechazo del filtro (2026-11-29)» el prompt vigente no se toca; debajo va la variante segura, que cuenta lo mismo con violencia fantástica sugerida: el golpe se intuye por el polvo de nieve, el movimiento y la reacción, las garras y los colmillos van como silueta y nunca tocan a nadie en cuadro, y la larva es «a humanoid larval creature, unsettling but not graphic». Se prueba primero el vigente; si Higgsfield lo bloquea, la variante, que se guarda con la letra `b` (`sunny-rey-BA-P7-v2b.png`).
@@ -366,6 +616,9 @@ Hojas de referencia: **67** (`REF-01` a `REF-67`), en el orden de prioridad del 
 - **Director de arte:** subir `ref-12-campamento-hoguera-v2.png` a `escenarios/shadow-slave/referencias/` y anotar la v2 como aprobada en la ficha del campamento (hoy la ficha la tiene «por rehacer»).
 - **Supervisor de calidad:** en `BA-P2` su nota dice que Sunny no entra en cuadro, pero la fila del storyboard ya lo pone de pie dando un paso atrás (`SUNNY-F1`). El prompt v2 sigue al storyboard; que lo confirme.
 - **Editor y sonido-voz:** la animática del bloque A con voz provisional, en cuanto Luis entregue las 10 imágenes sueltas (revisión 2, pendiente).
+- **Director de acción y storyboard:** en `BA-P10`, `poses.md` pone la larva (L4-5) desenfocada en cuadro, pero la fila del storyboard solo lleva `SUNNY-F1` y `REY-F2` (fondo), y la v2 del supervisor deja la larva fuera de cuadro. El prompt v3 sigue al storyboard; que lo decidan.
+- **Director de acción:** en `BA-P1`, la v3 decía «both seen from behind», pero con la cámara C1 (desde la hoguera hacia la pared) y la espalda de los dos hacia la pared se les ve de frente. El prompt v4 lo quita y sigue la pose L2-1; que lo confirme.
+- **Director de arte:** el bloque `LARVA-F1` de la ficha de la larva lleva «burst remains» y «face split», que su propia §17 prohíbe en la hoja L4. REF-71 y el final de `BA-P9` usan el bloque de la variante segura; que decida si corrige el bloque de la ficha.
 
 ---
 
@@ -393,14 +646,14 @@ creature turnaround sheet, single creature only, the Mountain King: hunched four
 creature head detail sheet, single creature only, the Mountain King's head: broad low skull sunk between fur-covered shoulders, five milky white pupil-less eyes in an arc with the central one largest, two vertical nostril slits, very wide mouth with rows of long jagged yellowish teeth and thick drool, worm-like shapes under the thin-furred skin, four views in a grid: mouth closed and still, head tilted listening, head raised sniffing with nostrils flared, mouth wide open howling, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
-#### REF-67 · Rey de la Montaña · hoja de escala del bulto (REY-F1, opcional)
-- **Fuente:** `personajes/shadow-slave/rey-de-la-montana.md §17 «Hoja de escala del bulto (REF-67, opcional)»`
-- **Estado:** **opcional, sin generar** (solo si `sunny-rey-BA-P3` v3 vuelve a sacar el bulto más pequeño que un jinete montado).
-- **La usan:** ningún plano por ahora; sirve de apoyo a `BA-P3` si su v3 no da la escala.
-- **Opcional:** solo se genera si `sunny-rey-BA-P3` v3 vuelve a sacar el bulto más pequeño que «tan alto como un jinete montado» [✓ cap. 4, pág. 18]. Sin referencia de imagen.
+#### REF-68 · Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)
+- **Fuente:** `peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L1» + produccion/inventario-visual.md «Bloque de formato» + personajes/shadow-slave/rey-de-la-montana.md (REY-F1, REY-F2)`
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+- **La usan:** `BA-P3`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P10` (6 planos)
+- **Adjuntar como referencia de imagen:** REF-01 v5 y REF-02. Seis poses, L1-1 a L1-6, cámara C1 en contrapicado. Escala: el bulto mide unas 1,4 siluetas; de pie, 2,5. Archivo: `ref-68-rey-de-la-montana-poses-ba-v1.png`. La pose L1-1 sustituye a la REF-67, descartada.
 
 ```
-creature scale sheet, single creature only, a huge folded mound of dirty snow-covered fur crusted with ice, the tip of one long bone claw showing, resting perfectly still on the ground, beside it for scale a flat plain grey silhouette of a rider on horseback exactly as tall as the mound and a flat plain grey silhouette of a standing man reaching to less than half its height, front view and side view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+pose sheet of one action of a single creature, the Mountain King unfolding and attacking, six poses. Poses 1 and 2: a huge folded mound of dirty snow-covered fur the size of a rider on horseback, crusted with ice, the tip of one long bone claw showing. Poses 3 to 6: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Camera in every pose: low angle, wide full-body view from far away at the height of a campfire, the creature facing the camera. Poses from left to right: 1) a motionless mound of dirty snow-covered fur, as tall as a rider on horseback, about 1.4 times the height of the grey human silhouette, not readable as a body; 2) the same motionless mound with five milky white eyes showing near the top; 3) half unfolded, the long limbs opening, snow sliding off the fur, the torso still folded; 4) standing upright, about 2.5 times the height of the grey human silhouette, hunched on short thick legs, the long arms hanging; 5) one long arm raised above the head, the bone claw as long as a sword held high at the upper left, the wind-up; 6) the claw already swept down to the right of the body, the torso turned with the swing, the rest after the follow-through. Light in every pose: warm bonfire light from the front and from below, only a thin cold blue rim of moonlight on the edges, the moon behind the camera. pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 
@@ -413,6 +666,26 @@ creature scale sheet, single creature only, a huge folded mound of dirty snow-co
 
 ```
 character turnaround sheet, single character only, Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-69 · Sunny · hoja de poses L2, encadenado al corpulento (bloque A)
+- **Fuente:** `peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L2» + produccion/inventario-visual.md «Bloque de formato» + personajes/shadow-slave/sunny.md (SUNNY-F1) + personajes/shadow-slave/esclavo-corpulento.md (CORPULENTO-F1)`
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+- **La usan:** `BA-P1`, `BA-P6`, `BA-P7`, `BA-P8` (4 planos)
+- **Adjuntar como referencia de imagen:** REF-03, REF-36 y REF-17. Cinco poses, L2-1 a L2-5, cámara C1 baja; Sunny siempre a la derecha del corpulento. Los pies de Sunny van envueltos en trapos, como en REF-03; el fotograma los saca de cuadro. Archivo: `ref-69-sunny-poses-ba-cadena-v1.png`.
+
+```
+pose sheet of one action, Sunny chained to the burly man, five poses, each pose a single unit of the two figures. Main character: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. With him in every pose, as a dark figure in shadow: the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. In every pose Sunny is on the right of the burly man and the long chain runs from Sunny's shackles to the left toward the burly man. Sunny's feet wrapped in dirty brown cloth rags tied with cord in every pose, exactly as in the reference character sheet. Camera in every pose: low camera at hip height, full body. Poses from left to right: 1) Sunny sitting hunched, the chain taut toward the burly man sitting on his left; 2) Sunny crouched, head raised toward something huge above him, his weight on his right leg, about to jump; 3) Sunny in mid-air, sideways to the right, pulling the chain with both hands, the burly man in dark silhouette crossing to the left in front of something unseen; 4) Sunny on the ground, pinned under the burly man lying over him in shadow, only Sunny's arm and head visible; 5) Sunny dragging himself out to the right, about one and a half meters, the burly man lying still face down on his left, nothing graphic. Light in every pose: warm bonfire light from the front and from below, only a thin cold blue rim of moonlight on the edges, the moon behind the camera. pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+#### REF-70 · Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)
+- **Fuente:** `peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L3» + produccion/inventario-visual.md «Bloque de formato» + personajes/shadow-slave/sunny.md (SUNNY-F1)`
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
+- **La usan:** `BA-P2` (1 planos)
+- **Adjuntar como referencia de imagen:** REF-03 y REF-17. Cuatro poses, L3-1 a L3-4, cámara C3 en contrapicado; las rocas no van en la hoja (son el fondo y FX-06). Archivo: `ref-70-sunny-poses-ba-rocas-v1.png`.
+
+```
+pose sheet of one action of a single character, Sunny under a shower of rocks and ice, four poses; the rocks and the ice are not in the sheet. Character: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. Sunny's feet wrapped in dirty brown cloth rags tied with cord in every pose, exactly as in the reference character sheet. In every pose the long chain from his shackles runs out to the left edge of his pose. Camera in every pose: low angle, medium distance, full body. Poses from left to right: 1) standing rigid, looking up at the sky; 2) one step back, his weight on the back foot, shoulders hunched; 3) covering his face with his forearm as if from something shattering in front of him; 4) lowering the arm, crouched, looking off to the side. Light in every pose: cold blue moonlight and churning orange firelight. pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 #### REF-04 · Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)
@@ -522,7 +795,7 @@ prop design sheet, a heavy four-wheeled wooden supply cart with solid iron-rimme
 
 #### REF-65 · Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)
 - **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo C1 · hacia la pared (REF-65)»`
-- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **La usan:** `BA-P1`, `BA-P3`, `BA-P4`, `BA-P5`, `BA-P6`, `BA-P7`, `BA-P8` (7 planos)
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C1 de §3; la usan `BA-P1` y `BA-P3` a `BA-P8`.
 
@@ -532,7 +805,7 @@ background plate, use the attached reference image only for the design of the bl
 
 #### REF-66 · Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)
 - **Fuente:** `escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo C2 · contraplano hacia el abismo (REF-66)»`
-- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **La usan:** `BA-P9`, `BA-P10` (2 planos)
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C2 de §3; la usan `BA-P9` y `BA-P10`.
 
@@ -562,6 +835,23 @@ character turnaround sheet, single character only, Sunny: slight, lean young man
 
 ```
 creature turnaround sheet, single creature only, a larva creature: hulking human-shaped monster, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging, front view, three-quarter view, side view and back view, full body, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+#### REF-71 · Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)
+- **Fuente:** `peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md «L4» + produccion/inventario-visual.md «Bloque de formato» + personajes/shadow-slave/larva-rey-montana.md §17 «Hoja de poses L4» + personajes/shadow-slave/esclavo-corpulento.md (CORPULENTO-F1)`
+- **Estado:** **por generar** (prompt en la Parte 1; adjuntar REF-36 y REF-15 v5 como referencia de imagen).
+- **La usan:** `BA-P9` (1 planos)
+- **Adjuntar como referencia de imagen:** REF-36 y REF-15 v5. Cinco poses, L4-1 a L4-5, cámara C2 en picado y a contraluz de luna. Es la última de la cola por el riesgo con el filtro. Siguiendo las reglas de §17 de la ficha de la larva, el bloque de `LARVA-F1` no se copia tal cual: lleva «burst» y «split», que §17 prohíbe, y se usa el de la variante segura v2b de `BA-P9`. Al bloque del corpulento se le quitan las manchas («sin manchas», §17). Archivo: `ref-71-larva-rey-montana-poses-ba-v1.png`.
+
+**Prompt vigente · 5 poses.** Si el filtro bloquea la pose L4-4 (la cabeza que se abre), usa la variante de 4 poses de debajo (§17 de la ficha de la larva); el storyboard y el editor deciden entonces si el clip de `BA-P9` va de L4-3 a L4-5.
+
+```
+pose sheet of one action of a single figure, five poses, a fallen figure changing shape in silhouette, becoming a humanoid larval creature, unsettling but not graphic, nothing graphic. Poses 1 and 2: the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. From pose 3 on: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Camera in every pose: high angle looking down, medium distance, full body. Every pose is a black silhouette backlit by cold moonlight: only the outline and the size change, never the inside. The bald head, the ragged grey tunic, worn in every pose, and the iron shackles with the chain always trailing to the same side never change. Poses from left to right: 1) a fallen figure lying still face down; 2) the back arched in a slow spasm, tense; 3) bone spikes rising along the line of the back as clear dark shapes, the hands lengthening into claws; 4) the head in profile and in silhouette opening into a jagged shape, needle-like teeth only hinted at the edge, no open mouth toward the camera; 5) half risen, slow and dazed, head tilted. The figure grows slightly larger in each pose against the grey human silhouette. Nothing breaks, no liquids, no marks. Light in every pose: cold moon backlight. pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Variante · 4 poses, sin L4-4** (mismo archivo con `b`: `ref-71-larva-rey-montana-poses-ba-v1b.png`)
+```
+pose sheet of one action of a single figure, four poses, a fallen figure changing shape in silhouette, becoming a humanoid larval creature, unsettling but not graphic, nothing graphic. Poses 1 and 2: the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. From pose 3 on: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Camera in every pose: high angle looking down, medium distance, full body. Every pose is a black silhouette backlit by cold moonlight: only the outline and the size change, never the inside. The bald head, the ragged grey tunic, worn in every pose, and the iron shackles with the chain always trailing to the same side never change. Poses from left to right: 1) a fallen figure lying still face down; 2) the back arched in a slow spasm, tense; 3) bone spikes rising along the line of the back as clear dark shapes, the hands lengthening into claws; 4) half risen, slow and dazed, head tilted. The figure grows slightly larger in each pose against the grey human silhouette. Nothing breaks, no liquids, no marks. Light in every pose: cold moon backlight. pose sheet, a single row of separate full-body poses from left to right in story order, the exact same camera angle and the same lighting in every pose, poses evenly spaced and not touching or overlapping, every pose fully inside the frame, outfit identical to the reference character sheet in every pose, a plain flat grey standing human silhouette at the far left edge for scale, plain flat neutral grey background, no ground, no scenery, no cast shadows, no text, no numbers, no labels, no arrows, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 
@@ -767,7 +1057,7 @@ character turnaround sheet, single character only, the veteran officer: burly we
 #### REF-36 · Prisionero corpulento · hoja de vistas
 - **Fuente:** `personajes/shadow-slave/esclavo-corpulento.md §17 «Hoja de vistas»`
 - **Estado:** **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
-- **La usan:** `BL-P2`, `BA-P1`, `BA-P6`, `BA-P7`, `BA-P8` (5 planos)
+- **La usan:** `BL-P2`, `BA-P1`, `BA-P6`, `BA-P7`, `BA-P8`, `BA-P9` (6 planos)
 
 ```
 character turnaround sheet, single character only, the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic clearly visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
@@ -1334,10 +1624,32 @@ Wide high-angle shot, static: the vision, the same camp clearing seen empty. Set
 
 ### N.º 15 · `sunny-rey-BA-P1` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P1-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (4 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 3** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 4** · ficha: REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
+  - **image 5** · pose recortada **REF-69 · L2-1**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `PRISIONEROS-F1`, `SOLDADOS-F1 · a pie, en el campamento`.
+- **Narración / diálogo (storyboard):** N6.
+- **Duración:** 5 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the character sheet of the burly man (REF-36); image 3 is the group sheet of the chained prisoners (REF-38); image 4 is the group sheet of the imperial soldiers (REF-37); image 5 is the cropped pose REF-69 · L2-1 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 5, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the prisoners of image 3 pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers of image 4 on foot walking among the prisoners handing out water. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair; imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, short swords at the hip, standing on foot and holding wooden spears with iron leaf-shaped heads, dismounted. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny short and slight next to the huge burly man, the prisoners and soldiers at the same human scale; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man, the chain running from Sunny to the left toward him. Light and color: calm bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. No riders and no horses in the camp. Sunny's feet out of frame. Every prisoner is linked by the long iron chain. Only one young man with messy black hair in the scene: Sunny; the other prisoners are older, grey-haired, bearded or hooded. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P1-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (5 de 6 aprobadas):
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
@@ -1354,9 +1666,40 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 **Movimiento en edición:** Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.
 
+</details>
+
 ### N.º 16 · `sunny-rey-BA-P2` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
+  - **image 4** · fondo: REF-12 (Campamento de la hoguera): **aprobada** con nota → `ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)`.
+- **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
+- **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-70 · L3-1 of Sunny; image 4 is the empty camp REF-12 v2 (camera C3: from the end of the paved road, along the stone platform). Medium shot, low angle: Sunny in the pose of image 3, standing rigid and looking up at the sky, as a shower of rocks and ice crashes down on the camp; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Effects: debris breaking into angular cube-shaped chunks of ice and rock. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny at human scale among the prisoners, the chunks of ice and rock up to the size of a torso; keep the direction of movement along the axis: camera along the stone platform; Sunny steps back toward the far end of the frame, the long chain from his shackles running out of the side of the frame toward the burly man. Light and color: moon blue and churning orange firelight. Sunny's feet out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P2-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-70 · L3-3 of Sunny; image 4 is the empty camp REF-12 v2 (camera C3: from the end of the paved road, along the stone platform). Medium shot, low angle: Sunny in the pose of image 3, one step back, covering his face with his forearm as a chunk of ice the size of a torso shatters in front of him; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Effects: debris breaking into angular cube-shaped chunks of ice and rock. Keep each character's outfit exactly as in their character sheet; keep the scale: Sunny at human scale among the prisoners, the chunks of ice and rock up to the size of a torso; keep the direction of movement along the axis: camera along the stone platform; Sunny steps back toward the far end of the frame, the long chain from his shackles running out of the side of the frame toward the burly man. Light and color: moon blue and churning orange firelight. Sunny's feet out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (3 de 3 aprobadas):
   - REF-12 (Campamento de la hoguera): **aprobada** con nota → `ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)`.
@@ -1376,13 +1719,34 @@ Medium shot, low angle: a shower of rocks and ice crashing down on the camp, cha
 Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. Keep character designs identical to the reference image.
 ```
 
+</details>
+
 ### N.º 17 · `sunny-rey-BA-P3` · 3 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P3-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-68 · L1-1**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 4** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `REY-F1`, `PRISIONEROS-F1`. En `REY-F1` se quita «falling among a shower of rocks and ice»: la pose es un bulto quieto.
+- **Duración:** 3 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-1 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle, single still frame: the folded mound of image 3, resting motionless at the foot of the rock wall under the overhanging ledge, in the strip of open snow between the wall and the outer edge of the circle of chained prisoners, the bonfire and the cart to one side; the prisoners of image 2 frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound; the body fully folded, no unfolding or standing pose. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: a huge folded mound of dirty snow-covered fur the size of a rider on horseback, crusted with ice, the tip of one long bone claw showing; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: the mound as tall as a rider on horseback, about one and a half times the height of the prisoners; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the mound fills the foot of the wall, the rock wall fills the background. Light and color: churned bonfire light from the front and from below against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow, smoke. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P3-v3.png` (o `sunny-rey-BA-P3-v3b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (2 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `REY-F1`, `PRISIONEROS-F1`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Duración:** 3 s.
@@ -1399,6 +1763,8 @@ Wide shot, low angle, single still frame: a huge folded mound of dirty snow-cove
 
 **Movimiento en edición:** Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).
 
+</details>
+
 ### N.º 18 · `sunny-rey-BA-P4` · 2 s · [VIDEO]
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
@@ -1406,7 +1772,7 @@ Wide shot, low angle, single still frame: a huge folded mound of dirty snow-cove
 - **Referencias que adjuntar** (2 de 3 aprobadas):
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F1` → `REY-F2`; golpes/poderes `REY-G04`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Cambio de fase dentro del plano** (REY-F1 → REY-F2): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1424,11 +1790,40 @@ Five milky eyes open one after another in the mound, snow crumbling off the fur 
 
 ### N.º 19 · `sunny-rey-BA-P5` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P5-v3.png` y el fotograma final `sunny-rey-BA-P5-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 3** · pose recortada **REF-68 · L1-3**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 4** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Poses (`poses.md`):** fotograma inicial **REF-68 · L1-3**; fotograma final **REF-68 · L1-4** (mismas imágenes, cambiando solo la pose).
+- **Clip:** En el clip C02 (con `BA-P4`) el fotograma inicial es la imagen de `BA-P4` v1 (L1-2) y el final, este fotograma final (L1-4).
+- **Bloques copiados:** fases `REY-F2`, `PRISIONEROS-F1`.
+- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-3 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, half unfolded, the long limbs opening, snow sliding off the fur, the torso still folded; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: standing, the monster is about two and a half times the height of the prisoners near it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the monster rises vertically from the foot of the wall. Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P5-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the group sheet of the chained prisoners (REF-38); image 3 is the cropped pose REF-68 · L1-4 of the Mountain King; image 4 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, standing at full height, hunched on short thick legs, the long arms hanging, blotting out the rock and the night sky; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: standing, the monster is about two and a half times the height of the prisoners near it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the monster rises vertically from the foot of the wall. Light and color: bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it blots out the night sky. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P5-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (2 de 3 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `PRISIONEROS-F1`; golpes/poderes `REY-G04`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
@@ -1443,16 +1838,44 @@ Wide shot, low angle: at the foot of the rock wall, the mound unfolds into the f
 The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it blots out the night sky. Keep character designs identical to the reference image.
 ```
 
+</details>
+
 ### N.º 20 · `sunny-rey-BA-P6` · 2 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v3** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v4**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P6-v4.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · pose recortada **REF-68 · L1-5**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 3** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 4** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 5** · pose recortada **REF-69 · L2-2**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Clip:** Fotograma inicial del clip C03 (con `BA-P7`); el final del clip es la imagen de `BA-P7` (L1-6 + L2-3).
+- **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
+
+**Imagen · v4**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the cropped pose REF-68 · L1-5 of the Mountain King; image 3 is the character sheet of Sunny (REF-03); image 4 is the character sheet of the burly man (REF-36); image 5 is the cropped pose REF-69 · L2-2 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Medium shot framed from the knees up, low angle: in the background the Mountain King in the pose of image 2, at the foot of the rock wall, one long many-jointed arm raised high above its head, the long bone claw held up at the upper left in silhouette against the night sky, the blow not yet falling; in the foreground Sunny and the burly man in the pose of image 5, Sunny crouched with his head raised toward the monster, his weight on his right leg, about to jump, the burly man beside him; their feet out of frame. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster two and a half times the height of Sunny and the burly man; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man; the claw will come down diagonally from the upper left toward the burly man, and Sunny will jump to the right and toward the camera. Light and color: bonfire light from the front and from below, the black rock wall behind, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. The stains along the tear of the burly man's tunic almost black, no red. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v3, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P6-v3.png` (o `sunny-rey-BA-P6-v3b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (4 de 5 aprobadas):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `REY-G01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
@@ -1472,16 +1895,45 @@ Medium shot framed from the knees up, low angle: the Mountain King towering over
 The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. Keep character designs identical to the reference image.
 ```
 
+</details>
+
 ### N.º 21 · `sunny-rey-BA-P7` · 1 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P7-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
+- **Imágenes que adjuntar, en este orden** (3 de 6 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 2** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 3** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 4** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 5** · pose recortada **REF-69 · L2-3**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 6** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Clip:** Fotograma final del clip C03: el cuadro de contacto. El inicio del clip es la imagen de `BA-P6` (L1-5 + L2-2).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`; efectos `FX-02` (Smear), `FX-10` (Sacudida de cámara), `FX-01` (Impact frame) **en edición, no va en el prompt**.
+- **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
+
+**Imagen · v3**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the Mountain King (REF-01); image 2 is the cropped pose REF-68 · L1-6 of the Mountain King; image 3 is the character sheet of Sunny (REF-03); image 4 is the character sheet of the burly man (REF-36); image 5 is the cropped pose REF-69 · L2-3 of Sunny chained to the burly man; image 6 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Medium shot, eye level, framed from the waist up, full color: Sunny and the burly man in the pose of image 5, Sunny in mid-air thrown sideways to the right, pulling the chain with both hands, the burly man as a dark silhouette crossing between him and the monster; behind them the Mountain King in the pose of image 2, its long bone claw in silhouette already swept down past the burly man, the torso turned with the swing; a burst of snow powder hides the moment, the claw never touching anyone in frame. Place everything into the empty background of image 6, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Effects: smear frames, stretched motion blur shapes along the swing; camera shake in the direction of the hit. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster two and a half times the height of Sunny and the burly man; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; the claw sweeps diagonally from the upper left down to the right; Sunny on the right of the burly man, jumping to the right and toward the camera. Light and color: full color, churned orange bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+Sunny dives sideways, the claw falls in a single frame with a smear, full color throughout, the burly man's figure in dark silhouette at the moment of the hit; camera shake in the direction of the hit. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P7-v2.png` (o `sunny-rey-BA-P7-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes). La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.
 - **Referencias que adjuntar** (4 de 5 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `SUNNY-G06`, `REY-G01`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear), `FX-10` (Sacudida de cámara); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1507,12 +1959,36 @@ Sunny dives sideways, the claw falls in a single frame with a smear, full color 
 Sunny dives sideways, a long bone claw in silhouette sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the chain jerks taut; full color throughout; camera shake in the direction of the blow. Keep character designs identical to the reference image.
 ```
 
+</details>
+
 ### N.º 22 · `sunny-rey-BA-P8` · 4 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P8-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (4 de 7 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 3** · pose recortada **REF-69 · L2-5**: REF-69 (Sunny · hoja de poses L2, encadenado al corpulento (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03, REF-36 y REF-17 como referencia de imagen).
+  - **image 4** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 5** · pose recortada **REF-68 · L1-6**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 6** · ficha: REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
+  - **image 7** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`, `PRISIONEROS-F1`.
+- **Duración:** 4 s.
+
+**Imagen · v3**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the character sheet of the burly man (REF-36); image 3 is the cropped pose REF-69 · L2-5 of Sunny chained to the burly man; image 4 is the character sheet of the Mountain King (REF-01); image 5 is the cropped pose REF-68 · L1-6 of the Mountain King; image 6 is the group sheet of the chained prisoners (REF-38); image 7 is the empty background plate REF-65 (camera C1: from beside the bonfire toward the black rock wall). Wide shot, eye level, static: the camp in chaos after the attack; in the foreground Sunny and the burly man in the pose of image 3, Sunny on the ground on his elbows, chained, dragging himself to the right, about one and a half meters away from the burly man lying motionless, face down, in deep shadow on his left, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow; in the background the Mountain King in the pose of image 5, small against the black rock at the foot of the wall, among the fleeing prisoners of image 6. Place everything into the empty background of image 7, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, lying motionless, face down, seen as a dark shape in shadow; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin; a long line of gaunt, weary men and women, fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, feet wrapped in dirty cloth rags, iron shackles on their wrists, each pair of shackles fixed to a long iron chain linking the whole line, heads bowed against the wind, frost in their hair. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster in the background still two and a half times the height of the prisoners around it; keep the direction of movement along the axis: camera from the bonfire toward the rock wall; Sunny on the right of the burly man's body, the monster at the foot of the wall. Light and color: churned bonfire light lighting the monster from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow. The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled, with no red anywhere. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P8-v2.png` (o `sunny-rey-BA-P8-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (4 de 5 aprobadas):
-  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
@@ -1532,13 +2008,44 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
 
 **Movimiento en edición:** Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.
 
+</details>
+
 ### N.º 23 · `sunny-rey-BA-P9` · 4 s · [VIDEO]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2, opcional: solo si se regenera) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P9-v3.png` y el fotograma final `sunny-rey-BA-P9-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (2 de 4 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
+  - **image 2** · ficha: REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
+  - **image 3** · pose recortada **REF-71 · L4-1**: REF-71 (Larva · hoja de poses L4, el cadáver se vuelve larva (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-36 y REF-15 v5 como referencia de imagen).
+  - **image 4** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Poses (`poses.md`):** fotograma inicial **REF-71 · L4-1**; fotograma final **REF-71 · L4-5** (mismas imágenes, cambiando solo la pose).
+- **Bloques copiados:** fases `CORPULENTO-F1`, `LARVA-F1`. En el fotograma final, `LARVA-F1` va con el bloque de la variante segura y el corpulento sin manchas, según §17 de la ficha de la larva.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
+
+**Imagen · v3 · fotograma inicial**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the burly man (REF-36); image 2 is the character sheet of the larva (REF-15); image 3 is the cropped pose REF-71 · L4-1 of the fallen figure; image 4 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Medium shot, high angle looking down: a fallen figure in the pose of image 3, lying still face down as a dark silhouette on the trampled snow on the right of the frame, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: the burly man: huge broad muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and forehead, fully clothed in a sleeveless dark grey tunic stretched tight across the shoulders, the back of the tunic torn open diagonally, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles, lying still, face down. Keep each character's outfit exactly as in their character sheet; keep the scale: the figure at the size of the burly man, slightly larger once half risen; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; the figure on the right of the frame, Sunny out of frame on the left; it rises slowly and vertically. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. The bald head, the ragged grey tunic and the iron shackles with the chain stay the same from the first frame to the last. No liquids, no marks. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen · v3 · fotograma final** (archivo `sunny-rey-BA-P9-v3-final.png`; para el modelo de video que admita fotograma final)
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of the burly man (REF-36); image 2 is the character sheet of the larva (REF-15); image 3 is the cropped pose REF-71 · L4-5 of the fallen figure; image 4 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Medium shot, high angle looking down: the same figure in the pose of image 3, half risen, slow and dazed, head tilted, as a dark silhouette on the right of the frame, becoming a humanoid larval creature, unsettling but not graphic, bone spikes rising along the spine as clear dark shapes, long claws as clear dark shapes, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic. Place everything into the empty background of image 4, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, bald head, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging. Keep each character's outfit exactly as in their character sheet; keep the scale: the figure at the size of the burly man, slightly larger once half risen; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; the figure on the right of the frame, Sunny out of frame on the left; it rises slowly and vertically. Light and color: cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette. The bald head, the ragged grey tunic and the iron shackles with the chain stay the same from the first frame to the last. No liquids, no marks. No riders, no horses, no calm soldiers watching. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Imagen a video** (solo movimiento y cámara)
+```
+The fallen figure stirs in silhouette, its back arches, a crest of bone spikes rises along the spine as clear dark shapes, the hands lengthen into claws, and it slowly half rises, head tilted, nothing graphic; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
+```
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P9-v2.png` (o `sunny-rey-BA-P9-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (1 de 2 aprobadas):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
@@ -1563,15 +2070,39 @@ The dark figure convulses and swells in silhouette, bone spikes push up along th
 The dark figure stirs and slowly grows larger in silhouette, a crest of bone spikes rises along the spine, the long claws take shape; static camera, firelight flickering behind it. Keep character designs identical to the reference image.
 ```
 
+</details>
+
 ### N.º 24 · `sunny-rey-BA-P10` · 5 s · [IMAGEN FIJA + movimiento en edición]
 
-- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v2** (corregida en la revisión 2) · revisor supervisor-calidad · estado pendiente.
+- **Ficha:** plano v1 (storyboard) · prompts v13 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
+- **Archivo que entrega Luis:** `sunny-rey-BA-P10-v3.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
+- **Imágenes que adjuntar, en este orden** (3 de 5 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+  - **image 1** · ficha: REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
+  - **image 2** · ficha: REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
+  - **image 3** · ficha: REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - **image 4** · pose recortada **REF-68 · L1-4**: REF-68 (Rey de la Montaña · hoja de poses L1, se despliega y ataca (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-01 v5 y REF-02 como referencia de imagen).
+  - **image 5** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
+- **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`.
+- **Narración / diálogo (storyboard):** N7.
+- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Duración:** 5 s.
+
+**Imagen · v3**
+```
+Generate a single image, not a grid or sheet. Use the attached images: image 1 is the character sheet of Sunny (REF-03); image 2 is the expression sheet of Sunny (use the cold calculating expression) (REF-20); image 3 is the character sheet of the Mountain King (REF-01); image 4 is the cropped pose REF-68 · L1-4 of the Mountain King; image 5 is the empty background plate REF-66 (camera C2: the reverse view, from the foot of the rock wall toward the bonfire and the abyss). Close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying something just out of frame to the right; far in the background, out of focus, the Mountain King in the pose of image 4 as a dark silhouette wrecking the far end of the stone platform. Place everything into the empty background of image 5, keeping its camera, its rock ledge, its cart and its bonfire exactly as they are. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin. Keep each character's outfit exactly as in their character sheet; keep the scale: the monster small in the far background but clearly huge against the bonfire; keep the direction of movement along the axis: reverse view from the foot of the rock wall toward the bonfire and the abyss; Sunny on the left of the frame, on the left of the burly man's body out of frame. Light and color: orange bonfire light on his face, cold moon backlight from the abyss behind him. The snow behind him clean, white and trampled, with no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with long bone claws. No tents in the camp. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+
+**Movimiento en edición:** Empuje lento de 100 % a 112 % en 5 s.
+
+<details><summary>Versión anterior · v2, escena completa (antes del método de Luis). Se conserva; no se usa con el método nuevo.</summary>
+
+
 - **Archivo que entrega Luis:** `sunny-rey-BA-P10-v2.png` (o `sunny-rey-BA-P10-v2b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
 - **Referencias que adjuntar** (3 de 4 aprobadas):
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
-  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
+  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N7.
 - **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
@@ -1588,6 +2119,8 @@ Close-up, eye level: Sunny not frozen, coldly studying something just out of fra
 ```
 
 **Movimiento en edición:** Empuje lento de 100 % a 112 % en 5 s.
+
+</details>
 
 
 ### Bloque B · La larva (cap. 4) · 7 planos · 5 [VIDEO] · 2 [IMAGEN FIJA]

@@ -2,7 +2,7 @@
 # Los planos de un solo clip reutilizan el prompt de imagen a video de shots.py.
 # Los clips compartidos llevan un prompt propio que pide toda la acción en orden (lo pide el editor en su §3).
 import os, re
-from gen import S, REFD, estado, archivo, SAFE, version
+from gen import S, REFD, estado, archivo, SAFE, version, COMP, comp_refs, archivo_fin
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRES = os.path.join(HERE, '..', 'presupuesto-video.md')
@@ -26,6 +26,13 @@ SHARED = {
  'C50': 'Black ink tentacles with violet edges lash up from the floor and coil around the monster\'s four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, full color throughout, camera shake on the pull. Static low camera otherwise.',
 }
 NOTAS = {}
+# v13: fotograma final de los clips del bloque A, según poses.md («Inicio / final del clip»)
+FINAL = {
+ 'C01': f'`{archivo_fin("BA-P2")}`, pose REF-70 · L3-3 (prompt «fotograma final» de `BA-P2`). L3-4 queda como colchón del clip.',
+ 'C02': f'`{archivo_fin("BA-P5")}`, pose REF-68 · L1-4 (prompt «fotograma final» de `BA-P5`). El inicio es la imagen de `BA-P4` v1 (L1-2).',
+ 'C03': f'`{archivo("BA-P7")}`, la imagen de `BA-P7` (REF-68 · L1-6 + REF-69 · L2-3): el cuadro de contacto.',
+ 'C04': f'`{archivo_fin("BA-P9")}`, pose REF-71 · L4-5 (prompt «fotograma final» de `BA-P9`).',
+}
 # Variantes seguras de video (2026-11-29), para los clips cuyo prompt tiene el mismo riesgo que las imágenes bloqueadas
 SAFE_CLIPS = {
  'C03': 'The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw in silhouette catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the claw never touching anyone in frame, the chain jerks taut, full color throughout. Static camera until a camera shake in the direction of the blow.',
@@ -56,7 +63,8 @@ def prompt(c):
     if c['id'] in SHARED:
         txt = SHARED[c['id']] + ' ' + KEEP
     else:
-        txt = D[c['rows'][0][2]][13]
+        sid0 = c['rows'][0][2]
+        txt = COMP[sid0]['motion'] if sid0 in COMP and COMP[sid0].get('motion') else D[sid0][13]
         assert txt.endswith(KEEP)
     return txt + ' ' + END
 
@@ -66,9 +74,16 @@ def render_clip(c):
     planos = ', '.join(f'N.º {r[1]} `{r[2]}` ({r[3]})' for r in c['rows'])
     L = [f'### {c["id"]} · ' + ' + '.join(f'`{r[2]}`' for r in c['rows']) + (' · **GOLPE CLAVE**' if key else ''), '']
     L.append(f'- **Planos que salen de él:** {planos}.')
-    L.append(f'- **Fotograma inicial:** `{archivo(first[1])}`, la imagen de N.º {first[0]} (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:')
-    for rid in first[5]:
-        L.append(f'  - {rid} ({REFD[rid][2]}): {estado(rid)}.')
+    if first[1] in COMP:
+        L.append(f'- **Fotograma inicial:** `{archivo(first[1])}`, la imagen de N.º {first[0]} (prompt **Imagen** de ese plano en `prompts.md`, en composición). Genérala primero, con estas imágenes adjuntas, en este orden:')
+        for k, i in enumerate(COMP[first[1]]['imgs'], 1):
+            L.append(f'  - image {k}: {i[0]}' + (f' · {i[1]}' if len(i) == 2 else '') + f' ({REFD[i[0]][2]}): {estado(i[0])}.')
+    else:
+        L.append(f'- **Fotograma inicial:** `{archivo(first[1])}`, la imagen de N.º {first[0]} (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:')
+        for rid in first[5]:
+            L.append(f'  - {rid} ({REFD[rid][2]}): {estado(rid)}.')
+    if c['id'] in FINAL:
+        L.append('- **Fotograma final** (si el modelo lo admite): ' + FINAL[c['id']])
     L.append(f'- **Duración:** ideal {c["ideal"]}; alternativa {c["alt"]}.')
     L.append('- **Tramo que monta el editor:** ' + '; '.join(f'`{r[2]}` {r[6]}' for r in c['rows']) + '.')
     if key:
@@ -79,11 +94,13 @@ def render_clip(c):
     safe_txt = SAFE_CLIPS.get(c['id'])
     if safe_txt is None and len(c['rows']) == 1 and SAFE.get(fs, {}).get('motion'):
         safe_txt = SAFE[fs]['motion'].replace(' ' + KEEP, '')
-    if fs in SAFE:
+    if fs in COMP and COMP[fs].get('motion') and len(c['rows']) == 1:
+        safe_txt = None  # v13: el prompt vigente ya es el de la composición, sin riesgo
+    if fs in SAFE and fs not in COMP:
         L.append(f'- **Si la imagen salió con la variante segura** (`sunny-rey-{fs}-{version(fs)}b.png`), úsala como fotograma inicial' + (' con el prompt seguro de debajo.' if safe_txt else ' con el mismo prompt.'))
     if safe_txt:
         L += ['', f'**Prompt** · Posible rechazo del filtro (2026-11-29). Se deja como está.', '```', prompt(c), '```', '',
-              f'**Prompt · variante segura {version(fs)}b**', '```', safe_txt + ' ' + KEEP + ' ' + END, '```', '']
+              ('**Prompt · variante segura**' if fs in COMP else f'**Prompt · variante segura {version(fs)}b**'), '```', safe_txt + ' ' + KEEP + ' ' + END, '```', '']
     else:
         L += ['', '```', prompt(c), '```', '']
     return '\n'.join(L)
@@ -118,7 +135,7 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v11 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v13 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',
