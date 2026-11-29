@@ -8,10 +8,39 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 
 ## Orden de producción (Productor)
 - **Pelea:** Sunny contra el Rey de la Montaña, de la Primera Pesadilla. Primera pelea del canal: temprana en la historia (pocos spoilers) y Sunny gana por astucia, no por fuerza.
-- **Video largo:** 8 min aprox., 16:9, narración en español.
-- **Cortes verticales:** 3, de 30 a 50 s (ver Publicación).
-- **Orden:** investigador → guionista → director de acción → storyboard → director de arte → artista de prompts → motor de IA de Luis → editor → sonido y voz → marketing → supervisor de calidad.
-- **Bloqueo:** ninguno. Los 45 planos se pueden generar.
+- **Versión:** v2, 29 nov 2026. Sustituye a la v1, que hablaba de 45 planos y no tenía bloqueos. El registro de aprobaciones y las decisiones abiertas están en [`registro.md`](registro.md).
+- **Video largo:** **154 planos, unos 8 min 50 s**: 524 s en el plano a plano v1 y 531,5 s en la lista de montaje v1, con un margen de ±10 s hasta la animática. Formato 16:9, 1920×1080, 24 fps, con narración en español.
+- **Generación** (decisión de Luis, 2026-11-29): 68 planos en video y 86 en imagen fija con movimiento en edición. El plano 154 (`BZ-P6`, el crédito) lo hace el editor. Todo lo que va a Higgsfield está en inglés, en [`prompts.md`](prompts.md) v3, con 64 hojas de referencia.
+- **Plataformas:** el video largo va a YouTube. Los cortes verticales van a TikTok y YouTube Shorts, en 9:16, 1080×1920 y de 15 a 60 s.
+- **Cortes verticales:** marketing y el editor proponen 4: El carro, El veneno, La campana y El dios muerto. La guía pide 2 o 3, así que la decisión está abierta (`registro.md`, decisión 9). Si se queda en 3, se quita El veneno.
+- **Crédito:** *Shadow Slave*, de Guiltythree. Va en el rótulo del inicio, en la tarjeta final (N26), en la descripción y en los cuatro cortes.
+
+**Orden de trabajo actual**
+
+Los pasos 1 a 7 están hechos (estado del 29 nov). Las fechas que quedan son una **propuesta del productor**: dependen del tiempo de Luis y de sus créditos en Higgsfield, y las confirma él.
+
+| Paso | Qué | Responsable | Estado | Fecha |
+| --- | --- | --- | --- | --- |
+| 1–7 | Ficha, esqueleto, coreografía, plano a plano (154 planos), biblia visual, fichas y prompts v3 | investigador-obra, guionista, director-accion, storyboard, director-arte, artista-prompts | Hecho | hasta 2026-11-29 |
+| R1 | Revisión 1, guion y continuidad | supervisor-calidad | Aprobada con correcciones; las 16 correcciones están aplicadas | 2026-11-29 |
+| 8a | Primeras referencias (PDF de 53 hojas y 7 imágenes) | Luis | Generadas | 2026-11-29 |
+| 8b | Revisar esas referencias contra las fichas, registrar en cada ficha las que se aprueben y decir qué hojas de las 64 faltan o se rehacen | director-arte | **En curso** | 2026-12-01 |
+| 8c | Hojas que falten y **solo las imágenes** de los 154 planos. Ningún video todavía | Luis | Pendiente | 2026-12-02 a 12-06 |
+| 9a | Animática con las imágenes y los rótulos de "Montaje (Editor)", punto 8 | editor | Pendiente | 2026-12-07 |
+| 10a | Voz provisional, silencios y música a su nivel para la animática | sonido-voz | Pendiente | 2026-12-07 |
+| R2 | Revisión 2, animática: ritmo, planos que sobran y fijas o video | supervisor-calidad (registra productor) | Pendiente | 2026-12-08 |
+| 8d | Los videos que queden aprobados en R2 (68, o 63 si se aprueba la decisión 7) | Luis | Bloqueado hasta R2 | 2026-12-09 a 12-15 |
+| 9b | Montaje final: sustituir plano a plano con el mismo ID y la versión v2, y los 4 (o 3) cortes | editor | Bloqueado hasta 8d | 2026-12-16 a 12-18 |
+| 10b | Voces finales, mezcla en pistas separadas, -14 LUFS, y la mezcla vertical | sonido-voz | Bloqueado hasta 9b | 2026-12-16 a 12-18 |
+| 11 | Cerrar el paquete de publicación: textos de gancho y cierre, marcas de tiempo del montaje real y enlace oficial si se confirma | marketing | Borrador v2 hecho; se cierra tras 9b | 2026-12-19 |
+| R3 | Revisión 3, plano terminado en secuencia, junto con subtítulos, créditos y permisos | supervisor-calidad (registra productor) | Pendiente | 2026-12-20 |
+| — | Estreno del video largo (D0) y calendario de cortes de marketing | Luis | Bloqueado hasta R3 | desde 2026-12-21 |
+
+**Bloqueos**
+- **No se genera ningún video** hasta que la revisión 2 esté aprobada en `registro.md`. Hasta entonces, Luis solo genera hojas e imágenes.
+- **No se publica nada** hasta que la revisión 3 esté aprobada.
+- **Lo que falta para la revisión 2:** la revisión de las referencias (director-arte) y las decisiones abiertas 5 (dónde se guarda la animática), 7, 8 y 10 de `registro.md`. Antes de la revisión 3 deben estar decididas la 1, la 2, la 3, la 4, la 6 y la 9.
+- **Aviso para el editor:** el punto 8 de "Montaje (Editor)" dice "hojas REF-01 a REF-56", pero `prompts.md` v3 tiene 64 (`REF-01` a `REF-64`). Qué hojas hacen falta para la animática lo dice el director de arte en el paso 8b.
 
 ---
 
@@ -1342,10 +1371,13 @@ Días contados desde el estreno del video largo (D0), que solo se fija cuando la
 - **Supervisor de calidad:** revisar este paquete en la revisión 3, junto con los subtítulos de los cortes.
 
 ## Revisión (Supervisor de calidad)
-**Visto bueno para generar los 45 planos.** Queda pendiente:
-- [x] Rango de capítulos (1 a 15), aspecto del Rey, muerte de Shifty y final, confirmados con el PDF.
-- [x] Diseño del Rey fijado con la obra.
-- [ ] Investigador: cotejar con el PDF el resto de la ficha (la larva, el carro, la traición, el veneno y la sangre en el altar), que viene de resúmenes.
-- [x] No hay poderes de sombra antes del templo.
-- [x] Quién va ganando se entiende en cada giro.
-- [x] Crédito al autor en el cierre del video (N18) y en la descripción.
+Estado al 29 nov 2026. El detalle de cada revisión está en [`revisiones.md`](revisiones.md), y el resultado y las decisiones abiertas, en [`registro.md`](registro.md).
+
+| Revisión | Estado | Qué falta |
+| --- | --- | --- |
+| 1 · Guion y continuidad | **Aprobada con correcciones** el 2026-11-29. Hubo 16 hallazgos, ninguno obliga a rehacer, y las 16 correcciones están aplicadas | — |
+| 2 · Animática | **Pendiente** | Luis ya generó las primeras referencias (PDF de 53 hojas y 7 imágenes) y el director de arte las está revisando. Faltan las imágenes de los 154 planos, la animática del editor con voz provisional y la revisión |
+| 3 · Plano terminado en secuencia | **Pendiente** | El montaje con video, el sonido final y el paquete de marketing |
+
+- **Bloqueo:** no se genera ningún video hasta que la revisión 2 esté aprobada en `registro.md`, y no se publica nada hasta que lo esté la 3.
+- **Queda anulado** el visto bueno anterior "para generar los 45 planos": era sobre la tabla vieja de 45 planos, que ya se sustituyó por la de 154. El crédito al autor del cierre es N26, no N18.
