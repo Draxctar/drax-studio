@@ -96,13 +96,13 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 ---
 
 ## Biblia visual (Director de arte)
-**Repetir estas descripciones tal cual en cada prompt.**
+**Repetir estas descripciones tal cual en cada prompt.** Coinciden con las referencias aprobadas por Luis en Higgsfield (29 nov 2026).
 
-- **Sunny:** joven delgado de complexión ligera, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, vestido con túnica gris gastada de manga larga y pantalón, grillete de hierro con un trozo de cadena en la muñeca izquierda, pies envueltos en trapos. (En la obra tiene 17 años, pero los prompts no dicen edad ni "esclavo" y lo muestran vestido: así Higgsfield no los rechaza por sus normas de contenido.) Color: **negro y violeta sombra**.
+- **Sunny:** joven delgado de complexión ligera, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, vestido con túnica gris oscura gastada de manga rota a los codos y pantalón ancho gris oscuro, grillete de cuero marrón con un trozo de cadena en la muñeca izquierda, pies envueltos en trapos. (En la obra tiene 17 años, pero los prompts no dicen edad ni "esclavo" y lo muestran vestido: así Higgsfield no los rechaza por sus normas de contenido.) Color: **negro y violeta sombra**.
 - **Rey de la Montaña:** Tirano gigante (más de tres veces la altura de un hombre), cuerpo descarnado y alargado, piel gris pálida como piedra helada, brazos larguísimos con garras, cabeza cubierta de muchos ojos lechosos sin pupila. Color: **blanco hueso y azul hielo**. **DUDA:** confirmar diseño con la obra o el manhwa antes de fijarlo.
-- **Héroe (Auro):** joven soldado de unos 20 años, pelo castaño claro corto, rostro noble, armadura ligera de cuero y acero gastado, capa roja oscura, espada recta. Color: **rojo oscuro**.
-- **Erudito:** hombre mayor, delgado, barba gris recortada, túnica gris sencilla de manga larga, postura elegante.
-- **Shifty:** hombre corpulento, cabeza rapada, cicatrices, mirada de lobo.
+- **Héroe (Auro):** joven soldado, pelo castaño claro corto, rostro noble, túnica de cuero marrón con hombreras, brazales y grebas de acero, capa roja oscura con broche redondo, espada larga recta. Color: **rojo oscuro**.
+- **Erudito:** hombre mayor, delgado, pelo gris peinado hacia atrás, barba gris recortada, túnica larga gris clara con cordón, pantalón oscuro, postura elegante.
+- **Shifty:** hombre calvo muy musculoso, cicatrices en los brazos, mirada de lobo, túnica gris oscura sin mangas, cinturón ancho de cuero, muñequeras de cuero, botas.
 - **Color de los choques:** **chispas doradas** (espada contra garra, cadena contra hueso).
 - **Escenarios y luz por acto:**
   - Llegada: camino de montaña nevado de noche, colores apagados, solo la fogata naranja.
