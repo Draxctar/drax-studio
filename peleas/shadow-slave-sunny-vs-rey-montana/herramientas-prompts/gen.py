@@ -551,88 +551,89 @@ SHEETNAME = {'REF-01': 'the character sheet of the Mountain King', 'REF-03': 'th
 POSENAME = {'REF-68': 'the Mountain King', 'REF-69': 'Sunny chained to the burly man', 'REF-70': 'Sunny', 'REF-71': 'the fallen figure'}
 COMP = {
  'BA-P1': {'ver': 'v4', 'cam': 'REF-65',
-   'imgs': [('REF-03',), ('REF-36',), ('REF-38',), ('REF-37',), ('REF-69', 'L2-1'), ('REF-65',)],
+   'imgs': [('REF-69', 'L2-1'), ('REF-65',)],
    'chars': ['SUNNY-F1', 'CORPULENTO-F1', 'PRISIONEROS-F1', 'SOLDADOS-F1'],
-   'act': 'wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 5, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, both facing the camera or in three-quarter view toward it, not seen from behind, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the prisoners of image 3 pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers of image 4 on foot walking among the prisoners handing out water',
+   'act': 'wide shot, eye level, static, the calm before the attack: Sunny and the burly man in the pose of image 1, sitting hunched side by side at the cold outer edge of a tight circle of chained prisoners around the bonfire, on the side facing the rock wall, both facing the camera or in three-quarter view toward it, not seen from behind, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow; the chained prisoners pressed together around the fire sharing warmth, the stronger ones closest to the flames; two imperial soldiers on foot walking among the prisoners handing out water',
    'scale': 'Sunny short and slight next to the huge burly man, the prisoners and soldiers at the same human scale',
    'axis': 'camera from the bonfire toward the rock wall; Sunny on the right of the burly man, the chain running from Sunny to the left toward him',
    'extra': "No riders and no horses in the camp. Sunny's feet out of frame. Every prisoner is linked by the long iron chain. Only one young man with messy black hair in the scene: Sunny; the other prisoners are older, grey-haired, bearded or hooded."},
  'BA-P2': {'ver': 'v3', 'cam': 'REF-12',
-   'imgs': [('REF-03',), ('REF-38',), ('REF-70', 'L3-1'), ('REF-12',)],
+   'imgs': [('REF-70', 'L3-1'), ('REF-12',)],
    'fin': ('REF-70', 'L3-3'),
    'chars': ['SUNNY-F1', 'PRISIONEROS-F1'],
-   'act': 'medium shot, low angle: Sunny in the pose of image 3, standing rigid and looking up at the sky, as a shower of rocks and ice crashes down on the camp; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame',
-   'act_fin': 'medium shot, low angle: Sunny in the pose of image 3, one step back, covering his face with his forearm as a chunk of ice the size of a torso shatters in front of him; behind him the chained prisoners of image 2 falling and dragging each other down by the heavy chain; no riders, no horses in frame',
+   'act': 'medium shot, low angle: Sunny in the pose of image 1, standing rigid and looking up at the sky, as a shower of rocks and ice crashes down on the camp; behind him the chained prisoners falling and dragging each other down by the heavy chain; no riders, no horses in frame',
+   'act_fin': 'medium shot, low angle: Sunny in the pose of image 1, one step back, covering his face with his forearm as a chunk of ice the size of a torso shatters in front of him; behind him the chained prisoners falling and dragging each other down by the heavy chain; no riders, no horses in frame',
    'fx': ['FX-06'],
    'scale': 'Sunny at human scale among the prisoners, the chunks of ice and rock up to the size of a torso',
    'axis': 'camera along the stone platform; Sunny steps back toward the far end of the frame, the long chain from his shackles running out of the side of the frame toward the burly man',
    'light': 'moon blue and churning orange firelight',
    'extra': "Sunny's feet out of frame."},
  'BA-P3': {'ver': 'v4', 'cam': 'REF-65',
-   'imgs': [('REF-01',), ('REF-38',), ('REF-68', 'L1-1'), ('REF-65',)],
+   'imgs': [('REF-68', 'L1-1'), ('REF-65',)],
    'chars': ['REY-F1', 'PRISIONEROS-F1'],
-   'act': 'wide shot, low angle, single still frame: the folded mound of image 3, resting motionless at the foot of the rock wall under the overhanging ledge, in the strip of open snow between the wall and the outer edge of the circle of chained prisoners, the bonfire and the cart to one side; the prisoners of image 2 frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound; the body fully folded, no unfolding or standing pose',
+   'act': 'wide shot, low angle, single still frame: the folded mound of image 1, resting motionless at the foot of the rock wall under the overhanging ledge, in the strip of open snow between the wall and the outer edge of the circle of chained prisoners, the bonfire and the cart to one side; the chained prisoners frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound; the body fully folded, no unfolding or standing pose',
    'scale': 'the mound as tall as a rider on horseback, about one and a half times the height of the prisoners',
    'axis': 'camera from the bonfire toward the rock wall; the mound fills the foot of the wall, the rock wall fills the background',
    'light': f'churned bonfire light from the front and from below against the black rock wall, {C1_LIGHT}, smoke'},
  'BA-P5': {'ver': 'v3', 'cam': 'REF-65',
-   'imgs': [('REF-01',), ('REF-38',), ('REF-68', 'L1-3'), ('REF-65',)],
+   'imgs': [('REF-68', 'L1-3'), ('REF-65',)],
    'fin': ('REF-68', 'L1-4'),
    'chars': ['REY-F2', 'PRISIONEROS-F1'],
-   'act': 'wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, half unfolded, the long limbs opening, snow sliding off the fur, the torso still folded; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame',
-   'act_fin': 'wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 3, standing at full height, hunched on short thick legs, the long arms hanging, blotting out the rock and the night sky; in the foreground the chained prisoners of image 2 fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame',
+   'act': 'wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 1, half unfolded, the long limbs opening, snow sliding off the fur, the torso still folded; in the foreground the chained prisoners fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame',
+   'act_fin': 'wide shot, low angle: at the foot of the rock wall, the Mountain King in the pose of image 1, standing at full height, hunched on short thick legs, the long arms hanging, blotting out the rock and the night sky; in the foreground the chained prisoners fallen and scattered in panic, falling over one another, dragged by the chain, not in an orderly line; imperial soldiers on foot, no riders, no horses in frame',
    'scale': 'standing, the monster is about two and a half times the height of the prisoners near it',
    'axis': 'camera from the bonfire toward the rock wall; the monster rises vertically from the foot of the wall',
    'light': 'bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame',
    'clip': 'En el clip C02 (con `BA-P4`) el fotograma inicial es la imagen de `BA-P4` v1 (L1-2) y el final, este fotograma final (L1-4).'},
  'BA-P6': {'ver': 'v4', 'cam': 'REF-65',
-   'imgs': [('REF-01',), ('REF-68', 'L1-5'), ('REF-03',), ('REF-36',), ('REF-69', 'L2-2'), ('REF-65',)],
+   'imgs': [('REF-68', 'L1-5'), ('REF-69', 'L2-2'), ('REF-65',)],
    'chars': ['REY-F2', 'SUNNY-F1', 'CORPULENTO-F1'],
-   'act': 'medium shot framed from the knees up, low angle: in the background the Mountain King in the pose of image 2, at the foot of the rock wall, one long many-jointed arm raised high above its head, the long bone claw held up at the upper left in silhouette against the night sky, the blow not yet falling; in the foreground Sunny and the burly man in the pose of image 5, Sunny crouched with his head raised toward the monster, his weight on his right leg, about to jump, the burly man beside him; their feet out of frame',
+   'act': 'medium shot framed from the knees up, low angle: in the background the Mountain King in the pose of image 1, at the foot of the rock wall, one long many-jointed arm raised high above its head, the long bone claw held up at the upper left in silhouette against the night sky, the blow not yet falling; in the foreground Sunny and the burly man in the pose of image 2, Sunny crouched with his head raised toward the monster, his weight on his right leg, about to jump, the burly man beside him; their feet out of frame',
    'scale': 'the monster two and a half times the height of Sunny and the burly man',
    'axis': 'camera from the bonfire toward the rock wall; Sunny on the right of the burly man; the claw will come down diagonally from the upper left toward the burly man, and Sunny will jump to the right and toward the camera',
    'light': f'bonfire light from the front and from below, the black rock wall behind, {C1_LIGHT}',
    'extra': "The stains along the tear of the burly man's tunic almost black, no red.",
    'clip': 'Fotograma inicial del clip C03 (con `BA-P7`); el final del clip es la imagen de `BA-P7` (L1-6 + L2-3).'},
  'BA-P7': {'ver': 'v3', 'cam': 'REF-65',
-   'imgs': [('REF-01',), ('REF-68', 'L1-6'), ('REF-03',), ('REF-36',), ('REF-69', 'L2-3'), ('REF-65',)],
+   'imgs': [('REF-68', 'L1-6'), ('REF-69', 'L2-3'), ('REF-65',)],
    'chars': ['SUNNY-F1', 'CORPULENTO-F1', 'REY-F2'],
-   'act': 'medium shot, eye level, framed from the waist up, full color: Sunny and the burly man in the pose of image 5, Sunny in mid-air thrown sideways to the right, pulling the chain with both hands, the burly man as a dark silhouette crossing between him and the monster; behind them the Mountain King in the pose of image 2, its long bone claw in silhouette already swept down past the burly man, the torso turned with the swing; a burst of snow powder hides the moment, the claw never touching anyone in frame',
+   'act': 'medium shot, eye level, framed from the waist up, full color: Sunny and the burly man in the pose of image 2, Sunny in mid-air thrown sideways to the right, pulling the chain with both hands, the burly man as a dark silhouette crossing between him and the monster; behind them the Mountain King in the pose of image 1, its long bone claw in silhouette already swept down past the burly man, the torso turned with the swing; a burst of snow powder hides the moment, the claw never touching anyone in frame',
    'fx': ['FX-02', 'FX-10'],
    'scale': 'the monster two and a half times the height of Sunny and the burly man',
    'axis': 'camera from the bonfire toward the rock wall; the claw sweeps diagonally from the upper left down to the right; Sunny on the right of the burly man, jumping to the right and toward the camera',
    'light': f'full color, churned orange bonfire light from the front against the black rock wall, {C1_LIGHT}',
    'clip': 'Fotograma final del clip C03: el cuadro de contacto. El inicio del clip es la imagen de `BA-P6` (L1-5 + L2-2).'},
  'BA-P8': {'ver': 'v3', 'cam': 'REF-65',
-   'imgs': [('REF-03',), ('REF-36',), ('REF-69', 'L2-5'), ('REF-01',), ('REF-68', 'L1-6'), ('REF-38',), ('REF-65',)],
+   'imgs': [('REF-69', 'L2-5'), ('REF-68', 'L1-6'), ('REF-65',)],
    'chars': ['SUNNY-F1', 'CORPULENTO-F1', 'REY-F2', 'PRISIONEROS-F1'],
    'suffix': {'CORPULENTO-F1': 'lying motionless, face down, seen as a dark shape in shadow'},
-   'act': "wide shot, eye level, static: the camp in chaos after the attack; in the foreground Sunny and the burly man in the pose of image 3, Sunny on the ground on his elbows, chained, dragging himself to the right, about one and a half meters away from the burly man lying motionless, face down, in deep shadow on his left, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow; in the background the Mountain King in the pose of image 5, small against the black rock at the foot of the wall, among the fleeing prisoners of image 6",
+   'act': "wide shot, eye level, static: the camp in chaos after the attack; in the foreground Sunny and the burly man in the pose of image 1, Sunny on the ground on his elbows, chained, dragging himself to the right, about one and a half meters away from the burly man lying motionless, face down, in deep shadow on his left, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow; in the background the Mountain King in the pose of image 2, small against the black rock at the foot of the wall, among the fleeing chained prisoners",
    'scale': 'the monster in the background still two and a half times the height of the prisoners around it',
    'axis': "camera from the bonfire toward the rock wall; Sunny on the right of the burly man's body, the monster at the foot of the wall",
    'light': f'churned bonfire light lighting the monster from the front against the black rock wall, {C1_LIGHT}',
    'extra': 'The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled, with no red anywhere.'},
  'BA-P9': {'ver': 'v3', 'cam': 'REF-66',
-   'imgs': [('REF-36',), ('REF-15',), ('REF-71', 'L4-1'), ('REF-66',)],
+   'imgs': [('REF-71', 'L4-1'), ('REF-66',)],
    'fin': ('REF-71', 'L4-5'),
    'chars': ['CORPULENTO-F1'], 'chars_fin': ['LARVA-F1'],
    'block': {'CORPULENTO-F1': lambda t: t.replace(' with dark stains along the tear', '') + ', lying still, face down'},
-   'act': 'medium shot, high angle looking down: a fallen figure in the pose of image 3, lying still face down as a dark silhouette on the trampled snow on the right of the frame, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
-   'act_fin': 'medium shot, high angle looking down: the same figure in the pose of image 3, half risen, slow and dazed, head tilted, as a dark silhouette on the right of the frame, becoming a humanoid larval creature, unsettling but not graphic, bone spikes rising along the spine as clear dark shapes, long claws as clear dark shapes, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
+   'act': 'medium shot, high angle looking down: a fallen figure in the pose of image 1, lying still face down as a dark silhouette on the trampled snow on the right of the frame, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
+   'act_fin': 'medium shot, high angle looking down: the same figure in the pose of image 1, half risen, slow and dazed, head tilted, as a dark silhouette on the right of the frame, becoming a humanoid larval creature, unsettling but not graphic, bone spikes rising along the spine as clear dark shapes, long claws as clear dark shapes, always backlit by the moon; dark blurred figures fleeing in the background; nothing graphic',
    'scale': 'the figure at the size of the burly man, slightly larger once half risen',
    'axis': 'reverse view from the foot of the rock wall toward the bonfire and the abyss; the figure on the right of the frame, Sunny out of frame on the left; it rises slowly and vertically',
    'light': 'cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette',
    'extra': 'The bald head, the ragged grey tunic and the iron shackles with the chain stay the same from the first frame to the last. No liquids, no marks. No riders, no horses, no calm soldiers watching.',
    'motion': 'The fallen figure stirs in silhouette, its back arches, a crest of bone spikes rises along the spine as clear dark shapes, the hands lengthen into claws, and it slowly half rises, head tilted, nothing graphic; static camera, firelight flickering behind it. Keep character designs identical to the reference image.'},
  'BA-P10': {'ver': 'v3', 'cam': 'REF-66',
-   'imgs': [('REF-03',), ('REF-20',), ('REF-01',), ('REF-68', 'L1-4'), ('REF-66',)],
+   'imgs': [('REF-03',), ('REF-20',), ('REF-68', 'L1-4'), ('REF-66',)],
    'chars': ['SUNNY-F1', 'REY-F2'],
-   'act': 'close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying the larva just out of frame to the right, the larva never in frame; far in the background, out of focus, the Mountain King in the pose of image 4 as a dark silhouette wrecking the far end of the stone platform',
+   'act': 'close-up, eye level: Sunny from image 1 with the cold calculating expression of image 2, on the left of the frame, not frozen, coldly studying the larva just out of frame to the right, the larva never in frame; far in the background, out of focus, the Mountain King in the pose of image 3 as a dark silhouette wrecking the far end of the stone platform',
    'scale': 'the monster small in the far background but clearly huge against the bonfire',
    'axis': 'reverse view from the foot of the rock wall toward the bonfire and the abyss; Sunny on the left of the frame, on the left of the burly man\'s body out of frame',
    'light': 'orange bonfire light on his face, cold moon backlight from the abyss behind him',
    'extra': 'The snow behind him clean, white and trampled, with no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with long bone claws. No tents in the camp.'},
 }
+MAX_IMG = 4  # v15: Higgsfield solo deja adjuntar 4 imágenes por generación
 COMP_ORDEN = ['BA-P1', 'BA-P2', 'BA-P3', 'BA-P5', 'BA-P6', 'BA-P7', 'BA-P8', 'BA-P9', 'BA-P10']
 assert sorted(COMP_ORDEN) == sorted(COMP)
 def comp_refs(sid):
@@ -673,7 +674,8 @@ def comp_prompt(sid, final=False):
     parts.append('Characters: ' + '; '.join(ch) + '.')
     fx_txt = [FX[f][1] for f in c.get('fx', [])]
     if fx_txt: parts.append('Effects: ' + '; '.join(fx_txt) + '.')
-    parts.append(f"Keep each character's outfit exactly as in their character sheet; keep the scale: {c['scale']}; keep the direction of movement along the axis: {c['axis']}.")
+    parts.append(f"Keep each character's outfit and face exactly as in the attached " + ('pose and character images' if any(len(i) == 1 and i[0] not in BG for i in imgs) else 'pose images') + f"; keep the scale: {c['scale']}; keep the direction of movement along the axis: {c['axis']}.")
+    assert len(imgs) <= MAX_IMG, sid
     parts.append('Light and color: ' + c.get('light', next(x for x in S if x[1] == sid)[12]) + '.')
     if c.get('extra'): parts.append(c['extra'])
     parts.append(STYLE + ', 16:9')
@@ -688,7 +690,30 @@ def archivo(sid): return f'sunny-rey-{sid}-{version(sid)}.png'
 def archivo_fin(sid): return f'sunny-rey-{sid}-{version(sid)}-final.png'
 FX_EDICION = 'FX-01'  # el impact frame en blanco y negro lo pone el editor: la imagen y el video van en color
 
-def render_old(sh):
+def _kind(r):
+    src, title = REFD[r][3], REFD[r][2]
+    if src.startswith('escenarios/'): return 'env'
+    if src.startswith('objetos/'): return 'obj'
+    if 'hoja de grupo' in title: return 'grupo'
+    if title.startswith('Caballo'): return 'obj'  # el caballo de Héroe va detrás de las personas
+    return 'char'
+def adjuntos(refs, chars):
+    """v15: máximo 4 imágenes por toma. Prioridad: el fondo (uno), las fichas de los personajes (Sunny primero), los objetos.
+    Las hojas de grupo (soldados, prisioneros) y lo que no cabe se describen en el texto."""
+    if len(refs) <= MAX_IMG:
+        return list(refs), [], []
+    env = [r for r in refs if _kind(r) == 'env']
+    ch = [r for r in refs if _kind(r) == 'char']
+    ch = [r for r in ch if REFD[r][2].startswith('Sunny')] + [r for r in ch if not REFD[r][2].startswith('Sunny')]
+    ob = [r for r in refs if _kind(r) == 'obj']
+    order = env[:1] + ch + ob + env[1:]
+    keep = order[:MAX_IMG]
+    fuera = [r for r in refs if r not in keep]
+    nocabe = [r for r in ch if r not in keep]
+    return keep, fuera, nocabe
+NOCABE = {}
+
+def render_old(sh, vigente=False):
     n, sid, dur, tag, v916, refs, action, chars, mvs, setk, objs, fxs, light, motion, narr = sh
     full = f'sunny-rey-{sid}'
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
@@ -697,7 +722,18 @@ def render_old(sh):
     L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **{vold(sid)}**' + (' (corregida en la revisión 2' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
         L.append(f'- **Archivo que entrega Luis:** `sunny-rey-{sid}-{vold(sid)}.png`' + (f' (o `sunny-rey-{sid}-{vold(sid)}b.png` si usa la variante)' if sid in SAFE and not SAFE[sid].get('sobra') else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
-    if refs:
+    if refs and vigente:
+        keep, fuera, nocabe = adjuntos(refs, chars)
+        ok = sum(1 for r in keep if r in APROB)
+        L.append(f'- **Referencias que adjuntar** ({ok} de {len(keep)} aprobadas; máximo 4 imágenes por toma):')
+        for r in keep:
+            L.append(f'  - {r} ({REFD[r][2]}): {estado(r)}.')
+        if fuera:
+            L.append('- **No se adjuntan** (máximo 4; van descritas en el texto del prompt): ' + ', '.join(f'{r} ({REFD[r][2]})' for r in fuera) + '.')
+        if nocabe:
+            NOCABE[sid] = nocabe
+            L.append('- **No cabe:** ' + ', '.join(nocabe) + ' es un personaje con nombre que se queda sin ficha adjunta. Propuesta pendiente de consulta: una lámina combinada (ver «Pendientes que no son de este puesto»). No se ha añadido.')
+    elif refs:
         ok = sum(1 for r in refs if r in APROB)
         L.append(f'- **Referencias que adjuntar** ({ok} de {len(refs)} aprobadas):')
         for r in refs:
@@ -797,11 +833,11 @@ def render_comp(sh):
     ver = version(sid)
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `sunny-rey-{sid}` · {dur} s · {tagtxt}', '']
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v14 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v15 (artista-prompts) · imagen **{ver}**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.')
     L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}`' + (f' y el fotograma final `{archivo_fin(sid)}`' if c.get('fin') else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     imgs = c['imgs']
     ok = sum(1 for i in imgs if i[0] in APROB)
-    L.append(f'- **Imágenes que adjuntar, en este orden** ({ok} de {len(imgs)} aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):')
+    L.append(f'- **Imágenes que adjuntar, en este orden** ({len(imgs)} de 4 como máximo; {ok} aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):')
     for k, i in enumerate(imgs, 1):
         what = f'pose recortada **{i[0]} · {i[1]}**' if len(i) == 2 else ('fondo' if i[0] in BG else 'ficha')
         L.append(f'  - **image {k}** · {what}: {i[0]} ({REFD[i[0]][2]}): {estado(i[0])}.')
@@ -838,7 +874,7 @@ def render_comp(sh):
     return '\n'.join(L)
 
 def render_shot(sh):
-    return render_comp(sh) if sh[1] in COMP else render_old(sh)
+    return render_comp(sh) if sh[1] in COMP else render_old(sh, vigente=True)
 
 def render_refs():
     L = []
@@ -936,6 +972,7 @@ def render_estado():
 def render_rehacer():
     D = {x[1]: x for x in S}
     L = ['## Orden de generación del bloque A', '',
+         '**Regla: máximo 4 imágenes por toma.** Higgsfield solo deja adjuntar 4 imágenes por generación, además del prompt. Prioridad: el fondo, que siempre va; después las poses recortadas, que ya traen el vestuario y la cara; la ficha, solo para un personaje sin pose de hoja o para una cara en primer plano (REF-02, REF-20). Los extras del fondo (soldados, prisioneros, la caravana) van descritos en el texto, no adjuntos.', '',
          'Método de Luis (`produccion/inventario-visual.md`, «Hoja de poses»; `piloto-bloque-a/inventario.md` v3): los entornos, los personajes y las poses se generan por separado, y cada fotograma junta tres referencias, **ficha + pose recortada + fondo vacío**. Cada lámina pasa por el supervisor sobre su PNG antes de generar la siguiente.', '',
          '| # | Lámina | Adjuntar como referencia de imagen | Prompt |', '|---|---|---|---|',
          '| 1 | **REF-65** · fondo C1, desde la hoguera hacia la pared (`BA-P1`, `BA-P3` a `BA-P8`) | REF-12 v2 | Parte 1, grupo 6 |',
