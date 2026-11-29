@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "commit": "0f2b850c7894a251f91b1b15361c135caef3ce8c",
+  "evidence_mode": "snapshot_metadata",
+  "limitations": [
+    "No se han invocado subagentes independientes.",
+    "No inspecciona píxeles, renders, canon completo ni licencias.",
+    "Pasar tests del código no aprueba material artístico.",
+    "Las anclas de contacto requieren medición; no se inventan tiempos."
+  ],
+  "counts": {
+    "references": 64,
+    "video_shots": 68,
+    "clips": 53,
+    "video_montage_s": 170.0,
+    "nominal_generated_s": 240.0,
+    "clip_duration_distribution": {
+      "4.0": 34,
+      "5.0": 14,
+      "6.0": 3,
+      "8.0": 2
+    },
+    "pilot_shots": 10,
+    "pilot_seconds": 32,
+    "pilot_references": 10
+  },
+  "gates": {
+    "G2": "pendiente",
+    "G3": "pendiente"
+  },
+  "g2_recorded_approved": false,
+  "video_generation_authorized": false,
+  "issues": [
+    {
+      "code": "APPROVAL_CONFLICT",
+      "target": "REF-62",
+      "severity": "error",
+      "detail": "Reconciliar alcance y versión; no regenerar ni inventar una nueva aprobación."
+    },
+    {
+      "code": "OUT_OF_RANGE",
+      "target": "C02/BA-P5/alternative_s",
+      "severity": "error",
+      "detail": "Salida 6.5 s supera clip de 6 s"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BA-P7",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BB-P4",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BC-P4",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "TAIL_HANDLE",
+      "target": "C28/BF-P6/ideal_s",
+      "severity": "warning",
+      "detail": "No conserva el margen final de medio segundo"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BF-P9",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BH-P4",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BI-P12",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BJ-P9",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    },
+    {
+      "code": "EVENT_ANCHOR",
+      "target": "BJ-P14",
+      "severity": "review",
+      "detail": "Ancla dependiente del contacto/final; medir en el render"
+    }
+  ],
+  "manual_review_pending": [
+    {
+      "id": "DS-004",
+      "target": "BA-P3",
+      "owner": "artista-prompts",
+      "severity": "mayor",
+      "evidence": "prompts.md, N.º 17: sitting perfectly still / falling / then unfolds",
+      "problem": "El fotograma estático combina el estado plegado con la acción futura de desplegarse.",
+      "status": "pendiente de revisión"
+    },
+    {
+      "id": "DS-005",
+      "target": "BA-P10",
+      "owner": "artista-prompts",
+      "severity": "menor",
+      "evidence": "prompts.md, N.º 24: slow push-in / fast push-in; edición 100 % a 112 % en 5 s",
+      "problem": "Dos instrucciones de velocidad incompatibles; el movimiento del plano fijo corresponde al editor.",
+      "status": "pendiente de revisión"
+    },
+    {
+      "id": "DS-006",
+      "target": "C03",
+      "owner": "investigador-tecnico",
+      "severity": "mayor",
+      "evidence": "clips-video.md: hoguera como única luz; prompts BA-P6: warm firelight and cold moonlight",
+      "problem": "El criterio del ensayo no coincide con la iluminación escrita del plano; puede descartar un resultado correcto.",
+      "status": "pendiente de revisión"
+    },
+    {
+      "id": "DS-007",
+      "target": "personajes/README.md y ficha del Rey §1",
+      "owner": "archivista-assets",
+      "severity": "mayor",
+      "evidence": "Índice y ficha aún indican generar/rehacer frente al registro y prompts v7.",
+      "problem": "Estados desactualizados pueden provocar regeneraciones de referencias existentes.",
+      "status": "pendiente de reconciliación"
+    },
+    {
+      "id": "DS-008",
+      "target": "C03 / BA-P7",
+      "owner": "especialista-vfx",
+      "severity": "menor",
+      "evidence": "El prompt pide impact frame y el editor añade FX-01 sobre el contacto.",
+      "problem": "Riesgo de duplicar el efecto; definir un único responsable del impacto final.",
+      "status": "pendiente de revisión"
+    }
+  ],
+  "has_blocking_findings": true
+}

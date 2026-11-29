@@ -20,3 +20,11 @@ Los nombres técnicos de los ejecutores son `generador-imagenes`, `generador-vid
 Reutilizar antes de crear: personajes, fases, golpes y poderes en `personajes/`; escenarios en `escenarios/`; objetos en `objetos/`; efectos y sonidos en `biblioteca/`. Los planos citan IDs y versiones y copian los bloques maestros aprobados, sin reinventarlos.
 
 La pelea activa identificada es `peleas/shadow-slave-sunny-vs-rey-montana/`. Punto de reanudación: `produccion/contextos/sunny-rey-montana.md`. No modificar sus aprobaciones al instalar o revisar agentes.
+
+## Prueba aplicada a material existente · DS-CTX-001
+
+Antes de continuar el bloque A, lee `produccion/agentes/DS-CTX-001-informe.md` y `produccion/contextos/piloto-bloque-a.md`. Son posteriores al encargo preparado en el contexto inicial; no sustituyen el registro de aprobaciones.
+
+La sesión principal puede ejecutar `python -m unittest discover -s tests -v` y `python scripts/auditar_produccion.py`. En una copia completa, añade `--checkout .` para detectar fuentes cambiadas o recursos ausentes. El resultado sobre la captura actual contiene incidencias y debe terminar con código 1; no ocultarlo ni convertirlo en aprobación.
+
+El auditor no genera medios, no invoca subagentes y no autoriza gastos. Sus 32 pruebas son del código, no de la actuación independiente de los 17 especialistas. El artista de prompts separa estado estático de acción futura; editor comprueba rangos y márgenes; arte e investigador técnico alinean los criterios de prueba con la referencia vigente. Las variantes del paquete piloto requieren revisión antes de sustituir originales.
