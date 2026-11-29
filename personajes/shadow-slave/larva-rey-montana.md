@@ -144,27 +144,27 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Cuerpo y cara**
 ```
-a larva creature: a hulking human-shaped monster with unevenly swollen muscles, one shoulder higher than the other, an arched back with a crest of bone spikes along the spine and bone spikes from the elbows and shoulders, long arms ending in curved black claws, grey lifeless skin with worm-like shapes moving beneath it, its whole face split open vertically into a twisted mouth with far too many rows of needle-like fangs
+a humanoid larval creature, unsettling but not graphic: a hulking human-shaped figure with unevenly swollen muscles, bald head, one shoulder higher than the other, an arched back with a crest of bone spikes along the spine and bone spikes at the elbows and shoulders, long arms ending in curved black claws, ash-grey skin with worm-like shapes moving beneath it, its face formed by a tall vertical jagged mouth lined with rows of needle-like fangs
 ```
 
 **Fase 1 · aturdida**
 ```
-wearing the burst remains of a ragged grey tunic, iron shackles still on its wrists trailing a long iron chain, moving sluggishly with its head hanging
+wearing a ragged grey tunic stretched tight and hanging in tatters, iron shackles still on its wrists trailing a long iron chain, moving sluggishly with its head hanging
 ```
 
 **Fase 2 · rápida**
 ```
-wearing the torn remains of a brown leather cuirass and a dark olive green tunic, crouched low on all fours, tense and ready to pounce
+wearing a tattered brown leather cuirass and a faded dark olive green tunic, crouched low on all fours, tense and ready to pounce
 ```
 
 **Descripción completa · fase 1**
 ```
-a larva creature: hulking human-shaped monster, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
+a humanoid larval creature, unsettling but not graphic: hulking human-shaped figure, bald head, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, its face formed by a tall vertical jagged mouth lined with needle-like fangs, wearing a ragged grey tunic stretched tight and hanging in tatters, iron shackles on its wrists trailing a long chain, sluggish, head hanging
 ```
 
 **Descripción completa · fase 2**
 ```
-a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense
+a humanoid larval creature, unsettling but not graphic: hulking human-shaped figure, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, its face formed by a tall vertical jagged mouth lined with needle-like fangs, wearing tattered clothing, crouched low on all fours, fast and tense
 ```
 
 **Hoja de poses L4 · metamorfosis sin nada gráfico** (REF-71; va en la línea de la variante segura v2b de `sunny-rey-BA-P9`)

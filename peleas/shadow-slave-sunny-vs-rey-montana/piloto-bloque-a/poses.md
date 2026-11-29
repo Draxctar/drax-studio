@@ -57,7 +57,7 @@ No hay poses aprobadas en ninguna ficha de `personajes/shadow-slave/`; solo hay 
 
 | Pose | Lo que dice el cuerpo | Marca |
 |---|---|---|
-| L2-1 | Sentado en el borde del círculo, encogido, la cadena tensa hacia el corpulento a su izquierda | ✓ pág. 16 |
+| L2-1 | Sentado en el borde del círculo, encogido, de frente o de tres cuartos a cámara (mira hacia la hoguera, donde está C1), nunca de espaldas; la cadena tensa hacia el corpulento a su izquierda | ✓ pág. 16 el sitio; ◇ la orientación |
 | L2-2 | Agachado, la cabeza alzada hacia el monstruo, el peso ya en la pierna derecha: a punto de saltar | ◇ |
 | L2-3 | En el aire, de lado hacia la derecha, tirando de la cadena con las dos manos; el corpulento, en silueta, se cruza delante del zarpazo | ✓ pág. 18 el salto «todo lo que la cadena permitía»; ◇ tirar de la cadena |
 | L2-4 | En el suelo, aplastado bajo el cuerpo del corpulento, que lo cubre en sombra; solo se ven su brazo y su cabeza | ✓ pág. 18–19 |
@@ -94,7 +94,7 @@ No hay poses aprobadas en ninguna ficha de `personajes/shadow-slave/`; solo hay 
 
 | Plano | Cámara | Tipo | Pose(s) + fondo | Inicio / final del clip |
 |---|---|---|---|---|
-| BA-P1 | C1 | Imagen | L2-1 + corpulento sentado de REF-36 + REF-65 | — |
+| BA-P1 | C1 | Imagen | L2-1 + corpulento sentado de REF-36, los dos de frente o de tres cuartos a cámara, no de espaldas + REF-65 | — |
 | BA-P2 | C3 | Clip C01 | L3-1 → L3-3 + REF-12 v2 | Inicio L3-1 · final L3-3 (corte a los 2,5 s). L3-4 queda como colchón del clip de 4 s |
 | BA-P3 | C1 | Imagen | L1-1 + REF-65 | — |
 | BA-P4 | C1 | Clip C02 (con P5) | REF-02 + L1-2 + REF-65 | Inicio de C02 = imagen de P4 (L1-2 en primer plano) |
@@ -103,7 +103,7 @@ No hay poses aprobadas en ninguna ficha de `personajes/shadow-slave/`; solo hay 
 | BA-P7 | C1 | Clip C03 | L1-6 + L2-3 + REF-65 | Final de C03 = el contacto: L1-6 + L2-3. FX-01 en edición |
 | BA-P8 | C1 | Imagen | L2-5 + L1-6 pequeño contra la roca + REF-37 / REF-38 + REF-65 | — |
 | BA-P9 | C2 | Clip C04 | L4-1 → L4-5 + REF-66 | Inicio L4-1 · final L4-5 |
-| BA-P10 | C2 | Imagen (acercamiento lento) | REF-20 "cálculo" + REF-03, Sunny a la izquierda; L4-5 desenfocado; L1-4 en silueta al fondo + REF-66 | — |
+| BA-P10 | C2 | Imagen (acercamiento lento) | REF-20 "cálculo" + REF-03, Sunny a la izquierda, mirando fuera de cuadro hacia la larva (que no sale, como pide el storyboard); L1-4 en silueta desenfocada al fondo + REF-66 | — |
 
 La pose L2-4 (Sunny bajo el cuerpo) no sale como fotograma propio en este bloque: queda en la hoja como paso intermedio entre L2-3 y L2-5, por si el editor alarga C03 o el storyboard decide mostrar el aplastamiento.
 
