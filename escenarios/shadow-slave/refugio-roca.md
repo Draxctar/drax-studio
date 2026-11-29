@@ -89,3 +89,4 @@ a view from a high rock shelter at night down onto the mountain camp far below: 
 | v1 | Establishing | — | Pendiente |
 | v1 | Fondo limpio · refugio (REF-32): [`ref-32-refugio-roca-v1.png`](referencias/ref-32-refugio-roca-v1.png) | 2026-11-29 | Aprobada: saliente con carámbanos, hoguera pequeña, piedras sueltas al borde, luna creciente fina [✓ cap. 10] |
 | v1 | Fondo limpio · vista abajo (REF-33) | 2026-11-29 | **Rehacer**: abajo sale una meseta redonda que no es el campamento (claro bajo la roca saliente, al borde del abismo [✓ cap. 3, 10]), faltan los bultos bajo la nieve y las laderas tienen bosques (la montaña no tiene árboles [◇]). El bloque de §9 ya está corregido |
+| v3 | Fondo limpio · vista abajo (REF-33) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9. REF-32 v3 es igual a la v1: sigue vigente la v1 |

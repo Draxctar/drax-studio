@@ -158,12 +158,12 @@ wearing the torn remains of a brown leather cuirass and a dark olive green tunic
 
 **Descripción completa · fase 1**
 ```
-a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, corpse-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
+a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing the burst remains of a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging
 ```
 
 **Descripción completa · fase 2**
 ```
-a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, corpse-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense
+a larva creature: hulking human-shaped monster, unevenly swollen muscles, crest of bone spikes along the spine, long curved jet-black claws, ash-grey skin with a faint yellowish tint and no purple or mauve tones, worm-like shapes beneath, face split vertically into a twisted mouth of needle-like fangs, wearing torn remains of clothing, crouched low on all fours, fast and tense
 ```
 
 **Hoja de vistas**
@@ -179,3 +179,4 @@ creature turnaround sheet, single creature only, [descripción completa fase 1],
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de vistas (REF-15) | 2026-11-29 | **Rehacer**: la piel sale malva o lavanda (el violeta es solo de las sombras; la larva es gris cadavérico `#8E8A80`) y las garras no son negras. Cuerpo, púas, boca vertical, gusanos, grilletes y túnica están bien: usarla como referencia de forma. El bloque de §17 ya está corregido |
+| v3 | Hoja de vistas (REF-15) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró), con la piel malva y las garras sin negro. Generar con el bloque de §17 (`ash-grey skin`) |

@@ -404,4 +404,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png) | 29 nov 2026 | **Superada** (vestuario y arma no cuadran con la novela) |
 | v2 | Hoja de vistas fase 1 (REF-07): [`ref-07-heroe-f1-v1.png`](referencias/ref-07-heroe-f1-v1.png) | 2026-11-29 | Aprobada. Su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29] |
 | v3 | Hoja de expresiones (REF-21): [`ref-21-heroe-expresiones-v1.png`](referencias/ref-21-heroe-expresiones-v1.png) | 2026-11-29 | Aprobada |
-| — | Hojas de vistas fase 2 (REF-08) y fase 3 (REF-09) | — | Pendientes (no venían en el PDF de Luis) |
+| v3 | Hoja de vistas fase 2 (REF-08): [`ref-08-heroe-f2-v3.png`](referencias/ref-08-heroe-f2-v3.png) | 2026-11-29 | **Aprobada, vigente**: tres arañazos paralelos en el peto, manga izquierda rota, hollín en la mejilla derecha, sin lanza ni capa [✓ cap. 7; detalles ◇] |
+| v3 | Hoja de vistas fase 3 (REF-09): [`ref-09-heroe-f3-v3.png`](referencias/ref-09-heroe-f3-v3.png) | 2026-11-29 | **Aprobada con nota, vigente**: piel gris, ojeras, sudor y de pie [✓ cap. 13; signos ◇]; la mancha del cuello sale rojiza: en color, bajarla a oscura (el rojo saturado es solo del Bloodbane) |
+| v3 | REF-07 y REF-21 de la tanda v3 | 2026-11-29 | Iguales a las v1 (no se regeneraron): **siguen vigentes las v1** |

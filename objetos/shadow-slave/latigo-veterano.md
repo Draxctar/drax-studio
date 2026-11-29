@@ -41,4 +41,4 @@ En el latigazo (cap. 2): cambiar `coiled on his right hip` por `uncoiling throug
 *Shadow Slave*, de Guiltythree: cap. 2. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v3 | Hoja de objeto (REF-58): [`ref-58-latigo-veterano-v3.png`](referencias/ref-58-latigo-veterano-v3.png) | **Aprobada, vigente** (2026-11-29): cuero oscuro trenzado, mango forrado, punta deshilachada sin metal, enrollado y suelto [✓ cap. 2; forma ◇] |

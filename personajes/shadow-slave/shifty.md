@@ -228,3 +228,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v2 | Hoja de vistas fase 1 (REF-25): [`ref-25-shifty-f1-v1.png`](referencias/ref-25-shifty-f1-v1.png) | 2026-11-29 | Aprobada (sirve para la fase 2 quitando los grilletes). Fija la túnica **sin mangas**: Higgsfield la aceptó, así que se vuelve a ese diseño |
 | v3 | Hoja de vistas fase 3 (REF-27) | 2026-11-29 | **Rehacer**: anillos, cordón y espada en el cinturón están bien, pero está tan sano como en la fase 1, sin piel gris, ojeras ni temblor (débil [✓ cap. 10]). El bloque de §17 ya está reforzado |
 | v4 | Hoja de expresiones (REF-64): [`ref-64-shifty-expresiones-v1.png`](referencias/ref-64-shifty-expresiones-v1.png) | 2026-11-29 | Aprobada |
+| v3 | Hoja de vistas fase 2 (REF-26): [`ref-26-shifty-f2-v3.png`](referencias/ref-26-shifty-f2-v3.png) | 2026-11-29 | **Aprobada, vigente** para `SHIFTY-F2`: túnica sin mangas, sin grilletes, muñecas vendadas, pies en trapos [✓ cap. 5; detalles ◇] |
+| v3 | Hoja de vistas fase 3 (REF-27) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque reforzado de §17 |
+| v3 | REF-25 y REF-64 de la tanda v3 | 2026-11-29 | Iguales a las v1: **siguen vigentes las v1** |

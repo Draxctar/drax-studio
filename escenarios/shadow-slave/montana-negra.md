@@ -97,4 +97,5 @@ the same lone jagged black mountain by day, crooked peak with three smaller teet
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
-| v1 | Fondo limpio de noche (REF-46): `referencias/ref-46-montana-negra-v1.png` | 2026-11-29 | Aprobada con nota (luna llena: no vale para el cap. 10) |
+| v1 | Fondo limpio de noche (REF-46): `referencias/ref-46-montana-negra-v1.png` | 2026-11-29 | Aprobada con nota (luna llena: no vale para el cap. 10); **vigente** (la v3 es la misma imagen) |
+| v3 | Fondo limpio de día (REF-47): [`ref-47-montana-negra-dia-v3.png`](referencias/ref-47-montana-negra-dia-v3.png) | 2026-11-29 | **Aprobada, vigente** para BR-P9/P10: la misma silueta de REF-46 (pico en cuerno curvado a la derecha), cielo gris cubierto sin sol, viento con nieve [◇] |

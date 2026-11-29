@@ -45,3 +45,4 @@ a broken imperial short sword snapped a hand's length above the bronze crossguar
 | Versión | Archivo | Estado |
 |---|---|---|
 | v1 | Hoja de objeto (REF-56) | **Rehacer** (2026-11-29): la guarda sale curva y no casa con la recta de la espada imperial (REF-55), y el muñón es demasiado largo (debe romperse a un palmo de la guarda [◇]). El bloque de §8 ya está corregido |
+| v3 | Hoja de objeto (REF-56) | **Rehacer** (2026-11-29): es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §8 |

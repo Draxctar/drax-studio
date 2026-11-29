@@ -109,3 +109,4 @@ an empty narrow flat path carved into black rock at night, open sky on one side,
 | v1 | Establishing A | — | Pendiente |
 | v2 | Establishing C | — | Pendiente |
 | v1 | Fondos limpios A (REF-28) y C (REF-30) | 2026-11-29 | **Rehacer los dos**: el borde lleva un bordillo alto de piedra que se lee como pretil (borde liso y sin pretil [◇]; plano y tallado [✓ cap. 11]), el suelo parece de losas y hay arbustos secos en la pared. Curvas, roca negra, luz y luna están bien. Los seis bloques de §9 ya están corregidos |
+| v3 | Fondos limpios A (REF-28), B (REF-29) y C (REF-30) | 2026-11-29 | **Rehacer los tres**: A y C son las mismas imágenes que la v1 (no se regeneraron); B es nueva pero tiene los mismos fallos (bordillo alto que se lee como pretil, arbustos secos en la pared). Generar con los bloques corregidos de §9 |

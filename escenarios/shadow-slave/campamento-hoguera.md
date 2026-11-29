@@ -131,3 +131,4 @@ a thick burning branch pulled from a bonfire, glowing embers and a short flame a
 | v1 | Establishing | — | Pendiente |
 | v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], bayas junto a la pared [✓ cap. 3] y luna del lado del abismo |
 | v1 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: hay manchas rojas de sangre en la nieve y en los bancos (no se enseña nada gráfico, y el rojo saturado es solo de las bayas), y faltan los bultos en silueta. El resto vale. El bloque de §9 ya está corregido |
+| v3 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9. REF-12 v3 es igual a la v1: sigue vigente la v1 |

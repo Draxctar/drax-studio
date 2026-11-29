@@ -214,3 +214,6 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v2 | Hoja de vistas fase 1 (REF-22): [`ref-22-erudito-f1-v1.png`](referencias/ref-22-erudito-f1-v1.png) | 2026-11-29 | Aprobada (sirve para la fase 2 quitando los grilletes) |
 | v3 | Hoja de vistas fase 3 (REF-24) | 2026-11-29 | **Rehacer**: lleva aros de hierro en las muñecas (los grilletes acaban en el cap. 5 [✓]) y la capa es de tela raída hasta los tobillos en vez de piel de pelo corto hasta media pierna [◇]. El bloque de §17 ya está corregido |
 | v4 | Hoja de expresiones (REF-63): [`ref-63-erudito-expresiones-v1.png`](referencias/ref-63-erudito-expresiones-v1.png) | 2026-11-29 | Aprobada |
+| v3 | Hoja de vistas fase 2 (REF-23): [`ref-23-erudito-f2-v3.png`](referencias/ref-23-erudito-f2-v3.png) | 2026-11-29 | **Aprobada, vigente** para `ERUDITO-F2`: sin grilletes, muñecas vendadas, hollín en el bajo [✓ cap. 5; detalles ◇] |
+| v3 | Hoja de vistas fase 3 (REF-24) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §17 |
+| v3 | REF-22 y REF-63 de la tanda v3 | 2026-11-29 | Iguales a las v1: **siguen vigentes las v1** |

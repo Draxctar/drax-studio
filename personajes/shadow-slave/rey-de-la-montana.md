@@ -401,4 +401,5 @@ creature head detail sheet, single creature only, the Mountain King's head: broa
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de vistas fase 2 (REF-01) | 2026-11-29 | **Rehacer.** Ojos, pelaje, garras, manos, gusanos y babas están bien; usar esta imagen como referencia de imagen al rehacerla. Falla: (1) la escala, porque la silueta humana llega a un tercio y el Rey sale de unos 5 m (son 4 m, 2,5 Sunnys [✓ cap. 4]); (2) los brazos superiores tienen un solo codo ("muchas articulaciones" [✓ cap. 4]; tres codos [◇]); (3) no hay joroba y está casi erguido (torso encorvado [✓ cap. 4]; joroba [◇]). El bloque de §17 ya está corregido |
-| v1 | Hoja de detalle de cabeza (REF-02): `referencias/ref-02-rey-de-la-montana-cabeza-v1.png` | 2026-11-29 | Aprobada |
+| v1 | Hoja de detalle de cabeza (REF-02): `referencias/ref-02-rey-de-la-montana-cabeza-v1.png` | 2026-11-29 | Aprobada, **vigente** (la v3 es la misma imagen) |
+| v3 | Hoja de vistas fase 2 (REF-01) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró): escala de unos 3 alturas humanas, un solo codo, sin joroba. Generar con el bloque corregido de §17 |

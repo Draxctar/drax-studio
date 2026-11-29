@@ -529,4 +529,6 @@ Al pegar, sustituir `[descripción completa fase N]` y `[cuerpo y cara]` por el 
 | v3 | Hoja de vistas fase 3 (REF-05): [`ref-05-sunny-f3-v1.png`](referencias/ref-05-sunny-f3-v1.png) | 2026-11-29 | Aprobada |
 | v4 | Hoja de vistas fase 4 (REF-14): [`ref-14-sunny-f4-v1.png`](referencias/ref-14-sunny-f4-v1.png) | 2026-11-29 | Aprobada con nota: se guarda **espejada**, porque la original apretaba el lado derecho y las costillas rotas son las izquierdas [✓ datos finales] |
 | v5 | Hoja de expresiones (REF-20): [`ref-20-sunny-expresiones-v1.png`](referencias/ref-20-sunny-expresiones-v1.png) | 2026-11-29 | Aprobada |
-| — | Hojas de vistas fase 0 (REF-42) y fase 2 (REF-04) | — | Pendientes (no venían en el PDF de Luis) |
+| v3 | Hoja de vistas fase 0 (REF-42): [`ref-42-sunny-f0-v3.png`](referencias/ref-42-sunny-f0-v3.png) | 2026-11-29 | **Aprobada, vigente**: sudadera gris gastada, pantalón negro y zapatillas de lona grises, manos vacías, sin marcas [◇] |
+| v3 | Hoja de vistas fase 2 (REF-04): [`ref-04-sunny-f2-v3.png`](referencias/ref-04-sunny-f2-v3.png) | 2026-11-29 | **Aprobada, vigente**: sin grilletes, muñecas vendadas, pies en trapos (nunca descalzo), desgarro de la espalda en la vista trasera [✓ cap. 2, 5] |
+| v3 | REF-03, REF-05, REF-14 y REF-20 de la tanda v3 | 2026-11-29 | Iguales a las v1 (no se regeneraron): **siguen vigentes las v1** |

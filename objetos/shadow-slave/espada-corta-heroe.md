@@ -44,4 +44,4 @@ Envainada (caps. 2–12): `, in a plain leather scabbard on his left hip`. Desde
 *Shadow Slave*, de Guiltythree: caps. 2, 5–8, 12, 14. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
 | Versión | Archivo | Estado |
 |---|---|---|
-| v1 | Hoja de objeto | Pendiente |
+| v3 | Hoja de objeto (REF-54): [`ref-54-espada-corta-heroe-v3.png`](referencias/ref-54-espada-corta-heroe-v3.png) | **Aprobada con nota, vigente** (2026-11-29): hoja recta pulida y sin mellas, empuñadura de cordel nuevo, pomo redondo y vaina de cuero [◇]; las puntas de la guarda salen algo abiertas: en planos, guarda recta como la de REF-55. La tela roja del fondo no es parte del objeto |

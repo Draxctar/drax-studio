@@ -76,3 +76,4 @@ an empty ancient road paved with large irregular worn grey flagstones half cover
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
 | v1 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: pretil de piedra a todo lo largo del borde (el borde va sin pretil [✓ cap. 2]); pared y abismo cambiados de lado; adoquines pequeños en vez de losas grandes; mojones con símbolos tallados. El bloque de §9 ya está corregido |
+| v3 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9 |
