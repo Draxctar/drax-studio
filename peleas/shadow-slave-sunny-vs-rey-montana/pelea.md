@@ -1,8 +1,8 @@
 # Shadow Slave — Sunny vs. el Rey de la Montaña
-Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulos aprox. 2 a 14 (**DUDA:** confirmar rango exacto).
+Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulos 1 a 15 (el Rey aparece en el cap. 4).
 
 > Estado: primer borrador completo, escrito puesto por puesto en el orden de `CLAUDE.md`.
-> Todo lo marcado **DUDA** no está confirmado contra la obra y debe revisarlo Luis antes de generar.
+> Hechos confirmados contra el PDF de la novela de Luis (29 nov 2026). Lo que sigue sin confirmar va marcado **DUDA**.
 
 ---
 
@@ -11,16 +11,16 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 - **Video largo:** 8 min aprox., 16:9, narración en español.
 - **Cortes verticales:** 3, de 30 a 50 s (ver Publicación).
 - **Orden:** investigador → guionista → director de acción → storyboard → director de arte → artista de prompts → motor de IA de Luis → editor → sonido y voz → marketing → supervisor de calidad.
-- **Bloqueo:** el motor de IA no puede empezar hasta que Luis resuelva las DUDAS de la ficha (sobre todo el final en el altar).
+- **Bloqueo:** ninguno. Los 45 planos se pueden generar.
 
 ---
 
 ## Ficha (Investigador)
-**Fuentes usadas:** resumen de la Primera Pesadilla en sobrief.com y grokipedia.com, más memoria de la obra. La wiki de fandom no se pudo leer. **Ningún dato se comprobó contra el texto del capítulo.**
+**Fuentes usadas:** el PDF de la novela que tiene Luis (capítulos 1 a 15, leído en otro hilo del proyecto) para el rango, el Rey, la muerte de Shifty y el final. El resto viene de resúmenes en sobrief.com y grokipedia.com y está pendiente de cotejar con el PDF.
 
 - **Quién pelea y por qué:**
   - *Sunny* (Sunless), 17 años, de las afueras, pobre. El Hechizo de la Pesadilla lo lleva a su Primera Pesadilla: despierta encadenado en una caravana de esclavos que sube una montaña helada. Su Aspecto es *Esclavo del Templo*, que parece inútil. Tiene el atributo *Predestinado* y ve en la oscuridad. Pelea por sobrevivir: si muere en la Pesadilla, muere de verdad.
-  - *El Rey de la Montaña*: un Tirano, criatura de pesadilla enorme y de muchos ojos que caza a la caravana. Los que mata se transforman en larvas. **DUDA:** rango exacto, aspecto (piel, tamaño, número de ojos) y si es ciego del todo o solo ve mal; un resumen dice "ciego" y su caza por sonido lo apoya.
+  - *El Rey de la Montaña*: un Tirano de unos 4 metros, con cuatro brazos (dos terminan en garras de hueso), cinco ojos lechosos y gusanos que se mueven bajo la piel. Es ciego (se descubre en el cap. 10) y caza por el oído y el olfato. Los que mata se transforman en larvas.
 - **Qué pierde cada uno:** Sunny, la vida y la única salida de la pesadilla. El Rey, su presa.
 - **Otros en escena:**
   - *Héroe* (Auro de los Nueve), joven soldado con núcleo despierto. Libera a Sunny y luego lo traiciona.
@@ -34,11 +34,11 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 - **Cómo transcurre en la obra:**
   1. Ataque al campamento: rocas, hielo y el Tirano. Un esclavo muerto se convierte en larva y Sunny la estrangula con su cadena rota (cap. 5 aprox., "Broken Chains").
   2. Héroe libera a Sunny y le da la llave. Sunny libera a Shifty y al Erudito y no huye: ordena quitar las cuñas del carro de provisiones, enrolla la cadena al cuello del Tirano y lo despeñan con el carro. Héroe lo contiene mientras tanto.
-  3. Pierden casi todo. El Erudito recuerda un viejo camino de peregrinos y suben. Shifty muere (**DUDA:** caída por el mal de altura o veneno; las fuentes se contradicen) y su cadáver desaparece: el Rey sigue vivo y los sigue.
+  3. Pierden casi todo. El Erudito recuerda un viejo camino de peregrinos y suben. Shifty, débil por el veneno que Sunny le echó en el agua, resbala en el hielo y muere al caer por la ladera (cap. 10). El Rey sigue vivo y los caza; en el cap. 10 se descubre que es ciego.
   4. El Erudito propone usar a Sunny de cebo. Héroe le rompe las piernas al Erudito para dejarlo de cebo y anuncia que también matará a Sunny.
   5. Revelación: Sunny ya había envenenado el agua con las bayas que el Erudito dijo que eran mortales. Héroe sobrevive gracias a su núcleo.
-  6. Sunny escapa tocando la campanilla de plata: el sonido atrae al Rey ciego hacia Héroe. Sunny sube al templo en ruinas de mármol negro en la cima.
-  7. Final: casi muerto de frío y heridas, Sunny cae sobre el altar. Su sangre despierta la divinidad dormida en su alma y el poder del Dios de las Sombras muerto despedaza al Tirano. **DUDA:** cómo llega el Rey al templo, qué pasa con Héroe al final y el detalle exacto del momento.
+  6. Sunny toca la campana y se queda callado. El Rey, ciego, atrapa a Héroe, el único que hace ruido. Sunny sube al templo en ruinas de mármol negro en la cima.
+  7. Final: el Rey entra al templo siguiendo el olor de Sunny, y las sombras del Dios de las Sombras lo despedazan junto al altar (cap. 14). **DUDA:** si la sangre de Sunny en el altar es lo que despierta al dios; viene de un resumen, no del PDF.
 - **Consecuencia en la obra:** el Aspecto evoluciona a *Esclavo de las Sombras* (Aspecto divino, control de sombras). Recibe el Nombre Verdadero *Perdido de la Luz* y su Defecto: no puede mentir (cap. 14 aprox., "Child of Shadows").
 
 ---
@@ -51,9 +51,9 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 3. **Choque**
    - **Giro 1 · La cadena:** Sunny estrangula a la larva con la cadena rota. Primera vez que el esclavo mata.
    - **Giro 2 · El carro:** en vez de huir, Sunny enrolla la cadena al cuello del Rey y lo despeñan con el carro. Ventaja para Sunny.
-   - **Giro 3 · Sigue vivo:** el cadáver de Shifty desaparece. El Rey los caza. Vuelve el miedo.
+   - **Giro 3 · La montaña cobra:** Shifty, débil por el veneno, resbala y cae por la ladera. Entre la ventisca, los ojos del Rey: sigue vivo y los caza. Vuelve el miedo.
    - **Giro 4 · Traición (dos tercios):** el Erudito propone el cebo y Héroe le rompe las piernas y amenaza a Sunny. Revelación: Sunny ya había envenenado el agua. Ventaja para Sunny, pero Héroe aguanta.
-   - **Golpe final · La campanilla y el altar:** Sunny toca la campanilla, el Rey ciego va hacia Héroe, Sunny sube al templo y cae en el altar. Su sangre despierta a un dios muerto. Las sombras despedazan al Tirano.
+   - **Golpe final · La campana y el templo:** Sunny toca la campana y se queda callado. El Rey ciego atrapa a Héroe, el único que hace ruido. Sunny sube al templo; el Rey lo sigue por el olor y, junto al altar, las sombras de un dios muerto lo despedazan.
 4. **Consecuencia:** el esclavo del templo es ahora el Esclavo de las Sombras. Cierra con la sombra de Sunny moviéndose sola.
 
 **Espejo de imagen:** abre con la cadena en la muñeca y la sombra quieta. Cierra con la cadena rota en el altar y la sombra viva.
@@ -70,12 +70,12 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 | N7 | Tras la larva | "El esclavo acababa de matar por primera vez. No sería la última." |
 | N8 | Antes del carro | "Huir era la muerte. El fuego era lo único que los mantenía vivos. Así que Sunny no huyó." |
 | N9 | Tras el carro | "Un Tirano, un carro y un precipicio. Parecía suficiente." |
-| N10 | Shifty | "No lo era." |
+| N10 | Shifty | "No lo era. Y la montaña empezó a cobrar." |
 | N11 | Cebo | "En la montaña no había aliados. Solo gente que todavía no te había traicionado." |
 | N12 | Veneno | "Pero Sunny los había visto venir. Las bayas. El agua. Hacía horas." |
 | N13 | Héroe aguanta | "El veneno mató a los débiles. Héroe no era débil." |
-| N14 | Campanilla | "El Rey de la Montaña no veía. Pero oía." |
-| N15 | Templo | "Arriba, en la cima, esperaba un templo sin nombre. Y un dios que llevaba siglos muerto." |
+| N14 | Campana | "El Rey de la Montaña no veía. Pero oía. Así que Sunny dejó de existir." |
+| N15 | Templo | "Arriba esperaba un templo sin nombre. El Rey lo siguió por el olor. Y entró en la casa de un dios que llevaba siglos muerto." |
 | N16 | Altar | (silencio) |
 | N17 | Consecuencia | "Esa noche murió el Esclavo del Templo. Nació el Esclavo de las Sombras." |
 | N18 | Cierre | "Shadow Slave, de Guiltythree. Esto fue solo el comienzo." |
@@ -85,13 +85,13 @@ Crédito: Guiltythree, *Shadow Slave* (novela web), Primera Pesadilla, capítulo
 ## Coreografía (Director de acción)
 Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es preparación larga, golpe corto, reposo largo.
 
-- **Bloque A · Caída sobre el campamento:** (1) rocas y hielo caen; (2) una mano enorme aplasta a un esclavo en la fogata; (3) los muchos ojos aparecen en la oscuridad, sobre la luz del fuego.
+- **Bloque A · Caída sobre el campamento:** (1) rocas y hielo caen; (2) una garra de hueso cae sobre la fogata y lanza a los prisioneros; (3) los cinco ojos aparecen en la oscuridad, sobre la luz del fuego.
 - **Bloque B · La larva:** (1) el cadáver se retuerce y se abre; (2) la larva salta, Sunny cae de espaldas; (3) Sunny pasa la cadena rota por el cuello y aprieta hasta que deja de moverse. Reposo: manos temblando.
 - **Bloque C · El carro (escenario como arma):** (1) Héroe bloquea un zarpazo con la espada, chispas, retrocede en la nieve; (2) Sunny y Shifty patean las cuñas; el Erudito empuja; (3) Sunny salta, enrolla la cadena al cuello del Rey, la engancha al carro y se suelta en el último instante. Carro, cadena y Tirano caen al vacío. Reposo: silencio, viento.
-- **Bloque D · La subida:** sin intercambio físico. Tensión: huellas, cadáver que falta, ojos entre la ventisca.
+- **Bloque D · La subida:** sin intercambio físico. Shifty, débil, resbala en el hielo y cae por la ladera. Luego, ojos entre la ventisca.
 - **Bloque E · Traición:** (1) el Erudito señala a Sunny; (2) Héroe, sin aviso, le rompe las piernas al Erudito (un golpe seco, fuera de cuadro, solo el sonido); (3) Héroe se vuelve hacia Sunny y desenvaina. Revelación del veneno en flashback de color plano (kagenashi). Héroe se tambalea, pero se mantiene de pie.
-- **Bloque F · La campanilla:** (1) Sunny saca la campanilla; (2) la toca: la onda de sonido se ve como un anillo en la nieve; (3) el Rey gira la cabeza hacia Héroe, que está más cerca. Sunny corre cuesta arriba.
-- **Bloque G · El altar:** (1) Sunny se arrastra por las escaleras de mármol negro; (2) cae sobre el altar, la sangre corre por los surcos; (3) las sombras del templo se levantan y despedazan al Tirano. **DUDA:** si el Rey está en el templo o la acción se ve a distancia; confirmar antes de generar G.
+- **Bloque F · La campana:** (1) Sunny toca la campana: la onda de sonido se ve como un anillo en la nieve; (2) Sunny se queda inmóvil y callado; (3) el Rey gira hacia Héroe, el único que hace ruido, y lo atrapa (la captura fuera de cuadro). Sunny sube cuesta arriba.
+- **Bloque G · El templo:** (1) Sunny se arrastra por las escaleras de mármol negro y cae junto al altar; (2) la silueta del Rey entra al templo olfateando; (3) las sombras del templo se levantan y despedazan al Tirano junto al altar.
 
 ---
 
@@ -99,7 +99,7 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 **Repetir estas descripciones tal cual en cada prompt.** Coinciden con las referencias aprobadas por Luis en Higgsfield (29 nov 2026).
 
 - **Sunny:** joven delgado de complexión ligera, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, vestido con túnica gris oscura gastada de manga rota a los codos y pantalón ancho gris oscuro, grillete de cuero marrón con un trozo de cadena en la muñeca izquierda, pies envueltos en trapos. (En la obra tiene 17 años, pero los prompts no dicen edad ni "esclavo" y lo muestran vestido: así Higgsfield no los rechaza por sus normas de contenido.) Color: **negro y violeta sombra**.
-- **Rey de la Montaña:** Tirano gigante (más de tres veces la altura de un hombre), cuerpo descarnado y alargado, piel gris pálida como piedra helada, brazos larguísimos con garras, cabeza cubierta de muchos ojos lechosos sin pupila. Color: **blanco hueso y azul hielo**. **DUDA:** confirmar diseño con la obra o el manhwa antes de fijarlo.
+- **Rey de la Montaña:** Tirano de unos 4 metros, cuerpo descarnado, piel gris pálida como piedra helada, cuatro brazos (dos terminan en largas garras de hueso), cabeza con cinco ojos lechosos sin pupila (es ciego), formas que se retuercen bajo la piel. Color: **blanco hueso y azul hielo**.
 - **Héroe (Auro):** joven soldado, pelo castaño claro corto, rostro noble, túnica de cuero marrón con hombreras, brazales y grebas de acero, capa roja oscura con broche redondo, espada larga recta. Color: **rojo oscuro**.
 - **Erudito:** hombre mayor, delgado, pelo gris peinado hacia atrás, barba gris recortada, túnica larga gris clara con cordón, pantalón oscuro, postura elegante.
 - **Shifty:** hombre calvo muy musculoso, cicatrices en los brazos, mirada de lobo, túnica gris oscura sin mangas, cinturón ancho de cuero, muñequeras de cuero, botas.
@@ -126,9 +126,9 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 | 5 | Llegada | 5 s | Primer plano | Normal | Empuje lento | Sunny mira los huesos, lo reconoce | — | Gris frío | Latido | — | Corte | V |
 | 6 | Llegada | 6 s | General | Normal | Fija | Campamento de noche, fogata, esclavos acurrucados | Chispas del fuego | Naranja en negro | Fuego | — | Corte | |
 | 7 | Enfrentamiento | 2 s | Medio | Contrapicado | Sacudida | Rocas y hielo caen sobre el campamento | Escombros en cubos | Azul y naranja | ESTRUENDO | — | Corte | V |
-| 8 | Enfrentamiento | 4 s | General | Contrapicado | Inclinación hacia arriba | Una silueta gigante tapa las estrellas | Silueta | Contraluz | Silencio | N5 | Corte | |
-| 9 | Enfrentamiento | 3 s | Primer plano | Contrapicado | Empuje | Docenas de ojos lechosos se abren en la oscuridad | Brillo pálido | Blanco hueso | Grave sordo | — | Corte | V |
-| 10 | Enfrentamiento | 1 s | Medio | Picado | Sacudida | Una mano enorme aplasta a un esclavo junto al fuego | Impact frame | B/N | CRACK | — | Corte | V |
+| 8 | Enfrentamiento | 4 s | General | Contrapicado | Inclinación hacia arriba | Una silueta de cuatro brazos tapa las estrellas | Silueta | Contraluz | Silencio | N5 | Corte | |
+| 9 | Enfrentamiento | 3 s | Primer plano | Contrapicado | Empuje | Cinco ojos lechosos se abren en la oscuridad | Brillo pálido | Blanco hueso | Grave sordo | — | Corte | V |
+| 10 | Enfrentamiento | 1 s | Medio | Picado | Sacudida | Una garra de hueso cae sobre la fogata y lanza a los prisioneros | Impact frame | B/N | CRACK | — | Corte | V |
 | 11 | Enfrentamiento | 4 s | Primer plano | Normal | Cámara en mano | Sunny paralizado, el fuego en sus ojos | — | Naranja | Gritos ahogados | N6 | Corte | V |
 | 12 | Giro 1 | 3 s | Medio | Picado | Fija | El cadáver se retuerce y se abre | Carne que se deforma | Gris verdoso | Crujidos húmedos | — | Corte | V |
 | 13 | Giro 1 | 1 s | Medio | Normal | Sacudida | La larva salta sobre Sunny | Smear | Gris | CHILLIDO | — | Corte | V |
@@ -146,22 +146,22 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 | 25 | Giro 2 | 4 s | General | Cenital | Caída con el carro | Carro, cadena y Tirano caen al vacío | Escombros de hielo | Azul | ESTRUENDO lejano | — | Corte | |
 | 26 | Giro 2 | 5 s | General | Normal | Fija | Los cuatro supervivientes miran el precipicio | — | Gris frío | Viento | N9 | Fundido | |
 | 27 | Giro 3 | 6 s | General | Picado | Grúa | Cuatro figuras suben un sendero de peregrinos | Ventisca | Azul gris | Viento | — | Corte | |
-| 28 | Giro 3 | 3 s | Medio | Normal | Fija | El lugar donde estaba el cuerpo de Shifty, vacío | — | Gris | Silencio | N10 | Corte | V |
-| 29 | Giro 3 | 3 s | General | Normal | Empuje lento | Entre la ventisca, ojos pálidos a lo lejos | Brillo pálido | Blanco y azul | Grave | — | Corte | V |
+| 28 | Giro 3 | 3 s | General | Picado | Seguimiento | Shifty, pálido y débil, resbala en el hielo y cae por la ladera | Nieve que salta | Gris | Grito cortado por el viento | N10 | Corte | V |
+| 29 | Giro 3 | 3 s | General | Normal | Empuje lento | Entre la ventisca, cinco ojos pálidos a lo lejos | Brillo pálido | Blanco y azul | Grave | — | Corte | V |
 | 30 | Giro 4 | 4 s | Medio | Normal | Fija | El Erudito señala a Sunny | — | Gris frío | Viento | N11 | Corte | |
 | 31 | Giro 4 | 1 s | Medio | Picado | Sacudida | Héroe golpea al Erudito (fuera de cuadro) | — | Rojo | CRACK | — | Corte | |
 | 32 | Giro 4 | 3 s | Primer plano | Contrapicado | Empuje | Héroe se vuelve hacia Sunny y desenvaina | Destello en la hoja | Rojo | Acero | — | Corte | V |
 | 33 | Giro 4 | 4 s | Detalle | Normal | Fija | Flashback: Sunny aplasta bayas en el odre de agua | Kagenashi | Color plano | Silencio | N12 | Corte a blanco | V |
 | 34 | Giro 4 | 4 s | Medio | Holandés | Cámara en mano | Héroe se tambalea pero sigue de pie | — | Rojo apagado | Respiración pesada | N13 | Corte | V |
-| 35 | Golpe final | 3 s | Detalle | Normal | Fija | Sunny saca una campanilla de plata | Brillo frío | Plata | — | N14 | Corte | V |
-| 36 | Golpe final | 2 s | General | Cenital | Fija | La campanilla suena: un anillo de sonido recorre la nieve | Onda expansiva | Plata y azul | DING | — | Corte | V |
-| 37 | Golpe final | 3 s | Primer plano | Contrapicado | Giro rápido | Los muchos ojos del Rey giran hacia el sonido | — | Blanco hueso | Grave | — | Corte | V |
-| 38 | Golpe final | 4 s | General | Picado | Travelling | Sunny corre cuesta arriba, el Rey va hacia Héroe | Ventisca | Azul y rojo | Pasos, rugido | — | Corte | |
+| 35 | Golpe final | 3 s | Detalle | Normal | Fija | Sunny saca una campana pequeña de plata | Brillo frío | Plata | — | — | Corte | V |
+| 36 | Golpe final | 2 s | General | Cenital | Fija | La campana suena: un anillo de sonido recorre la nieve | Onda expansiva | Plata y azul | DING | N14 | Corte | V |
+| 37 | Golpe final | 4 s | Primer plano | Normal | Fija | Sunny inmóvil en la nieve, conteniendo el aliento | — | Azul frío | Silencio total | — | Corte | V |
+| 38 | Golpe final | 3 s | Medio | Contrapicado | Giro rápido | Los cinco ojos del Rey giran hacia Héroe, que jadea; la garra baja hacia él (fuera de cuadro) | Smear | Blanco hueso y rojo | Respiración de Héroe, rugido | — | Corte | |
 | 39 | Golpe final | 6 s | General | Contrapicado | Grúa | Templo en ruinas de mármol negro en la cima bajo la luna | — | Negro y luna fría | Viento se apaga | N15 | Corte | |
-| 40 | Golpe final | 4 s | Medio | Picado | Fija | Sunny se arrastra por las escaleras, deja sangre | — | Negro y rojo | Respiración | — | Corte | V |
-| 41 | Golpe final | 3 s | Detalle | Cenital | Empuje lento | La sangre corre por los surcos del altar | — | Rojo en negro | Silencio total | N16 | Corte | V |
-| 42 | Golpe final | 2 s | Primer plano | Normal | Empuje rápido | Los ojos de Sunny se oscurecen | Ojos antes del poder | Violeta | Latido único | — | Corte | V |
-| 43 | Golpe final | 2 s | General | Contrapicado | Sacudida | Las sombras del templo se levantan y despedazan al Tirano | Impact frame, tinta negra | Negro y violeta | ESTALLIDO grave | — | Corte | V |
+| 40 | Golpe final | 4 s | Medio | Picado | Fija | Sunny se arrastra por las escaleras de mármol negro y cae junto al altar | — | Negro y luna | Respiración | — | Corte | V |
+| 41 | Golpe final | 4 s | General | Normal | Fija | La silueta del Rey entra por la puerta del templo, olfateando | Silueta | Contraluz de luna | Silencio, olfateo | N16 | Corte | V |
+| 42 | Golpe final | 2 s | Primer plano | Normal | Empuje rápido | Las sombras del templo se mueven solas | Tinta violeta | Violeta | Latido único | — | Corte | V |
+| 43 | Golpe final | 2 s | General | Contrapicado | Sacudida | Las sombras se levantan y despedazan al Tirano junto al altar | Impact frame, tinta negra | Negro y violeta | ESTALLIDO grave | — | Corte | V |
 | 44 | Consecuencia | 6 s | General | Normal | Fija | Amanecer gris sobre el templo, Sunny sobre el altar, cadena rota | — | Gris del alba | Música final | N17 | Fundido | |
 | 45 | Consecuencia | 5 s | Detalle | Picado | Empuje lento | La sombra de Sunny se mueve sola | Tinta violeta | Gris y violeta | Susurro | N18 | Fundido a negro | V |
 
@@ -194,15 +194,13 @@ Provisional: se completa cuando lleguen los planos generados.
 - **Cortes verticales:**
   1. **"El carro"** (planos 19 a 26, 30 s): empieza en el 24 congelado ("¿Cómo mata un esclavo a un Tirano?") y luego cuenta el bloque.
   2. **"El veneno"** (planos 30 a 34, 25 s): empieza en el 32, Héroe desenvaina; revelación en el 33.
-  3. **"El dios muerto"** (planos 39 a 45, 35 s): empieza en el 42, ojos de Sunny; cierra con la sombra que se mueve sola y "video completo en el canal".
+  3. **"El dios muerto"** (planos 39 a 45, 35 s): empieza en el 41, la silueta del Rey en la puerta del templo; cierra con la sombra que se mueve sola y "video completo en el canal".
 
 ## Revisión (Supervisor de calidad)
-**No hay visto bueno todavía.** Pendiente antes de generar:
-- [ ] Investigador: confirmar rango de capítulos y título de cada uno.
-- [ ] Investigador: aspecto del Rey de la Montaña y si es ciego.
-- [ ] Investigador: cómo muere Shifty (caída o veneno).
-- [ ] Investigador: cómo llega el Rey al templo, qué pasa con Héroe y el momento exacto de la muerte del Tirano.
-- [ ] Director de arte: fijar el diseño del Rey con la obra.
-- [x] No hay poderes de sombra antes del altar.
+**Visto bueno para generar los 45 planos.** Queda pendiente:
+- [x] Rango de capítulos (1 a 15), aspecto del Rey, muerte de Shifty y final, confirmados con el PDF.
+- [x] Diseño del Rey fijado con la obra.
+- [ ] Investigador: cotejar con el PDF el resto de la ficha (la larva, el carro, la traición, el veneno y la sangre en el altar), que viene de resúmenes.
+- [x] No hay poderes de sombra antes del templo.
 - [x] Quién va ganando se entiende en cada giro.
 - [x] Crédito al autor en el cierre del video (N18) y en la descripción.
