@@ -81,16 +81,46 @@ De la familia del Rey (es su poder), pero más carne y menos pelaje [◇].
 - Fase 1: torpe, a sacudidas. Fase 2: rápida, a cuatro patas, saltos [✓ cap. 4–5].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Sin técnica: fuerza, garras y colmillos [◇]. **La primera está lenta y aturdida** por la transformación cuando Sunny la ataca [✓ cap. 4]. **Las cuatro del cap. 5 son muy rápidas** [✓ cap. 5]: saltan a cuatro patas, garras por delante. Hacen chasquidos [✓ cap. 4]. Mueren de un golpe de Héroe o por la presa de Sunny [✓ cap. 4–5].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. (ID propuesto en el inventario: `LARVA-G01`.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### LARVA-G01 · Salto rápido
+- **Origen:** [✓ cap. 5: son muy rápidas]
+- **Fase de vestuario:** `LARVA-F2`
+- **Dónde:** Coreografía, bloque C (las cuatro larvas)
+- **Preparación / golpe / reposo:** agazapada a cuatro patas, chasqueando / salta hacia los encadenados, garras por delante / Héroe la derriba (HEROE-G04)
+- **Cámara:** plano medio en contrapicado; contraluz de la hoguera
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+- **Sonido:** lo define sonido-voz (pista: chasquidos, garras en la nieve).
+- **Prompt:** `a larva creature crouched low on all fours springs forward claws first, speed lines, campfire backlight`
+- **Clip aprobado:** pendiente
+
+### LARVA-G02 · Despertar aturdido
+- **Origen:** [✓ cap. 4]
+- **Fase de vestuario:** `LARVA-F1`
+- **Dónde:** Coreografía, bloque A (reposo) y B (preparación)
+- **Preparación / golpe / reposo:** el cadáver termina de transformarse / se levanta despacio, la cabeza colgando, chasqueando / Sunny ya le está dando vueltas con la cadena (SUNNY-G01)
+- **Cámara:** plano medio; silueta contra la hoguera
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: chasquidos lentos).
+- **Prompt:** `a larva creature rising slowly from the snow, head hanging, sluggish, a long iron chain trailing from its wrists, silhouette against a campfire`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion.
+No tiene poderes propios. Nace del poder del Rey (`REY-P01 · Larvas`, en [rey-de-la-montana](rey-de-la-montana.md)).
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | LARVA-G01 |
+| FX-03 | Líneas de velocidad | `anime speed lines streaking past the subject` | LARVA-G01 |
+| FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | cuando muere: HEROE-G04, SUNNY-G01 |
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

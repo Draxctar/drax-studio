@@ -99,16 +99,31 @@ Color propio: **gris pizarra azulado** [◇]. Frío y apagado, como él.
 - Gestos de noble: manos quietas o juntas, señala con un dedo, habla antes de moverse, nunca corre si puede andar [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+No pelea: habla, aconseja y calcula [✓ cap. 3, 5, 11]. Hace fuerza solo con el carro [✓ cap. 6]. **Nunca usa su arma** [✓ datos PDF §6]; desde el cap. 9 la lleva como bastón [◇, ver sección 5]. Recibe la brutalidad de Héroe sin defenderse [✓ cap. 12].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### ERUDITO-G01 · Empujar el carro
+- **Origen:** [✓ cap. 6–7]
+- **Fase de vestuario:** `ERUDITO-F2`
+- **Dónde:** Coreografía, bloque E y F
+- **Preparación / golpe / reposo:** junto a Shifty en la rueda trasera / quita la cuña y empuja / cae cuando el carro se balancea
+- **Cámara:** plano medio de cintura para arriba; sin pies en cuadro
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: madera, respiración).
+- **Prompt:** `Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight`
+- **Clip aprobado:** pendiente
+
+Lo que le hace Héroe está en `HEROE-G08` ([heroe](heroe.md)), en fase `ERUDITO-F3`, siempre fuera de cuadro.
 
 ## 13. Poderes
-Lo completa director-accion.
+No tiene poderes.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+No usa efectos propios.
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

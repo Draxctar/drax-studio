@@ -78,16 +78,34 @@ Usa el **verde bronce imperial** de los soldados, más apagado, y el pardo de la
 A caballo, por encima de la fila, la capa larga cayendo sobre la grupa; el brazo del látigo suelto [✓ a caballo; resto ◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Oficial a caballo con **látigo**; desprecia a los esclavos [✓ cap. 2]. Tiene espada, que aparece **rota** a su lado en el cap. 8 [✓ datos finales §6–7]; cómo pelea contra el Rey no se cuenta. No tiene intercambios en la coreografía: su golpe es de la Llegada, que planifica el storyboard.
 
 ## 12. Golpes y movimientos
-Lo completa director-accion.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### VETERANO-G01 · Latigazo
+- **Origen:** [✓ cap. 2]
+- **Fase de vestuario:** `VETERANO-F1`
+- **Dónde:** Llegada (cap. 2), fuera de la coreografía de bloques
+- **Preparación / golpe / reposo:** a caballo, el látigo enrollado / lo descarga sobre la espalda de Sunny / Sunny encoge los hombros; la túnica rasgada. Ninguna herida a la vista
+- **Cámara:** plano medio desde detrás de Sunny; el gesto y la reacción, no la herida
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+- **Sonido:** lo define sonido-voz (pista: chasquido del látigo).
+- **Prompt:** `the veteran officer on horseback lashes his leather whip down at a thin figure in a ragged ash-grey tunic, the figure's back turned to camera, the moment of the crack, no wound visible`
+- **Clip aprobado:** pendiente
+
+Su muerte es `SUNNY-G09 · Remate` ([sunny](sunny.md)), en fase `VETERANO-F2`, siempre fuera de cuadro.
 
 ## 13. Poderes
-Lo completa director-accion.
+No tiene poderes.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | VETERANO-G01 |
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

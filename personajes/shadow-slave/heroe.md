@@ -120,16 +120,188 @@ Color propio de Héroe: **verde bronce imperial y cuero** [◇]. El verde es el 
 - Envenenado: sigue de pie; solo se le nota en una mano apoyada en la roca [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Rápido, ágil y fluido, "guerrero nato" [✓ cap. 5], de velocidad "casi inhumana" [✓ cap. 12]. Pelea **solo con la espada corta** desde el ataque: la lanza y el caballo solo salen en el cap. 2 [✓ datos finales §3]. Es inteligente: entiende el plan de la cadena con una mirada y distrae al Rey a propósito [✓ cap. 6].
+- Contra las larvas: tajos limpios y económicos, una larva por golpe [✓ cap. 5].
+- Contra el Rey: su acero resbala en el pelaje; esquiva entre los brazos, rueda, cae de pie, lanza un tizón y embiste una pierna [✓ cap. 6–7]. **Nunca bloquea con chispas** [◇ regla: la novela no lo dice].
+- Contra humanos: brutal y sin aviso (Scholar, Sunny) [✓ cap. 12–13].
+- Aguanta lo que mataría a otro por su Núcleo de Alma, sin brillos [✓ cap. 13; ◇ cómo se ve].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. Dato para ese puesto: en el golpe de la cueva Sunny sale despedido contra la pared y se rompe las costillas del lado izquierdo; no se dice con qué le pega Héroe [✓ datos finales §4]. (IDs existentes que citan los planos: `HEROE-G01` a `HEROE-G03`; el inventario pide revisarlos porque la novela no confirma el bloqueo con chispas.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### HEROE-G01 · Corte en arco
+- **Estado:** **sin uso.** Era con espada larga y capa; lo sustituye `HEROE-G04`.
+
+### HEROE-G02 · Bloqueo y retroceso
+- **Estado:** **retirado.** El bloqueo con chispas no está en la novela [✓ cap. 6–7: esquiva, rueda, su espada resbala]. No usar FX-04 con Héroe.
+
+### HEROE-G03 · Desenvainar
+- **Origen:** [✓ cap. 12: saca la espada para dejar cojo a Scholar; datos finales §4: desenvaina en el sendero y pide últimas palabras]
+- **Fase de vestuario:** `HEROE-F2` (bloque H), `HEROE-F3` (bloque J)
+- **Dónde:** Coreografía, bloque H y J. **No** en la cueva
+- **Preparación / golpe / reposo:** mano en la empuñadura / saca la espada corta en un solo tirón / destello en la hoja; en J, pregunta si tiene unas últimas palabras
+- **Cámara:** primer plano en contrapicado
+- **Efectos:**
+  - FX-05 · Destello en la hoja: `a glint of light running along the blade`
+- **Sonido:** lo define sonido-voz (pista: acero que sale de la vaina).
+- **Prompt:** `Hero draws his short sword in one smooth motion on a narrow moonlit path, a glint of light running along the blade, his face grey and cold`
+- **Clip aprobado:** pendiente
+
+### HEROE-G04 · Tajo que decapita y ráfaga
+- **Origen:** [✓ cap. 5]
+- **Fase de vestuario:** `HEROE-F1`
+- **Dónde:** Coreografía, bloque C (las cuatro larvas)
+- **Preparación / golpe / reposo:** una larva salta hacia los encadenados (LARVA-G01) / Héroe entra con velocidad casi inhumana y la derriba de un solo tajo de espada corta; luego le arranca un brazo a otra y mata a todas / de pie, sin una mancha en la armadura
+- **Cámara:** siluetas contra la hoguera, montaje rápido; ningún plano muestra el corte
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+- **Sonido:** lo define sonido-voz (pista: acero que corta el aire, chasquidos que se apagan).
+- **Prompt:** `Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink`
+- **Clip aprobado:** pendiente
+
+### HEROE-G05 · Esquiva entre los brazos
+- **Origen:** [✓ cap. 6–7]
+- **Fase de vestuario:** `HEROE-F2`
+- **Dónde:** Coreografía, bloque E (el lazo)
+- **Preparación / golpe / reposo:** se planta delante del Rey para distraerlo / se mete entre los cuatro brazos, rueda por el suelo; sale volando de un golpe y cae de pie / espada en mano, otra vez de frente
+- **Cámara:** cámara libre que lo sigue, entradas y salidas de cuadro; plano general para ubicar
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+- **Sonido:** lo define sonido-voz (pista: garras que cortan el aire, nieve).
+- **Prompt:** `Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines`
+- **Clip aprobado:** pendiente
+
+### HEROE-G06 · Tizón encendido
+- **Origen:** [✓ cap. 6–7]
+- **Fase de vestuario:** `HEROE-F2`
+- **Dónde:** Coreografía, bloque E (el lazo)
+- **Preparación / golpe / reposo:** saca un tizón de la hoguera / se lo lanza al Rey gritándole que lo enfrente / el Rey gira la cabeza hacia el grito (REY-G02)
+- **Cámara:** plano medio; el tizón cruza el cuadro hacia el Rey
+- **Efectos:**
+  - FX-11 · Estela de brasas: `a burning brand spinning through the air, leaving a trail of glowing embers`
+- **Sonido:** lo define sonido-voz (pista: grito de Héroe, silbido de fuego).
+- **Prompt:** `Hero hurls a burning brand from the campfire at a huge furred monster, shouting, the brand spinning through the air with a trail of glowing embers`
+- **Clip aprobado:** pendiente
+
+### HEROE-G07 · Embestida a la pierna
+- **Origen:** [✓ cap. 7]
+- **Fase de vestuario:** `HEROE-F2`
+- **Dónde:** Coreografía, bloque F (el carro)
+- **Preparación / golpe / reposo:** el carro va demasiado lento / Héroe se lanza con el hombro contra una pierna corta y gruesa del Rey / el Rey se tambalea, no cae
+- **Cámara:** plano general bajo; sacudida en el choque
+- **Efectos:**
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: choque sordo, nieve que salta).
+- **Prompt:** `Hero slams his shoulder into one short thick leg of a huge furred monster to knock it off balance, snow bursting, speed lines`
+- **Clip aprobado:** pendiente
+
+### HEROE-G08 · Plano de la espada y pisotón
+- **Origen:** [✓ cap. 12]
+- **Fase de vestuario:** `HEROE-F2`
+- **Dónde:** Coreografía, bloque H (el cebo)
+- **Preparación / golpe / reposo:** oye a Scholar proponer el cebo; lo llama "Su Gracia"; saca la espada (HEROE-G03) / le rompe una pierna con el plano de la hoja y la otra de un pisotón / lo arrastra camino abajo
+- **Cámara:** se corta antes del impacto: solo el sonido; plano general del arrastre, figuras pequeñas
+- **Efectos:**
+  - FX-05 · Destello en la hoja: `a glint of light running along the blade`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: dos crujidos secos fuera de cuadro, gritos a lo lejos).
+- **Prompt:** `Hero raises his short sword flat side down over a tall man in a fur cloak on a narrow path carved into black rock, the moment before the strike`
+- **Clip aprobado:** pendiente
+
+### HEROE-G09 · Golpe en la espalda
+- **Origen:** [✓ cap. 13–14; datos finales §4]. **Con qué le pega no se dice**
+- **Fase de vestuario:** `HEROE-F3`
+- **Dónde:** Coreografía, bloque I (la cueva)
+- **Preparación / golpe / reposo:** se pone de pie y dice que lo hará rápido; vomita y se recupera (HEROE-P01) / Sunny se gira para huir y "algo" le da en la espalda: sale despedido contra la pared de roca y se rompe las costillas del lado izquierdo / Sunny en el suelo, sin aire
+- **Cámara:** desde delante de Sunny: su cara y la pared que se acerca; Héroe y su arma fuera de cuadro. **No desenvaina aquí**
+- **Efectos:**
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: golpe seco, roca, costillas (fuera de cuadro)).
+- **Prompt:** `pitch black small cave, a thin cloaked figure thrown forward toward the rock wall by an unseen blow from behind, face twisted in silent pain, the attacker out of frame`
+- **Clip aprobado:** pendiente
+
+### HEROE-G10 · Espada en la muñeca
+- **Origen:** [✓ cap. 14; datos finales §2]
+- **Fase de vestuario:** `HEROE-F3`
+- **Dónde:** Coreografía, bloque J (la campana)
+- **Preparación / golpe / reposo:** no para de hablar; nota que Sunny mira detrás de él y empieza a decir "Qué…" / gira con la espada a toda velocidad, pero el Rey ya lo tiene por la espalda; la hoja se le clava en la muñeca / tarde; la captura fuera de cuadro
+- **Cámara:** giro rápido en plano medio; silueta a contraluz de luna
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+- **Sonido:** lo define sonido-voz (pista: su voz cortada, acero, rugido).
+- **Prompt:** `Hero spins with his short sword at full speed on a moonlit mountain path, the blade sinking into the wrist of a huge furred arm that already grips him from behind, silhouette`
+- **Clip aprobado:** pendiente
+
+### HEROE-G11 · Tajo que resbala
+- **Origen:** [✓ cap. 6–7]
+- **Fase de vestuario:** `HEROE-F2`
+- **Dónde:** Coreografía, bloque D (el acero no sirve)
+- **Preparación / golpe / reposo:** corre hacia el Rey / tajo con la espada corta: la hoja resbala sobre el pelaje sin un rasguño, **sin chispas** / retrocede, mira a Sunny
+- **Cámara:** plano medio; detalle de la hoja sobre el pelaje
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+- **Sonido:** lo define sonido-voz (pista: golpe sordo de acero sobre pelaje).
+- **Prompt:** `Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion. (ID existente: `HEROE-P01`.)
+### HEROE-P01 · Núcleo despierto
+- **Origen:** [✓ cap. 13]
+- **Fase de vestuario:** `HEROE-F3`
+- **Reglas:** Su Núcleo de Alma despertó hace mucho y ha absorbido el poder de muchos enemigos: el Bloodbane no puede matarlo. Fuerza para romperle las costillas a Sunny de un golpe.
+- **Cómo se ve:** Sin brillos [◇]: se ve en lo que aguanta. Se dobla de espaldas a cámara, se recupera y se endereza.
+- **Efectos:**
+  - SS-FX-04 · Bloodbane: `small red berries crushed between fingers, dark red juice dripping into a leather canteen`; efecto: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor`
+- **Sonido:** lo define sonido-voz (pista: arcadas fuera de cuadro, respiración que se recompone).
+- **Prompt:** `Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up`
+- **Dónde:** Coreografía, bloque I (la cueva). Del efecto SS-FX-04 solo va el **segundo fragmento** (la figura que se dobla)
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### HEROE-P02 · Sentir presencias
+- **Origen:** [✓ cap. 12]
+- **Fase de vestuario:** `HEROE-F2`, `HEROE-F3`
+- **Reglas:** Siente la presencia de la gente incluso a oscuras, aunque no ve en la oscuridad. **Falla con Sunny** por Child of Shadows (SUNNY-P03).
+- **Cómo se ve:** Nada visible: gira la cabeza hacia donde no está Sunny [◇].
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** no aplica.
+- **Dónde:** Coreografía, bloque I
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### HEROE-P03 · Velocidad casi inhumana
+- **Origen:** [✓ cap. 5, 12]
+- **Fase de vestuario:** `HEROE-F1` a `HEROE-F3`
+- **Reglas:** Llega antes de que nadie lo vea moverse.
+- **Cómo se ve:** Desaparece de un sitio y está en otro; líneas de velocidad, sin brillos.
+- **Efectos:**
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+- **Sonido:** lo define sonido-voz (pista: corte de aire).
+- **Prompt:** `Hero dashing forward as a blur, speed lines, short sword low`
+- **Dónde:** Coreografía, bloques C, H y J
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | HEROE-G04, G09, G10 |
+| FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | HEROE-G04, G05, G10, G11 |
+| FX-03 | Líneas de velocidad | `anime speed lines streaking past the subject` | HEROE-G05, G07, P03 |
+| FX-05 | Destello en la hoja | `a glint of light running along the blade` | HEROE-G03, G08 |
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | HEROE-G07, G08, G09 |
+| FX-11 | Estela de brasas | `a burning brand spinning through the air, leaving a trail of glowing embers` | HEROE-G06 |
+| SS-FX-04 | Bloodbane | `small red berries crushed between fingers, dark red juice dripping into a leather canteen`; efecto: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor` | HEROE-P01 (segundo fragmento) |
+
+**Nunca en Héroe:** FX-04 (chispas).
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

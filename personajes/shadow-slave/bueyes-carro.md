@@ -47,16 +47,20 @@ No aplica.
 Masas bajas y pesadas delante del carro [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Ya están muertos cuando llega la trampa del carro [✓ cap. 7]. No pelea ni tiene poderes en el video.
 
 ## 12. Golpes y movimientos
-Lo completa director-accion.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+No aplica.
 
 ## 13. Poderes
-Lo completa director-accion.
+No aplica.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+No aplica.
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

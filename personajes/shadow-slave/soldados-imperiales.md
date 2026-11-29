@@ -67,16 +67,34 @@ Comparten el color propio de Héroe: **verde bronce imperial** [◇], en versió
 Jinetes con lanzas verticales por encima de la fila de prisioneros: así se distinguen de lejos [✓ jinetes; resto ◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Soldados de escolta con lanza, espada corta y algunos arcos [✓ cap. 2, 4, 6; arcos por las flechas]. Contra el Rey no sirven: sus flechas y espadas no atraviesan el pelaje [✓ cap. 4, 6]. Mueren en el ataque [✓ cap. 4–7].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### SOLDADOS-G01 · Acero inútil
+- **Origen:** [✓ cap. 4, 6]
+- **Fase de vestuario:** `SOLDADOS-F1`
+- **Dónde:** Coreografía, bloque A (al fondo) y D (preparación)
+- **Preparación / golpe / reposo:** forman frente al Rey con lanzas y arcos / clavan y disparan; las puntas resbalan en el pelaje (REY-P02) / el Rey los arrasa (REY-G05, REY-G06), siempre en silueta
+- **Cámara:** plano general a contraluz de la hoguera
+- **Efectos:**
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: flechas, gritos, golpes sordos).
+- **Prompt:** `imperial soldiers thrust spears and loose arrows at a huge furred monster in the firelight, the points glancing off its thick matted fur, silhouettes`
+- **Clip aprobado:** pendiente
+
+El lancero que aplasta el Rey está en `REY-G06` ([rey-de-la-montana](rey-de-la-montana.md)).
 
 ## 13. Poderes
-Lo completa director-accion.
+No tienen poderes.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SOLDADOS-G01 |
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

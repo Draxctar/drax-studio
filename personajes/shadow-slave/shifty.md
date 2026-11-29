@@ -101,16 +101,43 @@ Color propio: **pardo barro** [◇].
 - En el cap. 10 arrastra los pies y se apoya en las rocas [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+No pelea: es un **cobarde** [✓ cap. 5–6]. Reza y se cae de culo ante la larva, vomita al ver al Rey [✓ cap. 5–6]. Solo hace fuerza bruta cuando se lo piden: quita las cuñas y empuja el carro [✓ cap. 6]. **Nunca usa su arma** [✓ datos PDF §6]. La montaña lo mata sola [✓ cap. 10].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. (ID existente: `SHIFTY-G01`.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### SHIFTY-G01 · Empuje bruto
+- **Origen:** [✓ cap. 6–7]
+- **Fase de vestuario:** `SHIFTY-F2`
+- **Dónde:** Coreografía, bloque E (quitar las cuñas) y F (cae cuando el carro se balancea)
+- **Preparación / golpe / reposo:** agachado junto a la rueda trasera / arranca la cuña y empuja con el hombro junto a Scholar / cae al suelo cuando el carro se balancea
+- **Cámara:** detalle de manos en la cuña; plano medio de cintura para arriba; sin pies en cuadro
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: madera de las cuñas, respiración).
+- **Prompt:** `Shifty and Scholar pull the wooden wedges from under the rear wheels of a heavy cart and shove it with their shoulders, framed from the waist up, firelight`
+- **Clip aprobado:** pendiente
+
+### SHIFTY-G02 · Resbalón
+- **Origen:** [✓ cap. 10; datos finales §1]
+- **Fase de vestuario:** `SHIFTY-F3`
+- **Dónde:** Coreografía, bloque G (al día siguiente, hacia el mediodía)
+- **Preparación / golpe / reposo:** escala débil y pálido la ladera helada / pisa una roca con hielo, cae de espaldas y rueda ladera abajo / se corta antes del choque contra la roca grande
+- **Cámara:** plano general en picado, de lejos
+- **Efectos:**
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: resbalón, grito cortado por el viento, golpe sordo).
+- **Prompt:** `seen from a distance, Shifty slips on an icy rock on a steep snowy slope, falls backward and tumbles down the mountainside, cut before he reaches the bottom`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion.
+No tiene poderes.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SHIFTY-G02 |
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

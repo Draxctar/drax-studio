@@ -152,16 +152,238 @@ Color propio de Sunny en el video: **negro tinta y hierro frío** [◇]. No llev
 - Fase 4: encorvado, sujetándose el **lado izquierdo del pecho** (el golpe lo estrelló contra la pared de la cueva y le rompió las costillas de ese lado) [✓ cap. 13–14; datos finales §4]; arrastra la pierna derecha [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+No sabe pelear ni tiene fuerza [✓ cap. 4]. Gana con la **cabeza fría** de la calle: actúa en lugar de paralizarse y usa lo que tiene a mano, sobre todo la **cadena** [✓ cap. 4]. Esquiva con un **paso medido** o poniendo a **otro de escudo** [✓ cap. 4]. Usa el **entorno** como arma (cadenas, carro, abismo) y, contra un cazador ciego, el **sonido y el silencio** [✓ cap. 6–7, 13–14]. Envenena "por si acaso" [✓ cap. 8, 13].
+- Nunca gana un intercambio de fuerza; nunca pose heroica ni golpe frontal [◇ regla de la coreografía].
+- Se mueve poco y rápido, agachado, pegado al suelo o a la pared; ataca por la espalda o desde abajo y se aparta [◇].
+- **Ningún poder de sombra en el video**: sus Atributos son pasivos y sin efecto visible; las sombras del templo son del dios [✓ cap. 14–16].
+- Fases F1 y F2 (caps. 2–7): **sus pies nunca entran en cuadro** (va descalzo y con los pies sangrando) [✓ cap. 2; filtro de Higgsfield].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. (IDs que ya citan los planos y prompts, pendientes de su revisión según el inventario: `SUNNY-G01` a `SUNNY-G05`.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### SUNNY-G01 · Presa de cadena
+- **Origen:** [✓ cap. 4]
+- **Fase de vestuario:** `SUNNY-F1`
+- **Dónde:** Coreografía, bloque B (la larva)
+- **Preparación / golpe / reposo:** la larva, aún aturdida, se levanta; Sunny le da vueltas con la cadena larga y le pega los brazos al cuerpo / pasa la cadena corta de sus grilletes por el cuello, se gira espalda contra espalda y se dobla hacia delante usando su espalda de palanca / la larva se apaga; manos temblando; el Hechizo anuncia la muerte
+- **Cámara:** plano medio a ras de suelo para las vueltas de cadena; plano lateral cerrado de los dos espalda contra espalda; detalle de manos en el tirón; la cara de Sunny, no la de la larva
+- **Efectos:**
+  - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - SS-FX-03 · Mensaje del Hechizo: `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet`
+- **Sonido:** lo define sonido-voz (pista: cadena de hierro tensa, chasquidos de la larva que se apagan).
+- **Prompt:** `Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G02 · Cadena al cuello y suelta
+- **Estado:** **retirado.** Contradice la novela: el lazo se lanza desde lejos y Sunny empuja el carro con el hombro [✓ cap. 6–7]. Lo sustituyen `SUNNY-G07` y `SUNNY-G08`. No usar en planos ni prompts.
+
+### SUNNY-G03 · Lectura del rival
+- **Origen:** [✓ cap. 4: mantiene la cabeza fría; cap. 10: deduce la ceguera]; cómo se ve [◇]
+- **Fase de vestuario:** Todas (`SUNNY-F1` a `SUNNY-F4`)
+- **Dónde:** Coreografía, bloque A, D, G (antes de cada idea)
+- **Preparación / golpe / reposo:** quieto, la mirada fija / los ojos se mueven siguiendo lo que importa (la larva, el carro, los ojos del Rey) / boca apretada, ya tiene la idea
+- **Cámara:** empuje lento hacia los ojos; primer plano
+- **Efectos:**
+  - FX-09 · Ojos antes del poder: `extreme close-up of the eyes, fast push-in`
+- **Sonido:** lo define sonido-voz (pista: latido único).
+- **Prompt:** `extreme close-up of Sunny's very dark grey eyes, perfectly still and unblinking, reading the scene, slow push-in`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G04 · Silencio total
+- **Origen:** [✓ cap. 13–14; datos finales §2]
+- **Fase de vestuario:** `SUNNY-F4`
+- **Dónde:** Coreografía, bloque J (la campana)
+- **Preparación / golpe / reposo:** la campana desaparece; Héroe le exige que hable / Sunny no contesta, sella los labios y deja de respirar / nada se mueve; sus ojos miran más allá de Héroe, a la oscuridad, donde ya viene el Rey
+- **Cámara:** primer plano fijo, frontal; ni música ni narración: solo la voz de Héroe
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: silencio total bajo la voz de Héroe).
+- **Prompt:** `Sunny standing perfectly still on a narrow moonlit path carved into black rock, hunched, holding his breath, lips sealed, eyes wide and fixed on the darkness beyond the soldier in front of him`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G05 · Cebo de sonido
+- **Origen:** [✓ cap. 13–14: la toca y se oye a kilómetros]; "una sola vez" [◇]
+- **Fase de vestuario:** `SUNNY-F4`
+- **Dónde:** Coreografía, bloque J (la campana)
+- **Preparación / golpe / reposo:** Héroe desenvaina y le pide sus últimas palabras; Sunny invoca la campana (SUNNY-P06) / la sacude una vez / el sonido llena la noche; la campana se desvanece; Héroe le grita que pare
+- **Cámara:** cenital fijo para el anillo de sonido; detalle de la mano con la campana
+- **Efectos:**
+  - FX-08 · Anillo de sonido: `a visible ring of sound rippling outward across the ground`
+  - SS-FX-08 · Recuerdo que aparece: `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away`
+- **Sonido:** lo define sonido-voz (pista: campanilla clara de plata con eco largo).
+- **Prompt:** `Sunny raises a small silver hand bell and shakes it once on a moonlit mountain path, a visible ring of sound rippling outward across the snow`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G06 · Paso de lado y escudo
+- **Origen:** [✓ cap. 4]
+- **Fase de vestuario:** `SUNNY-F1`
+- **Dónde:** Coreografía, bloque A (el Rey cae)
+- **Preparación / golpe / reposo:** el brazo largo del Rey se alza con la garra de hueso; Sunny mide la distancia / salta de lado y el esclavo corpulento, delante de él en la cadena, recibe el zarpazo / Sunny en la nieve; el cadáver empieza a retorcerse
+- **Cámara:** contrapicado general para la garra; plano medio de cintura para arriba en el salto; el golpe en silueta
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: tirón de la cadena, golpe seco de la garra).
+- **Prompt:** `Sunny throws himself sideways out of the path of a huge descending bone claw, a burly chained man left between him and the blow, framed from the waist up, campfire backlight, the impact hidden in silhouette`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G07 · Lazo de pescador
+- **Origen:** [✓ cap. 6]
+- **Fase de vestuario:** `SUNNY-F2`
+- **Dónde:** Coreografía, bloque E (el lazo)
+- **Preparación / golpe / reposo:** busca el extremo roto de la cadena, abre con la llave los grilletes de un cadáver y los cierra sobre la cadena: un lazo / lo voltea y lo lanza desde lejos "como un pescador su red" hacia el tobillo; el Rey se echa atrás (REY-G09) y el lazo le cae en el cuello / el lazo se cierra; el Rey se lleva las garras al cuello
+- **Cámara:** detalle de manos y eslabones en el armado; plano medio de espaldas en el lanzamiento; general con la cadena en arco; detalle del lazo al cerrarse
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+- **Sonido:** lo define sonido-voz (pista: eslabones que silban en el aire, tirón metálico).
+- **Prompt:** `Sunny swings a heavy iron chain loop and casts it like a fisherman casting a net toward a huge furred monster, the loop falling over the monster's neck, framed from the knees up, campfire and snow`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G08 · Hombro contra el carro
+- **Origen:** [✓ cap. 7]
+- **Fase de vestuario:** `SUNNY-F2`
+- **Dónde:** Coreografía, bloque F (el carro)
+- **Preparación / golpe / reposo:** las ruedas traseras se salen del borde y el carro queda balanceado; Shifty y Scholar caen / Sunny, solo, apoya el hombro y empuja con todo el cuerpo / el carro vence y cae; la cadena se tensa y arrastra al Rey
+- **Cámara:** detalle del hombro contra la madera, primer plano de la cara apretada, detalle de la rueda trasera sobre el borde; nada de pies ni heridas en cuadro
+- **Efectos:**
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+- **Sonido:** lo define sonido-voz (pista: madera que cruje, silencio, tirón de cadena).
+- **Prompt:** `close-up of Sunny pressing his shoulder against the wooden side of a heavy cart teetering on a cliff edge, teeth clenched, the rear wheel turning over empty darkness, no feet in frame`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G09 · Remate
+- **Origen:** [✓ cap. 8; datos finales §7]
+- **Fase de vestuario:** `SUNNY-F2` (recibe la capa y las botas justo después: `SUNNY-F3`)
+- **Dónde:** Coreografía, respiro de los caps. 8–9
+- **Preparación / golpe / reposo:** junto al veterano moribundo, en la plataforma de la masacre / lo remata con el trozo de su espada rota (fuera de cuadro) / tira el trozo a la nieve; cara vacía; habla el Hechizo
+- **Cámara:** primer plano de la cara a la luz de la hoguera; detalle del trozo de hoja cayendo; el veterano siempre fuera de cuadro
+- **Efectos:**
+  - SS-FX-03 · Mensaje del Hechizo: `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet`
+- **Sonido:** lo define sonido-voz (pista: un solo sonido seco fuera de cuadro, luego la voz del Hechizo).
+- **Prompt:** `Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G10 · Huida encorvada
+- **Origen:** [✓ cap. 13–14; datos finales §5]
+- **Fase de vestuario:** `SUNNY-F4`
+- **Dónde:** Coreografía, bloque I (reposo), J (reposo), K (subida)
+- **Preparación / golpe / reposo:** sale por la grieta de la cueva / camina encorvado, la mano en el lado izquierdo del pecho, arrastrando la pierna [◇] / se detiene sin aliento
+- **Cámara:** plano general del sendero estrecho bajo la luna; plano medio de perfil
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: respiración rota, botas en la nieve).
+- **Prompt:** `Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming`
+- **Clip aprobado:** pendiente
+
+### SUNNY-G11 · Tendido en el altar
+- **Origen:** [✓ cap. 14]
+- **Fase de vestuario:** `SUNNY-F4`
+- **Dónde:** Coreografía, bloque K (el altar)
+- **Preparación / golpe / reposo:** cruza el salón y se acuesta en el altar, seco y ancho como una cama / tose espuma de sangre sobre el mármol, que la absorbe / no se mueve mientras las sombras matan al Rey
+- **Cámara:** cenital sobre el altar; detalle de las gotas oscuras que se hunden en el mármol
+- **Efectos:**
+  - SS-FX-06 · El altar absorbe: `dark droplets on a black marble altar sinking into the stone and vanishing, the surface left spotless`
+- **Sonido:** lo define sonido-voz (pista: tos ahogada, silencio del templo).
+- **Prompt:** `Sunny lying on his back on a wide black marble altar in a ruined hall, circles of silver moonlight on the snowy floor, deep shadows around them, eyes half closed, a dark smear at the corner of his mouth`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion. (IDs existentes: `SUNNY-P01`, `SUNNY-P02`; este último está bloqueado en todo el video.)
+### SUNNY-P01 · Visión en la oscuridad
+- **Origen:** [✓ cap. 3, 10, 12]
+- **Fase de vestuario:** Todas
+- **Reglas:** Pasiva desde el inicio. Ve de noche como de día.
+- **Cómo se ve:** Sin efecto en sus ojos (no brillan) [◇]. Los planos desde su punto de vista se ven nítidos y fríos.
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** `night scene seen with unnatural clarity, cold blue tones, every detail sharp`
+- **Dónde:** Coreografía, bloques G (ve trepar al Rey), I (la cueva), J (ve venir al Rey)
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### SUNNY-P02 · Control de sombras
+- **Origen:** Despierta en el cap. 16, fuera del video [✓ cap. 16]
+- **Fase de vestuario:** —
+- **Reglas:** **Bloqueado en todo el video.**
+- **Cómo se ve:** Nada. Ninguna sombra se mueve por Sunny.
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** no aplica.
+- **Dónde:** Ningún plano
+- **Estado:** Bloqueado
+- **Clip aprobado:** pendiente
+
+### SUNNY-P03 · Child of Shadows
+- **Origen:** [✓ cap. 3, 12]
+- **Fase de vestuario:** `SUNNY-F3`
+- **Reglas:** Pasiva. Las sombras lo reconocen como uno de ellos: Héroe, que siente presencias a oscuras, no lo siente a él, "como una sombra más".
+- **Cómo se ve:** **Nada visible en Sunny** [◇]. Se cuenta con Héroe buscando a ciegas mientras Sunny está quieto a un metro, tan oscuro como la pared.
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** `pitch black small cave, a soldier staring blindly into the dark past a thin figure sitting motionless against the rock wall, only faint cold outlines visible`
+- **Dónde:** Coreografía, bloque I (la cueva)
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### SUNNY-P04 · Mark of Divinity
+- **Origen:** [✓ cap. 3, 14]
+- **Fase de vestuario:** `SUNNY-F4`
+- **Reglas:** Pasiva. Un leve aroma divino: el guardián invisible del templo lo huele y lo deja pasar.
+- **Cómo se ve:** Nada en Sunny; se ve en el guardián que se aparta (SS-FX-05).
+- **Efectos:**
+  - SS-FX-05 · Guardián invisible: `the air rippling like heat haze around an invisible shapeless presence, snow swirling around it, then drifting away`
+- **Sonido:** lo define sonido-voz (pista: el viento que se detiene).
+- **Prompt:** `Sunny climbing a snowy stairway strewn with old bones toward a ruined black marble temple, the air beside him rippling around an invisible presence that drifts away`
+- **Dónde:** Coreografía, bloque K (la escalinata)
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### SUNNY-P05 · Fated
+- **Origen:** [✓ cap. 3]
+- **Fase de vestuario:** —
+- **Reglas:** Pasiva. Atrae sucesos improbables, buenos y malos.
+- **Cómo se ve:** Sin efecto visible. Solo texto o narración.
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** no aplica.
+- **Dónde:** No se usa
+- **Estado:** Sin uso
+- **Clip aprobado:** pendiente
+
+### SUNNY-P06 · Invocar un Recuerdo (Campana de Plata)
+- **Origen:** [✓ cap. 8, 13]; cómo se ve [◇]
+- **Fase de vestuario:** `SUNNY-F3` (cap. 8), `SUNNY-F4` (cap. 13–14)
+- **Reglas:** La campana aparece de la nada en su mano y desaparece en el aire cuando deja de usarla. Es pequeña y su sonido se oye a kilómetros.
+- **Cómo se ve:** La campana se forma en la palma con un leve brillo plateado y se desvanece igual.
+- **Efectos:**
+  - SS-FX-08 · Recuerdo que aparece: `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away`
+- **Sonido:** lo define sonido-voz (pista: tintineo muy leve al aparecer).
+- **Prompt:** `a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light`
+- **Dónde:** Coreografía, respiro del cap. 8 (se presenta, no suena) y bloque J
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | SUNNY-G01, G06, G07, G08 |
+| FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | SUNNY-G06, G07 |
+| FX-03 | Líneas de velocidad | `anime speed lines streaking past the subject` | SUNNY-G08 |
+| FX-08 | Anillo de sonido | `a visible ring of sound rippling outward across the ground` | SUNNY-G05 |
+| FX-09 | Ojos antes del poder | `extreme close-up of the eyes, fast push-in` | SUNNY-G03 |
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SUNNY-G06 |
+| FX-12 | Cadena que se tensa | `a heavy iron chain snapping taut, links vibrating, frost shaking off them` | SUNNY-G01, G07, G08 |
+| SS-FX-03 | Mensaje del Hechizo | `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet` | SUNNY-G01, G09 |
+| SS-FX-05 | Guardián invisible | `the air rippling like heat haze around an invisible shapeless presence, snow swirling around it, then drifting away` | SUNNY-P04 |
+| SS-FX-06 | El altar absorbe | `dark droplets on a black marble altar sinking into the stone and vanishing, the surface left spotless` | SUNNY-G11 |
+| SS-FX-08 | Recuerdo que aparece | `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away` | SUNNY-G05, P06 |
+
+**Nunca en Sunny:** SS-FX-01 y SS-FX-07 (sombras del dios), FX-04 (chispas).
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

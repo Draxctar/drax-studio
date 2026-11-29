@@ -78,16 +78,67 @@ No tiene. Su "expresión" es el movimiento: quieto (F1), ondula (F2), azota y ap
 - Se leen mejor en contraluz de la luna, recortadas contra los círculos de plata [◇].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+No pelean: **responden** [✓ cap. 14]. Son la bendición del Dios de la Sombra al esclavo del templo que se ofreció en el altar. No las dirige Sunny, que está tendido y no hace nada [✓ cap. 14].
+- Preparación larga: quietas alrededor de los círculos de luna, sin tocarlos [✓ cap. 14]; luego se espesan y se levantan [◇ ritmo].
+- Golpe corto y simétrico: atrapan brazos y piernas del Rey y tiran en direcciones opuestas [✓ cap. 14].
+- Reposo largo: vuelven a ser sombra [◇].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. (IDs ya usados en la coreografía: `SOMBRAS-G01`, `SOMBRAS-G02`.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### SOMBRAS-G01 · Tentáculos que atrapan
+- **Origen:** [✓ cap. 14]; textura y borde violeta [◇]
+- **Fase de vestuario:** `SOMBRAS-F1` → `SOMBRAS-F2` → `SOMBRAS-F3`
+- **Dónde:** Coreografía, bloque K (el altar)
+- **Preparación / golpe / reposo:** tras la sangre en el altar, las sombras se espesan y se levantan del suelo / se lanzan como tentáculos y se enrollan en los cuatro brazos y las piernas del Rey / el Rey queda sujeto, en cruz
+- **Cámara:** plano general del salón; contrapicado desde el altar
+- **Efectos:**
+  - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+- **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
+- **Prompt:** `black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns of a ruined black marble hall, coiling around the four arms and the legs of a huge hunched furred monster, never entering the circles of moonlight`
+- **Clip aprobado:** pendiente
+
+### SOMBRAS-G02 · Tirón en direcciones opuestas
+- **Origen:** [✓ cap. 14]; tinta negra [◇]
+- **Fase de vestuario:** `SOMBRAS-F3` → `SOMBRAS-F4`
+- **Dónde:** Coreografía, bloque K (el golpe final)
+- **Preparación / golpe / reposo:** el Rey sujeto en cruz / medio segundo de negro y silencio; tirón en direcciones opuestas / el Rey se rompe en tinta negra; las sombras vuelven al suelo
+- **Cámara:** contrapicado con sacudida; impact frame
+- **Efectos:**
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: tirón sordo, luego silencio).
+- **Prompt:** `the shadow tentacles pull the monster's limbs in opposite directions, the monster spread wide in silhouette breaking apart into scattering black ink, no gore`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion.
+### SOMBRAS-P01 · Bendición del Dios de la Sombra
+- **Origen:** [✓ cap. 14]
+- **Fase de vestuario:** `SOMBRAS-F1` a `SOMBRAS-F4`
+- **Reglas:** Solo en el templo, después de que Sunny se ofrece en sacrificio en el altar. No es poder de Sunny ni sale de él; vienen del salón. Los poderes de Sunny despiertan en el cap. 16, fuera del video.
+- **Cómo se ve:** Ver fases y forma base (secciones 5 y 17).
+- **Efectos:**
+  - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
+  - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore`
+- **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
+- **Prompt:** `living shadows of a ruined black marble hall rising from the floor around circles of moonlight`
+- **Dónde:** Coreografía, bloque K
+- **Estado:** Activo, solo en este bloque
+- **Clip aprobado:** pendiente
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| SS-FX-01 | Sombras vivas | `living shadows like black ink with violet edges` | SOMBRAS-G01, P01 |
+| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore` | SOMBRAS-G01, G02, P01 |
+| FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | SOMBRAS-G02 |
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SOMBRAS-G02 |
+
+El borde violeta es diseño del estudio [◇ color: la novela no da ninguno].
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.

@@ -119,16 +119,196 @@ No tiene expresiones faciales humanas: la cara no cambia. Se comunica con la cab
 - Manos cortas: gestos casi humanos y torpes (agarrar, aplastar) [✓ cap. 6–7].
 
 ## 11. Estilo de pelea
-Lo completa director-accion.
+Tirano ciego [✓ cap. 4, 10]. Caza por **oído y olfato** [✓ cap. 10, 14]. Lectura del estudio [◇, coherente con el cap. 10]: se queda quieto, escucha, huele y ataca de golpe hacia lo que suena (gritos, tizón, carro, voz); **nunca va hacia lo que calla**.
+- Brazos largos: garras de hueso largas como espadas, golpes que caen de arriba [✓ cap. 4].
+- Brazos cortos, de dedos casi humanos: agarran y aplastan [✓ cap. 4, 6]. Mordisco que parte a un hombre [✓ cap. 6].
+- Muy rápido [✓ cap. 6], pero sus garras son **torpes para cosas finas**: tarda en agarrar la cadena sin cortarse el cuello [✓ cap. 7].
+- El acero no le hace nada: su pelaje lo para [✓ cap. 4, 6–7].
+- Después de la caída al abismo, sin cadena al cuello [◇].
 
 ## 12. Golpes y movimientos
-Lo completa director-accion. (IDs existentes: `REY-G01` a `REY-G03`.)
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+
+### REY-G01 · Garra de hueso
+- **Origen:** [✓ cap. 4]
+- **Fase de vestuario:** `REY-F2`
+- **Dónde:** Coreografía, bloque A (zarpazo al corpulento); amenaza en E y F
+- **Preparación / golpe / reposo:** un brazo largo se alza, todas las articulaciones dobladas / la garra cae en un solo cuadro / nieve y escombros que se asientan
+- **Cámara:** contrapicado o picado con sacudida; el blanco siempre en silueta
+- **Efectos:**
+  - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: golpe seco que parte el aire).
+- **Prompt:** `the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette`
+- **Clip aprobado:** pendiente
+
+### REY-G02 · Giro hacia el sonido
+- **Origen:** [✓ cap. 10, 14]
+- **Fase de vestuario:** `REY-F2` (E, F), `REY-F3` (G, J)
+- **Dónde:** Coreografía, bloque E (el grito y el tizón), F (el carro), G (la piedra), J (la voz de Héroe)
+- **Preparación / golpe / reposo:** cabeza quieta, ladeada / la cabeza gira de golpe antes que el cuerpo / los cinco ojos fijos en la nada; en G vuelve a comer
+- **Cámara:** primer plano con giro rápido
+- **Efectos:**
+  - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
+- **Sonido:** lo define sonido-voz (pista: grave sordo).
+- **Prompt:** `the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving`
+- **Clip aprobado:** pendiente
+
+### REY-G03 · Olfateo
+- **Origen:** [✓ cap. 14]
+- **Fase de vestuario:** `REY-F3`
+- **Dónde:** Coreografía, bloque K (el templo)
+- **Preparación / golpe / reposo:** aparece en la entrada rota del templo / alza la cabeza y olfatea / avanza despacio hacia el altar entre los círculos de luna
+- **Cámara:** silueta a contraluz de luna; plano general del salón
+- **Efectos:**
+  - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
+- **Sonido:** lo define sonido-voz (pista: olfateo hondo, pasos pesados en la nieve).
+- **Prompt:** `the Mountain King standing in the broken doorway of a ruined black marble temple, raising its head and sniffing the air, silhouette against the moonlight, five milky blind eyes`
+- **Clip aprobado:** pendiente
+
+### REY-G04 · Caída y despliegue
+- **Origen:** [✓ cap. 4]
+- **Fase de vestuario:** `REY-F1` → `REY-F2`
+- **Dónde:** Coreografía, bloque A (el Rey cae)
+- **Preparación / golpe / reposo:** lluvia de rocas y hielo sobre el campamento / un bulto de nieve sucia, del tamaño de un jinete montado, cae del cielo y se queda quieto un instante / se despliega: piernas cortas, torso encorvado, cuatro brazos, cinco ojos
+- **Cámara:** contrapicado; sacudida en la caída; inclinación hacia arriba en el despliegue
+- **Efectos:**
+  - FX-06 · Escombros en cubos: `debris breaking into angular cube-shaped chunks of ice and rock`
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+  - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
+- **Sonido:** lo define sonido-voz (pista: estruendo de rocas y hielo, luego silencio).
+- **Prompt:** `a hunched mound like dirty snow, the size of a mounted rider, crashes down from the night sky into a mountain camp amid falling rocks and ice, then unfolds into a towering four-armed furred monster`
+- **Clip aprobado:** pendiente
+
+### REY-G05 · Mordisco
+- **Origen:** [✓ cap. 6]
+- **Fase de vestuario:** `REY-F2`
+- **Dónde:** Coreografía, bloque D (el acero no sirve)
+- **Preparación / golpe / reposo:** baja la cabeza enorme, la boca babea / mordisco (fuera de cuadro) / se endereza
+- **Cámara:** se corta antes del mordisco; solo la cabeza que baja
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: dientes que se cierran fuera de cuadro).
+- **Prompt:** `the Mountain King lowers its huge head, its very wide mouth of razor teeth dripping drool, the moment before it bites, the victim out of frame`
+- **Clip aprobado:** pendiente
+
+### REY-G06 · Mano corta que aplasta
+- **Origen:** [✓ cap. 6]
+- **Fase de vestuario:** `REY-F2`
+- **Dónde:** Coreografía, bloque D (el acero no sirve)
+- **Preparación / golpe / reposo:** un lancero lo ataca / una de las manos cortas se cierra sobre él y lo lanza al abismo / la figura cae por el borde
+- **Cámara:** silueta; plano general con el borde del abismo
+- **Efectos:**
+  - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
+- **Sonido:** lo define sonido-voz (pista: crujido fuera de cuadro, grito que se aleja).
+- **Prompt:** `in silhouette against the firelight, one of the Mountain King's short lower arms with grey almost human fingers grabbing an imperial spearman and flinging the figure over a cliff edge into darkness`
+- **Clip aprobado:** pendiente
+
+### REY-G07 · Trepar de vuelta
+- **Origen:** [✓ cap. 10; datos finales §1]
+- **Fase de vestuario:** `REY-F3`
+- **Dónde:** Coreografía, bloque G (la montaña cobra)
+- **Preparación / golpe / reposo:** visto desde lo alto, de noche / sube trepando desde debajo del precipicio hasta la plataforma del primer ataque / se arrastra entre los cadáveres y come (fuera de cuadro)
+- **Cámara:** plano general en picado desde el punto de vista de Sunny
+- **Efectos:**
+  - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
+- **Sonido:** lo define sonido-voz (pista: huesos que crujen a lo lejos, traídos por el viento).
+- **Prompt:** `seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars`
+- **Clip aprobado:** pendiente
+
+### REY-G08 · Captura por la espalda
+- **Origen:** [✓ cap. 14; datos finales §2]
+- **Fase de vestuario:** `REY-F3`
+- **Dónde:** Coreografía, bloque J (la campana)
+- **Preparación / golpe / reposo:** sale de la oscuridad detrás de Héroe, que no para de hablar / lo atrapa por la espalda con los brazos / la espada de Héroe se le clava en la muñeca; gritos fuera de cuadro
+- **Cámara:** silueta a contraluz de luna; la captura fuera de cuadro
+- **Efectos:**
+  - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
+- **Sonido:** lo define sonido-voz (pista: rugido, voz de Héroe cortada).
+- **Prompt:** `on a moonlit mountain path, a huge furred silhouette rises out of the darkness behind a soldier and seizes him from behind with its long arms, silhouette only`
+- **Clip aprobado:** pendiente
+
+### REY-G09 · Paso atrás
+- **Origen:** [✓ cap. 6]
+- **Fase de vestuario:** `REY-F2`
+- **Dónde:** Coreografía, bloque E (el lazo)
+- **Preparación / golpe / reposo:** Sunny lanza el lazo hacia su tobillo / el Rey se echa atrás en el último momento / el lazo le cae en el cuello
+- **Cámara:** plano general; el lazo en arco
+- **Efectos:**
+  - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
+- **Sonido:** lo define sonido-voz (pista: eslabones).
+- **Prompt:** `the Mountain King jerks back at the last moment and a thrown iron chain loop drops over its neck instead of its ankle`
+- **Clip aprobado:** pendiente
+
+### REY-G10 · Garras torpes
+- **Origen:** [✓ cap. 7]
+- **Fase de vestuario:** `REY-F2`
+- **Dónde:** Coreografía, bloque E (reposo) y F
+- **Preparación / golpe / reposo:** siente la cadena al cuello / intenta agarrarla, pero las garras no sirven para algo tan fino sin cortarse el cuello / la cadena se tensa y lo arrastra al abismo "como un muñeco de trapo"
+- **Cámara:** plano medio; detalle de garras sobre los eslabones; general en la caída
+- **Efectos:**
+  - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
+  - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
+  - FX-06 · Escombros en cubos: `debris breaking into angular cube-shaped chunks of ice and rock`
+- **Sonido:** lo define sonido-voz (pista: hueso contra hierro, caída al vacío).
+- **Prompt:** `the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll`
+- **Clip aprobado:** pendiente
 
 ## 13. Poderes
-Lo completa director-accion. (ID existente: `REY-P01` larvas; el inventario pide corregirlo al cap. 4.)
+### REY-P01 · Larvas
+- **Origen:** [✓ cap. 4; las cuatro del cap. 5]
+- **Fase de vestuario:** `REY-F2` (el Rey); la larva en `LARVA-F1` y `LARVA-F2`
+- **Reglas:** Los muertos se convierten en larvas ("Mountain King's Larva", bestias dormidas). Es habilidad de tiranos: lo delata [✓ cap. 4].
+- **Cómo se ve:** Algo se retuerce bajo la piel del cadáver; púas de hueso, músculos que se hinchan, garras, la cara que se abre en una boca de colmillos. Siempre en silueta o contraluz, sin gore.
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: crujidos húmedos, chasquidos).
+- **Prompt:** `the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, no gore`
+- **Dónde:** Coreografía, bloques A y C
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### REY-P02 · Pelaje que para el acero
+- **Origen:** [✓ cap. 4, 6–7]
+- **Fase de vestuario:** `REY-F2`, `REY-F3`
+- **Reglas:** Su pelaje es tan grueso que para flechas y espadas. La espada de Héroe resbala sin rasguñarlo.
+- **Cómo se ve:** La hoja o la punta resbala; **sin chispas** [◇].
+- **Efectos:** ninguno.
+- **Sonido:** lo define sonido-voz (pista: golpe sordo).
+- **Prompt:** `arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks`
+- **Dónde:** Coreografía, bloque D (HEROE-G11, SOLDADOS-G01)
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+### REY-P03 · Ciego
+- **Origen:** [✓ cap. 10, 14]
+- **Fase de vestuario:** `REY-F2` a `REY-F4`
+- **Reglas:** No ve. Caza por oído y olfato (olfatea la sangre). Sus cinco ojos nunca se mueven.
+- **Cómo se ve:** Ojos lechosos quietos; reacciona solo al sonido o al olor.
+- **Efectos:**
+  - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
+- **Sonido:** lo define sonido-voz.
+- **Prompt:** `five milky pupil-less eyes that never move, staring at nothing`
+- **Dónde:** Coreografía, bloques E, F, G, J y K
+- **Estado:** Activo
+- **Clip aprobado:** pendiente
+
+Sin poder propio en la muerte: lo despedazan las sombras del dios (`SOMBRAS-G01`, `SOMBRAS-G02` en [sombras-del-dios](sombras-del-dios.md)), en fase `REY-F4`.
 
 ## 14. Efectos propios
-Lo completa director-accion.
+Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragmento cambia allí, manda la biblioteca.
+
+| ID | Efecto | Fragmento de prompt | Dónde lo usa |
+|---|---|---|---|
+| FX-01 | Impact frame | `impact frame, 1 to 3 frames of black and white high contrast, silhouettes` | REY-G01, G08 |
+| FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | REY-G01 |
+| FX-03 | Líneas de velocidad | `anime speed lines streaking past the subject` | REY-G10 |
+| FX-06 | Escombros en cubos | `debris breaking into angular cube-shaped chunks of ice and rock` | REY-G04, G10 |
+| FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | REY-G01, G04, G06 |
+| FX-12 | Cadena que se tensa | `a heavy iron chain snapping taut, links vibrating, frost shaking off them` | REY-G09, G10 |
+| SS-FX-02 | Ojos del Rey en la oscuridad | `five milky pupil-less eyes glowing pale in the darkness` | REY-G02, G03, G04, G07, P03 |
+| SS-FX-07 | Tentáculos de sombra | `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, no gore` | lo recibe en REY-F4 (SOMBRAS-G01, G02) |
+
+**Nunca en el Rey:** FX-04 (chispas al tocar su pelaje).
 
 ## 15. Sonidos propios
 Lo completa sonido-voz.
