@@ -1,0 +1,429 @@
+import sys, re, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from blocks import blocks, moves, fx, R
+
+P = R + '/personajes/shadow-slave/'
+E = R + '/escenarios/shadow-slave/'
+O = R + '/objetos/shadow-slave/'
+STYLE = 'dark cinematic anime, action manhwa style, clean linework, hard shadows'
+
+def B(path, label):
+    b = blocks(path)
+    if label not in b:
+        raise KeyError(path + ' :: ' + label)
+    return b[label]
+
+def part(path, label, i):
+    return B(path, label).split(';')[i].strip()
+
+def nopeople(s):
+    return re.sub(r', no people(, no creatures)?$', '', s)
+
+MV = {}
+for f in ['sunny', 'heroe', 'rey-de-la-montana', 'larva-rey-montana', 'sombras-del-dios', 'erudito',
+          'shifty', 'soldados-imperiales', 'veterano-latigo']:
+    MV.update(moves(P + f + '.md'))
+FX = fx()
+for bad in ['HEROE-G01', 'HEROE-G02', 'SUNNY-G02']:
+    assert bad not in MV
+
+# ---------- character blocks (copied verbatim) ----------
+def SRC(f): return 'personajes/shadow-slave/' + f + '.md'
+CH = {
+ 'SUNNY-F0': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 0')),
+ 'SUNNY-F1': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 1')),
+ 'SUNNY-F2': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 2')),
+ 'SUNNY-F3': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 3')),
+ 'SUNNY-F3S': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 3') + ', a short sword in a plain leather scabbard at his hip'),
+ 'SUNNY-F4': (SRC('sunny'), B(P+'sunny.md', 'Descripción completa · fase 4')),
+ 'HEROE-F1': (SRC('heroe'), B(P+'heroe.md', 'Descripción completa · fase 1')),
+ 'HEROE-F1L': (SRC('heroe'), B(P+'heroe.md', 'Descripción completa · fase 1') + ', ' + part(P+'heroe.md', 'Objetos', 1).split(', only in')[0]),
+ 'HEROE-F2': (SRC('heroe'), B(P+'heroe.md', 'Descripción completa · fase 2')),
+ 'HEROE-F3': (SRC('heroe'), B(P+'heroe.md', 'Descripción completa · fase 3')),
+ 'REY-F1': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Fase 1 · bulto de nieve')),
+ 'REY-F2': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Descripción completa · fase 2')),
+ 'REY-F2L': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Descripción completa · fase 2') + B(P+'rey-de-la-montana.md', 'Fase 2 · desplegado')),
+ 'REY-F3': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Descripción completa · fase 3')),
+ 'REY-F3S': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Descripción completa · fase 3') + ', a short sword buried to the crossguard in the wrist of its upper right arm'),
+ 'REY-F4': (SRC('rey-de-la-montana'), B(P+'rey-de-la-montana.md', 'Fase 4 · muerte')),
+ 'LARVA-F1': (SRC('larva-rey-montana'), B(P+'larva-rey-montana.md', 'Descripción completa · fase 1')),
+ 'LARVA-F2': (SRC('larva-rey-montana'), B(P+'larva-rey-montana.md', 'Descripción completa · fase 2')),
+ 'SOMBRAS-F1': (SRC('sombras-del-dios'), B(P+'sombras-del-dios.md', 'Fase 1 · quietas')),
+ 'SOMBRAS-F2': (SRC('sombras-del-dios'), B(P+'sombras-del-dios.md', 'Forma base') + '; ' + B(P+'sombras-del-dios.md', 'Fase 2 · despiertan')),
+ 'SOMBRAS-F3': (SRC('sombras-del-dios'), B(P+'sombras-del-dios.md', 'Forma base') + '; ' + B(P+'sombras-del-dios.md', 'Fase 3 · tentáculos')),
+ 'SOMBRAS-F4': (SRC('sombras-del-dios'), B(P+'sombras-del-dios.md', 'Fase 4 · vuelven a ser sombra')),
+ 'ERUDITO-F1': (SRC('erudito'), B(P+'erudito.md', 'Descripción completa · fase 1')),
+ 'ERUDITO-F2': (SRC('erudito'), B(P+'erudito.md', 'Descripción completa · fase 2')),
+ 'ERUDITO-F3': (SRC('erudito'), B(P+'erudito.md', 'Descripción completa · fase 3')),
+ 'SHIFTY-F1': (SRC('shifty'), B(P+'shifty.md', 'Descripción completa · fase 1')),
+ 'SHIFTY-F2': (SRC('shifty'), B(P+'shifty.md', 'Descripción completa · fase 2')),
+ 'SHIFTY-F3': (SRC('shifty'), B(P+'shifty.md', 'Descripción completa · fase 3')),
+ 'CORPULENTO-F1': (SRC('esclavo-corpulento'), B(P+'esclavo-corpulento.md', 'Descripción completa · fase 1')),
+ 'VETERANO-F1': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Descripción completa · fase 1')),
+ 'VETERANO-F2': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Fase 2 · tendido, en silueta')),
+ 'SOLDADOS-F1': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Cuerpo, vestuario y descripción completa')),
+ 'LANCERO': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'El lancero')),
+ 'PRISIONEROS-F1': (SRC('esclavos-caravana'), B(P+'esclavos-caravana.md', 'Cuerpo y cara / vestuario / descripción completa')),
+ 'POLICIA-F1': (SRC('policia-viejo'), B(P+'policia-viejo.md', 'Descripción completa')),
+ 'CABALLO-F1': (SRC('caballo-blanco-heroe'), B(P+'caballo-blanco-heroe.md', 'Cuerpo, vestuario y descripción completa')),
+}
+CHNAME = {'SUNNY-F3S': 'SUNNY-F3 + espada corta (caps. 8–9)', 'HEROE-F1L': 'HEROE-F1 + lanza (solo caps. 2–3)',
+          'REY-F2L': 'REY-F2 + lazo y quemadura (desde el lazo, cap. 6)', 'REY-F3S': 'REY-F3 + espada en la muñeca (cap. 14)',
+          'LANCERO': 'SOLDADOS-F1 · el lancero'}
+
+# ---------- sets ----------
+def ES(f): return 'escenarios/shadow-slave/' + f + '.md'
+ST = {
+ 'MR_A_E': (ES('mundo-real-sunny'), 'Establishing · A · parque'),
+ 'MR_C_E': (ES('mundo-real-sunny'), 'Establishing · C · sala blindada'),
+ 'MR_C_F': (ES('mundo-real-sunny'), 'Fondo limpio · C · sala blindada'),
+ 'CAMINO_E': (ES('camino-empedrado'), 'Establishing'),
+ 'CAMINO_F': (ES('camino-empedrado'), 'Fondo limpio'),
+ 'MONT_E': (ES('montana-negra'), 'Establishing'),
+ 'MONT_F': (ES('montana-negra'), 'Fondo limpio'),
+ 'MONT_DIA_E': (ES('montana-negra'), 'Variante de día · caps. 8–9 (días de subida)'),
+ 'MONT_DIA_F': (ES('montana-negra'), 'Fondo limpio · de día · caps. 8–9'),
+ 'CAMP_E': (ES('campamento-hoguera'), 'Establishing'),
+ 'CAMP_F': (ES('campamento-hoguera'), 'Fondo limpio'),
+ 'HUESOS': (ES('campamento-hoguera'), 'Visión de huesos'),
+ 'MAS': (ES('campamento-hoguera'), 'Variante · tras la masacre (caps. 7–8)'),
+ 'MAS_F': (ES('campamento-hoguera'), 'Fondo limpio · tras la masacre'),
+ 'TIZON': (ES('campamento-hoguera'), 'Tizón'),
+ 'REF_E': (ES('refugio-roca'), 'Establishing'),
+ 'REF_F': (ES('refugio-roca'), 'Fondo limpio · refugio'),
+ 'REF_AB': (ES('refugio-roca'), 'Fondo limpio · vista abajo (visión de Sunny)'),
+ 'LAD_E': (ES('ladera-derrumbe'), 'Establishing'),
+ 'LAD_F': (ES('ladera-derrumbe'), 'Fondo limpio'),
+ 'LAD_AR': (ES('ladera-derrumbe'), 'Fondo limpio · vista desde arriba (cap. 11)'),
+ 'SEN_A_E': (ES('sendero-peregrinos'), 'Establishing · A · llegada de tarde'),
+ 'SEN_A_F': (ES('sendero-peregrinos'), 'Fondo limpio · A'),
+ 'SEN_B_E': (ES('sendero-peregrinos'), 'Establishing · B · atardecer (cap. 12)'),
+ 'SEN_B_F': (ES('sendero-peregrinos'), 'Fondo limpio · B'),
+ 'SEN_C_E': (ES('sendero-peregrinos'), 'Establishing · C · sendero bajo la luna'),
+ 'SEN_C_F': (ES('sendero-peregrinos'), 'Fondo limpio · C'),
+ 'CUEVA_E': (ES('cueva-sin-fuego'), 'Establishing (visión de Sunny)'),
+ 'CUEVA_V': (ES('cueva-sin-fuego'), 'Fondo limpio · visión de Sunny'),
+ 'CUEVA_N': (ES('cueva-sin-fuego'), 'Fondo limpio · sin visión'),
+ 'TEM_EXT_E': (ES('templo-cima'), 'Establishing · exterior'),
+ 'TEM_EXT_F': (ES('templo-cima'), 'Fondo limpio · exterior'),
+ 'TEM_INT_E': (ES('templo-cima'), 'Establishing · interior'),
+ 'TEM_INT_F': (ES('templo-cima'), 'Fondo limpio · interior'),
+ 'ALTAR': (ES('templo-cima'), 'Detalle · altar'),
+ 'VAC_E': (ES('vacio-evaluacion'), 'Establishing'),
+ 'VAC_F': (ES('vacio-evaluacion'), 'Fondo limpio'),
+}
+def setblock(k, keep_empty=False):
+    src, lab = ST[k]
+    txt = B(R + '/' + src, lab)
+    if not keep_empty:
+        txt = nopeople(txt)
+    return src, lab, txt
+
+# ---------- object fragments ----------
+def OS(f): return 'objetos/shadow-slave/' + f + '.md'
+OB = {
+ 'GRIL': (OS('grilletes-cadena'), 'Fragmento para planos', B(O+'grilletes-cadena.md', 'Fragmento para planos')),
+ 'LAZO': (OS('lazo-cadena'), 'Fragmento para planos', B(O+'lazo-cadena.md', 'Fragmento para planos')),
+ 'BELL': (OS('campana-plata'), 'Fragmento para planos', B(O+'campana-plata.md', 'Fragmento para planos')),
+ 'CARRO_BAL': (OS('carro-cunas'), 'Fragmento · balanceado', B(O+'carro-cunas.md', 'Fragmento · balanceado')),
+ 'ESPADA_H': (SRC('heroe'), 'Objetos (1.ª parte)', part(P+'heroe.md', 'Objetos', 0)),
+ 'LANZA': (OS('lanza-imperial'), 'Fragmento para planos', B(O+'lanza-imperial.md', 'Fragmento para planos')),
+ 'LLAVE': (OS('llave-grilletes'), 'Fragmento para planos', B(O+'llave-grilletes.md', 'Fragmento para planos')),
+ 'ESPROTA': (OS('espada-rota'), 'Fragmento para planos', B(O+'espada-rota.md', 'Fragmento para planos')),
+ 'CANT': (OS('cantimploras'), 'Fragmento para planos', B(O+'cantimploras.md', 'Fragmento para planos')),
+ 'BAYAS': (OS('bloodbane'), 'Fragmento para planos', B(O+'bloodbane.md', 'Fragmento para planos')),
+ 'ANILLOS': (OS('anillos-muertos'), 'Fragmento para planos', B(O+'anillos-muertos.md', 'Fragmento para planos')),
+ 'CUCHILLO': (OS('cuchillo-heroe'), 'Fragmento para planos', B(O+'cuchillo-heroe.md', 'Fragmento para planos')),
+ 'LATIGO': (SRC('veterano-latigo'), 'Objetos (1.ª parte)', part(P+'veterano-latigo.md', 'Objetos', 0)),
+}
+
+# ---------- reference sheets ----------
+def sheet(path, label, sub=None):
+    t = B(path, label)
+    if sub:
+        for ph, (p2, l2) in sub.items():
+            t = t.replace(ph, B(p2, l2))
+    assert '[' not in t, t
+    return t
+
+REFS = [
+ # (id, grupo, titulo, fuente, prompt)
+ ('REF-01', 1, 'Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)', SRC('rey-de-la-montana') + ' §17 «Hoja de vistas · fase 2»',
+  sheet(P+'rey-de-la-montana.md', 'Hoja de vistas · fase 2', {'[descripción completa fase 2]': (P+'rey-de-la-montana.md', 'Descripción completa · fase 2')})),
+ ('REF-02', 1, 'Rey de la Montaña · hoja de detalle de cabeza', SRC('rey-de-la-montana') + ' §17 «Hoja de detalle de cabeza»',
+  sheet(P+'rey-de-la-montana.md', 'Hoja de detalle de cabeza')),
+ ('REF-03', 2, 'Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)', SRC('sunny') + ' §17 «Hoja de vistas · fase 1»',
+  sheet(P+'sunny.md', 'Hoja de vistas · fase 1', {'[descripción completa fase 1]': (P+'sunny.md', 'Descripción completa · fase 1')})),
+ ('REF-04', 3, 'Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)', SRC('sunny') + ' §17 «Hoja de vistas · fase 3»',
+  sheet(P+'sunny.md', 'Hoja de vistas · fase 3', {'[descripción completa fase 3]': (P+'sunny.md', 'Descripción completa · fase 3')})),
+ ('REF-05', 3, 'Objeto · capa de piel y botas del veterano', OS('capa-piel-botas') + ' §8 «Hoja de objeto»',
+  sheet(O+'capa-piel-botas.md', 'Hoja de objeto')),
+ ('REF-06', 4, 'Héroe · hoja de vistas, fase 1 (HEROE-F1)', SRC('heroe') + ' §17 «Hoja de vistas · fase 1»',
+  sheet(P+'heroe.md', 'Hoja de vistas · fase 1', {'[descripción completa fase 1]': (P+'heroe.md', 'Descripción completa · fase 1')})),
+ ('REF-07', 5, 'Templo de la cima · exterior', ES('templo-cima') + ' §9 «Fondo limpio · exterior»', sheet(E+'templo-cima.md', 'Fondo limpio · exterior')),
+ ('REF-08', 5, 'Templo de la cima · interior', ES('templo-cima') + ' §9 «Fondo limpio · interior»', sheet(E+'templo-cima.md', 'Fondo limpio · interior')),
+ ('REF-09', 6, 'Campamento de la hoguera', ES('campamento-hoguera') + ' §9 «Fondo limpio»', sheet(E+'campamento-hoguera.md', 'Fondo limpio')),
+ ('REF-10', 6, 'Objeto · el carro y sus cuñas', OS('carro-cunas') + ' §8 «Hoja de objeto»', sheet(O+'carro-cunas.md', 'Hoja de objeto')),
+ ('REF-11', 7, 'Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)', SRC('sunny') + ' §17 «Hoja de vistas · fase 4»',
+  sheet(P+'sunny.md', 'Hoja de vistas · fase 4', {'[descripción completa fase 4]': (P+'sunny.md', 'Descripción completa · fase 4')})),
+ ('REF-12', 8, 'Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)', SRC('larva-rey-montana') + ' §17 «Hoja de vistas»',
+  sheet(P+'larva-rey-montana.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'larva-rey-montana.md', 'Descripción completa · fase 1')})),
+ ('REF-13', 9, 'Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)', SRC('sombras-del-dios') + ' §17 «Hoja de forma»', sheet(P+'sombras-del-dios.md', 'Hoja de forma')),
+ ('REF-14', 10, 'Objeto · grilletes y cadena', OS('grilletes-cadena') + ' §8 «Hoja de objeto»', sheet(O+'grilletes-cadena.md', 'Hoja de objeto')),
+ ('REF-15', 10, 'Objeto · lazo de cadena', OS('lazo-cadena') + ' §8 «Hoja de objeto»', sheet(O+'lazo-cadena.md', 'Hoja de objeto')),
+ ('REF-16', 10, 'Objeto · Campana de Plata', OS('campana-plata') + ' §8 «Hoja de objeto»', sheet(O+'campana-plata.md', 'Hoja de objeto')),
+ ('REF-17', 11, 'Sunny · hoja de expresiones', SRC('sunny') + ' §17 «Hoja de expresiones»',
+  sheet(P+'sunny.md', 'Hoja de expresiones', {'[cuerpo y cara]': (P+'sunny.md', 'Cuerpo y cara')})),
+ ('REF-18', 11, 'Héroe · hoja de expresiones', SRC('heroe') + ' §17 «Hoja de expresiones»',
+  sheet(P+'heroe.md', 'Hoja de expresiones', {'[cuerpo y cara]': (P+'heroe.md', 'Cuerpo y cara')})),
+ ('REF-19', 12, 'Erudito (Scholar) · hoja de vistas, fase 1 (sirve para F2)', SRC('erudito') + ' §17 «Hoja de vistas · fase 1»',
+  sheet(P+'erudito.md', 'Hoja de vistas · fase 1', {'[descripción completa fase 1]': (P+'erudito.md', 'Descripción completa · fase 1')})),
+ ('REF-20', 12, 'Erudito (Scholar) · hoja de vistas, fase 3', SRC('erudito') + ' §17 «Hoja de vistas · fase 3»',
+  sheet(P+'erudito.md', 'Hoja de vistas · fase 3', {'[descripción completa fase 3]': (P+'erudito.md', 'Descripción completa · fase 3')})),
+ ('REF-21', 12, 'Shifty · hoja de vistas, fase 1 (sirve para F2)', SRC('shifty') + ' §17 «Hoja de vistas · fase 1»',
+  sheet(P+'shifty.md', 'Hoja de vistas · fase 1', {'[descripción completa fase 1]': (P+'shifty.md', 'Descripción completa · fase 1')})),
+ ('REF-22', 12, 'Shifty · hoja de vistas, fase 3', SRC('shifty') + ' §17 «Hoja de vistas · fase 3»',
+  sheet(P+'shifty.md', 'Hoja de vistas · fase 3', {'[descripción completa fase 3]': (P+'shifty.md', 'Descripción completa · fase 3')})),
+ ('REF-23', 13, 'Sendero de los peregrinos · momento A (tarde)', ES('sendero-peregrinos') + ' §9 «Fondo limpio · A»', sheet(E+'sendero-peregrinos.md', 'Fondo limpio · A')),
+ ('REF-24', 13, 'Sendero de los peregrinos · momento C (luna)', ES('sendero-peregrinos') + ' §9 «Fondo limpio · C»', sheet(E+'sendero-peregrinos.md', 'Fondo limpio · C')),
+ ('REF-25', 13, 'Cueva sin fuego · visión de Sunny', ES('cueva-sin-fuego') + ' §9 «Fondo limpio · visión de Sunny»', sheet(E+'cueva-sin-fuego.md', 'Fondo limpio · visión de Sunny')),
+ ('REF-26', 13, 'Refugio de roca', ES('refugio-roca') + ' §9 «Fondo limpio · refugio»', sheet(E+'refugio-roca.md', 'Fondo limpio · refugio')),
+ ('REF-27', 13, 'Refugio de roca · vista abajo (la plataforma)', ES('refugio-roca') + ' §9 «Fondo limpio · vista abajo (visión de Sunny)»', sheet(E+'refugio-roca.md', 'Fondo limpio · vista abajo (visión de Sunny)')),
+ ('REF-28', 13, 'Ladera del derrumbe', ES('ladera-derrumbe') + ' §9 «Fondo limpio»', sheet(E+'ladera-derrumbe.md', 'Fondo limpio')),
+ ('REF-29', 14, 'Veterano del látigo · hoja de vistas', SRC('veterano-latigo') + ' §17 «Hoja de vistas»',
+  sheet(P+'veterano-latigo.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'veterano-latigo.md', 'Descripción completa · fase 1')})),
+ ('REF-30', 14, 'Prisionero corpulento · hoja de vistas', SRC('esclavo-corpulento') + ' §17 «Hoja de vistas»',
+  sheet(P+'esclavo-corpulento.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'esclavo-corpulento.md', 'Descripción completa · fase 1')})),
+ ('REF-31', 14, 'Soldados imperiales · hoja de grupo', SRC('soldados-imperiales') + ' §17 «Hoja de grupo»',
+  sheet(P+'soldados-imperiales.md', 'Hoja de grupo', {'[descripción completa]': (P+'soldados-imperiales.md', 'Cuerpo, vestuario y descripción completa')})),
+ ('REF-32', 14, 'Prisioneros de la caravana · hoja de grupo', SRC('esclavos-caravana') + ' §17 «Hoja de grupo»',
+  sheet(P+'esclavos-caravana.md', 'Hoja de grupo', {'[descripción completa]': (P+'esclavos-caravana.md', 'Cuerpo y cara / vestuario / descripción completa')})),
+ ('REF-33', 15, 'Policía viejo · hoja de vistas', SRC('policia-viejo') + ' §17 «Hoja de vistas»',
+  sheet(P+'policia-viejo.md', 'Hoja de vistas', {'[descripción completa]': (P+'policia-viejo.md', 'Descripción completa')})),
+ ('REF-34', 15, 'Caballo blanco de Héroe · hoja de vistas', SRC('caballo-blanco-heroe') + ' §17 «Hoja de vistas»',
+  sheet(P+'caballo-blanco-heroe.md', 'Hoja de vistas', {'[descripción completa]': (P+'caballo-blanco-heroe.md', 'Cuerpo, vestuario y descripción completa')})),
+ ('REF-35', 15, 'Bueyes del carro · hoja de vistas', SRC('bueyes-carro') + ' §17 «Hoja de vistas»', sheet(P+'bueyes-carro.md', 'Hoja de vistas')),
+ ('REF-36', 15, 'Mundo real · A, parque', ES('mundo-real-sunny') + ' §9 «Fondo limpio · A · parque»', sheet(E+'mundo-real-sunny.md', 'Fondo limpio · A · parque')),
+ ('REF-37', 15, 'Mundo real · C, sala blindada', ES('mundo-real-sunny') + ' §9 «Fondo limpio · C · sala blindada»', sheet(E+'mundo-real-sunny.md', 'Fondo limpio · C · sala blindada')),
+ ('REF-38', 15, 'Camino empedrado', ES('camino-empedrado') + ' §9 «Fondo limpio»', sheet(E+'camino-empedrado.md', 'Fondo limpio')),
+ ('REF-39', 15, 'Montaña negra', ES('montana-negra') + ' §9 «Fondo limpio»', sheet(E+'montana-negra.md', 'Fondo limpio')),
+ ('REF-40', 15, 'Vacío de la evaluación', ES('vacio-evaluacion') + ' §9 «Fondo limpio»', sheet(E+'vacio-evaluacion.md', 'Fondo limpio')),
+ ('REF-41', 15, 'Campamento · tras la masacre', ES('campamento-hoguera') + ' §9 «Fondo limpio · tras la masacre»', sheet(E+'campamento-hoguera.md', 'Fondo limpio · tras la masacre')),
+ ('REF-42', 15, 'Cueva sin fuego · sin visión (negro de Héroe)', ES('cueva-sin-fuego') + ' §9 «Fondo limpio · sin visión»', sheet(E+'cueva-sin-fuego.md', 'Fondo limpio · sin visión')),
+ ('REF-43', 15, 'Templo · detalle del altar', ES('templo-cima') + ' §9 «Detalle · altar»', sheet(E+'templo-cima.md', 'Detalle · altar')),
+ ('REF-44', 15, 'Ladera del derrumbe · vista desde arriba (cap. 11)', ES('ladera-derrumbe') + ' §9 «Fondo limpio · vista desde arriba (cap. 11)»', sheet(E+'ladera-derrumbe.md', 'Fondo limpio · vista desde arriba (cap. 11)')),
+ ('REF-45', 15, 'Objeto · llave de los grilletes', OS('llave-grilletes') + ' §8', sheet(O+'llave-grilletes.md', 'Hoja de objeto')),
+ ('REF-46', 15, 'Objeto · espada corta de Héroe', OS('espada-corta-heroe') + ' §8', sheet(O+'espada-corta-heroe.md', 'Hoja de objeto')),
+ ('REF-47', 15, 'Objeto · espada corta imperial (la de Sunny, caps. 8–9)', OS('espada-corta-imperial') + ' §8', sheet(O+'espada-corta-imperial.md', 'Hoja de objeto')),
+ ('REF-48', 15, 'Objeto · espada rota del veterano', OS('espada-rota') + ' §8', sheet(O+'espada-rota.md', 'Hoja de objeto')),
+ ('REF-49', 15, 'Objeto · lanza imperial', OS('lanza-imperial') + ' §8', sheet(O+'lanza-imperial.md', 'Hoja de objeto')),
+ ('REF-50', 15, 'Objeto · látigo del veterano', OS('latigo-veterano') + ' §8', sheet(O+'latigo-veterano.md', 'Hoja de objeto')),
+ ('REF-51', 15, 'Objeto · cantimploras', OS('cantimploras') + ' §8', sheet(O+'cantimploras.md', 'Hoja de objeto')),
+ ('REF-52', 15, 'Objeto · las bayas rojas (veneno)', OS('blood' + 'bane') + ' §8', sheet(O+'bloodbane.md', 'Hoja de objeto')),
+ ('REF-53', 15, 'Objeto · anillos de los muertos', OS('anillos-muertos') + ' §8', sheet(O+'anillos-muertos.md', 'Hoja de objeto')),
+ ('REF-54', 15, 'Objeto · cuchillo y piedra de afilar de Héroe', OS('cuchillo-heroe') + ' §8', sheet(O+'cuchillo-heroe.md', 'Hoja de objeto')),
+ ('REF-55', 15, 'Erudito (Scholar) · hoja de expresiones', SRC('erudito') + ' §17 «Hoja de expresiones»',
+  sheet(P+'erudito.md', 'Hoja de expresiones', {'[cuerpo y cara]': (P+'erudito.md', 'Cuerpo y cara')})),
+ ('REF-56', 15, 'Shifty · hoja de expresiones', SRC('shifty') + ' §17 «Hoja de expresiones»',
+  sheet(P+'shifty.md', 'Hoja de expresiones', {'[cuerpo y cara]': (P+'shifty.md', 'Cuerpo y cara')})),
+]
+def VS(f, n):
+    return sheet(P+f+'.md', f'Hoja de vistas · fase {n}', {f'[descripción completa fase {n}]': (P+f+'.md', f'Descripción completa · fase {n}')})
+NEW = [
+ ('N-SUNNY-F2', 2, 'Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)', SRC('sunny') + ' §17 «Hoja de vistas · fase 2»', VS('sunny', 2),
+  'Nota de la ficha: es la fase 1 sin grilletes, con las muñecas vendadas y hollín; si la hoja de la fase 1 (SUNNY-F1) está aprobada, basta con sacarla de ella cambiando solo eso. La vista de espaldas enseña la túnica rota.'),
+ ('N-HEROE-F2', 4, 'Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)', SRC('heroe') + ' §17 «Hoja de vistas · fase 2»', VS('heroe', 2),
+  'Nota de la ficha: necesita hoja propia (las tres marcas de garra en la coraza y la manga rota tienen que quedar fijas).'),
+ ('N-HEROE-F3', 4, 'Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)', SRC('heroe') + ' §17 «Hoja de vistas · fase 3»', VS('heroe', 3),
+  'Nota de la ficha: el vestuario es el de la fase 2; si la hoja de la fase 2 está aprobada, basta con ella y con la hoja de expresiones ("sickly sweating but defiant"). Esta hoja solo hace falta para los planos de cuerpo entero.'),
+ ('N-ERUDITO-F2', 12, 'Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)', SRC('erudito') + ' §17 «Hoja de vistas · fase 2»', VS('erudito', 2),
+  'Nota de la ficha: es la fase 1 sin grilletes, con las muñecas vendadas y hollín en el bajo; si la hoja de la fase 1 está aprobada, basta con sacarla de ella cambiando solo eso.'),
+ ('N-SHIFTY-F2', 12, 'Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)', SRC('shifty') + ' §17 «Hoja de vistas · fase 2»', VS('shifty', 2),
+  'Nota de la ficha: es la fase 1 sin grilletes y con las muñecas vendadas; si Luis aprueba la hoja de la fase 1, puede sacar esta de ella cambiando solo las muñecas.'),
+ ('N-SEN-B', 13, 'Sendero de los peregrinos · momento B (atardecer, cap. 12)', ES('sendero-peregrinos') + ' §9 «Fondo limpio · B»', sheet(E+'sendero-peregrinos.md', 'Fondo limpio · B'), None),
+ ('N-SUNNY-F0', 15, 'Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)', SRC('sunny') + ' §17 «Hoja de vistas · fase 0»', VS('sunny', 0),
+  'Nota de la ficha: vestuario distinto, necesita hoja propia.'),
+ ('N-MONT-DIA', 15, 'Montaña negra · de día (caps. 8–9)', ES('montana-negra') + ' §9 «Fondo limpio · de día · caps. 8–9»', sheet(E+'montana-negra.md', 'Fondo limpio · de día · caps. 8–9'), None),
+]
+# Prompts rechazados por Higgsfield: se guarda el original y se da una variante segura.
+RECHAZADOS = {
+ 'Objeto · cuchillo y piedra de afilar de Héroe': ('2026-11-29',
+  'prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, ' + STYLE),
+}
+GRUPOS = {1: '1 · Rey de la Montaña', 2: '2 · Sunny encadenado', 3: '3 · Sunny con capa y botas', 4: '4 · Héroe',
+          5: '5 · Templo de la cima', 6: '6 · Campamento y carro', 7: '7 · Sunny herido', 8: '8 · Larva',
+          9: '9 · Sombras del dios', 10: '10 · Cadenas, lazo y campana', 11: '11 · Expresiones de Sunny y Héroe',
+          12: '12 · Scholar y Shifty', 13: '13 · Sendero, cueva, refugio y ladera',
+          14: '14 · Veterano, corpulento, soldados y prisioneros', 15: '15 · Todo lo demás'}
+
+# ======================= render =======================
+from shots import S as S0
+from sb import SB
+ORDER = ['REF-01','REF-02','REF-03','N-SUNNY-F2','REF-04','REF-05','REF-06','N-HEROE-F2','N-HEROE-F3','REF-07','REF-08','REF-09','REF-10',
+         'REF-11','REF-12','REF-13','REF-14','REF-15','REF-16','REF-17','REF-18','REF-19','N-ERUDITO-F2','REF-20','REF-21','N-SHIFTY-F2','REF-22',
+         'REF-23','N-SEN-B','REF-24','REF-25','REF-26','REF-27','REF-28','REF-29','REF-30','REF-31','REF-32',
+         'REF-33','REF-34','REF-35','N-SUNNY-F0','REF-36','REF-37','REF-38','REF-39','N-MONT-DIA'] + ['REF-%02d' % i for i in range(40, 57)]
+ALL = {r[0]: (r + (None,)) for r in REFS}
+ALL.update({r[0]: r for r in NEW})
+assert sorted(ORDER) == sorted(ALL), set(ALL) ^ set(ORDER)
+NUM = {k: 'REF-%02d' % (i + 1) for i, k in enumerate(ORDER)}
+REFS = [(NUM[k],) + ALL[k][1:] for k in ORDER]
+
+def fix_refs(sh):
+    n, sid, dur, tag, v916, refs, action, chars, mvs, setk, objs, fxs, light, motion = sh
+    refs = list(refs)
+    cs = set(chars)
+    def swap(old, new, keep_if):
+        if old in refs and not (cs & keep_if):
+            refs[refs.index(old)] = new
+        elif new not in refs:
+            refs.insert(refs.index(old) + 1 if old in refs else len(refs), new)
+    if 'SUNNY-F2' in cs: swap('REF-03', 'N-SUNNY-F2', {'SUNNY-F1'})
+    if 'HEROE-F2' in cs: swap('REF-06', 'N-HEROE-F2', {'HEROE-F1'})
+    if 'HEROE-F3' in cs: swap('REF-06', 'N-HEROE-F3', {'HEROE-F1'})
+    if 'ERUDITO-F2' in cs: swap('REF-19', 'N-ERUDITO-F2', {'ERUDITO-F1'})
+    if 'SHIFTY-F2' in cs: swap('REF-21', 'N-SHIFTY-F2', {'SHIFTY-F1'})
+    if 'SUNNY-F0' in cs and 'N-SUNNY-F0' not in refs: refs.insert(0, 'N-SUNNY-F0')
+    if setk and setk.startswith('SEN_B'): swap('REF-23', 'N-SEN-B', set())
+    if setk and setk.startswith('MONT_DIA'): swap('REF-39', 'N-MONT-DIA', set())
+    # dedupe keeping order
+    seen = []
+    for r in refs:
+        if r not in seen: seen.append(r)
+    refs = [NUM[r] for r in seen]
+    sb = SB[sid]
+    assert sb['n'] == n
+    d = sb['dur']; d = int(d) if d == int(d) else d
+    return (n, sid, d, tag, v916, refs, action, chars, mvs, setk, objs, fxs, light, motion, sb['cols'][11])
+S = [fix_refs(x) for x in S0]
+REFD = {r[0]: r for r in REFS}
+USE = {r[0]: [] for r in REFS}
+for sh in S:
+    for rid in sh[5]:
+        USE[rid].append(sh[1])
+
+def phase_groups(chars):
+    groups = []
+    for c in chars:
+        who = c.split('-')[0]
+        if groups and groups[-1][0] == who:
+            groups[-1][1].append(c)
+        else:
+            groups.append((who, [c]))
+    return groups
+
+def set_text(k):
+    if k is None:
+        return None, []
+    parts = k.split('+')
+    txts, cites = [], []
+    for p in parts:
+        src, lab, t = setblock(p)
+        txts.append(t)
+        cites.append(f'`{src}` «{lab}»')
+    return '; '.join(txts), cites
+
+def render_shot(sh):
+    n, sid, dur, tag, v916, refs, action, chars, mvs, setk, objs, fxs, light, motion, narr = sh
+    full = f'sunny-rey-{sid}'
+    tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
+    L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
+    L.append('- **Ficha:** plano v1 (storyboard) · prompts v2 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
+    if refs:
+        L.append('- **Referencias que adjuntar:** ' + ', '.join(f'{r} ({REFD[r][2]})' for r in refs) + '.')
+    else:
+        L.append('- **Referencias que adjuntar:** ninguna.')
+    if action is None:
+        L.append('- **Movimiento en edición:** ' + motion)
+        L.append('- **Formato:** vale igual en 16:9 y en 9:16 (es texto).')
+        return '\n'.join(L)
+    groups = phase_groups(chars)
+    img_chars, phase_note, idlist = [], [], []
+    for who, cs in groups:
+        img_chars.append(CH[cs[0]][1])
+        idlist.append(' → '.join(f'`{CHNAME.get(c, c)}`' for c in cs))
+        if len(cs) > 1:
+            phase_note.append(f'{cs[0]} → {cs[-1]}')
+    st, stc = set_text(setk)
+    cite = []
+    if idlist: cite.append('fases ' + ', '.join(idlist))
+    if mvs: cite.append('golpes/poderes ' + ', '.join(f'`{m}`' for m in mvs))
+    if fxs: cite.append('efectos ' + ', '.join(f'`{f}` ({FX[f][0]})' for f in fxs))
+    if stc: cite.append('escenario ' + ' + '.join(stc))
+    if objs: cite.append('objetos ' + ', '.join(f'`{OB[o][0]}` «{OB[o][1]}»' for o in objs))
+    L.append('- **Bloques copiados:** ' + '; '.join(cite) + '.')
+    if phase_note:
+        L.append('- **Cambio de fase dentro del plano** (' + '; '.join(phase_note) + '): la imagen usa la primera fase. ' +
+                 ('Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.' if tag == 'V' else 'Si hace falta la segunda fase, genera otra imagen con el mismo prompt y el bloque de la última fase, y funde una en otra.'))
+    if narr and narr != '—':
+        L.append(f'- **Narración / diálogo (storyboard):** {narr}.')
+    if v916:
+        L.append('- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.')
+    if tag == 'V' and dur < 5:
+        L.append(f'- **Duración:** {dur} s en montaje. Genera el clip más corto que dé el modelo y recorta a {dur} s.')
+    else:
+        L.append(f'- **Duración:** {dur} s.')
+    parts = [action[0].upper() + action[1:] + '.']
+    if img_chars: parts.append('Characters: ' + '; '.join(img_chars) + '.')
+    if mvs: parts.append('Action: ' + '; '.join(MV[m] for m in mvs) + '.')
+    if st: parts.append('Set: ' + st + '.')
+    if objs: parts.append('Objects: ' + '; '.join(OB[o][2] for o in objs) + '.')
+    if fxs: parts.append('Effects: ' + '; '.join(FX[f][1] for f in fxs) + '.')
+    parts.append('Light and color: ' + light + '.')
+    parts.append(STYLE + ', 16:9')
+    L += ['', '**Imagen**', '```', ' '.join(parts), '```']
+    if tag == 'V':
+        L += ['', '**Imagen a video** (solo movimiento y cámara)', '```', motion, '```']
+    else:
+        L += ['', '**Movimiento en edición:** ' + motion]
+    return '\n'.join(L)
+
+def render_refs():
+    L = []
+    cur = None
+    for rid, g, title, src, prompt, note in REFS:
+        if g != cur:
+            L += ['', f'### {GRUPOS[g]}', '']
+            cur = g
+        used = USE[rid]
+        L.append(f'#### {rid} · {title}')
+        L.append(f'- **Fuente:** `{src}`')
+        L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
+        if note:
+            L.append('- **' + note.split(':')[0] + ':**' + note.split(':', 1)[1])
+        if title in RECHAZADOS:
+            fecha, variante = RECHAZADOS[title]
+            L.append(f'- **Rechazado por Higgsfield ({fecha}).** El prompt original se guarda tal cual; genera la variante segura de debajo.')
+            L += ['', '**Prompt original · Rechazado por Higgsfield (' + fecha + ')**', '```', prompt, '```', '',
+                  '**Variante segura** (la usa el estudio hasta que el director de arte la anote en la ficha del objeto)', '```', variante, '```', '']
+        else:
+            L += ['', '```', prompt, '```', '']
+    return '\n'.join(L)
+
+def counts():
+    v = sum(1 for x in S if x[3] == 'V')
+    f = len(S) - v
+    vs = sum(x[2] for x in S if x[3] == 'V')
+    fs = sum(x[2] for x in S if x[3] == 'F')
+    return v, f, vs, fs
+
+BLOQUES = [('B0', 'Gancho · La comisaría (cap. 1)'), ('BL', 'Llegada · La caravana (caps. 2–3)'),
+           ('BA', 'Bloque A · El Rey cae (cap. 4)'), ('BB', 'Bloque B · La larva (cap. 4)'),
+           ('BC', 'Bloque C · Las cuatro larvas y la llave (cap. 5)'), ('BD', 'Bloque D · El acero no sirve (cap. 6)'),
+           ('BE', 'Bloque E · El lazo (cap. 6)'), ('BF', 'Bloque F · El carro (cap. 7)'),
+           ('BR', 'Respiro · Después de la caída (caps. 8–9)'), ('BG', 'Bloque G · La montaña cobra (caps. 10–11)'),
+           ('BH', 'Bloque H · El cebo (caps. 11–12)'), ('BI', 'Bloque I · La cueva (caps. 12–13)'),
+           ('BJ', 'Bloque J · La campana (caps. 13–14)'), ('BK', 'Bloque K · El altar (cap. 14)'),
+           ('BZ', 'Consecuencia · La evaluación (cap. 15)')]
+
+def render_shots():
+    L = []
+    for code, name in BLOQUES:
+        sh = [x for x in S if x[1].startswith(code + '-')]
+        v = sum(1 for x in sh if x[3] == 'V')
+        L += ['', f'### {name} · {len(sh)} planos · {v} [VIDEO] · {len(sh) - v} [IMAGEN FIJA]', '']
+        for x in sh:
+            L += [render_shot(x), '']
+    return '\n'.join(L)
+
+assert len(S) == 154 and [x[0] for x in S] == list(range(1, 155))

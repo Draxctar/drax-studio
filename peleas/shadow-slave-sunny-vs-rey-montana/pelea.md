@@ -860,14 +860,132 @@ Golpes y sonidos por ID; el ambiente base de cada bloque va en la primera línea
 - **Supervisor de calidad:** esta hoja entra en la revisión 3 (el sonido cae en el golpe) cuando haya planos montados.
 
 ## Publicación (Marketing)
-- **Título:** "Un esclavo sin poderes contra un Tirano | Shadow Slave: Sunny vs. el Rey de la Montaña"
-  - Alternativa: "Así sobrevivió Sunny a su Primera Pesadilla | Shadow Slave"
-- **Descripción:** Sunny, un chico de 17 años sin nada, despierta encadenado en una montaña helada cazada por un Tirano. Su primera Pesadilla, contada de principio a fin. Basado en *Shadow Slave*, de Guiltythree. Todos los derechos de la obra pertenecen a su autor. Lee la obra original en Webnovel.
-- **Miniatura:** mitad izquierda, primer plano de Sunny con la cadena y ojos con brillo violeta; mitad derecha, los muchos ojos lechosos del Rey. Choque violeta contra azul hielo. Texto: "SIN PODERES".
-- **Cortes verticales:**
-  1. **"El carro"** (planos 19 a 26, 30 s): empieza en el 24 congelado ("¿Cómo mata un esclavo a un Tirano?") y luego cuenta el bloque.
-  2. **"El veneno"** (planos 30 a 34, 25 s): empieza en el 32, Héroe desenvaina; revelación en el 33.
-  3. **"El dios muerto"** (planos 39 a 45, 35 s): empieza en el 41, la silueta del Rey en la puerta del templo; cierra con la sombra que se mueve sola y "video completo en el canal".
+**v2 · paquete de publicación** sobre el Plano a plano v1 del storyboard (154 planos, 524 s), el guion de voz de sonido-voz y la biblia visual. Sustituye a la v1, que citaba los 45 planos viejos. Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio. Crédito: *Shadow Slave*, de Guiltythree.
+
+**Reglas que aplica este paquete**
+- Sunny no tiene ningún poder de sombra en la pelea: ni en el título, ni en la miniatura, ni en los cortes. Las sombras del templo son la bendición del Dios de la Sombra [✓ cap. 14]; sus poderes despiertan en el cap. 16, fuera del video [✓ cap. 16].
+- El violeta es solo de esa bendición (biblia visual): no sale en la miniatura y en los cortes solo aparece en los planos de las sombras (N.º 145 a 147).
+- La edad de Sunny no va en la miniatura ni en ningún prompt. En el texto de YouTube va "casi 17 años" [✓ cap. 3].
+- Todo es provisional hasta que exista el montaje real y pase la revisión 3 (plano terminado en secuencia). No se publica nada antes.
+
+### Título (YouTube)
+Las tres llevan la obra y los dos luchadores; ninguna dice cómo acaba.
+1. **"Sin poderes contra un Tirano | Shadow Slave: Sunny vs. el Rey de la Montaña"** (recomendada). Fiel: Sunny no tiene poderes de combate en la pesadilla y su Aspecto es "inútil" [✓ cap. 2, 4]; el Rey es un Tirano [✓ cap. 4].
+2. "Una cadena, un carro, una campana | Shadow Slave: Sunny vs. el Rey de la Montaña". Son sus tres armas reales [✓ cap. 4, 6–7, 13–14].
+3. "Usó al monstruo contra el hombre | Shadow Slave: Sunny vs. el Rey de la Montaña". Es el giro de la campana [✓ cap. 14].
+
+Para el A/B test de YouTube: la 1 y la 3 con la misma miniatura.
+
+### Descripción (YouTube)
+```
+Sunny tiene casi 17 años, nada a su nombre y un Aspecto que el Hechizo llama "inútil". Su Primera Pesadilla lo encadena a una caravana de esclavos que sube de noche una montaña negra. Y esa noche, algo cae del cielo: el Rey de la Montaña, un Tirano de cuatro brazos y cinco ojos ciegos.
+Sin poderes y sin saber pelear, Sunny solo tiene la cabeza fría, una cadena, un carro… y una campana.
+
+Esta es la Primera Pesadilla completa, de principio a fin, fiel a la novela.
+
+Basado en Shadow Slave, de Guiltythree. Primera Pesadilla: capítulos 1 a 15 de la novela.
+Todos los derechos de la obra y de sus personajes pertenecen a su autor. Este video es una adaptación hecha por fans, sin relación oficial con el autor ni con sus editoriales.
+Contiene spoilers de los capítulos 1 a 15.
+
+Capítulos
+0:00 La comisaría (cap. 1)
+0:21 La caravana (caps. 2–3)
+0:59 El Rey cae (cap. 4)
+1:31 La larva (cap. 4)
+1:55 Las cuatro larvas y la llave (cap. 5)
+2:19 El acero no sirve (cap. 6)
+2:43 El lazo (cap. 6)
+3:13 El carro (cap. 7)
+3:41 Después de la caída (caps. 8–9)
+4:15 La montaña cobra (caps. 10–11)
+5:11 El cebo (caps. 11–12)
+5:34 La cueva (caps. 12–13)
+6:26 La campana (caps. 13–14)
+7:12 El altar (cap. 14)
+8:12 La evaluación (cap. 15)
+
+Shadow Slave, de Guiltythree. Esto fue solo el comienzo.
+
+#ShadowSlave #Sunny #ReyDeLaMontaña
+```
+- **Marcas de tiempo:** suma de las duraciones del Plano a plano, bloque a bloque (N.º 1–5 = 21 s, 6–14 = 38 s, 15–24 = 32 s, 25–31 = 24 s, 32–40 = 24 s, 41–49 = 24 s, 50–61 = 30 s, 62–72 = 28 s, 73–82 = 34 s, 83–97 = 56 s, 98–104 = 23 s, 105–118 = 52 s, 119–133 = 46 s, 134–148 = 60 s, 149–154 = 32 s; total 524 s = 8:44). No cuentan las pausas de montaje: con el segundo tras N5, el de tras N10 y el de tras N17, las marcas desde "El Rey cae" se mueven +1 s, desde "Después de la caída" +2 s y desde "La campana" +3 s, y los fundidos pueden sumar más. **El editor las rehace con la lista de montaje final antes de publicar.**
+- Los capítulos de la novela de cada marca salen de los títulos de bloque del Plano a plano [✓].
+- Falta el enlace a la novela original (dónde se lee de forma oficial en español o en inglés): lo da el productor. No se pone ningún enlace sin confirmar.
+
+### Etiquetas y hashtags
+- **Etiquetas (YouTube):** shadow slave, shadow slave español, shadow slave pelea, sunny shadow slave, sunless, rey de la montaña, mountain king shadow slave, guiltythree, primera pesadilla, hechizo de pesadilla, nightmare spell, shadow slave novela, novela web en español, peleas de novelas, peleas estilo anime, manhwa pelea épica, tirano shadow slave, drax studio.
+- **Hashtags del video largo** (los tres primeros salen sobre el título): #ShadowSlave #Sunny #ReyDeLaMontaña · en la descripción, además: #Guiltythree #PrimeraPesadilla #NovelaWeb #PeleasAnime.
+- **Hashtags comunes de los cortes:** #ShadowSlave #Sunny #ReyDeLaMontaña #Guiltythree #PeleasAnime #NovelaWeb, más los propios de cada corte (abajo). En TikTok, máximo 5 o 6 por corte.
+
+### Miniatura
+**Concepto [◇]:** dos rostros enfrentados, en primerísimo plano, separados por una diagonal de cadena de hierro. **Izquierda:** Sunny encadenado (`SUNNY-F1`, el momento del cap. 4), con la mirada fija de cálculo, sin gritar; la cadena corta de sus grilletes en los puños, en el borde de abajo. Luz solo de luna, fría: su color, negro tinta y hierro frío (`#121218` / `#6E7A86`). **Derecha, más grande y más cerca:** el Rey de la Montaña (`REY-F2`), la cabeza y una garra de hueso llenando el lado, los cinco ojos lechosos quietos, la boca entreabierta; luz de hoguera desde abajo: ocre sucio, blanco lechoso y naranja de fuego (`#A8975E` / `#E8E6DA` / `#E8742A`). **Choque de color:** hierro frío contra ocre y fuego, con negro entre los dos. **Sin violeta**, sin brillo en los ojos de Sunny, sin sombras que se muevan y sin grilletes que no sean los dos de hierro con cadena [✓ cap. 2, 4]. Fondo: el campamento de la hoguera, desenfocado.
+**Texto (se pone en edición, no en el prompt):** "SIN PODERES", dos palabras, blanco hueso con borde negro, arriba a la izquierda, sobre el negro. Nada más.
+
+**Prompt para Higgsfield** (imagen, 16:9, 1280×720). Copia tal cual: `sunny.md §17` «Descripción completa · fase 1» y la expresión «calculating unblinking stare» de su «Hoja de expresiones»; `rey-de-la-montana.md §17` «Descripción completa · fase 2» (sin el añadido del lazo: es el cap. 4) y el `Prompt` de `REY-P03`; `campamento-hoguera.md §9` «Fondo limpio» sin la cláusula final `no people` (ajuste mecánico 2 de `prompts.md`). El resto es composición del estudio [◇].
+```
+YouTube thumbnail, two faces in extreme close-up facing each other across the frame, split by a diagonal line of heavy iron chain. Left half: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, calculating unblinking stare, head and shoulders only, the short iron chain of his shackles gripped in both fists across the lower edge, lit only by cold blue-grey moonlight. Right half, larger and closer: the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of razor teeth dripping drool, worm-like shapes moving under the skin, five milky pupil-less eyes that never move, staring at nothing, its head and one bone claw filling the right side, lit from below by orange bonfire light. Background, out of focus: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, warm firelight and cold moonlight. Strong color clash of cold iron grey against warm ochre and orange, deep black between the two faces, empty dark space at the top left for a short title, no text, no letters, dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+```
+- **Filtro de Higgsfield:** sin edades ni ninguna de las palabras prohibidas; Sunny vestido; los pies quedan fuera (solo cabeza y hombros); sin sangre ni heridas. Si el modelo mete violeta o brillo en los ojos de Sunny, se descarta la imagen y se repite; no se corrige con texto nuevo dentro de los bloques.
+- **Hojas de referencia de `prompts.md` que hay que adjuntar**, por prioridad: **REF-02** (cabeza del Rey: lo que más se ve), **REF-17** (expresiones de Sunny), **REF-03** (Sunny fase 1 encadenado), **REF-01** (Rey, fase 2), **REF-14** (grilletes y cadena), **REF-09** (campamento de la hoguera). Ninguna está aprobada todavía: la miniatura se genera cuando Luis apruebe al menos REF-02, REF-03 y REF-17. Ojo: el prompt de REF-17 en `prompts.md` aún dice `dark grey-violet circles`, y la ficha de Sunny ya dice `dark grey circles`; hay que generar REF-17 con el texto de la ficha (ver dudas).
+- **Portada de los cortes verticales:** el primer cuadro de cada corte con su texto en pantalla (abajo); no hace falta prompt propio.
+
+### Cortes verticales (TikTok y Shorts)
+Cuatro cortes, cada uno con **un solo giro**, de 15 a 60 s, que **empiezan en el pico** (un destello de 1 a 2 s del golpe, con el texto en pantalla) y después cuentan el tramo hasta ese golpe. Planos por N.º e ID del Plano a plano; la duración es la del storyboard y el editor la recorta en montaje. Solo planos marcados "V"; los marcados "—" van solo de fondo con texto, como dice el storyboard. Mezcla vertical de sonido-voz (más comprimida, voz +2 dB, mismos silencios). **Subtítulos grandes** en toda la narración y en las líneas de Héroe (mucha gente lo ve sin sonido). Cierre común: 3 s de tarjeta con el título del video largo.
+
+**1 · El carro** (tramo N.º 47–72, Giro 2, caps. 6–7) · unos 44 s
+- **Planos:** pico 70 `BF-P9` (2 s, fondo con texto) → 47 `BD-P7` · 48 `BD-P8` (fondo, N9 subtitulada) · 49 `BD-P9` · 53 `BE-P4` · 58 `BE-P9` · 60 `BE-P11` · 62 `BF-P1` · 63 `BF-P2` · 64 `BF-P3` · 66 `BF-P5` · 67 `BF-P6` · 69 `BF-P8` · 70 `BF-P9` · 71 `BF-P10` (fondo) · 72 `BF-P11` → tarjeta. Fuera: el montaje alterno de Héroe con el tizón (54–57) y de Shifty y Scholar (50–52, 65), para que el giro sea solo el lazo y el carro.
+- **Título:** "Sin poderes. Contra un Tirano de cuatro metros."
+- **Texto en pantalla (pico):** "SIN PODERES. SOLO UNA CADENA."
+- **Gancho:** el Rey arrastrado por el borde "como un muñeco de trapo" [✓ cap. 7], congelado 1 s, y corte a los ojos de Sunny buscando otra salida (47).
+- **Giro único:** el lazo al cuello y el carro empujado con el hombro [✓ cap. 6–7]. Cierra con N10 ("…y el Hechizo no dijo nada" [✓ cap. 7–8]): no es otro giro, es la puerta al video largo.
+- **Hashtags propios:** #SunnyVsReyDeLaMontaña #ElCarro
+- **Llamada al video largo:** "El Hechizo calló. El Rey seguía vivo. La pelea completa, en el canal: Sunny vs. el Rey de la Montaña." (En Shorts, enlazar el video largo como video relacionado; en TikTok, en el comentario fijado y en la biografía.)
+
+**2 · El veneno** (tramo N.º 98–118, Giro 4, caps. 11–13) · unos 40 s
+- **Planos:** pico 113 `BI-P9` (2 s) → 104 `BH-P7` (N15) · 107 `BI-P3` (D12) · 109 `BI-P5` · 110 `BI-P6` · 111 `BI-P7` (N17 y su segundo de pausa) · 112 `BI-P8` (D2) · 113 `BI-P9` · 114 `BI-P10` (N18) → tarjeta. Fuera: el cebo de Scholar (98–103, otro giro) y el golpe en la espalda y la huida (115–118, el contragiro): el corte acaba en la pregunta.
+- **Título:** "Lo envenenó días antes. Nadie se dio cuenta."
+- **Texto en pantalla (pico):** "LLEVABA DÍAS ENVENENADO."
+- **Gancho:** Héroe doblado de espaldas, gotas oscuras en la piedra [✓ cap. 13; tinta ◇], y corte a la cueva a oscuras.
+- **Giro único:** la revelación del Bloodbane en todas las cantimploras menos la suya; Shifty no murió por la altura [✓ cap. 8, 10, 13]. N18 ("Héroe no era Shifty") deja el final abierto.
+- **Hashtags propios:** #Traición #Bloodbane
+- **Llamada al video largo:** "¿Qué hace un Despertado al que no mata el veneno? La pelea completa, en el canal."
+
+**3 · La campana** (tramo N.º 119–133, Giro 5, caps. 13–14) · unos 45 s
+- **Planos:** pico 131 `BJ-P13` (2 s, en silencio, con el subtítulo "Qué…") → 120 `BJ-P2` (D3) · 121 `BJ-P3` (N20) · 122 `BJ-P4` · 123 `BJ-P5` · 124 `BJ-P6` · 126 `BJ-P8` (D4, D5) · 127 `BJ-P9` (D6) · 128 `BJ-P10` (D7) · 129 `BJ-P11` (D8) · 130 `BJ-P12` · 131 `BJ-P13` (D9) · 132 `BJ-P14` · 133 `BJ-P15` → tarjeta. Fuera: 119 y 125 (generales sin acción).
+- **Título:** "No dijo una palabra. El monstruo hizo el resto."
+- **Texto en pantalla (pico):** "EL REY DE LA MONTAÑA ES CIEGO. PERO OYE."
+- **Gancho:** cinco ojos lechosos y una silueta enorme detrás de Héroe, que empieza a decir "Qué…" [✓ cap. 14]. El pico va sin sonido del Rey: el silencio no se rompe (mapa de silencios, n.º 12).
+- **Giro único:** Sunny toca la campana y se calla; Héroe sigue hablando, es el único ruido de la montaña, y el Rey lo atrapa [✓ cap. 13–14]. D4 a D9 subtituladas, sin narrador encima.
+- **Hashtags propios:** #LaCampana #Silencio
+- **Llamada al video largo:** "Sunny huyó a la cima. El Rey lo siguió. El final, en el canal."
+
+**4 · El dios muerto** (tramo N.º 134–154, final, cap. 14) · unos 44 s
+- **Planos:** pico 146 `BK-P13` (2 s) → 135 `BK-P2` · 138 `BK-P5` · 140 `BK-P7` · 142 `BK-P9` · 143 `BK-P10` (H2) · 144 `BK-P11` (N22) · 145 `BK-P12` · 146 `BK-P13` · 147 `BK-P14` · 148 `BK-P15` (fondo, N23 y H3) · 154 `BZ-P6` (N26 con el crédito, recortado a 4 s). Fuera: la llegada al templo con N21 (134, 136, 137, 139, 141), que alarga sin girar, y la evaluación (149–153), que es otro giro y queda para el video largo.
+- **Título:** "Los dioses estaban muertos. Uno respondió."
+- **Texto en pantalla (pico):** "ÉL NO HIZO NADA."
+- **Gancho:** los tentáculos de sombra atrapan los brazos y las piernas del Rey (tinta negra con borde violeta, sin gore) [✓ cap. 14; color ◇].
+- **Giro único:** Sunny, tendido en el altar, tose sangre sobre el mármol; el Hechizo dice que se ha ofrecido en sacrificio y el Dios de la Sombra le manda su bendición [✓ cap. 14]. **Sunny no se mueve en ningún plano**: el violeta solo está en las sombras (145–147), nunca en él.
+- **Hashtags propios:** #DiosDeLaSombra #Tirano
+- **Llamada al video largo:** "Una larva. Tres hombres. Un Despertado. Un Tirano. Y lo que le dio el Hechizo después. La Primera Pesadilla completa, en el canal."
+
+### Calendario de publicación sugerido [◇]
+Días contados desde el estreno del video largo (D0), que solo se fija cuando la revisión 3 esté aprobada. Hora: la de más audiencia del canal según sus analíticas; mientras no las haya, 19:00 en España (12:00 en Ciudad de México).
+
+| Día | YouTube | TikTok y Shorts | Por qué |
+|---|---|---|---|
+| D−2 | Comunidad: la miniatura y "¿Qué harías sin poderes contra un Tirano?" | — | Calienta sin gastar ningún corte |
+| D0 | **Video largo** (título 1, A/B con el 3) | Corte 1 · El carro, 2 h después | El corte con menos spoilers lleva al video recién subido |
+| D2 | — | Corte 2 · El veneno | Orden de la historia |
+| D4 | — | Corte 3 · La campana | El giro más fuerte, cuando el video ya tiene tracción |
+| D7 | Comentario fijado con los capítulos de la novela | Corte 4 · El dios muerto | El final, el mayor spoiler, va el último |
+| D14 | Revisar el A/B de título y miniatura | Repetir en TikTok el corte que mejor funcionó, con otro texto en pantalla | — |
+
+### Dudas y faltantes (para otros puestos)
+- **Productor:** la plantilla de la guía y la definición de marketing piden 2 o 3 cortes; este encargo pide 4. Si se queda en 3, quitar el 2 (El veneno). También: el enlace oficial a la novela, la licencia de la música para cortes y video largo, y si se marca en YouTube el contenido hecho con IA. Registrar este paquete en `registro.md` cuando pase la revisión 3.
+- **Editor:** rehacer las marcas de tiempo con el montaje final (pausas y fundidos) y montar los cortes con los planos de arriba. La sección "Montaje (Editor)" todavía usa los 45 planos viejos.
+- **Artista de prompts:** el prompt de REF-17 en `prompts.md` dice `dark grey-violet circles`; la ficha de Sunny ya dice `dark grey circles`. Hay que actualizarlo antes de generar la hoja; si no, la miniatura hereda el violeta.
+- **Director de arte:** confirmar que la miniatura puede mezclar en un solo cuadro a `SUNNY-F1` y `REY-F2` (los dos son del cap. 4) y dar el visto bueno al choque hierro frío contra ocre y fuego.
+- **Supervisor de calidad:** revisar este paquete en la revisión 3, junto con los subtítulos de los cortes.
 
 ## Revisión (Supervisor de calidad)
 **Visto bueno para generar los 45 planos.** Queda pendiente:

@@ -33,6 +33,7 @@ Hojas de referencia: **64** (`REF-01` a `REF-64`), en el orden de prioridad del 
 ## Pendientes que no son de este puesto
 
 - **Director de arte:** ya no faltan bloques ni hojas para estos planos. Quedan detalles menores: no hay «Fragmento para planos» de la espada corta de Héroe, la espada corta imperial, la capa y las botas ni el látigo (se usan las partes del bloque «Objetos» de Héroe y del veterano, o la hoja adjunta); el fragmento de la espada rota dice «lying in the trampled snow», así que en `BR-P2`, donde Sunny la tiene en la mano, solo se adjunta la hoja.
+- **Director de arte:** Higgsfield rechazó la hoja del cuchillo y la piedra de afilar de Héroe (2026-11-29; probablemente por «razor-sharp» y la hoja de cuchillo aislada). Aquí se guarda el original marcado y se da una variante segura («small camp utility knife in a leather sheath», sin «razor», «sharp» ni «blade»): falta anotarla en `objetos/shadow-slave/cuchillo-heroe.md`. Ningún golpe `HEROE-G*` ni el plano `BR-P8` copian «razor-sharp».
 - **Supervisor de calidad / productor:** la revisión 2 (animática) todavía no está registrada; estos prompts sirven para montarla con imágenes fijas antes de gastar en video.
 
 ---
@@ -582,9 +583,16 @@ prop design sheet, a dozen mismatched dirty rings: bronze signet rings, plain si
 #### REF-62 · Objeto · cuchillo y piedra de afilar de Héroe
 - **Fuente:** `objetos/shadow-slave/cuchillo-heroe.md §8`
 - **La usan:** `BR-P8` (1 planos)
+- **Rechazado por Higgsfield (2026-11-29).** El prompt original se guarda tal cual; genera la variante segura de debajo.
 
+**Prompt original · Rechazado por Higgsfield (2026-11-29)**
 ```
 prop design sheet, a straight single-edged knife with a razor-sharp bright blade, an antler handle with two bronze rivets and a horizontal leather sheath, next to a worn dark grey rectangular whetstone, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Variante segura** (la usa el estudio hasta que el director de arte la anote en la ficha del objeto)
+```
+prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-63 · Erudito (Scholar) · hoja de expresiones
