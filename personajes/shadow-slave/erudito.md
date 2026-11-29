@@ -187,6 +187,12 @@ Scholar: tall, thin, elegant man, unsettlingly handsome long face, pale grey eye
 character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
+**Hoja de vistas · fase 2** (`ERUDITO-F2`)
+```
+character turnaround sheet, single character only, [descripción completa fase 2], front view, three-quarter view, side view and back view, full body, same outfit in every view, no shackles, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+Es la fase 1 sin grilletes, con las muñecas vendadas y hollín en el bajo: si la hoja de la fase 1 está aprobada, basta con sacarla de ella cambiando solo eso.
+
 **Hoja de vistas · fase 3**
 ```
 character turnaround sheet, single character only, [descripción completa fase 3], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows

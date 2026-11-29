@@ -31,6 +31,11 @@ Rojo en ropa o efectos de otros personajes; bayas con forma de corazón o setas.
 ```
 prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized crimson berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos** (el arbusto en el campamento, cap. 3)
+```
+a low bush of twisted black almost leafless branches growing out of the snow by the rock wall, clusters of glossy pea-sized crimson berries with frost on them
+```
+Las bayas aplastadas en la mano y el jugo en la cantimplora no van aquí: son [SS-FX-04](../../biblioteca/efectos.md), solo en el flashback del bloque I.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 3, 8, 13. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

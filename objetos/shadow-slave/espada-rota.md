@@ -31,6 +31,10 @@ Mostrar el golpe; que Sunny la conserve.
 ```
 prop design sheet, a broken short sword snapped a hand's length above the bronze crossguard, jagged bright break edge, cord-wrapped grip and round bronze pommel, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos** (el remate, siempre fuera de cuadro)
+```
+a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow
+```
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: cap. 8; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

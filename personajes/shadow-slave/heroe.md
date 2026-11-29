@@ -378,6 +378,17 @@ Hero: strikingly handsome young soldier, athletic lean build, perfect features g
 character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
+**Hoja de vistas · fase 2** (`HEROE-F2`; necesita hoja propia: las tres marcas de garra en la coraza y la manga rota tienen que quedar fijas)
+```
+character turnaround sheet, single character only, [descripción completa fase 2], front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass identical in every front and three-quarter view, the torn left sleeve visible, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
+**Hoja de vistas · fase 3** (`HEROE-F3`)
+```
+character turnaround sheet, single character only, [descripción completa fase 3], front view, three-quarter view, side view and back view, full body, same outfit in every view, the three parallel gouges across the chest of the cuirass, standing upright, no spear, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+El vestuario es el de la fase 2; solo cambian la piel, el sudor, los labios y la mancha del cuello. Si la hoja de la fase 2 está aprobada, basta con ella y con la hoja de expresiones ("sickly sweating but defiant"): esta hoja solo hace falta para los planos de cuerpo entero.
+
 **Hoja de expresiones**
 ```
 character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a plain brown leather cuirass over a bronze-green tunic, seven expressions in a grid: kind calm half smile, focused battle frown, shouting defiance, stoic calm with lowered eyes, cold emotionless stare, sickly sweating but defiant, wide-eyed surprise turning around, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows

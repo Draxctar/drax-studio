@@ -31,6 +31,11 @@ Usar el cuchillo en un golpe que la novela no cuenta; mostrar el despiece (fuera
 ```
 prop design sheet, a straight single-edged knife with a razor-sharp bright blade, an antler handle with two bronze rivets and a horizontal leather sheath, next to a worn dark grey rectangular whetstone, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a straight single-edged knife with an antler handle in a horizontal leather sheath at the back of his belt
+```
+Afilando junto al fuego (cap. 8): `, sharpening his short sword with a worn dark grey whetstone`.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: cap. 8. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

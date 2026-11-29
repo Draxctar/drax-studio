@@ -31,6 +31,10 @@ Llave de forma moderna o con dientes; dorada.
 ```
 prop design sheet, a simple old iron key: a short thin round iron rod with a right-angle bent tip and a small ring at the other end, worn shiny tip, front view and side view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a short thin black iron rod with a right-angle bent tip and a small ring at the end, used as a key in an iron shackle
+```
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 5–6; datos del PDF §3. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

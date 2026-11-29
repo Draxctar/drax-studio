@@ -32,6 +32,11 @@ Mostrar a Sunny echando el jugo de frente antes de la revelación: se siembra si
 ```
 prop design sheet, a flattened pear-shaped hardened leather water flask with visible stitching, a wooden stopper on a cord and a leather strap, four identical flasks side by side, one with an extra knot tied in its strap, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords
+```
+Solo la de Sunny: añadir `, an extra knot tied in its leather strap`.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 2, 8, 10, 13. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

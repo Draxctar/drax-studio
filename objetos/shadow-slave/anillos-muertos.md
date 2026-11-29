@@ -31,6 +31,10 @@ Mostrar cómo los saca de los cadáveres; joyas brillantes de lujo.
 ```
 prop design sheet, a dozen mismatched dirty rings: bronze signet rings, plain silver bands and one gold ring with a dark stone, most strung on a rough cord necklace, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+several mismatched dirty rings too big for his thin fingers, bronze, silver and one gold ring with a dark stone, more rings strung on a rough cord around his neck
+```
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: cap. 8. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

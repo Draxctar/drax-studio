@@ -31,7 +31,7 @@ Ficha técnica del director de arte. Marcas: `[✓ cap. N]` lo dice la novela ·
 - **Postura por defecto:** encogido, hombros adelantados, peso bajo, listo para apartarse [◇].
 
 ## 4. Cabeza y cara
-- **Cara:** fina y huesuda, pómulos marcados, mandíbula estrecha, barbilla pequeña [◇]. Piel pálida [✓ cap. 1–2]. **Ojeras** marcadas, gris violáceo [✓ cap. 1–2; color ◇].
+- **Cara:** fina y huesuda, pómulos marcados, mandíbula estrecha, barbilla pequeña [◇]. Piel pálida [✓ cap. 1–2]. **Ojeras** marcadas, gris oscuro sin tinte violeta (el violeta es solo de la bendición) [✓ cap. 1–2; color ◇].
 - **Ojos:** gris muy oscuro, casi negros, párpado algo caído, mirada desconfiada que mide [◇: la novela no dice el color en estos capítulos].
 - **Pelo:** negro [✓ cap. 14], despeinado, mechones hasta las cejas y la nuca, sin flequillo recto ni raya [◇, como la v1].
 - **Sin cicatrices en la cara** al empezar [◇].
@@ -123,7 +123,7 @@ Color propio de Sunny en el video: **negro tinta y hierro frío** [◇]. No llev
 | Pelo, silueta, color propio | Negro tinta | `#121218` |
 | Acento propio (cadena, grilletes) | Hierro frío | `#6E7A86` |
 | Piel (bajo luna) | Pálido frío | `#E4DDD7` |
-| Ojeras | Gris violáceo apagado | `#8A7E88` |
+| Ojeras | Gris oscuro apagado | `#7E8084` |
 | Ojos | Gris casi negro | `#2A2A30` |
 | Túnica | Gris ceniza | `#4A4A50` |
 | Pantalón | Gris oscuro | `#36363C` |
@@ -420,7 +420,7 @@ Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa
 
 **Cuerpo y cara**
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, thin neck and bony wrists, long thin fingers, pale skin, dark grey-violet circles under his eyes, gaunt narrow face with sharp cheekbones and a small chin, very dark grey eyes with a wary, measuring gaze, messy black hair falling to his eyebrows and the nape of his neck
+Sunny: slight, lean young man, short and narrow-shouldered, thin neck and bony wrists, long thin fingers, pale skin, dark grey circles under his eyes, gaunt narrow face with sharp cheekbones and a small chin, very dark grey eyes with a wary, measuring gaze, messy black hair falling to his eyebrows and the nape of his neck
 ```
 
 **Vestuario fase 0 · mundo real**
@@ -435,7 +435,7 @@ fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem an
 
 **Vestuario fase 2 · sin grilletes**
 ```
-fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, both wrists wrapped in dirty cloth strips, soot on his hands and knees
+fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, both wrists wrapped in dirty cloth strips, soot on his hands and knees
 ```
 
 **Vestuario fase 3 · capa y botas**
@@ -472,7 +472,7 @@ Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circ
 
 **Descripción completa · fase 2**
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees
 ```
 
 **Descripción completa · fase 3**
@@ -485,10 +485,21 @@ Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circ
 Sunny: slight, lean young man, short and narrow-shouldered, pale grey skin, bluish lips, frost in his messy black hair and eyelashes, sunken dull very dark grey eyes, a dark smear at the corner of his mouth, bruises and scratches on his face and hands, fully clothed in a torn ragged ash-grey tunic and a torn grey-brown fur cloak covered in dark rust-brown stains, snow-caked dark leather boots, hunched over, left hand pressed to the left side of his chest
 ```
 
+**Hoja de vistas · fase 0** (`SUNNY-F0`, mundo real; vestuario distinto: necesita hoja propia)
+```
+character turnaround sheet, single character only, [descripción completa fase 0], front view, three-quarter view, side view and back view, full body, same outfit in every view, hands empty, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+
 **Hoja de vistas · fase 1**
 ```
 character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+
+**Hoja de vistas · fase 2** (`SUNNY-F2`)
+```
+character turnaround sheet, single character only, [descripción completa fase 2], front view, three-quarter view, side view and back view, full body, same outfit in every view, no shackles, the tear across the back of the tunic visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+Es la fase 1 sin grilletes, con las muñecas vendadas y hollín: si la hoja de la fase 1 está aprobada, basta con sacarla de ella cambiando solo eso. La túnica sigue rota en la espalda, como en la fase 1 [◇]: la vista de espaldas tiene que enseñarlo.
 
 **Hoja de vistas · fase 3**
 ```

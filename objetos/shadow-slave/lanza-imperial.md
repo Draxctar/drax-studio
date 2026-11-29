@@ -37,6 +37,11 @@ Alabardas o puntas decoradas; Scholar luchando con ella [✓ datos §6].
 ```
 prop design sheet, a plain military spear: a two-meter ash wood shaft, an iron leaf-shaped spearhead with a socket, an iron butt cap, a strip of dark bronze-green cloth tied below the head, full length view and head detail, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a plain military spear with an ash wood shaft, an iron leaf-shaped head and a strip of dark bronze-green cloth tied below the head
+```
+Héroe (caps. 2–3): `, held upright while riding`. Scholar (caps. 9–12): `, leaning on it as a walking staff`.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 2, 6, 9; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.
