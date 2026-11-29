@@ -32,8 +32,13 @@ Espada larga o de mano y media; chispas al tocar el pelaje del Rey [✓ cap. 6�
 ## 8. Bloques de prompt para Higgsfield
 **Hoja de objeto**
 ```
-prop design sheet, a well-kept imperial short sword: a straight double-edged leaf-shaped blade about half a meter long, polished with a freshly sharpened bright edge, a short straight clean bronze crossguard, a new cord-wrapped wooden grip and a round bronze pommel, a plain leather scabbard, front view, side view, sheathed and unsheathed, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, a well-kept imperial short sword: a straight double-edged leaf-shaped blade about half a meter long, with a well-kept, polished edge, a short straight clean bronze crossguard, a new cord-wrapped wooden grip and a round bronze pommel, a plain leather scabbard, front view, side view, sheathed and unsheathed, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a well-kept imperial short sword with a polished bright edge, a clean straight bronze crossguard, a new cord-wrapped grip and a round bronze pommel
+```
+Envainada (caps. 2–12): `, in a plain leather scabbard on his left hip`. Desde el cap. 12: cambiar `polished bright edge` por `dull unpolished edge` [◇]. Clavada en el Rey (cap. 14): usar el bloque de la ficha del Rey.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 2, 5–8, 12, 14. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

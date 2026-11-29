@@ -35,6 +35,10 @@ prop design sheet, a broken short sword snapped a hand's length above the bronze
 ```
 a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, lying in the trampled snow
 ```
+**Variante · en la mano de Sunny** (BR-P2)
+```
+a broken imperial short sword snapped a hand's length above the bronze crossguard, a jagged bright break edge, gripped low at his side in a thin hand
+```
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: cap. 8; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

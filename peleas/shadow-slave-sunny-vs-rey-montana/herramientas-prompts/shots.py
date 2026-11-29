@@ -316,7 +316,7 @@ s(73,'BR-P1',4,'F',False,['REF-41','REF-29','REF-48'],
   'Fija. Parpadeo de la hoguera y sombras que bailan en edición.')
 s(74,'BR-P2',3,'F',True,['REF-03','REF-17','REF-48'],
   'close-up, eye level: Sunny holding the broken sword fragment, deciding',
-  ['SUNNY-F2'],['SUNNY-G09'],'MAS_F',[],[],'firelight from the side',
+  ['SUNNY-F2'],['SUNNY-G09'],'MAS_F',['ESPROTA_MANO'],[],'firelight from the side',
   'Empuje lento de 100 % a 106 % en 3 s.')
 s(75,'BR-P3',2,'F',True,['REF-03','REF-17','REF-48'],
   'close-up, eye level: only Sunny\'s cold empty face, the act out of frame, the blade fragment dropping into the snow (generate two images: the face; the fragment in the snow)',
@@ -332,7 +332,7 @@ s(77,'BR-P5',3,'V',True,['REF-16','REF-03'],
   'Silver motes gather in the open palm and form the small bell, it rests a moment and dissolves back into motes; static camera. ' + K)
 s(78,'BR-P6',4,'V',True,['REF-04','REF-05','REF-03'],
   'medium shot framed from the waist up, eye level: Sunny throwing the veteran\'s heavy fur cloak over his shoulders, much too big for him',
-  ['SUNNY-F2','SUNNY-F3'],[],'MAS_F',[],[],'firelight',
+  ['SUNNY-F2','SUNNY-F3'],[],'MAS_F',['CAPA_SUNNY'],[],'firelight',
   'Sunny swings the heavy fur cloak over his shoulders, it settles too big around him, he ties the cord at his throat; static camera, framed from the waist up. ' + K)
 s(79,'BR-P7',4,'F',True,['REF-04','REF-51'],
   'medium shot, eye level: Sunny from behind, crouched beside the soldiers\' leather water flasks, his body hiding what he is doing',
@@ -344,17 +344,17 @@ s(80,'BR-P8',3,'F',False,['REF-41','REF-06','REF-22','REF-19','REF-04','REF-54',
   'Fija. Deriva muy lenta (100 % a 102 %). Fundido de salida.')
 s(81,'BR-P9',4,'F',False,['REF-04','REF-06','REF-22','REF-20','REF-39','REF-47'],
   'wide shot, high angle: at dawn the four climbing on foot up an icy unstable slope of the black mountain, Sunny with a short sword at his hip',
-  ['SUNNY-F3S','HEROE-F2','SHIFTY-F3','ERUDITO-F3'],[],'MONT_DIA_E',[],[],'grey dawn, no sun visible',
+  ['SUNNY-F3S','HEROE-F2','SHIFTY-F3','ERUDITO-F3'],[],'MONT_DIA_E',['ESPADA_IMP'],[],'grey dawn, no sun visible',
   'Grúa simulada: escala de 106 % a 100 % con inclinación hacia arriba en 4 s.')
 s(82,'BR-P10',2,'F',True,['REF-47','REF-04'],
   'detail shot, eye level: Sunny\'s hand laying the short sword down on a rock, too heavy to carry',
-  ['SUNNY-F3S'],[],'MONT_DIA_F',[],[],'grey dawn',
+  ['SUNNY-F3S'],[],'MONT_DIA_F',['ESPADA_IMP'],[],'grey dawn',
   'Fija. Fundido de salida.')
 
 # ---------------- BG · La montaña cobra ----------------
 s(83,'BG-P1',4,'F',False,['REF-26','REF-04','REF-22','REF-06','REF-20'],
   'wide shot, eye level, static: night in the rock shelter, a small fire, Shifty asleep and alive beside it, Hero and Scholar asleep, Sunny keeping watch at the edge',
-  ['SUNNY-F3','SHIFTY-F3','HEROE-F2','ERUDITO-F3'],[],'REF_E',[],[],'thin crescent moon, a small orange glow',
+  ['SUNNY-F3','SHIFTY-F3','HEROE-F2','ERUDITO-F3'],[],'REF_E',['CAPA_SUNNY'],[],'thin crescent moon, a small orange glow',
   'Fija. Brillo del fuego pequeño en edición.')
 s(84,'BG-P2',2,'F',True,['REF-04','REF-17'],
   'extreme close-up of Sunny\'s eyes, eye level: seeing in the dark as if it were day, his eyes unchanged, no glow',

@@ -37,6 +37,11 @@ Espada larga; adornos; que Sunny la lleve después de empezar a escalar [✓ cap
 ```
 prop design sheet, a plain imperial short sword: a straight double-edged leaf-shaped blade about half a meter long with small nicks, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel, a plain leather scabbard, front view, side view, sheathed and unsheathed, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a plain imperial short sword with small nicks, a short straight bronze crossguard, a cord-wrapped wooden grip and a round bronze pommel
+```
+Sunny (caps. 8–9): `, in a plain leather scabbard at his hip`. Shifty (caps. 9–10): `, stuck through his rope belt without a scabbard`.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 2, 9; datos del PDF §6. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

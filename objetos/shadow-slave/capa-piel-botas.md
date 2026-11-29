@@ -36,6 +36,10 @@ Que la capa cambie de color o de largo entre el veterano y Sunny; capa limpia en
 ```
 prop design sheet, a heavy semicircular grey-brown long-haired fur cloak with the leather side inward and a leather cord tie at the neck, and a pair of sturdy dark greased leather officer's boots to mid-calf with crossed laces and thick hobnailed soles, three states side by side: clean, with dried dark rust-brown stains on the collar, torn at the hem with frost, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos** (un estado por plano, según el capítulo)
+- Veterano (caps. 2–7): `a heavy grey-brown long-haired fur cloak to mid-calf tied at the throat with a leather cord, sturdy dark greased leather officer's boots laced to mid-calf`
+- Sunny (caps. 8–13): `a heavy grey-brown long-haired fur cloak too big for him reaching his ankles, tied at the throat with a leather cord, dried dark rust-brown stains on the collar and chest, sturdy dark leather officer's boots too big for him, laced tight`
+- Sunny (cap. 14): `a torn grey-brown fur cloak with frost in the fur and large dark rust-brown stains, dark leather boots caked with snow to the knee`
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: caps. 8, 12, 14. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

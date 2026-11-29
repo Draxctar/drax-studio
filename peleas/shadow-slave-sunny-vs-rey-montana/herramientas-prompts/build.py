@@ -9,7 +9,7 @@ vids = ', '.join(f'`{x[1]}`' for x in S if x[3] == 'V')
 
 HEAD = f'''# Prompts · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v2 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v3 (29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
 ## Resumen
 
@@ -41,8 +41,6 @@ Hojas de referencia: **{len(REFS)}** (`REF-01` a `REF-{len(REFS):02d}`), en el o
 
 ## Pendientes que no son de este puesto
 
-- **Director de arte:** ya no faltan bloques ni hojas para estos planos. Quedan detalles menores: no hay «Fragmento para planos» de la espada corta de Héroe, la espada corta imperial, la capa y las botas ni el látigo (se usan las partes del bloque «Objetos» de Héroe y del veterano, o la hoja adjunta); el fragmento de la espada rota dice «lying in the trampled snow», así que en `BR-P2`, donde Sunny la tiene en la mano, solo se adjunta la hoja.
-- **Director de arte:** Higgsfield rechazó la hoja del cuchillo y la piedra de afilar de Héroe (2026-11-29; probablemente por «razor-sharp» y la hoja de cuchillo aislada). Aquí se guarda el original marcado y se da una variante segura («small camp utility knife in a leather sheath», sin «razor», «sharp» ni «blade»): falta anotarla en `objetos/shadow-slave/cuchillo-heroe.md`. Ningún golpe `HEROE-G*` ni el plano `BR-P8` copian «razor-sharp».
 - **Supervisor de calidad / productor:** la revisión 2 (animática) todavía no está registrada; estos prompts sirven para montarla con imágenes fijas antes de gastar en video.
 
 ---

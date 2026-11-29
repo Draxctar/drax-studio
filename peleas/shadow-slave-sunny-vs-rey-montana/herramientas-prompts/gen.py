@@ -120,21 +120,31 @@ def setblock(k, keep_empty=False):
     return src, lab, txt
 
 # ---------- object fragments ----------
+def capa(quien):
+    t = open(O + 'capa-piel-botas.md').read()
+    m = re.search(r'^- ' + quien + r' \([^)]*\): `([^`]+)`', t, re.M)
+    return m.group(1)
+def junto_fuego():
+    t = open(O + 'cuchillo-heroe.md').read()
+    return re.search(r'^Junto al fuego \(cap\. 8\): `([^`]+)`', t, re.M).group(1)
 def OS(f): return 'objetos/shadow-slave/' + f + '.md'
 OB = {
  'GRIL': (OS('grilletes-cadena'), 'Fragmento para planos', B(O+'grilletes-cadena.md', 'Fragmento para planos')),
  'LAZO': (OS('lazo-cadena'), 'Fragmento para planos', B(O+'lazo-cadena.md', 'Fragmento para planos')),
  'BELL': (OS('campana-plata'), 'Fragmento para planos', B(O+'campana-plata.md', 'Fragmento para planos')),
  'CARRO_BAL': (OS('carro-cunas'), 'Fragmento · balanceado', B(O+'carro-cunas.md', 'Fragmento · balanceado')),
- 'ESPADA_H': (SRC('heroe'), 'Objetos (1.ª parte)', part(P+'heroe.md', 'Objetos', 0)),
+ 'ESPADA_H': (OS('espada-corta-heroe'), 'Fragmento para planos', B(O+'espada-corta-heroe.md', 'Fragmento para planos')),
+ 'ESPADA_IMP': (OS('espada-corta-imperial'), 'Fragmento para planos', B(O+'espada-corta-imperial.md', 'Fragmento para planos')),
+ 'ESPROTA_MANO': (OS('espada-rota'), 'Variante · en la mano de Sunny', B(O+'espada-rota.md', 'Variante · en la mano de Sunny')),
+ 'CAPA_SUNNY': (OS('capa-piel-botas'), 'Fragmento para planos (Sunny, caps. 8–13)', capa('Sunny')),
  'LANZA': (OS('lanza-imperial'), 'Fragmento para planos', B(O+'lanza-imperial.md', 'Fragmento para planos')),
  'LLAVE': (OS('llave-grilletes'), 'Fragmento para planos', B(O+'llave-grilletes.md', 'Fragmento para planos')),
  'ESPROTA': (OS('espada-rota'), 'Fragmento para planos', B(O+'espada-rota.md', 'Fragmento para planos')),
  'CANT': (OS('cantimploras'), 'Fragmento para planos', B(O+'cantimploras.md', 'Fragmento para planos')),
  'BAYAS': (OS('bloodbane'), 'Fragmento para planos', B(O+'bloodbane.md', 'Fragmento para planos')),
  'ANILLOS': (OS('anillos-muertos'), 'Fragmento para planos', B(O+'anillos-muertos.md', 'Fragmento para planos')),
- 'CUCHILLO': (OS('cuchillo-heroe'), 'Fragmento para planos', B(O+'cuchillo-heroe.md', 'Fragmento para planos')),
- 'LATIGO': (SRC('veterano-latigo'), 'Objetos (1.ª parte)', part(P+'veterano-latigo.md', 'Objetos', 0)),
+ 'CUCHILLO': (OS('cuchillo-heroe'), 'Fragmento para planos + «Junto al fuego (cap. 8)»', B(O+'cuchillo-heroe.md', 'Fragmento para planos') + junto_fuego()),
+ 'LATIGO': (OS('latigo-veterano'), 'Fragmento para planos', B(O+'latigo-veterano.md', 'Fragmento para planos')),
 }
 
 # ---------- reference sheets ----------
@@ -247,8 +257,7 @@ NEW = [
 ]
 # Prompts rechazados por Higgsfield: se guarda el original y se da una variante segura.
 RECHAZADOS = {
- 'Objeto · cuchillo y piedra de afilar de Héroe': ('2026-11-29',
-  'prop design sheet, a small camp utility knife in a leather sheath with an antler handle and two bronze rivets, lying closed in its sheath beside a worn dark grey rectangular whetstone on a folded wool cloth, simple camp tools of a soldier, neutral grey background, ' + STYLE),
+ 'Objeto · cuchillo y piedra de afilar de Héroe': ('2026-11-29', B(O+'cuchillo-heroe.md', 'Prompt original · Rechazado por Higgsfield (2026-11-29).')),
 }
 GRUPOS = {1: '1 · Rey de la Montaña', 2: '2 · Sunny encadenado', 3: '3 · Sunny con capa y botas', 4: '4 · Héroe',
           5: '5 · Templo de la cima', 6: '6 · Campamento y carro', 7: '7 · Sunny herido', 8: '8 · Larva',
@@ -328,7 +337,7 @@ def render_shot(sh):
     full = f'sunny-rey-{sid}'
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
-    L.append('- **Ficha:** plano v1 (storyboard) · prompts v2 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
+    L.append('- **Ficha:** plano v1 (storyboard) · prompts v3 (artista-prompts) · revisor supervisor-calidad · estado pendiente.')
     if refs:
         L.append('- **Referencias que adjuntar:** ' + ', '.join(f'{r} ({REFD[r][2]})' for r in refs) + '.')
     else:
@@ -391,13 +400,10 @@ def render_refs():
         L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
         if note:
             L.append('- **' + note.split(':')[0] + ':**' + note.split(':', 1)[1])
+        L += ['', '```', prompt, '```', '']
         if title in RECHAZADOS:
-            fecha, variante = RECHAZADOS[title]
-            L.append(f'- **Rechazado por Higgsfield ({fecha}).** El prompt original se guarda tal cual; genera la variante segura de debajo.')
-            L += ['', '**Prompt original · Rechazado por Higgsfield (' + fecha + ')**', '```', prompt, '```', '',
-                  '**Variante segura** (la usa el estudio hasta que el director de arte la anote en la ficha del objeto)', '```', variante, '```', '']
-        else:
-            L += ['', '```', prompt, '```', '']
+            fecha, original = RECHAZADOS[title]
+            L += [f'**Prompt original · Rechazado por Higgsfield ({fecha}).** No usar: se guarda como registro. El de arriba es la variante segura, ya anotada en la ficha del objeto.', '```', original, '```', '']
     return '\n'.join(L)
 
 def counts():

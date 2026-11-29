@@ -189,7 +189,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** se corta antes del mordisco; solo la cabeza que baja
 - **Efectos:** ninguno.
 - **Sonido:** SS-SND-37 (dientes que se cierran, fuera de cuadro).
-- **Prompt:** `the Mountain King lowers its huge head, its very wide mouth of razor teeth dripping drool, the moment before it bites, the victim out of frame`
+- **Prompt:** `the Mountain King lowers its huge head, its very wide mouth of long jagged teeth dripping drool, the moment before it bites, the victim out of frame`
 - **Clip aprobado:** pendiente
 
 ### REY-G06 · Mano corta que aplasta
@@ -344,7 +344,7 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Cuerpo y cara**
 ```
-the Mountain King: a hunched four-meter-tall monster covered in thick matted dirty yellowish-grey fur, short thick legs, a thin hunched torso with a high hump between the shoulders, four arms: two long upper arms with many joints, each ending in three long curved bone claws like sabres, and two shorter lower arms with large grey almost human hands, a broad low skull sunk between the shoulders, five milky white pupil-less eyes set in an arc above a very wide mouth full of rows of razor teeth, thick drool hanging in strings, worm-like shapes moving under the thin-furred skin of its face and hands
+the Mountain King: a hunched four-meter-tall monster covered in thick matted dirty yellowish-grey fur, short thick legs, a thin hunched torso with a high hump between the shoulders, four arms: two long upper arms with many joints, each ending in three long curved bone claws like sabres, and two shorter lower arms with large grey almost human hands, a broad low skull sunk between the shoulders, five milky white pupil-less eyes set in an arc above a very wide mouth full of rows of long jagged teeth, thick drool hanging in strings, worm-like shapes moving under the thin-furred skin of its face and hands
 ```
 
 **Fase 1 · bulto de nieve**
@@ -375,12 +375,12 @@ an iron chain loop closed with iron shackles; a short sword with a bronze crossg
 
 **Descripción completa · fase 2** (la que se pega en los planos de los caps. 4–7)
 ```
-the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of razor teeth dripping drool, worm-like shapes moving under the skin
+the Mountain King: hunched four-meter-tall monster with thick matted dirty yellowish-grey fur, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin
 ```
 
 **Descripción completa · fase 3** (caps. 10–14)
 ```
-the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of razor teeth dripping drool, worm-like shapes moving under the skin
+the Mountain King: hunched four-meter-tall monster with thick dirty yellowish-grey fur matted with ice and frost, short thick legs, thin hunched torso, two long many-jointed upper arms ending in long bone claws like sabres, two shorter lower arms with grey almost human hands, five milky white blind eyes in an arc that never move, very wide mouth of long jagged teeth dripping drool, worm-like shapes moving under the skin
 ```
 
 **Hoja de vistas · fase 2** (sin cadena, para que sirva a todas las fases)
@@ -390,7 +390,7 @@ creature turnaround sheet, single creature only, [descripción completa fase 2],
 
 **Hoja de detalle de cabeza** (en lugar de hoja de expresiones)
 ```
-creature head detail sheet, single creature only, the Mountain King's head: broad low skull sunk between fur-covered shoulders, five milky white pupil-less eyes in an arc with the central one largest, two vertical nostril slits, very wide mouth with rows of yellowish razor teeth and thick drool, worm-like shapes under the thin-furred skin, four views in a grid: mouth closed and still, head tilted listening, head raised sniffing with nostrils flared, mouth wide open howling, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+creature head detail sheet, single creature only, the Mountain King's head: broad low skull sunk between fur-covered shoulders, five milky white pupil-less eyes in an arc with the central one largest, two vertical nostril slits, very wide mouth with rows of long jagged yellowish teeth and thick drool, worm-like shapes under the thin-furred skin, four views in a grid: mouth closed and still, head tilted listening, head raised sniffing with nostrils flared, mouth wide open howling, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 ## 18. Referencias

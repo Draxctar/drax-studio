@@ -31,6 +31,11 @@ El golpe con herida visible; látigo con puntas de metal.
 ```
 prop design sheet, a long braided dark leather whip with a leather-wrapped wooden handle and a frayed tip, coiled and uncoiled views, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+**Fragmento para planos**
+```
+a long braided dark leather whip with a leather-wrapped wooden handle, coiled on his right hip
+```
+En el latigazo (cap. 2): cambiar `coiled on his right hip` por `uncoiling through the air in a fast arc`; el golpe sobre la espalda, fuera de cuadro o en silueta.
 
 ## 9. Referencias
 *Shadow Slave*, de Guiltythree: cap. 2. Webcomic oficial: pendiente de revisar, sin copiar viñetas.

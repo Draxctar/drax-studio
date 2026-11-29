@@ -355,7 +355,7 @@ same scratched leather cuirass and stained bronze-green tunic with a dark stain 
 
 **Objetos**
 ```
-a plain imperial short sword with a simple bronze crossguard and a freshly sharpened bright edge; a simple wooden spear with an iron leaf-shaped head, only in the arrival and camp shots before the attack
+a plain imperial short sword with a simple bronze crossguard and a well-kept, polished edge; a simple wooden spear with an iron leaf-shaped head, only in the arrival and camp shots before the attack
 ```
 
 **Descripción completa · fase 1** (la que se pega en los planos)
