@@ -14,6 +14,7 @@ Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con 
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BA-P6` 0,5–2,5 s (la garra sube); `BA-P7` 1 s desde el cuadro de contacto (el corte cae ahí, FX-01 encima).
 - **Golpe clave** (modelo mejor): `BA-P7`.
@@ -84,12 +85,13 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 - **Fotograma inicial:** `sunny-rey-BA-P4-v1.png`, la imagen de N.º 18 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
 - **Duración:** ideal 8 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BA-P4` 0,5–2,5 s, recortado al 120 % sobre los ojos; `BA-P5` 2,5–6,5 s, el despliegue entero.
 - **Golpe clave** (modelo mejor): `BA-P5`.
 
 ```
-Five milky white pupil-less eyes open one after another in the snow-covered mound of fur, snow crumbling off the fur around them. Then, in one continuous move, the camera pulls back and tilts up as the mound unfolds and rises to full height, short thick legs, four arms spreading, joints cracking, snow sliding off the fur, until the monster blots out the moon. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
+Five milky white pupil-less eyes open one after another in the snow-covered mound of fur, snow crumbling off the fur around them. Then, in one continuous move, the camera pulls back and tilts up as the mound unfolds and rises to full height, short thick legs, four arms spreading, joints cracking, snow sliding off the fur, until the monster blots out the rock and the night sky. Keep character designs identical to the reference image. Keep the dark cinematic anime, action manhwa style, clean linework and hard shadows of the start frame. no dialogue, no music, no speech
 ```
 
 ### C03 · `BA-P6` + `BA-P7` · **GOLPE CLAVE**
@@ -100,6 +102,7 @@ Five milky white pupil-less eyes open one after another in the snow-covered moun
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-36 (Prisionero corpulento · hoja de vistas): **aprobada** → `personajes/shadow-slave/referencias/ref-36-esclavo-corpulento-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
+  - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BA-P6` 0,5–2,5 s (la garra sube); `BA-P7` 1 s desde el cuadro de contacto (el corte cae ahí, FX-01 encima).
 - **Golpe clave** (modelo mejor): `BA-P7`.
@@ -120,7 +123,7 @@ The long many-jointed arm rises slowly above the camp, joints unfolding one by o
 - **Planos que salen de él:** N.º 23 `BA-P9` (4 s).
 - **Fotograma inicial:** `sunny-rey-BA-P9-v2.png`, la imagen de N.º 23 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-12 (Campamento de la hoguera): **aprobada** con nota → `ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)`.
+  - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen).
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BA-P9` 0,5–4,5 s (se descarta el arranque).
 - **Si la imagen salió con la variante segura** (`sunny-rey-BA-P9-v2b.png`), úsala como fotograma inicial con el prompt seguro de debajo.

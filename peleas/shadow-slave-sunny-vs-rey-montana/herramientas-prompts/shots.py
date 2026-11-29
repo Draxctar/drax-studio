@@ -66,45 +66,45 @@ s(14,'BL-P9',4,'F',False,['REF-09'],
   'Fija. Fundido cruzado desde BL-P8 con desaturación de 1 s. Sin movimiento.')
 
 # ---------------- BA · El Rey cae ----------------
-s(15,'BA-P1',5,'F',False,['REF-09','REF-03','REF-32','REF-30','REF-31','REF-14'],
+s(15,'BA-P1',5,'F',False,['N-C1','REF-03','REF-32','REF-30','REF-31','REF-14'],
   'wide shot, eye level, static: calm before the attack, the bonfire, chained prisoners pressed together in a tight circle around the fire sharing warmth, the stronger ones closest to the flames, Sunny and the burly man chained side by side at the cold outer edge of the circle on the side facing the rock wall of the mountain, Sunny on the right of the burly man, both seen from behind, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow, two imperial soldiers on foot walking among the prisoners handing out water',
-  ['SUNNY-F1','PRISIONEROS-F1','CORPULENTO-F1','SOLDADOS-F1'],[],'CAMP_E',['GRIL'],[],'calm bonfire, high moon',
+  ['SUNNY-F1','PRISIONEROS-F1','CORPULENTO-F1','SOLDADOS-F1'],[],'CAMP_E',['GRIL'],[],'calm bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow',
   'Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.')
 s(16,'BA-P2',2,'V',True,['REF-09','REF-03','REF-32'],
   'medium shot, low angle: a shower of rocks and ice crashing down on the camp, chained prisoners falling and dragging each other down by the heavy chain, imperial soldiers on foot shouting, no riders, no horses in frame, Sunny still standing among them, taking one measured step back as a chunk of ice bursts in front of him',
   ['SUNNY-F1','PRISIONEROS-F1'],[],'CAMP_F',[],['FX-06','FX-10'],'moon blue and churning orange firelight',
   'Rocks and blocks of ice rain down from the dark sky and shatter into angular cube-shaped chunks on impact, figures flinch and scatter, the bonfire flares; violent camera shake. ' + K)
-s(17,'BA-P3',3,'F',False,['REF-01','REF-09','REF-32'],
+s(17,'BA-P3',3,'F',False,['REF-01','N-C1','REF-32'],
   'wide shot, low angle, static, looking toward the rock wall of the mountain: a hunched mound of dirty snow-covered fur, as tall as a rider on horseback, sitting perfectly still at the foot of the rock wall under the overhanging ledge, in the strip of ground between the wall and the outer edge of the circle of chained prisoners, the bonfire and the cart to one side, prisoners frozen in fear at the edge of the firelight, the closest of them only a few steps from the mound',
-  ['REY-F1','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'churned firelight from below, smoke',
+  ['REY-F1','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'churned bonfire light from the front and from below against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow, smoke',
   'Fija, en silencio. Empuje imperceptible (100 % a 103 % en 3 s).')
-s(18,'BA-P4',2,'V',True,['REF-02','REF-01'],
+s(18,'BA-P4',2,'V',True,['REF-02','REF-01','N-C1'],
   'close-up, low angle: five milky white pupil-less eyes opening in the snow-covered mound of fur',
-  ['REY-F1','REY-F2'],['REY-G04'],'CAMP_F',[],['SS-FX-02'],'bone white on black',
+  ['REY-F1','REY-F2'],['REY-G04'],'CAMP_F',[],['SS-FX-02'],'bone white on black, bonfire light from the front, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow',
   'Five milky eyes open one after another in the mound, snow crumbling off the fur around them; fast push-in. ' + K)
-s(19,'BA-P5',4,'V',False,['REF-01','REF-09','REF-32'],
-  'wide shot, low angle: at the foot of the rock wall, the mound unfolds into the full monster, about two and a half times the height of the soldiers and prisoners near it, short thick legs, hunched torso, four arms, blotting out the moon, chained prisoners fallen and scattered in panic in the foreground, imperial soldiers on foot, no riders, no horses in frame',
-  ['REY-F2','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'silhouette: moon behind it, bonfire light from below',
-  'The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it covers the moon. ' + K)
-s(20,'BA-P6',2,'V',True,['REF-01','REF-03','REF-30','REF-14'],
+s(19,'BA-P5',4,'V',False,['REF-01','N-C1','REF-32'],
+  'wide shot, low angle: at the foot of the rock wall, the mound unfolds into the full monster, about two and a half times the height of the soldiers and prisoners near it, short thick legs, hunched torso, four arms, blotting out the rock and the night sky, chained prisoners fallen and scattered in panic in the foreground, imperial soldiers on foot, no riders, no horses in frame',
+  ['REY-F2','PRISIONEROS-F1'],['REY-G04'],'CAMP_F',[],[],'bonfire light from the front and from below on the monster, against the black rock wall, a thin cold blue rim of moonlight on its fur, the moon behind the camera and out of frame',
+  'The mound unfolds and rises to full height, four arms spreading, joints cracking, snow sliding off the fur; slow tilt up from the legs to the head as it blots out the night sky. ' + K)
+s(20,'BA-P6',2,'V',True,['REF-01','REF-03','REF-30','REF-14','N-C1'],
   'medium shot framed from the knees up, low angle: the Mountain King towering over Sunny and the burly man, two and a half times their height, one long many-jointed arm rising high with a bone claw as long as a sword, Sunny on the right of the burly man as in the previous shot, both facing the monster and looking up at the claw, the rock wall of the mountain behind the monster, their feet out of frame',
-  ['REY-F2','SUNNY-F1','CORPULENTO-F1'],['REY-G01'],'CAMP_F',['GRIL'],[],'firelight backlight',
+  ['REY-F2','SUNNY-F1','CORPULENTO-F1'],['REY-G01'],'CAMP_F',['GRIL'],[],'bonfire light from the front and from below, the black rock wall behind, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow',
   'The long arm rises slowly above the camp, joints unfolding one by one, the claw catching the firelight; Sunny looks up; static camera, hold half a second at the top. ' + K)
-s(21,'BA-P7',1,'V',True,['REF-03','REF-30','REF-14','REF-01'],
+s(21,'BA-P7',1,'V',True,['REF-03','REF-30','REF-14','REF-01','N-C1'],
   'medium shot, eye level, framed from the waist up: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette, full color',
-  ['SUNNY-F1','CORPULENTO-F1'],['SUNNY-G06','REY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-02','FX-10'],'full color, churned orange firelight backlight against cold blue moonlit snow',
+  ['SUNNY-F1','CORPULENTO-F1'],['SUNNY-G06','REY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-02','FX-10'],'full color, churned orange bonfire light from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow',
   'Sunny dives sideways, the claw falls in a single frame with a smear, full color throughout, the burly man\'s figure in dark silhouette at the moment of the hit; camera shake in the direction of the hit. ' + K)
-s(22,'BA-P8',4,'F',False,['REF-09','REF-03','REF-30','REF-01','REF-32'],
-  'wide shot, eye level, static: the camp in chaos after the strike, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the heavy body of the huge bald burly man lying face down in deep shadow about one and a half meters from him, the bald head and broad shoulders clearly recognizable, the chain between them slack and tangled in the snow, Sunny\'s legs hidden in churned snow, the monster at the foot of the rock wall in the background among fleeing prisoners, the moon behind it',
-  ['SUNNY-F1','CORPULENTO-F1','REY-F2','PRISIONEROS-F1'],[],'CAMP_F',['GRIL'],[],'churned firelight, moon behind the monster',
+s(22,'BA-P8',4,'F',False,['N-C1','REF-03','REF-30','REF-01','REF-32'],
+  'wide shot, eye level, static: the camp in chaos after the strike, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the heavy body of the huge bald burly man lying face down in deep shadow about one and a half meters from him, the bald head and broad shoulders clearly recognizable, the chain between them slack and tangled in the snow, Sunny\'s legs hidden in churned snow, the monster at the foot of the rock wall in the background among fleeing prisoners, lit from the front by the bonfire against the black rock',
+  ['SUNNY-F1','CORPULENTO-F1','REY-F2','PRISIONEROS-F1'],[],'CAMP_F',['GRIL'],[],'churned bonfire light lighting the monster from the front against the black rock wall, the moon behind the camera and out of frame, only a thin cold blue rim of moonlight on the edges of the rocks and the snow',
   'Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.')
-s(23,'BA-P9',4,'V',True,['REF-12','REF-09'],
+s(23,'BA-P9',4,'V',True,['REF-12','N-C2'],
   'medium shot, high angle looking down: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit',
-  ['LARVA-F1'],['REY-P01'],'CAMP_F',[],[],'campfire backlight, a sickly bile-yellow rim light on the silhouette',
+  ['LARVA-F1'],['REY-P01'],'CAMP_F',[],[],'cold moon backlight from the abyss and campfire light, a sickly bile-yellow rim light on the silhouette',
   'The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. ' + K)
-s(24,'BA-P10',5,'F',True,['REF-03','REF-17','REF-01'],
+s(24,'BA-P10',5,'F',True,['REF-03','REF-17','REF-01','N-C2'],
   'close-up, eye level: Sunny not frozen, coldly reading the stunned larva just out of frame in front of him, the monster wrecking the camp out of focus in the background',
-  ['SUNNY-F1','REY-F2'],['SUNNY-G03'],'CAMP_F',[],['FX-09'],'orange light on his face, black behind',
+  ['SUNNY-F1','REY-F2'],['SUNNY-G03'],'CAMP_F',[],['FX-09'],'orange bonfire light on his face, cold moon backlight from the abyss behind him',
   'Empuje lento de 100 % a 112 % en 5 s.')
 
 # ---------------- BB · La larva ----------------

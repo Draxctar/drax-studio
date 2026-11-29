@@ -13,6 +13,13 @@ def B(path, label):
         raise KeyError(path + ' :: ' + label)
     return b[label]
 
+def B2(path, label):
+    # Bloque cuya etiqueta lleva una línea de indicaciones antes del ``` (fondos C1 y C2 del campamento): se copia el primer bloque de código tras la etiqueta, tal cual
+    m = re.search(r'^\*\*' + re.escape(label) + r'\*\*[^\n]*\n(?:(?!```|\*\*)[^\n]*\n)*```\n(.*?)\n```', open(path).read(), re.M | re.S)
+    if not m:
+        raise KeyError(path + ' :: ' + label)
+    return m.group(1)
+
 def part(path, label, i):
     return B(path, label).split(';')[i].strip()
 
@@ -256,6 +263,15 @@ NEW = [
  ('N-SEN-B', 13, 'Sendero de los peregrinos · momento B (atardecer, cap. 12)', ES('sendero-peregrinos') + ' §9 «Fondo limpio · B»', sheet(E+'sendero-peregrinos.md', 'Fondo limpio · B'), None),
  ('N-SUNNY-F0', 15, 'Sunny · hoja de vistas, fase 0 mundo real (SUNNY-F0)', SRC('sunny') + ' §17 «Hoja de vistas · fase 0»', VS('sunny', 0),
   'Nota de la ficha: vestuario distinto, necesita hoja propia.'),
+ ('N-C1', 6, 'Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)', ES('campamento-hoguera') + ' §9 «Fondo C1 · hacia la pared (REF-65)»',
+  B2(E+'campamento-hoguera.md', 'Fondo C1 · hacia la pared (REF-65)'),
+  'Adjuntar REF-12 v2 como referencia de imagen: `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C1 de §3; la usan `BA-P1` y `BA-P3` a `BA-P8`.'),
+ ('N-C2', 6, 'Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)', ES('campamento-hoguera') + ' §9 «Fondo C2 · contraplano hacia el abismo (REF-66)»',
+  B2(E+'campamento-hoguera.md', 'Fondo C2 · contraplano hacia el abismo (REF-66)'),
+  'Adjuntar REF-12 v2 como referencia de imagen: `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C2 de §3; la usan `BA-P9` y `BA-P10`.'),
+ ('N-ESC', 1, 'Rey de la Montaña · hoja de escala del bulto (REY-F1, opcional)', SRC('rey-de-la-montana') + ' §17 «Hoja de escala del bulto (REF-67, opcional)»',
+  B(P+'rey-de-la-montana.md', 'Hoja de escala del bulto (REF-67, opcional)'),
+  'Opcional: solo se genera si `sunny-rey-BA-P3` v3 vuelve a sacar el bulto más pequeño que «tan alto como un jinete montado» [✓ cap. 4, pág. 18]. Sin referencia de imagen.'),
  ('N-MONT-DIA', 15, 'Montaña negra · de día (caps. 8–9)', ES('montana-negra') + ' §9 «Fondo limpio · de día · caps. 8–9»', sheet(E+'montana-negra.md', 'Fondo limpio · de día · caps. 8–9'), None),
 ]
 # Prompts rechazados por Higgsfield: se guarda el original y se da una variante segura.
@@ -275,11 +291,18 @@ ORDER = ['REF-01','REF-02','REF-03','N-SUNNY-F2','REF-04','REF-05','REF-06','N-H
          'REF-11','REF-12','REF-13','REF-14','REF-15','REF-16','REF-17','REF-18','REF-19','N-ERUDITO-F2','REF-20','REF-21','N-SHIFTY-F2','REF-22',
          'REF-23','N-SEN-B','REF-24','REF-25','REF-26','REF-27','REF-28','REF-29','REF-30','REF-31','REF-32',
          'REF-33','REF-34','REF-35','N-SUNNY-F0','REF-36','REF-37','REF-38','REF-39','N-MONT-DIA'] + ['REF-%02d' % i for i in range(40, 57)]
+ORDER += ['N-C1', 'N-C2', 'N-ESC']  # v12: REF-65, REF-66 y REF-67 (se numeran al final para no mover las demás)
 ALL = {r[0]: (r + (None,)) for r in REFS}
 ALL.update({r[0]: r for r in NEW})
 assert sorted(ORDER) == sorted(ALL), set(ALL) ^ set(ORDER)
 NUM = {k: 'REF-%02d' % (i + 1) for i, k in enumerate(ORDER)}
-REFS = [(NUM[k],) + ALL[k][1:] for k in ORDER]
+assert (NUM['N-C1'], NUM['N-C2'], NUM['N-ESC'], NUM['REF-09']) == ('REF-65', 'REF-66', 'REF-67', 'REF-12')
+# Orden de la Parte 1: cada hoja nueva va en su grupo (C1 y C2 con el campamento, la escala con el Rey)
+SHOW = [k for k in ORDER if k not in ('N-C1', 'N-C2', 'N-ESC')]
+SHOW.insert(SHOW.index('REF-02') + 1, 'N-ESC')
+SHOW.insert(SHOW.index('REF-10') + 1, 'N-C1')
+SHOW.insert(SHOW.index('N-C1') + 1, 'N-C2')
+REFS = [(NUM[k],) + ALL[k][1:] for k in SHOW]
 
 def fix_refs(sh):
     n, sid, dur, tag, v916, refs, action, chars, mvs, setk, objs, fxs, light, motion = sh
@@ -329,9 +352,12 @@ REHACER = {}  # REF-12 v2 aprobada con nota en la revisión 2 · piloto (2026-11
 APROB_EXT = {'REF-12': ('ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a escenarios/shadow-slave/referencias/ y anotarlo en la ficha)', True)}
 APROB.update(APROB_EXT)
 NO_GEN = []
+# v12: fondos nuevos del bloque A, por generar antes de sus planos (ficha del campamento, §9 y tabla de referencias)
+POR_GEN = {'REF-65': 'REF-12 v2', 'REF-66': 'REF-12 v2'}
+OPCIONAL = {'REF-67': 'solo si `sunny-rey-BA-P3` v3 vuelve a sacar el bulto más pequeño que un jinete montado'}
 for _r in REHACER: APROB.pop(_r, None)
-assert not (set(APROB) & set(REHACER))
-assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
+assert not (set(APROB) & (set(REHACER) | set(POR_GEN) | set(OPCIONAL)))
+assert len(APROB) + len(REHACER) + len(NO_GEN) + len(POR_GEN) + len(OPCIONAL) == len(REFS), (len(APROB), len(REFS))
 NOTA_CUCHILLO = None  # REF-62 (cuchillo enfundado) aprobada también por Luis según registro.md (2026-11-29)
 
 def estado(rid):
@@ -341,6 +367,10 @@ def estado(rid):
         return f'**aprobada**{extra} → `{rel}`'
     if rid in REHACER:
         return '**por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena)'
+    if rid in POR_GEN:
+        return f'**por generar** (prompt en la Parte 1; adjuntar {POR_GEN[rid]}, `ref-12-campamento-hoguera-v2.png`, como referencia de imagen)'
+    if rid in OPCIONAL:
+        return f'**opcional, sin generar** ({OPCIONAL[rid]})'
     return '**sin generar**'
 
 def phase_groups(chars):
@@ -371,7 +401,7 @@ V2 = {
  'BA-P2': {'ver': 'v2', 'extra': "Sunny's feet out of frame."},
  'BA-P3': {'ver': 'v3'},
  'BA-P5': {'ver': 'v2'},
- 'BA-P6': {'ver': 'v3', 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, the bone claw poised above them, campfire backlight, the blow not yet falling',
+ 'BA-P6': {'ver': 'v3', 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, the bone claw poised above them, lit from the front by the campfire, the blow not yet falling',
            'extra': "The stains along the tear of the burly man's tunic almost black, no red."},
  'BA-P7': {'extra': EJE},
  'BA-P8': {'char_suffix': {'CORPULENTO-F1': 'lying still, face down, seen as a dark shape in shadow'},
@@ -392,10 +422,10 @@ LARVA_B = {
 NO_STAINS = [(' with dark stains along the tear', ''), (' with dark stains', ''), (', with dried dark rust-brown stains on the collar', '')]
 SAFE = {
  'BA-P7': {'action': 'medium shot, eye level, framed from the waist up: Sunny throws himself sideways yanking the chain, a huge bone claw in silhouette sweeping down past the burly man beside him, a burst of snow powder hiding the moment, full color',
-           'action_txt': 'Sunny dives sideways out of the path of a huge descending bone claw in silhouette, the claw never touching anyone in frame, a burst of snow powder and the jerk of the chain showing the force of the blow, campfire backlight',
+           'action_txt': 'Sunny dives sideways out of the path of a huge descending bone claw in silhouette, the claw never touching anyone in frame, a burst of snow powder and the jerk of the chain showing the force of the blow, lit from the front by the campfire',
            'char_textsub': NO_STAINS,
            'motion': 'Sunny dives sideways, a long bone claw in silhouette sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the chain jerks taut; full color throughout; camera shake in the direction of the blow. Keep character designs identical to the reference image.'},
- 'BA-P8': {'action': "wide shot, eye level, static: the camp in chaos after the attack, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the burly man lying motionless, face down, half in shadow, about one and a half meters from him, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow, the monster at the foot of the rock wall in the background among fleeing prisoners, the moon behind it",
+ 'BA-P8': {'action': "wide shot, eye level, static: the camp in chaos after the attack, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the burly man lying motionless, face down, half in shadow, about one and a half meters from him, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow, the monster at the foot of the rock wall in the background among fleeing prisoners, lit from the front by the bonfire against the black rock",
            'char_suffix': {'CORPULENTO-F1': 'lying motionless, face down, half in shadow'},
            'char_textsub': NO_STAINS,
            'extra': "Camera from the bonfire toward the rock wall of the mountain; Sunny on the right of the burly man's body. " + 'The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled.'},
@@ -425,7 +455,7 @@ SAFE['BA-P3'] = {
 }
 SAFE['BA-P6'] = {
  'action': 'medium shot framed from the knees up, low angle: the Mountain King towering over Sunny and the burly man, two and a half times their height, one long many-jointed arm raised high, a long bone claw in silhouette held up against the night sky, Sunny on the right of the burly man as in the previous shot, both facing the monster and looking up, the rock wall of the mountain behind the monster, their feet out of frame',
- 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, a long bone claw in silhouette held up in the air, campfire backlight, nothing falling yet',
+ 'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, a long bone claw in silhouette held up in the air, lit from the front by the campfire, nothing falling yet',
 }
 for _sid in ['BB-P1', 'BB-P2', 'BB-P3', 'BB-P4', 'BB-P5', 'BB-P6', 'BC-P2', 'BC-P3', 'BC-P5']:
     SAFE[_sid] = {'char_block': LARVA_B}
@@ -444,7 +474,7 @@ def render_shot(sh):
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
     v2 = V2.get(sid)
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v11 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
         L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}`' + (f' (o `sunny-rey-{sid}-{version(sid)}b.png` si usa la variante)' if sid in SAFE else '') + ' (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     if refs:
@@ -552,7 +582,10 @@ def render_refs():
         L.append(f'#### {rid}' + (' v2 (por rehacer)' if rid in REHACER else '') + f' · {title}')
         L.append(f'- **Fuente:** `{src}`')
         L.append('- **Estado:** ' + estado(rid) + '.')
-        L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
+        if rid in OPCIONAL:
+            L.append('- **La usan:** ningún plano por ahora; sirve de apoyo a `BA-P3` si su v3 no da la escala.')
+        else:
+          L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
         if note:
             L.append('- **' + note.split(':')[0] + ':**' + note.split(':', 1)[1])
         if title in RECHAZADOS:
@@ -607,7 +640,7 @@ def render_falta():
 
 def render_estado():
     L = ['## Estado de las hojas', '',
-         f'**{len(APROB)} de {len(REFS)} aprobadas** y **{len(REHACER)} por rehacer**. Las notas de las que van «con nota» están en cada ficha.', '']
+         f'**{len(APROB)} de {len(REFS)} aprobadas**, **{len(POR_GEN)} por generar** (' + ', '.join(sorted(POR_GEN)) + ', con REF-12 v2 como referencia de imagen), **' + str(len(OPCIONAL)) + ' opcional** (' + ', '.join(sorted(OPCIONAL)) + f') y **{len(REHACER)} por rehacer**. Las notas de las que van «con nota» están en cada ficha.', '']
     if REHACER:
         L += [f'### Por rehacer ({len(REHACER)})', '']
         for rid in sorted(REHACER):
@@ -629,8 +662,14 @@ def render_estado():
 
 def render_rehacer():
     D = {x[1]: x for x in S}
-    L = ['## Bloque A: rehacer', '',
-         'Revisión 2 · piloto del supervisor de calidad (`revisiones.md`), sobre los PNG sueltos de Luis. **Rehacer con los prompts nuevos:** `BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2. **Aprobadas:** `BA-P4` v1 y la hoja REF-12 v2 (con nota). **Sin entregar todavía:** `BA-P7`, `BA-P8` y `BA-P10` (v2 o su variante segura v2b), abajo. Todos siguen el eje nuevo del storyboard: la cámara mira desde la hoguera hacia la pared de roca y Sunny va siempre a la derecha del corpulento; el Rey cae y se despliega al pie de la pared.', '',
+    L = ['## Orden de generación del bloque A', '',
+         '1. **Primero, los dos fondos nuevos del bloque A**, sin gente, cada uno con **REF-12 v2** (`ref-12-campamento-hoguera-v2.png`) adjunta como referencia de imagen. Sus prompts están en la Parte 1, grupo «6 · Campamento y carro», copiados tal cual de `escenarios/shadow-slave/campamento-hoguera.md` §9:',
+         '   - **REF-65** · fondo C1, desde la hoguera hacia la pared: lo adjuntan `BA-P1` y `BA-P3` a `BA-P8`.',
+         '   - **REF-66** · fondo C2, contraplano hacia el abismo: lo adjuntan `BA-P9` y `BA-P10`.',
+         '2. **Después, los planos**, en el orden de «Bloque A: rehacer» (abajo), cada uno con el fondo que le toca según la columna Escenario del storyboard: C1 = REF-65, C2 = REF-66 y C3 = REF-12 v2 (`BA-P2`). No generes un plano C1 o C2 hasta que su fondo esté aprobado.',
+         '3. **Opcional:** REF-67 (hoja de escala del bulto, Parte 1, grupo «1 · Rey de la Montaña»), solo si `BA-P3` v3 vuelve a sacar el bulto más pequeño que un jinete montado.', '',
+         '## Bloque A: rehacer', '',
+         'Revisión 2 · piloto del supervisor de calidad (`revisiones.md`), sobre los PNG sueltos de Luis. **Rehacer con los prompts nuevos:** `BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2. **Aprobadas:** `BA-P4` v1 y la hoja REF-12 v2 (con nota). **Sin entregar todavía:** `BA-P7`, `BA-P8` y `BA-P10` (v2 o su variante segura v2b), abajo. Todos siguen el eje nuevo del storyboard: la cámara mira desde la hoguera hacia la pared de roca y Sunny va siempre a la derecha del corpulento; el Rey cae y se despliega al pie de la pared. **Luz del storyboard (v12):** en C1, la hoguera de frente contra la roca negra y la luna detrás de la cámara, fuera de cuadro, con solo un filo frío; en C2, contraluz de luna desde el abismo.', '',
          '**Entrega:** cada plano suelto, en PNG, a resolución completa, sin rótulos ni recortes, con el nombre de la versión nueva que dice cada plano (`sunny-rey-BA-P1-v3.png`, `sunny-rey-BA-P2-v2.png`…); si sale la variante segura, con la `b` (`sunny-rey-BA-P6-v3b.png`). Las revisiones se hacen sobre estos PNG, nunca sobre una hoja de contacto.', '']
     for sid in V2_ORDEN:
         L += [render_shot(D[sid]).replace('### N.º', '### Rehacer · N.º', 1), '']
