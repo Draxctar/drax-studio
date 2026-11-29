@@ -114,7 +114,7 @@ the same mountain camp at night after a massacre, the great bonfire still burnin
 
 **Fondo limpio · tras la masacre**
 ```
-the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, scattered dark shapes half buried in snow at the edges of the light seen only as silhouettes, the high end of the clearing empty where a cart stood, deep shadows, no people
+the empty mountain camp at night after an attack, the great bonfire still burning, trampled snow kept clean and white with no stains and no red anywhere on the ground or the benches, a dozen long low dark mounds the size of a lying person half buried in the snow, scattered across the whole platform and clustered at the edges of the firelight, each one a clear dark silhouette against the lit snow, shapeless with nothing showing, the high end of the clearing empty where a cart stood, deep shadows, no people
 ```
 
 **Tizón**
@@ -132,3 +132,4 @@ a thick burning branch pulled from a bonfire, glowing embers and a short flame a
 | v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], bayas junto a la pared [✓ cap. 3] y luna del lado del abismo |
 | v1 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: hay manchas rojas de sangre en la nieve y en los bancos (no se enseña nada gráfico, y el rojo saturado es solo de las bayas), y faltan los bultos en silueta. El resto vale. El bloque de §9 ya está corregido |
 | v3 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9. REF-12 v3 es igual a la v1: sigue vigente la v1 |
+| v5 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: el rojo ya no está y la hoguera, la roca saliente y el extremo vacío del carro están bien, pero solo hay tres o cuatro montículos pequeños que se leen como piedras, no como los cuerpos de la masacre [✓ cap. 7–8: todos muertos menos cuatro]. El bloque de §9 ya pide una docena de bultos alargados en silueta |

@@ -216,4 +216,5 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v4 | Hoja de expresiones (REF-63): [`ref-63-erudito-expresiones-v1.png`](referencias/ref-63-erudito-expresiones-v1.png) | 2026-11-29 | Aprobada |
 | v3 | Hoja de vistas fase 2 (REF-23): [`ref-23-erudito-f2-v3.png`](referencias/ref-23-erudito-f2-v3.png) | 2026-11-29 | **Aprobada, vigente** para `ERUDITO-F2`: sin grilletes, muñecas vendadas, hollín en el bajo [✓ cap. 5; detalles ◇] |
 | v3 | Hoja de vistas fase 3 (REF-24) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §17 |
+| v5 | Hoja de vistas fase 3 (REF-24): [`ref-24-erudito-f3-v5.png`](referencias/ref-24-erudito-f3-v5.png) | 2026-11-29 | **Aprobada, vigente**: sin grilletes ni aros (muñecas vendadas [✓ cap. 5]), capa de piel de pelo corto hasta media pierna con el cuello subido y cerrada con la mano, botas de soldado, lanza como bastón [◇] |
 | v3 | REF-22 y REF-63 de la tanda v3 | 2026-11-29 | Iguales a las v1: **siguen vigentes las v1** |

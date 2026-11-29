@@ -123,3 +123,4 @@ character turnaround sheet, single character only, [descripción completa fase 1
 | v1 | [referencia grupal](referencias/humanos-primera-pesadilla-v1.png), figura de la derecha | 29 nov 2026 | Vale para cuerpo y cara; vestuario superado |
 | v2 | Hoja de vistas (REF-36) | 2026-11-29 | **Rehacer**: en la vista de espaldas la túnica está entera (lleva la espalda ensangrentada [✓ cap. 2]). Cuerpo, cara, grilletes y trapos están bien. La descripción completa y la hoja de §17 ya piden el desgarro |
 | v3 | Hoja de vistas (REF-36) | 2026-11-29 | **Rehacer**: es la misma imagen que la v2 (no se regeneró). Generar con el bloque corregido de §17 |
+| v5 | Hoja de vistas (REF-36): [`ref-36-esclavo-corpulento-v5.png`](referencias/ref-36-esclavo-corpulento-v5.png) | 2026-11-29 | **Aprobada, vigente**: la túnica rasgada en diagonal en la vista de espaldas, con manchas oscuras [✓ cap. 2]; cuerpo, cicatrices, grilletes y cadena larga [✓ cap. 2–4], pies en trapos |
