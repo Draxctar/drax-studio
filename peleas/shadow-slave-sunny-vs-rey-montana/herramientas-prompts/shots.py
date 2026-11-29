@@ -67,7 +67,7 @@ s(14,'BL-P9',4,'F',False,['REF-09'],
 
 # ---------------- BA · El Rey cae ----------------
 s(15,'BA-P1',5,'F',False,['REF-09','REF-03','REF-32','REF-30','REF-31','REF-14'],
-  'wide shot, eye level, static: calm before the attack, the bonfire, chained prisoners huddled in a circle around the fire, Sunny and the burly man chained side by side at the cold outer edge of the circle on the abyss side, far from the warmth, their legs hidden in deep shadow and drifted snow, two imperial soldiers standing on foot by the cart holding spears',
+  'wide shot, eye level, static: calm before the attack, the bonfire, chained prisoners pressed together in a tight circle around the fire sharing warmth, the stronger ones closest to the flames, Sunny and the burly man chained side by side at the cold outer edge of the circle, their backs to the freezing dark, far from the warmth, their legs hidden in deep shadow and drifted snow, two imperial soldiers on foot walking among the prisoners handing out water',
   ['SUNNY-F1','PRISIONEROS-F1','CORPULENTO-F1','SOLDADOS-F1'],[],'CAMP_E',['GRIL'],[],'calm bonfire, high moon',
   'Fija. Deriva muy lenta (100 % a 102 % en 5 s). Humo y nieve en partículas.')
 s(16,'BA-P2',2,'V',True,['REF-09','REF-32'],
@@ -94,16 +94,16 @@ s(21,'BA-P7',1,'V',True,['REF-03','REF-30','REF-14','REF-01'],
   'medium shot, eye level, framed from the waist up: Sunny throws himself sideways yanking the chain, the burly man left between him and the falling claw, the blow hidden in silhouette, full color',
   ['SUNNY-F1','CORPULENTO-F1'],['SUNNY-G06','REY-G01'],'CAMP_F',['GRIL'],['FX-01','FX-02','FX-10'],'full color, churned orange firelight backlight against cold blue moonlit snow',
   'Sunny dives sideways, the claw falls in a single frame with a smear, full color throughout, the burly man\'s figure in dark silhouette at the moment of the hit; camera shake in the direction of the hit. ' + K)
-s(22,'BA-P8',4,'F',False,['REF-09','REF-03','REF-01','REF-32'],
-  'wide shot, eye level, static: the camp in chaos, the monster in the background, Sunny on the ground beside a still body in deep shadow, his legs hidden in churned snow',
-  ['SUNNY-F1','REY-F2','PRISIONEROS-F1'],[],'CAMP_F',['GRIL'],[],'churned firelight, moon behind the monster',
+s(22,'BA-P8',4,'F',False,['REF-09','REF-03','REF-30','REF-01','REF-32'],
+  'wide shot, eye level, static: the camp in chaos after the strike, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the heavy body of the huge bald burly man lying face down in deep shadow about one and a half meters from him, the bald head and broad shoulders clearly recognizable, the chain between them slack and tangled in the snow, Sunny\'s legs hidden in churned snow, the monster far away at the opposite end of the stone platform among fleeing prisoners, the moon behind it',
+  ['SUNNY-F1','CORPULENTO-F1','REY-F2','PRISIONEROS-F1'],[],'CAMP_F',['GRIL'],[],'churned firelight, moon behind the monster',
   'Fija. Entra con una sacudida residual de 4 fotogramas y queda quieta. Humo y nieve en partículas.')
 s(23,'BA-P9',4,'V',True,['REF-12','REF-09'],
   'medium shot, high angle looking down: the fallen body twisting in silhouette, bone spikes, claws, its face splitting open into a mouth of needle fangs, always backlit',
   ['LARVA-F1'],['REY-P01'],'CAMP_F',[],[],'campfire backlight, a sickly bile-yellow rim light on the silhouette',
   'The dark figure convulses and swells in silhouette, bone spikes push up along the spine, claws extend; static camera, firelight flickering behind it. ' + K)
 s(24,'BA-P10',5,'F',True,['REF-03','REF-17','REF-01'],
-  'close-up, eye level: Sunny not frozen, coldly reading the stunned larva in front of him, the monster wrecking the camp out of focus in the background',
+  'close-up, eye level: Sunny not frozen, coldly reading the stunned larva just out of frame in front of him, the monster wrecking the camp out of focus in the background',
   ['SUNNY-F1','REY-F2'],['SUNNY-G03'],'CAMP_F',[],['FX-09'],'orange light on his face, black behind',
   'Empuje lento de 100 % a 112 % en 5 s.')
 

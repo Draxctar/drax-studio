@@ -14,7 +14,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 
 ## 2. En la obra
 - Un **claro donde el camino se ensancha**, protegido por una **roca saliente**, con una **gran hoguera** en el centro. Los prisioneros en círculo alrededor del fuego; los más débiles, como Sunny, por fuera [✓ cap. 3].
-- Bayas de **Bloodbane** en la nieve [✓ cap. 3]. Visión de Sunny: **huesos humanos bajo la nieve** en ese mismo lugar [✓ cap. 2–3].
+- Bayas de **Bloodbane** esparcidas en la nieve, a pocos pasos de donde se sientan Sunny y Shifty, donde termina el empedrado y empiezan las rocas afiladas, y a lo largo del camino [✓ cap. 3]. Visión de Sunny: **huesos humanos bajo la nieve** en ese mismo lugar [✓ cap. 2–3].
 - El **carro pesado** está en el **extremo alto de la plataforma**, de lado para cortar el viento: el **frente hacia la pared** y la **trasera hacia el abismo**, con dos cuñas bajo las ruedas traseras [✓ cap. 6].
 - Ataque del Rey de noche (cap. 4–7). Después, una masacre: todos muertos menos los cuatro; Héroe despieza a los bueyes; recogen comida, cantimploras, ropa de abrigo y leña; la hoguera sigue encendida y nadie duerme; salen al amanecer [✓ cap. 7–8; datos finales §7]. En el cap. 10 el Rey vuelve trepando a esta plataforma y se come a los muertos [✓ cap. 10].
 
@@ -23,13 +23,15 @@ Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de
 ```
               PARED DE ROCA (con la ROCA SALIENTE encima, como un techo parcial)
    ┌──────────────────────────────────────────────────────────────┐
-   │   bloodbane          ┌────── CARRO ──────┐  ← extremo alto   │
-   │   (junto a la pared) │frente→pared       │                   │
+   │                      ┌────── CARRO ──────┐  ← extremo alto   │
+   │                      │frente→pared       │                   │
    │                      │trasera→abismo     │                   │
    │        círculo de prisioneros  ●HOGUERA●   └─ cuñas           │
-   │   camino entra ↑     (Sunny fuera del círculo,                 │
-   │                       del lado del abismo)                     │
+   │   * bloodbane *      (Sunny y Shifty fuera del círculo,       │
+   │ * camino entra ↑ *    del lado del abismo)                     │
    └──────────────── BORDE DEL ABISMO ─────────────────────────────┘
+   * bloodbane: esparcida en la nieve donde acaba el empedrado y empiezan
+     las rocas, a pocos pasos de Sunny y Shifty, y a lo largo del camino [✓ cap. 3]
                          ABISMO
 ```
 - Claro: unos 25 × 12 m [◇]. La roca saliente cubre la mitad de la pared [✓ roca saliente; tamaño ◇].
@@ -44,7 +46,7 @@ Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de
 | Roca saliente | Losa negra que sobresale de la pared, con carámbanos | [✓ cap. 3]; carámbanos [◇] |
 | Carro con cuñas | Ver [carro-cunas](../../objetos/shadow-slave/carro-cunas.md) | [✓ cap. 6] |
 | Cadena principal | Amarrada al carro; sale de él y recorre el campamento | [✓ cap. 3] |
-| Bloodbane | Arbustos bajos con bayas rojas junto a la pared, en la nieve | [✓ cap. 3]; ubicación [◇]. Ver [bloodbane](../../objetos/shadow-slave/bloodbane.md) |
+| Bloodbane | Bayas rojas esparcidas en la nieve, a pocos pasos de donde se sientan Sunny y Shifty, donde termina el empedrado y empiezan las rocas afiladas; más grupos a lo largo del camino. **No** junto a la pared | [✓ cap. 3: sitio]; forma de arbusto [◇]. Ver [bloodbane](../../objetos/shadow-slave/bloodbane.md) |
 | Huesos bajo la nieve | **Solo en la visión** de Sunny: costillas y cráneos asomando | [✓ cap. 2–3] |
 | Borde del abismo | Recto, sin pretil, nieve que cae al vacío | [◇] |
 
@@ -94,17 +96,17 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 
 **Establishing**
 ```
-a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, low bushes with red berries in the snow by the rock wall, no tents, warm orange firelight against cold blue moonlit snow
+a night camp on a black mountainside where an ancient snowy road widens into a clearing, sheltered under an overhanging black rock ledge with icicles, a great bonfire in the center, ragged figures huddled in a circle around the fire, a heavy wooden cart parked sideways at the high end of the clearing with its back toward a bottomless black abyss, small low bushes with red berries scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm orange firelight against cold blue moonlit snow
 ```
 
 **Con gente** (el escenario de **todos los planos con personajes** en el campamento, caps. 3–7; los personajes y su número los pone el plano)
 ```
-a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, no tents, warm firelight and cold moonlight
+a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, warm firelight and cold moonlight
 ```
 
 **Fondo limpio** (solo para la hoja de referencia REF-12 y para fondos sin personajes; **nunca** en un plano con personajes: su "empty" y su "no people" vacían el plano)
 ```
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, red berry bushes in the snow by the rock wall, no tents, warm firelight and cold moonlight, no people
+an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, warm firelight and cold moonlight, no people
 ```
 
 **Visión de huesos**
@@ -134,8 +136,9 @@ a thick burning branch pulled from a bonfire, glowing embers and a short flame a
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing | — | Pendiente |
-| v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], bayas junto a la pared [✓ cap. 3] y luna del lado del abismo |
+| v1 | Fondo limpio (REF-12): [`ref-12-campamento-hoguera-v1.png`](referencias/ref-12-campamento-hoguera-v1.png) | 2026-11-29 | Aprobada: roca saliente con carámbanos, hoguera, carro de lado con la trasera al abismo [✓ cap. 6], ~~bayas junto a la pared [✓ cap. 3]~~ (error: ver v2) y luna del lado del abismo |
+| v2 · prompt | Fondo limpio (REF-12) | 2026-11-29 | **Rehacer** (sustituye a la v1 cuando se apruebe): las bayas de la v1 están junto a la pared, y en la novela están esparcidas en la nieve a pocos pasos de Sunny y Shifty, donde acaba el empedrado y empiezan las rocas, y a lo largo del camino [✓ cap. 3]. La REF-12 es la planta que copian todos los planos del campamento, así que con la v1 el error pasaría a cada plano. Prompt v2: el bloque **Fondo limpio** de §9 (ya corregido). Mantener de la v1 la roca saliente, la hoguera, el carro de lado con la trasera al abismo y la luna llena del lado del abismo. La referencia del **objeto** es la REF-60 de [bloodbane](../../objetos/shadow-slave/bloodbane.md), que sigue vigente |
 | v1 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: hay manchas rojas de sangre en la nieve y en los bancos (no se enseña nada gráfico, y el rojo saturado es solo de las bayas), y faltan los bultos en silueta. El resto vale. El bloque de §9 ya está corregido |
 | v3 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9. REF-12 v3 es igual a la v1: sigue vigente la v1 |
 | v5 | Fondo limpio · tras la masacre (REF-49) | 2026-11-29 | **Rehacer**: el rojo ya no está y la hoguera, la roca saliente y el extremo vacío del carro están bien, pero solo hay tres o cuatro montículos pequeños que se leen como piedras, no como los cuerpos de la masacre [✓ cap. 7–8: todos muertos menos cuatro]. El bloque de §9 ya pide una docena de bultos alargados en silueta |
-| v6 | Fondo limpio · tras la masacre (REF-49): [`ref-49-campamento-hoguera-tras-masacre-v6.png`](referencias/ref-49-campamento-hoguera-tras-masacre-v6.png) | 2026-11-29 | **Aprobada con nota, vigente**: la hoguera sigue encendida [✓ datos finales §7], hay unos catorce bultos alargados en silueta bajo la nieve [✓ cap. 7–8] y no queda rojo ni carro (el extremo alto, vacío [✓ cap. 7]). La luna es llena: vale para la noche de los caps. 7–8, como la REF-12, pero no para el cap. 10, que lleva luna creciente fina [✓ cap. 10]; esa noche la plataforma se ve desde arriba con la REF-33. Faltan las bayas junto a la pared: si un plano encuadra la pared, sacarlas de la REF-12 |
+| v6 | Fondo limpio · tras la masacre (REF-49): [`ref-49-campamento-hoguera-tras-masacre-v6.png`](referencias/ref-49-campamento-hoguera-tras-masacre-v6.png) | 2026-11-29 | **Aprobada con nota, vigente**: la hoguera sigue encendida [✓ datos finales §7], hay unos catorce bultos alargados en silueta bajo la nieve [✓ cap. 7–8] y no queda rojo ni carro (el extremo alto, vacío [✓ cap. 7]). La luna es llena: vale para la noche de los caps. 7–8, como la REF-12, pero no para el cap. 10, que lleva luna creciente fina [✓ cap. 10]; esa noche la plataforma se ve desde arriba con la REF-33. Faltan las bayas: si un plano encuadra el final del empedrado, ponerlas ahí, esparcidas en la nieve [✓ cap. 3], tomándolas de la REF-60 y de la REF-12 v2 (no de la v1) |

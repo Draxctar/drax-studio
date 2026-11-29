@@ -104,7 +104,7 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v8 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v9 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',

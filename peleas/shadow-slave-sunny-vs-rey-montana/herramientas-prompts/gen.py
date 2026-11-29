@@ -61,8 +61,8 @@ CH = {
  'CORPULENTO-F1': (SRC('esclavo-corpulento'), B(P+'esclavo-corpulento.md', 'Descripción completa · fase 1')),
  'VETERANO-F1': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Descripción completa · fase 1')),
  'VETERANO-F2': (SRC('veterano-latigo'), B(P+'veterano-latigo.md', 'Fase 2 · tendido, en silueta')),
- 'SOLDADOS-F1': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Cuerpo, vestuario y descripción completa') + B(P+'soldados-imperiales.md', 'Variante · a pie, en el campamento')),
- 'SOLDADOS-F1C': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Cuerpo, vestuario y descripción completa') + B(P+'soldados-imperiales.md', 'Variante · a caballo')),
+ 'SOLDADOS-F1': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Variante · a pie, en el campamento')),
+ 'SOLDADOS-F1C': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'Variante · a caballo')),
  'LANCERO': (SRC('soldados-imperiales'), B(P+'soldados-imperiales.md', 'El lancero')),
  'PRISIONEROS-F1': (SRC('esclavos-caravana'), B(P+'esclavos-caravana.md', 'Cuerpo y cara / vestuario / descripción completa')),
  'POLICIA-F1': (SRC('policia-viejo'), B(P+'policia-viejo.md', 'Descripción completa')),
@@ -70,7 +70,7 @@ CH = {
 }
 CHNAME = {'SUNNY-F3S': 'SUNNY-F3 + espada corta (caps. 8–9)', 'HEROE-F1L': 'HEROE-F1 + lanza (solo caps. 2–3)',
           'REY-F2L': 'REY-F2 + lazo y quemadura (desde el lazo, cap. 6)', 'REY-F3S': 'REY-F3 + espada en la muñeca (cap. 14)',
-          'LANCERO': 'SOLDADOS-F1 · el lancero', 'SOLDADOS-F1': 'SOLDADOS-F1 + a pie, en el campamento', 'SOLDADOS-F1C': 'SOLDADOS-F1 + a caballo'}
+          'LANCERO': 'SOLDADOS-F1 · el lancero', 'SOLDADOS-F1': 'SOLDADOS-F1 · a pie, en el campamento', 'SOLDADOS-F1C': 'SOLDADOS-F1 · a caballo'}
 
 # ---------- sets ----------
 def ES(f): return 'escenarios/shadow-slave/' + f + '.md'
@@ -207,7 +207,7 @@ REFS = [
  ('REF-30', 14, 'Prisionero corpulento · hoja de vistas', SRC('esclavo-corpulento') + ' §17 «Hoja de vistas»',
   sheet(P+'esclavo-corpulento.md', 'Hoja de vistas', {'[descripción completa fase 1]': (P+'esclavo-corpulento.md', 'Descripción completa · fase 1')})),
  ('REF-31', 14, 'Soldados imperiales · hoja de grupo', SRC('soldados-imperiales') + ' §17 «Hoja de grupo»',
-  sheet(P+'soldados-imperiales.md', 'Hoja de grupo', {'[descripción completa]': (P+'soldados-imperiales.md', 'Cuerpo, vestuario y descripción completa'), '[variante a caballo]': (P+'soldados-imperiales.md', 'Variante · a caballo')})),
+  sheet(P+'soldados-imperiales.md', 'Hoja de grupo', {'[variante a caballo]': (P+'soldados-imperiales.md', 'Variante · a caballo')})),
  ('REF-32', 14, 'Prisioneros de la caravana · hoja de grupo', SRC('esclavos-caravana') + ' §17 «Hoja de grupo»',
   sheet(P+'esclavos-caravana.md', 'Hoja de grupo', {'[descripción completa]': (P+'esclavos-caravana.md', 'Cuerpo y cara / vestuario / descripción completa')})),
  ('REF-33', 15, 'Policía viejo · hoja de vistas', SRC('policia-viejo') + ' §17 «Hoja de vistas»',
@@ -323,8 +323,9 @@ for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 
     row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
     assert row and 'Aprobada' in row[-1], (rid, ficha)
     APROB[rid] = (rel, 'con nota' in row[-1])
-REHACER = {}  # ninguna: 64 de 64 aprobadas (2026-11-29)
+REHACER = {'REF-12': 'la v1 (`escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`), para mantener la roca saliente, la hoguera, el carro de lado con la trasera al abismo y la luna llena del lado del abismo; las bayas, como en REF-60.'}  # REF-12 v2 (2026-11-29): las bayas, esparcidas en la nieve
 NO_GEN = []
+for _r in REHACER: APROB.pop(_r, None)
 assert not (set(APROB) & set(REHACER))
 assert len(APROB) + len(REHACER) + len(NO_GEN) == len(REFS), (len(APROB), len(REFS))
 NOTA_CUCHILLO = 'REF-62'  # aprobada por el director de arte; la ficha dice que falta el visto bueno de Luis
@@ -335,7 +336,7 @@ def estado(rid):
         extra = ' (falta el visto bueno de Luis)' if rid == NOTA_CUCHILLO else (' con nota' if nota else '')
         return f'**aprobada**{extra} → `{rel}`'
     if rid in REHACER:
-        return '**por rehacer** (prompt nuevo en «Lo que falta generar»; no adjuntar la v1 ni la v3 como hoja buena)'
+        return '**por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena)'
     return '**sin generar**'
 
 def phase_groups(chars):
@@ -365,11 +366,13 @@ V2 = {
  'BA-P3': {},
  'BA-P6': {'action_txt': 'the Mountain King slowly raises one long many-jointed arm high, the bone claw poised above them, campfire backlight, the blow not yet falling',
            'extra': "The stains along the tear of the burly man's tunic almost black, no red."},
- 'BA-P7': {'mv_sub': [(', impact frame,', ',')]},
- 'BA-P10': {'extra': 'The snow behind him clean, white and trampled, with no stains and no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent. No tents in the camp.'},
+ 'BA-P7': {},
+ 'BA-P8': {'char_suffix': {'CORPULENTO-F1': 'lying still, face down, seen as a dark shape in shadow'},
+           'extra': 'The only bald man in the scene is the one lying still; every other prisoner has hair. The snow clean and trampled, with no stains and no red anywhere.'},
+ 'BA-P10': {'extra': 'The snow behind him clean, white and trampled, with no stains and no red anywhere on the ground. No cuts on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with bone claws, five milky eyes, at the far end of the stone platform. No tents in the camp.'},
  'BA-P9': {'set_sub': [('a night camp in a clearing', 'a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing')], 'opcional': True},
 }
-V2_ORDEN = ['BA-P1', 'BA-P3', 'BA-P6', 'BA-P7', 'BA-P10', 'BA-P9']
+V2_ORDEN = ['BA-P1', 'BA-P3', 'BA-P6', 'BA-P7', 'BA-P8', 'BA-P10', 'BA-P9']
 def version(sid): return 'v2' if sid in V2 else 'v1'
 def archivo(sid): return f'sunny-rey-{sid}-{version(sid)}.png'
 FX_EDICION = 'FX-01'  # el impact frame en blanco y negro lo pone el editor: la imagen y el video van en color
@@ -380,7 +383,7 @@ def render_shot(sh):
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
     v2 = V2.get(sid)
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v8 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2 parcial' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v9 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2 parcial' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
         L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}` (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     if refs:
@@ -396,8 +399,9 @@ def render_shot(sh):
         return '\n'.join(L)
     groups = phase_groups(chars)
     img_chars, phase_note, idlist = [], [], []
+    suf = (V2.get(sid) or {}).get('char_suffix', {})
     for who, cs in groups:
-        img_chars.append(CH[cs[0]][1])
+        img_chars.append(CH[cs[0]][1] + (', ' + suf[cs[0]] if cs[0] in suf else ''))
         idlist.append(' → '.join(f'`{CHNAME.get(c, c)}`' for c in cs))
         if len(cs) > 1:
             phase_note.append(f'{cs[0]} → {cs[-1]}')
@@ -458,7 +462,7 @@ def render_refs():
             L += ['', f'### {GRUPOS[g]}', '']
             cur = g
         used = USE[rid]
-        L.append(f'#### {rid} · {title}')
+        L.append(f'#### {rid}' + (' v2 (por rehacer)' if rid in REHACER else '') + f' · {title}')
         L.append(f'- **Fuente:** `{src}`')
         L.append('- **Estado:** ' + estado(rid) + '.')
         L.append('- **La usan:** ' + (', '.join(f'`{u}`' for u in used) + f' ({len(used)} planos)' if used else 'ningún plano de esta pelea (se genera para que la ficha quede completa; prioridad mínima).'))
@@ -516,8 +520,17 @@ def render_falta():
 
 def render_estado():
     L = ['## Estado de las hojas', '',
-         f'Revisión del director de arte de la tanda v6 (29 nov 2026): **{len(APROB)} de {len(REFS)} aprobadas**. No queda ninguna por rehacer ni por generar. Las notas de las que van «con nota» están en cada ficha.', '',
-         f'### Aprobadas ({len(APROB)}) · adjuntar este archivo, no volver a generar', '',
+         f'**{len(APROB)} de {len(REFS)} aprobadas** y **{len(REHACER)} por rehacer**. Las notas de las que van «con nota» están en cada ficha.', '']
+    if REHACER:
+        L += [f'### Por rehacer ({len(REHACER)})', '']
+        for rid in sorted(REHACER):
+            r = REFD[rid]
+            L.append(f'#### {rid} v2 · {r[2]}')
+            L.append(f'- **Fuente:** `{r[3]}` (el motivo está en la tabla de referencias de la ficha).')
+            L.append('- **Adjuntar como referencia de imagen:** ' + (REHACER[rid] or 'ninguna.'))
+            L.append(f'- **La usan:** {len(USE[rid])} planos. Es la planta del campamento que adjuntan todos ellos: genérala antes que sus planos.')
+            L += ['', '```', r[4], '```', '']
+    L += [f'### Aprobadas ({len(APROB)}) · adjuntar este archivo, no volver a generar', '',
          '| Hoja | Qué es | Archivo |', '|---|---|---|']
     for rid in sorted(APROB):
         rel, nota = APROB[rid]
@@ -530,7 +543,7 @@ def render_estado():
 def render_rehacer():
     D = {x[1]: x for x in S}
     L = ['## Bloque A: rehacer', '',
-         'Revisión 2 parcial del supervisor de calidad (`revisiones.md`): **5 imágenes por rehacer** (`BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`) y `BA-P9` opcional, solo si se regenera. Ya llevan los prompts corregidos (imagen **v2**) y los bloques nuevos del director de arte: soldados a pie y campamento «Con gente», sin tiendas. Las otras cuatro (`BA-P2`, `BA-P4`, `BA-P5` y `BA-P8`) están aprobadas y se quedan en v1.', '',
+         'Revisión 2 parcial del supervisor de calidad, con su verificación contra el volumen 01 (`revisiones.md`): **6 imágenes por rehacer** (`BA-P1`, `BA-P3`, `BA-P6`, `BA-P7`, `BA-P8` y `BA-P10`) y `BA-P9` opcional, solo si se regenera. Ya llevan los prompts corregidos (imagen **v2**) y los bloques nuevos del director de arte: soldados a pie, campamento «Con gente» sin tiendas y las bayas esparcidas en la nieve donde acaba el empedrado. Las otras tres (`BA-P2`, `BA-P4` y `BA-P5`) están aprobadas y se quedan en v1. Antes, rehaz la hoja **REF-12 v2** (en «Estado de las hojas»): es la planta del campamento que adjuntan estos planos.', '',
          '**Entrega:** cada plano suelto, en PNG, a resolución completa, tal como sale de Higgsfield y sin rótulos ni recortes, con su ID y su versión: `sunny-rey-BA-P1-v1.png` … `sunny-rey-BA-P10-v1.png`; las rehechas, `-v2` (`sunny-rey-BA-P1-v2.png`). La `BA-P7` v1 en blanco y negro también se entrega suelta: el editor la usa como FX-01. Una hoja de contacto no sirve ni para la fija final ni como primer cuadro del video.', '']
     for sid in V2_ORDEN:
         L += [render_shot(D[sid]).replace('### N.º', '### Rehacer · N.º', 1), '']

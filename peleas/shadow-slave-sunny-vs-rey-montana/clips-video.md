@@ -1,6 +1,6 @@
 # Clips de video · Sunny vs. el Rey de la Montaña
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v8 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v9 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.
 
 ## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)
 
@@ -61,7 +61,7 @@ The long many-jointed arm rises slowly above the camp, joints unfolding one by o
 
 - **Planos que salen de él:** N.º 16 `BA-P2` (2 s).
 - **Fotograma inicial:** `sunny-rey-BA-P2-v1.png`, la imagen de N.º 16 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
-  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-12 (Campamento de la hoguera): **por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena).
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BA-P2` 0,5–2,5 s (se descarta el arranque).
@@ -105,7 +105,7 @@ The long many-jointed arm rises slowly above the camp, joints unfolding one by o
 - **Planos que salen de él:** N.º 23 `BA-P9` (4 s).
 - **Fotograma inicial:** `sunny-rey-BA-P9-v2.png`, la imagen de N.º 23 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-12 (Campamento de la hoguera): **por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena).
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BA-P9` 0,5–4,5 s (se descarta el arranque).
 
@@ -175,7 +175,7 @@ Sunny holds still with clenched teeth, trembling with effort; out of focus behin
 - **Planos que salen de él:** N.º 32 `BC-P1` (3 s).
 - **Fotograma inicial:** `sunny-rey-BC-P1-v1.png`, la imagen de N.º 32 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-12 (Campamento de la hoguera): **por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena).
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BC-P1` 0,5–3,5 s (se descarta el arranque).
 
@@ -260,7 +260,7 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
-  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-12 (Campamento de la hoguera): **por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena).
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BD-P1` 0,5–4,5 s (se descarta el arranque).
 
@@ -386,7 +386,7 @@ Hero ducks between the four swinging arms and rolls across the snow, claws slici
 - **Fotograma inicial:** `sunny-rey-BE-P7-v1.png`, la imagen de N.º 56 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
-  - REF-12 (Campamento de la hoguera): **aprobada** → `escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v1.png`.
+  - REF-12 (Campamento de la hoguera): **por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena).
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BE-P7` 0,5–2,5 s (se descarta el arranque).
 

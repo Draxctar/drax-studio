@@ -18,7 +18,7 @@ Arbusto bajo de 30–40 cm, ramas negras y retorcidas casi sin hojas, que sale d
 Bayas lisas y brillantes, con escarcha; ramas secas como alambre [◇].
 
 ## 5. Quién lo lleva y cuándo
-Crece junto a la pared del [campamento](../../escenarios/shadow-slave/campamento-hoguera.md) (cap. 3). Sunny las recoge y exprime (cap. 8, de espaldas o en kagenashi en el flashback).
+Crece **esparcida en la nieve, a pocos pasos de donde se sientan Sunny y Shifty, donde termina el camino empedrado y empiezan las rocas afiladas** del [campamento](../../escenarios/shadow-slave/campamento-hoguera.md), y en grupos aquí y allá **a lo largo del camino** [✓ cap. 3]. **No** crece junto a la pared de roca. Sunny las recoge y exprime (cap. 8, de espaldas o en kagenashi en el flashback).
 
 ## 6. Color
 **Carmesí** `#B3122E`: el único rojo saturado del video. Es el color del veneno y no lo lleva nadie más [◇]. Ramas `#1C1416`.
@@ -31,9 +31,9 @@ Rojo en ropa o efectos de otros personajes; bayas con forma de corazón o setas.
 ```
 prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized crimson berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
-**Fragmento para planos** (el arbusto en el campamento, cap. 3)
+**Fragmento para planos** (las bayas en el campamento, cap. 3 [✓ cap. 3: sitio]; forma de arbusto [◇])
 ```
-a low bush of twisted black almost leafless branches growing out of the snow by the rock wall, clusters of glossy pea-sized crimson berries with frost on them
+small low bushes of twisted black almost leafless branches scattered in the snow where the old paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized crimson berries with frost on them
 ```
 Las bayas aplastadas en la mano y el jugo en la cantimplora no van aquí: son [SS-FX-04](../../biblioteca/efectos.md), solo en el flashback del bloque I.
 
