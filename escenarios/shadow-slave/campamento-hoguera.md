@@ -70,7 +70,17 @@ Planta fija [◇ salvo lo marcado], vista desde arriba con el camino subiendo de
 | Visión (desaturado) | `#8E959C` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Cap. 3 · noche tranquila | **SS-SND-06** (gran hoguera) [✓ cap. 3] + **SS-SND-01 B** (viento cortado por la roca saliente) | SS-SND-02 (cadenas de los que se acomodan), murmullo bajo de los prisioneros [◇] | sunny-rey-BL-P7, sunny-rey-BL-P8 |
+| Cap. 3 · visión de huesos | **SS-SND-01 D**: el viento se queda quieto; sin fuego [◇] | nada | sunny-rey-BL-P9 |
+| Caps. 4–5 · ataque y larvas | SS-SND-06 revuelta + SS-SND-01 B | SS-SND-07 (la lluvia de rocas), SND-15 (gritos), SS-SND-02, SS-SND-09 y SS-SND-10 (larvas) | sunny-rey-BA-P1 a sunny-rey-BC-P9 |
+| Caps. 6–7 · el carro | SS-SND-01 B, más fuerte desde el borde del abismo [◇] + SS-SND-06 detrás del carro | SS-SND-11 (madera), SS-SND-12 (la cadena), SND-15 | sunny-rey-BD-P1 a sunny-rey-BF-P11 |
+| Caps. 7–8 · después | SS-SND-06 (sigue encendida [✓ datos finales §7]) + SS-SND-01 B | Ningún grito: todos están muertos menos los cuatro [✓ cap. 7–8]. SS-SND-13 (piedra de afilar), SND-14 (el veterano moribundo) | sunny-rey-BR-P1 a P8 |
+| Cap. 9 · salida | SS-SND-01 C (amanecer, más agudo) | SND-17, SS-SND-14 B | sunny-rey-BR-P9 |
+| Cap. 10 · noche del Rey (vista desde arriba) | Lo que llega al [refugio de roca](refugio-roca.md): **SS-SND-24 A** (huesos traídos por el viento), siempre lejos | SS-SND-25 (roca al trepar) | sunny-rey-BG-P3, P4, P6, P7 |
 
 ## 8. No hacer
 - Carro en el centro o de frente al abismo: está de lado, frente a la pared, trasera al abismo [✓ cap. 6].
@@ -94,7 +104,7 @@ an empty night camp in a clearing on a black mountainside, an overhanging black 
 
 **Visión de huesos**
 ```
-the same snowy clearing seen cold and desaturated, human ribs and skulls half buried under the snow, no fire light, still air
+the same snowy clearing seen cold and desaturated, scattered pale bones half buried in snow, no fire light, still air
 ```
 
 **Variante · tras la masacre (caps. 7–8)**

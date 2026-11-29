@@ -127,7 +127,7 @@ Tirano ciego [✓ cap. 4, 10]. Caza por **oído y olfato** [✓ cap. 10, 14]. Le
 - Después de la caída al abismo, sin cadena al cuello [◇].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### REY-G01 · Garra de hueso
 - **Origen:** [✓ cap. 4]
@@ -139,7 +139,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: golpe seco que parte el aire).
+- **Sonido:** SND-01 → SND-03 (la garra parte el aire) + SND-02 + SND-13 (el golpe, en silueta).
 - **Prompt:** `the Mountain King raises one long many-jointed arm and brings a sabre-long bone claw down in a single frame, campfire backlight, impact frame, the target hidden in silhouette`
 - **Clip aprobado:** pendiente
 
@@ -151,7 +151,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** primer plano con giro rápido
 - **Efectos:**
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** lo define sonido-voz (pista: grave sordo).
+- **Sonido:** SS-SND-31 (grave sordo); el sonido hacia el que gira se adelanta al centro y lo demás baja 6 dB. En sunny-rey-BJ-P13, ninguno: el silencio de la campana (SS-SND-29) no se rompe.
 - **Prompt:** `the blind Mountain King snapping its head toward a sound, five milky white eyes unfocused and unmoving`
 - **Clip aprobado:** pendiente
 
@@ -163,7 +163,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** silueta a contraluz de luna; plano general del salón
 - **Efectos:**
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** lo define sonido-voz (pista: olfateo hondo, pasos pesados en la nieve).
+- **Sonido:** SS-SND-15 (olfateo hondo) + SS-SND-25 (pasos pesados en el hielo del templo).
 - **Prompt:** `the Mountain King standing in the broken doorway of a ruined black marble temple, raising its head and sniffing the air, silhouette against the moonlight, five milky blind eyes`
 - **Clip aprobado:** pendiente
 
@@ -177,7 +177,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-06 · Escombros en cubos: `debris breaking into angular cube-shaped chunks of ice and rock`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** lo define sonido-voz (pista: estruendo de rocas y hielo, luego silencio).
+- **Sonido:** SS-SND-07 + SND-06 (rocas y hielo) → silencio con el bulto quieto → SS-SND-31 (los ojos) → SS-SND-25 + SS-SND-08 (se despliega, aullido).
 - **Prompt:** `a hunched mound like dirty snow, the size of a mounted rider, crashes down from the night sky into a mountain camp amid falling rocks and ice, then unfolds into a towering four-armed furred monster`
 - **Clip aprobado:** pendiente
 
@@ -188,7 +188,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Preparación / golpe / reposo:** baja la cabeza enorme, la boca babea / mordisco (fuera de cuadro) / se endereza
 - **Cámara:** se corta antes del mordisco; solo la cabeza que baja
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: dientes que se cierran fuera de cuadro).
+- **Sonido:** SS-SND-37 (dientes que se cierran, fuera de cuadro).
 - **Prompt:** `the Mountain King lowers its huge head, its very wide mouth of razor teeth dripping drool, the moment before it bites, the victim out of frame`
 - **Clip aprobado:** pendiente
 
@@ -200,7 +200,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** silueta; plano general con el borde del abismo
 - **Efectos:**
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: crujido fuera de cuadro, grito que se aleja).
+- **Sonido:** SND-13 (crujido fuera de cuadro) → SND-18 con SND-15 (grito que cae al abismo).
 - **Prompt:** `in silhouette against the firelight, one of the Mountain King's short lower arms with grey almost human fingers grabbing an imperial spearman and flinging the figure over a cliff edge into darkness`
 - **Clip aprobado:** pendiente
 
@@ -212,7 +212,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano general en picado desde el punto de vista de Sunny
 - **Efectos:**
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** lo define sonido-voz (pista: huesos que crujen a lo lejos, traídos por el viento).
+- **Sonido:** SS-SND-25 (roca al trepar) → SS-SND-24 A (huesos que crujen a lo lejos, traídos por el viento).
 - **Prompt:** `seen from high above at night, the Mountain King climbing up over the edge of a cliff onto a wide stone platform scattered with dark shapes in the snow, thin crescent moon, faint stars`
 - **Clip aprobado:** pendiente
 
@@ -224,7 +224,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** silueta a contraluz de luna; la captura fuera de cuadro
 - **Efectos:**
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
-- **Sonido:** lo define sonido-voz (pista: rugido, voz de Héroe cortada).
+- **Sonido:** llega sin ningún ruido (SS-SND-29) → la voz de Héroe cortada → SND-01 → SND-02 + SS-SND-08 (rugido, el único del video).
 - **Prompt:** `on a moonlit mountain path, a huge furred silhouette rises out of the darkness behind a soldier and seizes him from behind with its long arms, silhouette only`
 - **Clip aprobado:** pendiente
 
@@ -236,7 +236,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano general; el lazo en arco
 - **Efectos:**
   - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
-- **Sonido:** lo define sonido-voz (pista: eslabones).
+- **Sonido:** SND-04 (el lazo vuela) → SND-01 (el paso atrás, en silencio) → SND-11 (eslabones que se cierran).
 - **Prompt:** `the Mountain King jerks back at the last moment and a thrown iron chain loop drops over its neck instead of its ankle`
 - **Clip aprobado:** pendiente
 
@@ -250,7 +250,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
   - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
   - FX-06 · Escombros en cubos: `debris breaking into angular cube-shaped chunks of ice and rock`
-- **Sonido:** lo define sonido-voz (pista: hueso contra hierro, caída al vacío).
+- **Sonido:** SS-SND-02 (garras de hueso que rascan la cadena) + SS-SND-08 (gruñido); la caída posterior es SS-SND-12 + SND-18.
 - **Prompt:** `the Mountain King clawing clumsily at an iron chain tight around its neck, its long bone claws too crude to grip the links, then dragged over a cliff edge like a rag doll`
 - **Clip aprobado:** pendiente
 
@@ -261,7 +261,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Los muertos se convierten en larvas ("Mountain King's Larva", bestias dormidas). Es habilidad de tiranos: lo delata [✓ cap. 4].
 - **Cómo se ve:** Algo se retuerce bajo la piel del cadáver; púas de hueso, músculos que se hinchan, garras, la cara que se abre en una boca de colmillos. Siempre en silueta o contraluz, sin gore.
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: crujidos húmedos, chasquidos).
+- **Sonido:** SS-SND-10 (la transformación, sin chapoteo) → SS-SND-09 (chasquidos).
 - **Prompt:** `the body of a fallen man in a ragged tunic twisting in silhouette against a campfire, bone spikes pushing up along the spine, transforming into a larva creature, nothing graphic`
 - **Dónde:** Coreografía, bloques A y C
 - **Estado:** Activo
@@ -273,7 +273,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Su pelaje es tan grueso que para flechas y espadas. La espada de Héroe resbala sin rasguñarlo.
 - **Cómo se ve:** La hoja o la punta resbala; **sin chispas** [◇].
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: golpe sordo).
+- **Sonido:** SND-12 (golpe sordo); con flechas y lanzas, SND-19. Sin CLANG ni chispas.
 - **Prompt:** `arrows and blades glancing off the thick matted dirty yellowish-grey fur of a huge monster, no sparks`
 - **Dónde:** Coreografía, bloque D (HEROE-G11, SOLDADOS-G01)
 - **Estado:** Activo
@@ -286,7 +286,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Ojos lechosos quietos; reacciona solo al sonido o al olor.
 - **Efectos:**
   - SS-FX-02 · Ojos del Rey en la oscuridad: `five milky pupil-less eyes glowing pale in the darkness`
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** SS-SND-31 cuando reacciona; regla de mezcla "lo que oye el Rey" (ver REY-G02).
 - **Prompt:** `five milky pupil-less eyes that never move, staring at nothing`
 - **Dónde:** Coreografía, bloques E, F, G, J y K
 - **Estado:** Activo
@@ -311,7 +311,21 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 **Nunca en el Rey:** FX-04 (chispas al tocar su pelaje).
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es ciego y caza por el oído y el olfato [✓ cap. 10, 14]: **un cazador que escucha casi no hace ruido**. Su voz (aúlla y ruge [✓ notas de personajes]) sale pocas veces y el rugido, una sola: cuando atrapa a Héroe [◇]. En la mezcla, cuando gira hacia un sonido, ese sonido pasa al centro y lo demás baja 6 dB [◇].
+
+| ID | Qué | Cuándo | Golpes y poderes |
+|---|---|---|---|
+| SS-SND-31 | Presencia (grave sordo) | Los ojos aparecen o gira la cabeza; nunca en el silencio de la campana | G02, P03 |
+| SS-SND-08 | Voz: aullido, gruñido, rugido | Despliegue, lazo, caída, captura de Héroe | G04, G08, G10 |
+| SS-SND-25 | Peso | Articulaciones, trepar, pasos | G03, G04, G07 |
+| SS-SND-15 | Olfateo | Templo [✓ cap. 14] | G03 |
+| SS-SND-37 | Mordisco | [✓ cap. 6] | G05 |
+| SS-SND-07 | Lluvia de rocas y hielo | Su llegada [✓ cap. 4] | G04 |
+| SS-SND-24 A | Huesos traídos por el viento | Cap. 10, siempre lejos [✓ cap. 10] | G07 |
+| SS-SND-10, SS-SND-09 | Larvas | [✓ cap. 4] | P01 |
+| SND-12, SND-19 | El acero que no entra | [✓ cap. 6–7] | P02 |
+
+**Nunca en el Rey:** CLANG ni chispas (el acero resbala en el pelaje); ruido mientras se acerca a Héroe (sunny-rey-BJ-P8 a P13).
 
 ## 16. No hacer
 - Piel desnuda gris o azulada: tiene **pelaje** amarillento y gris [✓ cap. 4].

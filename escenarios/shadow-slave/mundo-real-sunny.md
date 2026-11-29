@@ -55,7 +55,14 @@ El mundo real es **frío y metálico** (azul noche, acero, blanco fluorescente) 
 | Óxido del banco | `#B5652E` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el único tramo sin viento de montaña.
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| A · Parque, mañana | **SS-SND-32** (ciudad lejana) | Pasos de la gente que pasa [◇] | sunny-rey-B0-P1 |
+| B · Vestíbulo | SS-SND-33 sin alarma | — | (sin plano en v1) |
+| C · Sala blindada | **SS-SND-33** (zumbido, aire cerrado) | SS-SND-30 (puerta de bóveda), SS-SND-23 (alarma de Código Negro [✓ cap. 1]), muy baja bajo D1; SND-09 al dormirse | sunny-rey-B0-P2 a P4 |
+| Fundido | Silencio total; sobre el negro solo la voz del Hechizo (SS-SND-22 A, H0) [✓ cap. 1] | — | sunny-rey-B0-P5 |
 
 ## 8. No hacer
 - Logos, insignias o rótulos de policías o ciudades reales; texto legible.

@@ -56,7 +56,7 @@ No lleva ropa. Fases de estado:
 |---|---|
 | Nunca entran en los círculos de luz de luna: la luz las corta como un borde limpio | [✓ rodean los círculos sin tocarlos; regla ◇] |
 | Tampoco tocan el altar ni a Sunny | [◇] |
-| No hacen ruido al moverse hasta el tirón (lo define sonido-voz) | [◇] |
+| No hacen ruido al moverse hasta el tirón: solo se oye SS-SND-21, un suspiro grave al revés que no es ruido de movimiento; el tirón es SS-SND-26 | [◇] |
 
 ## 7. Objetos y armas que lleva
 Ninguno. Ver [templo-cima](../../escenarios/shadow-slave/templo-cima.md) para el altar y los círculos de luna.
@@ -84,7 +84,7 @@ No pelean: **responden** [✓ cap. 14]. Son la bendición del Dios de la Sombra 
 - Reposo largo: vuelven a ser sombra [◇].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### SOMBRAS-G01 · Tentáculos que atrapan
 - **Origen:** [✓ cap. 14]; textura y borde violeta [◇]
@@ -95,7 +95,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
   - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
-- **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
+- **Sonido:** SS-SND-21 (suspiro grave al revés que crece) → SS-SND-26 (tirón sordo al atrapar).
 - **Prompt:** `black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns of a ruined black marble hall, coiling around the four arms and the legs of a huge hunched furred monster, never entering the circles of moonlight`
 - **Clip aprobado:** pendiente
 
@@ -109,7 +109,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: tirón sordo, luego silencio).
+- **Sonido:** SND-01 (medio segundo de negro y silencio) → SND-02 + SS-SND-26 (estallido grave, sin carne) → silencio (N23) → SS-SND-22 C (H3).
 - **Prompt:** `the shadow tentacles pull the monster's limbs in opposite directions, the monster spread wide in silhouette breaking apart into scattering black ink, nothing graphic`
 - **Clip aprobado:** pendiente
 
@@ -122,7 +122,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - SS-FX-01 · Sombras vivas: `living shadows like black ink with violet edges`
   - SS-FX-07 · Tentáculos de sombra: `the shadows of the hall rising into long black ink tentacles with violet edges, wrapping around the arms and legs of a huge creature and pulling in opposite directions, its silhouette breaking apart into scattering black ink, nothing graphic`
-- **Sonido:** lo define sonido-voz (pista: suspiro grave al revés).
+- **Sonido:** SS-SND-21 (el suspiro, al despertar) y SS-SND-26 (el tirón). Es el clímax de la música (ver `pelea.md`, "Sonido y voz").
 - **Prompt:** `living shadows of a ruined black marble hall rising from the floor around circles of moonlight`
 - **Dónde:** Coreografía, bloque K
 - **Estado:** Activo, solo en este bloque
@@ -141,7 +141,14 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 El borde violeta es diseño del estudio [◇ color: la novela no da ninguno].
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). El sonido de un poder: **grave** y al revés, como un suspiro que se traga el aire [◇]. Se oye solo en el templo y solo en la bendición; nunca en Sunny.
+
+| ID | Qué | Cuándo | Golpes y poderes |
+|---|---|---|---|
+| SS-SND-21 | Suspiro grave al revés | Despiertan y atrapan (`SOMBRAS-F2`, `F3`) | G01, P01 |
+| SS-SND-26 | Tirón sordo y estallido grave | Tiran en direcciones opuestas [✓ cap. 14] | G01, G02 |
+| SND-01, SND-02 | Silencio de corte e impacto | El golpe final | G02 |
+| SS-SND-35 | Silencio del salón | Vuelven a ser sombra (`SOMBRAS-F4`) | — |
 
 ## 16. No hacer
 - Que salgan de Sunny, de su cuerpo, de sus manos o de su sombra: vienen del salón [✓ cap. 14].
@@ -172,6 +179,11 @@ the deep black shadows around the circles of moonlight thickening and rising fro
 **Fase 3 · tentáculos**
 ```
 dozens of black ink shadow tentacles with glowing violet edges rising from the floor and the bases of the columns, coiling twice around each of the four arms and the legs of a huge hunched furred monster and pulling them in opposite directions, the monster in silhouette breaking apart into black ink, nothing graphic
+```
+
+**Fase 4 · vuelven a ser sombra** [◇]
+```
+the black ink shadow tentacles sinking back into the floor of the ruined black marble hall, their violet edges fading out, the deep black shadows lying still again around circles of silver moonlight on the snowy marble floor, sharp clean edges, nothing left where the huge creature stood
 ```
 
 **Hoja de forma**

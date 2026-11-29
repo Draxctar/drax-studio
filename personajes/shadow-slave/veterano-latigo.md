@@ -81,7 +81,7 @@ A caballo, por encima de la fila, la capa larga cayendo sobre la grupa; el brazo
 Oficial a caballo con **látigo**; desprecia a los esclavos [✓ cap. 2]. Tiene espada, que aparece **rota** a su lado en el cap. 8 [✓ datos finales §6–7]; cómo pelea contra el Rey no se cuenta. No tiene intercambios en la coreografía: su golpe es de la Llegada, que planifica el storyboard.
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### VETERANO-G01 · Latigazo
 - **Origen:** [✓ cap. 2]
@@ -91,7 +91,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano medio desde detrás de Sunny; el gesto y la reacción, no la herida
 - **Efectos:**
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
-- **Sonido:** lo define sonido-voz (pista: chasquido del látigo).
+- **Sonido:** SND-03 → SS-SND-03 (el chasquido del látigo); el golpe en la espalda, fuera de cuadro.
 - **Prompt:** `the veteran officer on horseback lashes his leather whip down at a thin figure in a ragged ash-grey tunic, the figure's back turned to camera, the moment of the crack, no wound visible`
 - **Clip aprobado:** pendiente
 
@@ -108,7 +108,14 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | FX-02 | Smear | `smear frames, stretched motion blur shapes along the swing` | VETERANO-G01 |
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **el látigo**. Voz: mayor y furiosa [✓ cap. 2]; solo regaña a Héroe de lejos, como murmullo sin subtítulo [◇].
+
+| ID | Qué | Cuándo | Golpes |
+|---|---|---|---|
+| SS-SND-03 | Latigazo | La subida [✓ cap. 2] | G01 |
+| SS-SND-05 | Su caballo | La subida [✓ cap. 2] | — |
+| SND-14 | Respiración del moribundo | `VETERANO-F2`, antes del remate [✓ cap. 8] | (SUNNY-G09) |
+| SND-12 | El remate | Un solo golpe seco y corto, fuera de cuadro [✓ cap. 8] | (SUNNY-G09) |
 
 ## 16. No hacer
 - Que la capa o las botas sean distintas de las que luego lleva Sunny: son las mismas piezas [✓ cap. 8].
@@ -136,6 +143,11 @@ a coiled braided leather whip; a plain imperial short sword with a bronze crossg
 **Descripción completa · fase 1**
 ```
 the veteran officer: burly weathered soldier, broad square-jawed face with an old scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded bronze-green tunic, dark leather officer's boots, a coiled leather whip on his hip, riding a dark bay horse with a bronze-green saddle blanket
+```
+
+**Fase 2 · tendido, en silueta** (`VETERANO-F2`; siempre fuera de cuadro o en silueta [✓ cap. 8; tratamiento ◇])
+```
+the dark silhouette of a burly grey-haired soldier lying motionless on his side in the trampled snow at night, fully clothed in a worn brown leather cuirass and a faded bronze-green tunic, no cloak, his face turned away from camera, his legs out of frame, backlit only by a distant campfire, nothing graphic
 ```
 
 **Hoja de vistas**

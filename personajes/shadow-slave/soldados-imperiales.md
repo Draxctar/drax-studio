@@ -70,7 +70,7 @@ Jinetes con lanzas verticales por encima de la fila de prisioneros: así se dist
 Soldados de escolta con lanza, espada corta y algunos arcos [✓ cap. 2, 4, 6; arcos por las flechas]. Contra el Rey no sirven: sus flechas y espadas no atraviesan el pelaje [✓ cap. 4, 6]. Mueren en el ataque [✓ cap. 4–7].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### SOLDADOS-G01 · Acero inútil
 - **Origen:** [✓ cap. 4, 6]
@@ -80,7 +80,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano general a contraluz de la hoguera
 - **Efectos:**
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: flechas, gritos, golpes sordos).
+- **Sonido:** SND-19 (flechas y lanzas que rebotan en el pelaje) + SND-12 + SND-15 (gritos). Sin CLANG ni chispas.
 - **Prompt:** `imperial soldiers thrust spears and loose arrows at a huge furred monster in the firelight, the points glancing off its thick matted fur, silhouettes`
 - **Clip aprobado:** pendiente
 
@@ -97,7 +97,14 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SOLDADOS-G01 |
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Sin voces individuales ni líneas de diálogo.
+
+| ID | Qué | Cuándo | Golpes |
+|---|---|---|---|
+| SS-SND-05 | Caballos | La subida, a caballo [✓ cap. 2] | — |
+| SND-19, SND-12 | El acero que no entra | Flechas y lanzas contra el Rey [✓ cap. 4, 6] | G01 |
+| SND-15 | Gritos | El ataque, siempre lejos o fuera de cuadro | G01 |
+| SND-13, SND-18 | El lancero | Aplastado y lanzado al abismo, fuera de cuadro [✓ cap. 6] | (REY-G06) |
 
 ## 16. No hacer
 - Armadura de metal, cascos, capas rojas.

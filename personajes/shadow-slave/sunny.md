@@ -159,7 +159,7 @@ No sabe pelear ni tiene fuerza [✓ cap. 4]. Gana con la **cabeza fría** de la 
 - Fases F1 y F2 (caps. 2–7): **sus pies nunca entran en cuadro** (va descalzo y con los pies sangrando) [✓ cap. 2; filtro de Higgsfield].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### SUNNY-G01 · Presa de cadena
 - **Origen:** [✓ cap. 4]
@@ -171,7 +171,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - SS-FX-03 · Mensaje del Hechizo: `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet`
-- **Sonido:** lo define sonido-voz (pista: cadena de hierro tensa, chasquidos de la larva que se apagan).
+- **Sonido:** SS-SND-02 (vueltas de cadena) → SND-01 → SND-11 + SND-02 (el tirón) → SS-SND-09 (los chasquidos se apagan) → SS-SND-22 A (H5).
 - **Prompt:** `Sunny wraps a long iron chain around a hulking larva creature, pinning its arms to its body, then loops the short chain between his iron shackles around its neck, turns back to back with it and bends forward, using his back as a lever, the creature arched over his back, night, campfire backlight, framed from the knees up`
 - **Clip aprobado:** pendiente
 
@@ -186,7 +186,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** empuje lento hacia los ojos; primer plano
 - **Efectos:**
   - FX-09 · Ojos antes del poder: `extreme close-up of the eyes, fast push-in`
-- **Sonido:** lo define sonido-voz (pista: latido único).
+- **Sonido:** SND-09 (latido único); nunca debajo de una línea de narración.
 - **Prompt:** `extreme close-up of Sunny's very dark grey eyes, perfectly still and unblinking, reading the scene, slow push-in`
 - **Clip aprobado:** pendiente
 
@@ -197,7 +197,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Preparación / golpe / reposo:** la campana desaparece; Héroe le exige que hable / Sunny no contesta, sella los labios y deja de respirar / nada se mueve; sus ojos miran más allá de Héroe, a la oscuridad, donde ya viene el Rey
 - **Cámara:** primer plano fijo, frontal; ni música ni narración: solo la voz de Héroe
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: silencio total bajo la voz de Héroe).
+- **Sonido:** SS-SND-29 (el silencio de la campana): solo se oye la voz de Héroe (SS-SND-19); Sunny no respira ni se mueve en la mezcla.
 - **Prompt:** `Sunny standing perfectly still on a narrow moonlit path carved into black rock, hunched, holding his breath, lips sealed, eyes wide and fixed on the darkness beyond the soldier in front of him`
 - **Clip aprobado:** pendiente
 
@@ -210,7 +210,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-08 · Anillo de sonido: `a visible ring of sound rippling outward across the ground`
   - SS-FX-08 · Recuerdo que aparece: `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away`
-- **Sonido:** lo define sonido-voz (pista: campanilla clara de plata con eco largo).
+- **Sonido:** SS-SND-18 + SND-08 (un toque claro, eco largo por la montaña).
 - **Prompt:** `Sunny raises a small silver hand bell and shakes it once on a moonlit mountain path, a visible ring of sound rippling outward across the snow`
 - **Clip aprobado:** pendiente
 
@@ -224,7 +224,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: tirón de la cadena, golpe seco de la garra).
+- **Sonido:** SS-SND-02 (tirón de la cadena) → SND-01 → SND-03 + SND-02 + SND-13 (el zarpazo, en silueta).
 - **Prompt:** `Sunny throws himself sideways out of the path of a huge descending bone claw, a burly chained man left between him and the blow, framed from the waist up, campfire backlight, the impact hidden in silhouette`
 - **Clip aprobado:** pendiente
 
@@ -238,7 +238,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
-- **Sonido:** lo define sonido-voz (pista: eslabones que silban en el aire, tirón metálico).
+- **Sonido:** SS-SND-02 (la cadena silba al voltearla) + SND-04 → SND-01 → SND-11 + SND-02 (el lazo se cierra).
 - **Prompt:** `Sunny swings a heavy iron chain loop and casts it like a fisherman casting a net toward a huge furred monster, the loop falling over the monster's neck, framed from the knees up, campfire and snow`
 - **Clip aprobado:** pendiente
 
@@ -252,7 +252,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-12 · Cadena que se tensa: `a heavy iron chain snapping taut, links vibrating, frost shaking off them`
   - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
-- **Sonido:** lo define sonido-voz (pista: madera que cruje, silencio, tirón de cadena).
+- **Sonido:** SS-SND-11 (madera que gime) → SND-01 → SS-SND-11 (CRAC) + SND-02 → SS-SND-12 + SND-18 (la cadena y el carro al abismo).
 - **Prompt:** `close-up of Sunny pressing his shoulder against the wooden side of a heavy cart teetering on a cliff edge, teeth clenched, the rear wheel turning over empty darkness, no feet in frame`
 - **Clip aprobado:** pendiente
 
@@ -264,7 +264,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** primer plano de la cara a la luz de la hoguera; detalle del trozo de hoja cayendo; el veterano siempre fuera de cuadro
 - **Efectos:**
   - SS-FX-03 · Mensaje del Hechizo: `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet`
-- **Sonido:** lo define sonido-voz (pista: un solo sonido seco fuera de cuadro, luego la voz del Hechizo).
+- **Sonido:** SND-12 (un solo golpe seco y corto, fuera de cuadro) → SND-17 (la hoja cae en la nieve) → SS-SND-22 B (H6, al oído).
 - **Prompt:** `Sunny's cold, empty face lit by a campfire, a broken sword fragment dropping from his hand into the snow, the man beside him out of frame`
 - **Clip aprobado:** pendiente
 
@@ -275,7 +275,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Preparación / golpe / reposo:** sale por la grieta de la cueva / camina encorvado, la mano en el lado izquierdo del pecho, arrastrando la pierna [◇] / se detiene sin aliento
 - **Cámara:** plano general del sendero estrecho bajo la luna; plano medio de perfil
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: respiración rota, botas en la nieve).
+- **Sonido:** SND-14 (respiración rota) + SND-17 (botas en la nieve).
 - **Prompt:** `Sunny stumbling along a narrow moonlit path carved into black rock, hunched over, left hand pressed to the left side of his chest, breath steaming`
 - **Clip aprobado:** pendiente
 
@@ -287,7 +287,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** cenital sobre el altar; detalle de las gotas oscuras que se hunden en el mármol
 - **Efectos:**
   - SS-FX-06 · El altar absorbe: `dark droplets on a black marble altar sinking into the stone and vanishing, the surface left spotless`
-- **Sonido:** lo define sonido-voz (pista: tos ahogada, silencio del templo).
+- **Sonido:** SND-14 (respiración que se apaga) → SS-SND-20 (la tos) → SS-SND-35 (silencio del templo).
 - **Prompt:** `Sunny lying on his back on a wide black marble altar in a ruined hall, circles of silver moonlight on the snowy floor, deep shadows around them, eyes half closed, a dark smear at the corner of his mouth`
 - **Clip aprobado:** pendiente
 
@@ -298,7 +298,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Pasiva desde el inicio. Ve de noche como de día.
 - **Cómo se ve:** Sin efecto en sus ojos (no brillan) [◇]. Los planos desde su punto de vista se ven nítidos y fríos.
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** ninguno propio [◇]: los planos de su visión llevan el ambiente del lugar, sin filtro.
 - **Prompt:** `night scene seen with unnatural clarity, cold blue tones, every detail sharp`
 - **Dónde:** Coreografía, bloques G (ve trepar al Rey), I (la cueva), J (ve venir al Rey)
 - **Estado:** Activo
@@ -310,7 +310,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** **Bloqueado en todo el video.**
 - **Cómo se ve:** Nada. Ninguna sombra se mueve por Sunny.
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** ninguno (bloqueado). SS-SND-21 y SS-SND-26 son de las sombras del dios, nunca de Sunny.
 - **Prompt:** no aplica.
 - **Dónde:** Ningún plano
 - **Estado:** Bloqueado
@@ -322,7 +322,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Pasiva. Las sombras lo reconocen como uno de ellos: Héroe, que siente presencias a oscuras, no lo siente a él, "como una sombra más".
 - **Cómo se ve:** **Nada visible en Sunny** [◇]. Se cuenta con Héroe buscando a ciegas mientras Sunny está quieto a un metro, tan oscuro como la pared.
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** ninguno [◇]: en la cueva (SS-SND-34) Sunny no hace ruido; solo se oye a Héroe.
 - **Prompt:** `pitch black small cave, a soldier staring blindly into the dark past a thin figure sitting motionless against the rock wall, only faint cold outlines visible`
 - **Dónde:** Coreografía, bloque I (la cueva)
 - **Estado:** Activo
@@ -335,7 +335,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Nada en Sunny; se ve en el guardián que se aparta (SS-FX-05).
 - **Efectos:**
   - SS-FX-05 · Guardián invisible: `the air rippling like heat haze around an invisible shapeless presence, snow swirling around it, then drifting away`
-- **Sonido:** lo define sonido-voz (pista: el viento que se detiene).
+- **Sonido:** SS-SND-27 (el viento se detiene alrededor del guardián y vuelve cuando se aparta).
 - **Prompt:** `Sunny climbing a snowy stairway strewn with old bones toward a ruined black marble temple, the air beside him rippling around an invisible presence that drifts away`
 - **Dónde:** Coreografía, bloque K (la escalinata)
 - **Estado:** Activo
@@ -347,7 +347,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Pasiva. Atrae sucesos improbables, buenos y malos.
 - **Cómo se ve:** Sin efecto visible. Solo texto o narración.
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** ninguno (sin uso).
 - **Prompt:** no aplica.
 - **Dónde:** No se usa
 - **Estado:** Sin uso
@@ -360,7 +360,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** La campana se forma en la palma con un leve brillo plateado y se desvanece igual.
 - **Efectos:**
   - SS-FX-08 · Recuerdo que aparece: `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away`
-- **Sonido:** lo define sonido-voz (pista: tintineo muy leve al aparecer).
+- **Sonido:** SS-SND-28 (tintineo muy leve al aparecer y al deshacerse; en el bloque J se deshace sin sonido, dentro del silencio SS-SND-29). El toque es SS-SND-18 (SUNNY-G05).
 - **Prompt:** `a small silver bell appearing out of thin air in Sunny's open palm, faint motes of silver light`
 - **Dónde:** Coreografía, respiro del cap. 8 (se presenta, no suena) y bloque J
 - **Estado:** Activo
@@ -386,7 +386,21 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 **Nunca en Sunny:** SS-FX-01 y SS-FX-07 (sombras del dios), FX-04 (chispas).
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **la cadena** mientras va encadenado y, después, **el silencio**. Sunny no tiene ninguna línea de voz en el video (el Esqueleto no le da ninguna): solo respira [◇].
+
+| ID | Qué | Cuándo | Golpes y poderes |
+|---|---|---|---|
+| SS-SND-02 | Cadena y grilletes | `SUNNY-F1` y `SUNNY-F2` (Llegada a bloque E); sin cadena desde el lazo [✓ cap. 5–6] | G01, G06, G07 |
+| SND-14 | Respiración | Temblorosa (A–B), contenida (G), rota desde `SUNNY-F4` (I–J), que se apaga (K) [◇] | G01, G10, G11 |
+| SND-17 | Nieve y tela | Pasos; con botas y capa desde `SUNNY-F3` [✓ cap. 8] | G10 |
+| SND-09 | Latido único | Antes de cada idea (FX-09) | G03 |
+| SS-SND-28 | Recuerdo que aparece | La campana aparece y se deshace [✓ cap. 8, 13] | P06 |
+| SS-SND-18 | Campana de Plata | Un toque, con SND-08 [✓ cap. 13–14] | G05 |
+| SS-SND-29 | El silencio de la campana | Callado y sin respirar [✓ cap. 13–14] | G04 |
+| SS-SND-20 | Tos en el altar | [✓ cap. 14] | G11 |
+| SS-SND-27 | El viento se detiene | Guardián invisible [✓ cap. 14] | P04 |
+
+**Nunca en Sunny:** SS-SND-21 y SS-SND-26 (las sombras son del dios), ninguna voz suya, ningún sonido de poder.
 
 ## 16. No hacer
 - Grilletes después del cap. 5: se los quita y no los vuelve a llevar [✓ cap. 5–6].

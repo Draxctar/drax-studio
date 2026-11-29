@@ -48,7 +48,13 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Manchas (de lejos) | `#3E1F1C` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Escalada (caps. 9–10) | **SS-SND-01 C**: aire fino, ráfagas que silban, poco grave [✓ cap. 9–11: aire muy fino] | SS-SND-14 B (piedras sueltas del derrumbe [✓ cap. 9]), SND-17, SND-14 (respiración cansada) | sunny-rey-BR-P9, sunny-rey-BG-P9 |
+| Caída de Shifty (cap. 10) | SS-SND-01 C en ráfagas | Sin música. SND-17 (pie que resbala), grito cortado por el viento, SND-04 y SND-12 (el choque, fuera de cuadro) | sunny-rey-BG-P10, P11 |
+| Después | Solo SS-SND-01 C | nada | sunny-rey-BG-P12 |
 
 ## 8. No hacer
 - Un acantilado vertical: es una ladera empinada por la que se rueda [✓ cap. 10].

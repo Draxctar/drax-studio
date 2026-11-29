@@ -42,7 +42,11 @@ Sunny aparece en su **fase 4** (herido) o como silueta [◇]: la novela no dice 
 Sin violeta: no es la bendición del Dios de la Sombra [◇].
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Evaluación (cap. 15) | **SS-SND-36**: sin aire ni viento, un brillo estelar muy bajo [◇] | La voz del Hechizo como si hablara el universo (SS-SND-22 D, H4) [✓ cap. 15]; la música final por encima | sunny-rey-BZ-P1 a P6 |
 
 ## 8. No hacer
 - Sombras que se mueven, Puppeteer's Shroud puesto o cualquier poder de Sunny [✓ cap. 15–16; datos §4].

@@ -63,7 +63,7 @@ Fila encorvada, cabezas gachas, hombros juntos; la cadena traza una línea que u
 Son víctimas del ataque; el Rey parte a uno de un mordisco (`REY-G05`) [✓ cap. 6]. Algunos cadáveres se levantan como larvas (`REY-P01`). No pelea ni tiene poderes en el video.
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen está en la sección 15.
 
 No aplica.
 
@@ -76,7 +76,17 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No aplica.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Sin voces individuales: murmullo, toses y gemidos bajos, sin palabras [◇].
+
+| ID | Qué | Cuándo | Planos |
+|---|---|---|---|
+| SS-SND-02 | La cadena larga de docenas de esclavos | La subida y el campamento [✓ cap. 2] | sunny-rey-BL-P1, P2, P3, P7 |
+| SND-17 | Pasos en la nieve | La subida | sunny-rey-BL-P2, P3 |
+| SND-15 | Gritos | El ataque, siempre lejos o fuera de cuadro [✓ cap. 4, 6] | sunny-rey-BA-P8, sunny-rey-BD-P1 |
+| SS-SND-37 | El mordisco | Un esclavo, fuera de cuadro [✓ cap. 6] | sunny-rey-BD-P2 |
+| SS-SND-10, SS-SND-09 | Cadáveres que se vuelven larvas | [✓ cap. 4–5] | sunny-rey-BA-P9, sunny-rey-BC-P1 |
+
+Después de la masacre no se oye a ninguno [✓ cap. 7–8].
 
 ## 16. No hacer
 - Colores vivos o ropa entera.

@@ -102,7 +102,7 @@ Color propio: **gris pizarra azulado** [◇]. Frío y apagado, como él.
 No pelea: habla, aconseja y calcula [✓ cap. 3, 5, 11]. Hace fuerza solo con el carro [✓ cap. 6]. **Nunca usa su arma** [✓ datos PDF §6]; desde el cap. 9 la lleva como bastón [◇, ver sección 5]. Recibe la brutalidad de Héroe sin defenderse [✓ cap. 12].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### ERUDITO-G01 · Empujar el carro
 - **Origen:** [✓ cap. 6–7]
@@ -111,7 +111,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Preparación / golpe / reposo:** junto a Shifty en la rueda trasera / quita la cuña y empuja / cae cuando el carro se balancea
 - **Cámara:** plano medio de cintura para arriba; sin pies en cuadro
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz (pista: madera, respiración).
+- **Sonido:** SS-SND-11 (madera que cruje) + SND-14 (respiración de esfuerzo).
 - **Prompt:** `Scholar, a tall thin elegant man, shoves the wooden side of a heavy cart with his shoulder beside a wiry man, framed from the waist up, firelight`
 - **Clip aprobado:** pendiente
 
@@ -126,7 +126,15 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No usa efectos propios.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **la voz**: suave e inteligente [✓ cap. 2–3], con su muletilla "te aconsejaría…" [✓ cap. 3, 5]. Habla una vez en el video (D10). Casting en `pelea.md`, "Sonido y voz".
+
+| ID | Qué | Cuándo | Golpes |
+|---|---|---|---|
+| SS-SND-02 | Grilletes | Hasta el cap. 5 [✓ cap. 5] | — |
+| SS-SND-11, SND-14 | Cuñas y esfuerzo | El carro [✓ cap. 6] | G01 |
+| SND-17 | Capa de piel | Desde el cap. 9 [✓ cap. 9] | — |
+| SND-13 | Sus piernas, fuera de cuadro | Bloque H [✓ cap. 12] | (HEROE-G08) |
+| SS-SND-16 | Sus gritos | Cerca y cortado, y luego a lo lejos [✓ cap. 12] | — |
 
 ## 16. No hacer
 - Hombre mayor, pelo y barba grises, bajo o encorvado: tiene unos cuarenta, es alto y guapo [✓ cap. 2].

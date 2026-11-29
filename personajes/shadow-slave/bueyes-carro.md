@@ -50,7 +50,7 @@ Masas bajas y pesadas delante del carro [◇].
 Ya están muertos cuando llega la trampa del carro [✓ cap. 7]. No pelea ni tiene poderes en el video.
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen está en la sección 15.
 
 No aplica.
 
@@ -63,7 +63,7 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No aplica.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+**Ninguno en el video:** los cuatro bueyes ya están muertos en la trampa del carro [✓ cap. 7] y Héroe los despieza fuera de cuadro [✓ cap. 8]. El carro suena por sí solo (SS-SND-11). Si llegan a verse vivos en el campamento [◇ pendiente de PDF, cap. 3], se crea su sonido en [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md) (resoplido, yugo de madera).
 
 ## 16. No hacer
 - Bueyes vivos tirando del carro durante la trampa: ya están muertos [✓ cap. 7].

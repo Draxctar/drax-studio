@@ -127,7 +127,7 @@ Rápido, ágil y fluido, "guerrero nato" [✓ cap. 5], de velocidad "casi inhuma
 - Aguanta lo que mataría a otro por su Núcleo de Alma, sin brillos [✓ cap. 13; ◇ cómo se ve].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen del personaje está en la sección 15.
 
 ### HEROE-G01 · Corte en arco
 - **Estado:** **sin uso.** Era con espada larga y capa; lo sustituye `HEROE-G04`.
@@ -143,7 +143,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** primer plano en contrapicado
 - **Efectos:**
   - FX-05 · Destello en la hoja: `a glint of light running along the blade`
-- **Sonido:** lo define sonido-voz (pista: acero que sale de la vaina).
+- **Sonido:** SND-05 (acero que sale de la vaina) y su voz, D3.
 - **Prompt:** `Hero draws his short sword in one smooth motion on a narrow moonlit path, a glint of light running along the blade, his face grey and cold`
 - **Clip aprobado:** pendiente
 
@@ -156,7 +156,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
-- **Sonido:** lo define sonido-voz (pista: acero que corta el aire, chasquidos que se apagan).
+- **Sonido:** SND-01 → SND-03 + SND-02 (la decapitación, en silueta) → ráfaga: SND-03 y SND-05 con SS-SND-09 cortados en seco.
 - **Prompt:** `Hero, a blur of motion, cuts down a leaping larva creature with a single stroke of his short sword, both in silhouette against a large campfire, the hit hidden in black ink`
 - **Clip aprobado:** pendiente
 
@@ -169,7 +169,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
-- **Sonido:** lo define sonido-voz (pista: garras que cortan el aire, nieve).
+- **Sonido:** SND-03 (las garras cortan el aire) + SND-04 + SND-17 (rueda en la nieve) → SND-12 (sale volando y cae de pie).
 - **Prompt:** `Hero slips between the four swinging arms of a huge furred monster, rolls across the snow and lands back on his feet, short sword in hand, speed lines`
 - **Clip aprobado:** pendiente
 
@@ -181,7 +181,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano medio; el tizón cruza el cuadro hacia el Rey
 - **Efectos:**
   - FX-11 · Estela de brasas: `a burning brand spinning through the air, leaving a trail of glowing embers`
-- **Sonido:** lo define sonido-voz (pista: grito de Héroe, silbido de fuego).
+- **Sonido:** grito de desafío de Héroe, sin palabra inteligible [◇] + SND-10 (el tizón) → SS-SND-31 (el Rey gira hacia el grito).
 - **Prompt:** `Hero hurls a burning brand from the campfire at a huge furred monster, shouting, the brand spinning through the air with a trail of glowing embers`
 - **Clip aprobado:** pendiente
 
@@ -194,7 +194,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: choque sordo, nieve que salta).
+- **Sonido:** SND-04 → SND-12 (choque sordo) + SND-17 (nieve que salta).
 - **Prompt:** `Hero slams his shoulder into one short thick leg of a huge furred monster to knock it off balance, snow bursting, speed lines`
 - **Clip aprobado:** pendiente
 
@@ -207,7 +207,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-05 · Destello en la hoja: `a glint of light running along the blade`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: dos crujidos secos fuera de cuadro, gritos a lo lejos).
+- **Sonido:** se oye, no se ve. SND-01 → SND-13 (primer crujido, el plano de la hoja) → SND-13 (segundo crujido, el pisotón) + SS-SND-16 (grito cortado) → SND-17 (arrastre) → SS-SND-16 con SND-15 (gritos a lo lejos). Sin SND-02: no es un impact frame. Sin música.
 - **Prompt:** `Hero raises his short sword flat side down over a tall man in a fur cloak on a narrow path carved into black rock, the moment before the strike`
 - **Clip aprobado:** pendiente
 
@@ -220,7 +220,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
   - FX-10 · Sacudida de cámara: `camera shake in the direction of the hit`
-- **Sonido:** lo define sonido-voz (pista: golpe seco, roca, costillas (fuera de cuadro)).
+- **Sonido:** SND-01 → SND-02 + SS-SND-17 (golpe sin arma reconocible, cuerpo contra la roca, costillas fuera de cuadro) → SND-14 (respiración rota).
 - **Prompt:** `pitch black small cave, a thin cloaked figure thrown forward toward the rock wall by an unseen blow from behind, face twisted in silent pain, the attacker out of frame`
 - **Clip aprobado:** pendiente
 
@@ -233,7 +233,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Efectos:**
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
   - FX-01 · Impact frame: `impact frame, 1 to 3 frames of black and white high contrast, silhouettes`
-- **Sonido:** lo define sonido-voz (pista: su voz cortada, acero, rugido).
+- **Sonido:** su voz cortada en "Qué…" (D9) → SND-01 → SND-03 + SND-02 + SS-SND-08 (rugido) → sus gritos, SS-SND-19 con SND-15.
 - **Prompt:** `Hero spins with his short sword at full speed on a moonlit mountain path, the blade sinking into the wrist of a huge furred arm that already grips him from behind, silhouette`
 - **Clip aprobado:** pendiente
 
@@ -245,7 +245,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cámara:** plano medio; detalle de la hoja sobre el pelaje
 - **Efectos:**
   - FX-02 · Smear: `smear frames, stretched motion blur shapes along the swing`
-- **Sonido:** lo define sonido-voz (pista: golpe sordo de acero sobre pelaje).
+- **Sonido:** SND-03 → SND-12 (golpe sordo de acero sobre pelaje). Sin CLANG ni chispas.
 - **Prompt:** `Hero slashes at a huge monster with his short sword and the blade skids harmlessly across its thick matted yellowish-grey fur, no sparks, not a scratch`
 - **Clip aprobado:** pendiente
 
@@ -257,7 +257,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Sin brillos [◇]: se ve en lo que aguanta. Se dobla de espaldas a cámara, se recupera y se endereza.
 - **Efectos:**
   - SS-FX-09 · Efecto del veneno: `a figure doubling over in the dark, face turned away from camera, dark ink droplets on the stone floor`
-- **Sonido:** lo define sonido-voz (pista: arcadas fuera de cuadro, respiración que se recompone).
+- **Sonido:** SND-16 (arcadas fuera de cuadro) → SND-14 (respiración pesada que se recompone).
 - **Prompt:** `Hero doubling over in a pitch black cave, face turned away from camera, dark ink droplets on the stone floor, then straightening up`
 - **Dónde:** Coreografía, bloque I (la cueva)
 - **Estado:** Activo
@@ -269,7 +269,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Reglas:** Siente la presencia de la gente incluso a oscuras, aunque no ve en la oscuridad. **Falla con Sunny** por Child of Shadows (SUNNY-P03).
 - **Cómo se ve:** Nada visible: gira la cabeza hacia donde no está Sunny [◇].
 - **Efectos:** ninguno.
-- **Sonido:** lo define sonido-voz.
+- **Sonido:** ninguno propio [◇]: se cuenta con el silencio de la cueva (SS-SND-34).
 - **Prompt:** no aplica.
 - **Dónde:** Coreografía, bloque I
 - **Estado:** Activo
@@ -282,7 +282,7 @@ Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección d
 - **Cómo se ve:** Desaparece de un sitio y está en otro; líneas de velocidad, sin brillos.
 - **Efectos:**
   - FX-03 · Líneas de velocidad: `anime speed lines streaking past the subject`
-- **Sonido:** lo define sonido-voz (pista: corte de aire).
+- **Sonido:** SND-04 + SND-03 (corte de aire), sin pasos: llega antes de oírse [◇].
 - **Prompt:** `Hero dashing forward as a blur, speed lines, short sword low`
 - **Dónde:** Coreografía, bloques C, H y J
 - **Estado:** Activo
@@ -304,7 +304,20 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 **Nunca en Héroe:** FX-04 (chispas).
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **el acero y la voz**: es el único que habla con Sunny hasta el final, y su voz es lo que lo mata [✓ cap. 14]. Casting de voz en `pelea.md`, "Sonido y voz".
+
+| ID | Qué | Cuándo | Golpes y poderes |
+|---|---|---|---|
+| SND-05 | Acero | Desenvainar, la ráfaga [✓ cap. 5, 13–14] | G03, G04 |
+| SND-03, SND-04 | Corte de aire, velocidad | Siempre que usa P03 | G04, G05, G10, G11, P03 |
+| SND-12 | Golpe sordo | Embestida, caída, acero sobre pelaje | G05, G07, G11 |
+| SND-13 | Crujido de hueso | Las piernas de Scholar, fuera de cuadro [✓ cap. 12] | G08 |
+| SS-SND-13 | Piedra de afilar | Nadie duerme [✓ cap. 8] | — |
+| SS-SND-17 | Golpe en la espalda | La cueva [✓ cap. 13] | G09 |
+| SND-16, SND-14 | Arcadas y respiración pesada | El veneno no lo mata [✓ cap. 13] | P01 |
+| SS-SND-19 | Su voz en el silencio y sus gritos | Bloque J [✓ cap. 13–14] | G10 |
+
+**Nunca en Héroe:** CLANG ni chispas (FX-04 no se usa).
 
 ## 16. No hacer
 - Capa roja, capa de cualquier color, hombreras, brazales o grebas de acero, armadura de placas [✓ cap. 2: coraza de cuero sencilla].

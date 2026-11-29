@@ -47,7 +47,13 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Noche sin visión | `#07090E` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Guardia (cap. 10, noche) | SS-SND-06 (variante pequeña, detrás) + SS-SND-01 C que sube desde abajo | Lo que llega de la plataforma: SS-SND-25 (roca al trepar) y **SS-SND-24 A** (huesos traídos por el viento [✓ cap. 10]); la respiración lenta de Shifty dormido [◇] | sunny-rey-BG-P1 a P4, P7, P8 |
+| La piedra | **SS-SND-14 A** + SND-08 (retumba [✓ cap. 10]); luego SND-01 y Sunny no respira | SS-SND-31 cuando el Rey gira la cabeza | sunny-rey-BG-P5, P6 |
+| Amanecer (salida) | SS-SND-01 C | — | — |
 
 ## 8. No hacer
 - Que el Rey se coma a Shifty: Shifty duerme junto al fuego esa noche [✓ datos finales §1].

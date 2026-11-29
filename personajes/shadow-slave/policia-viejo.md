@@ -57,7 +57,7 @@ De pie junto a la silla, quieto, mirando el reloj antes que a Sunny [◇].
 Solo en el gancho del cap. 1. No pelea ni tiene poderes en el video.
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen está en la sección 15.
 
 No aplica.
 
@@ -70,7 +70,13 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No aplica.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **la voz** (D1): cansada y severa, pero humana [◇, coherente con cap. 1]. Casting en `pelea.md`, "Sonido y voz".
+
+| ID | Qué | Cuándo | Planos |
+|---|---|---|---|
+| SS-SND-33 | Sala blindada | Su escena [✓ cap. 1] | sunny-rey-B0-P2 a P4 |
+| SS-SND-23 | Alarma de Código Negro, muy baja bajo su voz | [✓ cap. 1] | sunny-rey-B0-P2, P3 |
+| SS-SND-30 | La puerta de bóveda | [✓ cap. 1] | sunny-rey-B0-P2 |
 
 ## 16. No hacer
 - Insignias, escudos o nombres de policías reales.

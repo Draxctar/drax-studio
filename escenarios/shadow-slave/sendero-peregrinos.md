@@ -51,7 +51,13 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Nieve bajo luna | `#B9C6D6` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| A · Llegada (cap. 11, tarde) | **SS-SND-01 C**, fuerte: puede tirarte [✓ cap. 11] | SND-17 | sunny-rey-BG-P13 a P15, sunny-rey-BH-P1, P2 |
+| B · Scholar arrastrado (cap. 12, atardecer) | SS-SND-01 C | SND-13 (los dos crujidos, fuera de cuadro), SS-SND-16 (gritos, primero cerca y luego lejos) [✓ cap. 12], SND-17 (arrastre en la nieve) | sunny-rey-BH-P3 a P7 |
+| C · Sendero bajo la luna (caps. 13–14) | **SS-SND-01 D**, casi nada [✓ cap. 14: Héroe es la única fuente de ruido] | SS-SND-18 + SND-08 (la campana), y después **SS-SND-29**: el silencio de la campana, donde solo suena Héroe (SS-SND-19) | sunny-rey-BJ-P1 a P15 |
 
 ## 8. No hacer
 - Losas, escalones o barandillas: el sendero está **tallado y es plano** [✓ cap. 11].
@@ -69,6 +75,11 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 a narrow, flat, ancient pilgrims' path carved smoothly into the black rock of a jagged mountain, barely wide enough for two people, winding upward in long curves like the tail of a sleeping dragon, patches of snow covering it, a sheer drop on one side, grey afternoon light, strong wind, three small figures on it
 ```
 
+**Establishing · B · atardecer (cap. 12)** (el sol ya no se ve; la puesta llega después [✓ cap. 12])
+```
+a narrow, flat, ancient path carved smoothly into the black rock of a jagged mountain at dusk, barely wide enough for two people, winding in long curves like the tail of a sleeping dragon, patches of snow, a sheer drop on one side, the last cold blue light of the day fading from the sky with no sun visible, deepening shadows along the rock wall, wind, two figures on it
+```
+
 **Establishing · C · sendero bajo la luna**
 ```
 a narrow flat path carved into black rock high on a jagged mountain at night, open sky and a drop on one side, patches of snow, a pale bright moon and stars casting long hard shadows, perfectly still air, the summit visible above
@@ -77,6 +88,11 @@ a narrow flat path carved into black rock high on a jagged mountain at night, op
 **Fondo limpio · A**
 ```
 an empty narrow flat ancient path carved smoothly into black rock, winding up a jagged mountain in long curves like a dragon's tail, patches of snow, a drop on one side, grey afternoon light, no people
+```
+
+**Fondo limpio · B**
+```
+an empty narrow flat ancient path carved smoothly into black rock at dusk, winding in long curves like a dragon's tail, patches of snow, a drop on one side, the last cold blue light fading from the sky, no sun, deepening shadows, no people
 ```
 
 **Fondo limpio · C**

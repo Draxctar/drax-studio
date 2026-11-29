@@ -64,7 +64,7 @@ Una espalda ancha que tapa a Sunny en la fila; camina con paso medido [✓ cap. 
 No pelea. Camina con paso medido delante de Sunny en la cadena [✓ cap. 2]. En el ataque es el escudo involuntario: Sunny salta de lado y él recibe el zarpazo [✓ cap. 4]. Su cadáver se convierte en la primera larva [✓ cap. 4].
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen está en la sección 15.
 
 No tiene golpes propios. Aparece en `SUNNY-G06` ([sunny](sunny.md)) y `REY-G01` ([rey-de-la-montana](rey-de-la-montana.md)), en fase `CORPULENTO-F1`; su muerte, siempre en silueta o fuera de cuadro. Lo que sigue está en [larva-rey-montana](larva-rey-montana.md) (`REY-P01`, `LARVA-G02`).
 
@@ -77,7 +77,13 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No usa efectos propios.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). No tiene línea de voz en el video.
+
+| ID | Qué | Cuándo | Planos |
+|---|---|---|---|
+| SS-SND-02, SND-17 | Cadena y paso medido en la nieve, delante de Sunny | La subida [✓ cap. 2; datos finales §6] | sunny-rey-BL-P2 |
+| SND-02, SND-13 | El zarpazo que recibe, en silueta | Bloque A [✓ cap. 4] | sunny-rey-BA-P7 |
+| SS-SND-10, SS-SND-09 | Su cadáver se transforma en larva | Bloque A [✓ cap. 4] | sunny-rey-BA-P9 |
 
 ## 16. No hacer
 - Confundirlo con Shifty: Shifty es flaco y va **detrás** de Sunny; el corpulento va **delante** [✓ cap. 2, 4].

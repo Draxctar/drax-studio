@@ -54,7 +54,7 @@ Recto, noble, paso tranquilo junto a la fila de prisioneros: la imagen de Héroe
 Solo sale en el cap. 2 [✓ datos finales §3]. No pelea ni tiene poderes en el video.
 
 ## 12. Golpes y movimientos
-Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: no existe `biblioteca/sonidos.md`; donde dice "lo define sonido-voz", la pista es solo orientativa.
+Cada golpe tiene un ID estable que citan la coreografía (`pelea.md`, sección del director de acción) y los planos. Tiempos: preparación larga, golpe corto, reposo largo. Los prompts de acción van detrás de la **descripción completa de la fase** (sección 17) y terminan con el estilo común. Sonidos: IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el resumen está en la sección 15.
 
 No aplica.
 
@@ -67,7 +67,13 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 No aplica.
 
 ## 15. Sonidos propios
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| ID | Qué | Cuándo | Planos |
+|---|---|---|---|
+| SS-SND-05 | Cascos en la roca nevada y un resoplido | Solo en la subida del cap. 2 [✓ cap. 2; ◇ sonido] | sunny-rey-BL-P3, sunny-rey-BL-P6 |
+
+Desde el ataque no vuelve a aparecer ni a oírse [✓ datos finales §3].
 
 ## 16. No hacer
 - Caballo de otro color.

@@ -65,7 +65,17 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Violeta de las sombras (solo en la bendición) | `#5B3E8C` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Llegada a la explanada | SS-SND-01 D (aire inmóvil) | SS-SND-24 B (huesos bajo los pies), SND-14 (respiración) | sunny-rey-BK-P1, P2 |
+| Guardián invisible | El viento que queda se detiene de golpe alrededor de Sunny y vuelve cuando el guardián se va: **SS-SND-27** [◇] | — | sunny-rey-BK-P3 |
+| Interior, Sunny en el altar | **SS-SND-35**: aire inmóvil, nieve fina que cae por el techo roto, cola de piedra larga | SND-14 (respiración que se apaga) | sunny-rey-BK-P4 a P6 |
+| El Rey en la entrada | SS-SND-35 | SS-SND-31, SS-SND-15 (olfateo [✓ cap. 14]), SS-SND-25 (pasos pesados en el hielo) | sunny-rey-BK-P7, P8 |
+| La ofrenda | SS-SND-35 | SS-SND-20 (la tos) y después nada; la voz del Hechizo resuena (SS-SND-22 C) [✓ cap. 14] | sunny-rey-BK-P9, P10 |
+| Bendición | SS-SND-35 | SS-SND-21 (el suspiro), SS-SND-26 (tirón y estallido) | sunny-rey-BK-P11 a P14 |
+| Después | Silencio de sala (SS-SND-35 sin nieve) | SS-SND-22 C (H3) | sunny-rey-BK-P15 |
 
 ## 8. No hacer
 - Templo entero o nuevo: está en ruinas [✓ cap. 14].

@@ -704,10 +704,159 @@ Provisional: se completa cuando lleguen los planos generados.
 - Regenerar si algún plano muestra a Sunny con poderes de sombra antes del 42.
 
 ## Sonido y voz (Sonido y voz)
-- **Música:** grave y baja en el contexto; percusión desde el plano 7; corte total en 41; entra completa en 43; tema lento en 44 y 45.
-- **Golpes:** CRACK seco para golpes, CLANG metálico con cola de chispa para espada, cadena como sonido propio de Sunny, campanilla limpia con eco largo.
-- **Poder:** las sombras suenan graves, como un suspiro profundo al revés.
-- **Voz:** narrador grave, pausado, sin gritar. Pausa de 1 s después de N5, N10 y N17. N16 es silencio.
+**v1 · hoja de sonido y guion de voz final.** Sobre el plano a plano v1 (154 planos) del storyboard, el Esqueleto (N1–N26, D1–D11, H0–H6) y la Coreografía. Los sonidos se citan por ID de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md); el ambiente de cada lugar está en la sección 7 de su ficha de [`escenarios/shadow-slave/`](../../escenarios/README.md) y lo propio de cada personaje, en la sección 15 de su ficha. Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio. Crédito: *Shadow Slave*, de Guiltythree.
+
+**Reglas de esta pelea**
+- **Un golpe de sonido por impacto.** Cada impact frame (FX-01) lleva SND-01 (medio segundo de silencio, corte seco) y SND-02 en el cuadro del golpe: sunny-rey-BA-P7, BB-P4, BC-P4, BE-P11, BF-P6, BI-P12, BJ-P14, BK-P14. Los demás impactos llevan SND-12 (sordo) o SND-13 (hueso).
+- **Sin CLANG ni chispas.** FX-04 no se usa: el acero resbala en el pelaje del Rey [✓ cap. 6–7] y suena sordo (SND-12).
+- **El Rey oye; la mezcla enseña lo que oye** [◇, coherente con cap. 10]. Cuando gira la cabeza hacia un sonido (sunny-rey-BE-P8, BF-P8, BG-P6), ese sonido pasa al centro y todo lo demás baja 6 dB, con SS-SND-31. Casi no hace ruido; ruge una sola vez, al atrapar a Héroe.
+- **La brutalidad del cebo se oye y no se ve** (HEROE-G08, sunny-rey-BH-P3 a P5): SND-01, y después dos crujidos secos y cercanos (SND-13) sobre la cara de Sunny y el grito cortado de Scholar (SS-SND-16). Sin música, sin SND-02 (no es impact frame) y sin ningún sonido de carne.
+- **Un sonido propio por poder:** la Campana (SS-SND-28 al aparecer, SS-SND-18 al sonar), el guardián (SS-SND-27), las sombras del dios (SS-SND-21, SS-SND-26), el Hechizo (SS-SND-22). Sunny no tiene poderes ni sonido de poder; su sonido es la cadena (SS-SND-02) mientras va encadenado y, después, el silencio.
+- **Sunny no habla en todo el video**: el Esqueleto no le da ninguna línea. Solo respira (SND-14).
+- **La narración va en los respiros**, nunca encima de un golpe ni de un silencio que sea arma. El Hechizo y los diálogos no se pisan con el narrador.
+
+### Música por bloque
+Música original o de biblioteca con licencia para YouTube y TikTok [◇]. Cinco temas [◇]: **T1 la montaña** (cuerdas graves sostenidas y coro masculino lejano); **T2 Sunny** (un motivo de tres notas en violonchelo solo); **T3 el Rey** (metales graves en racimo y tambores grandes, sin melodía); **T4 Héroe** (cuerdas en staccato, brillantes; en la traición, el mismo motivo en armónicos fríos); **T5 el templo** (coro grave y bordón). La música del final está en la nota de la Campana (SS-SND-18), para que el clímax suene a su eco [◇].
+Niveles: **bajo** = 18 dB por debajo de la voz · **medio** = 10 dB por debajo · **fuerte** = a nivel completo, sin voz encima · **—** = sin música.
+
+| Bloque | Tema | Nivel | Entradas y cortes (planos sunny-rey-…) |
+|---|---|---|---|
+| B0 · Gancho | — | — | Sin música: SS-SND-33 y la alarma. Corte a negro total en B0-P5; sobre el negro, solo H0 |
+| BL · Llegada | T1 | bajo | Entra en BL-P1 bajo N2. Se retira en BL-P9 (la visión): solo viento quieto. Pausa de 1 s tras N5 |
+| BA · El Rey cae | T1 → T3 | bajo → medio | T1 bajo bajo N6 (BA-P1). Corte en seco con las rocas (P2). P3, silencio con el bulto quieto. T3 entra medio con el despliegue (P5). SND-01 en P6, golpe en P7. P8–P10, T3 medio que baja a bajo para N7 |
+| BB · La larva | T3 | medio | Pulso de tambores en P1–P2. SND-01 en P3, golpe en P4. La música cae en P5. **P6 sin música:** H5 va sola, es el sonido más hermoso que Sunny ha oído [✓ cap. 4]. T2 bajo bajo N8 (P7) |
+| BC · Cuatro larvas y llave | T3 → T4 | bajo → fuerte → bajo | T3 bajo en P1–P2. SND-01 al final de P3. T4 fuerte en la ráfaga de Héroe (P4–P5). Se resuelve, bajo, en P6–P9 |
+| BD · El acero no sirve | T3 + T4 | medio | T3 medio en P1–P3. T3 y T4 chocan en P5–P6. T2 bajo bajo N9 (P7–P9); empieza el ostinato que lleva al carro |
+| BE · El lazo | T2 + T3 | medio → fuerte | Ostinato de cuerdas que acelera durante el montaje alterno. SND-01 en P10, golpe en P11. P12, tensión sostenida en medio |
+| BF · El carro | T2 + T3 | fuerte | Medio en P1; fuerte desde P2. SND-01 en P5, golpe en P6. **P7–P9, primer clímax** (único tutti antes del templo). **P10–P11, corte total:** solo viento; el Hechizo calla (H1). Pausa de 1 s tras N10 |
+| BR · Respiro | T2 solo → T1 | bajo | Violonchelo solo, espaciado. La música se retira 2 s para H6 (P4). N11 sobre T2 (P5). P7 (la siembra) sin música, solo los tapones. T1 bajo al amanecer (P9–P10) |
+| BG · La montaña cobra | T1, T2 | — / bajo | **Noche (P1–P8): casi sin música.** Un bordón muy bajo de T1 en P3–P4; nada en P5–P7 (la piedra y la cabeza que gira). Una nota de T2 bajo N12 (P8). Día: T1 bajo en P9; **sin música en el resbalón (P10–P11)**; T2 bajo bajo N13 (P12); T1 bajo, cada vez más tenso, bajo N14 (P13–P15) |
+| BH · El cebo | T4 frío | bajo → — | Armónicos fríos bajo D10 y D11 (P1–P2). **Sin música en P3–P7:** la brutalidad se oye; luego viento y gritos lejanos. N15 sobre el viento |
+| BI · La cueva | T4 frío, T2 | — → medio | P1–P5 sin música (cueva seca). Flashback (P6–P7): SND-07 con una nota de cristal. Pausa de 1 s tras N17. T4 frío bajo en P8; medio en P9–P10. SND-01 en P11, golpe en P12. P13, nada. T2 bajo bajo N19 (P14) |
+| BJ · La campana | T1 + T2 | bajo → — | T1 y T2 bajo, sostenidos, bajo D3 y N20 (P1–P3). **Corte total en P4.** Desde P5 no vuelve: campana, eco y Héroe; P9–P13, el silencio de la campana (ver el mapa). Golpe y rugido en P14. P15 sin música: gritos de Héroe y viento |
+| BK · El altar | T5 → T3 → T5 + T2 | bajo → medio → **fuerte** | T5 bajo (coro lejano) bajo N21 (P1–P3); se para con el viento junto al guardián (P3) y vuelve. P4–P6 casi inaudible. T3 entra medio con el Rey y crece (P7–P8). **Corte en la tos (P9).** P10, H2 sola, sin música. T2 bajo bajo N22 (P11), que crece. **P12–P13, clímax del video: T5 y T2 a fuerte.** P14, SND-01 (negro y silencio) y golpe. P15, silencio total (N23) y H3 sin música |
+| BZ · Consecuencia | T5 + T2 | bajo → fuerte | Bajo bajo N24 (P1), crece en P2. Medio bajo H4 (P3). Baja bajo N25 (P4–P5). Tema final fuerte tras N26 (P6) hasta el corte |
+
+### Mapa de silencios
+El silencio de la campana está en el **bloque J, entre N20 y N21**: N20 va antes de la campana (sunny-rey-BJ-P3) y no hay ninguna N hasta N21, en la cima (sunny-rey-BK-P1). La N muda del video es **N23** (las sombras, sunny-rey-BK-P15), no N16: N16 ("Una cueva sin fuego…") se dice en sunny-rey-BI-P4.
+
+| # | Dónde (sunny-rey-…) | Qué se oye | Qué se quita | Duración | Origen |
+|---|---|---|---|---|---|
+| 1 | B0-P5 | Solo la voz del Hechizo (H0) | Todo: sala, alarma, música | 3 s | [✓ cap. 1] |
+| 2 | BL-P9 | Viento quieto (SS-SND-01 D) | Fuego, cadenas, música | 4 s + 1 s tras N5 | [◇] |
+| 3 | BA-P3 | El bulto quieto: un roce de viento lejano | Las rocas cortan en seco; música | 3 s | [◇] |
+| 4 | Antes de cada FX-01: BA-P6, BB-P3, BC-P3 (final), BE-P10, BF-P5, BI-P11, BJ-P13, BK-P14 | SND-01 | Música, ambiente y voz | 0,5 s | [◇] guía de oficio |
+| 5 | BB-P6 | La voz del Hechizo sola (H5) | Música | 5 s | [✓ cap. 4] |
+| 6 | BF-P10–P11 · **el silencio del Hechizo** (H1) | Viento | Música; no hay voz ni runas | 7 s + 1 s tras N10 | [✓ cap. 7–8] |
+| 7 | BG-P5–P7 · la piedra | La piedra que retumba (SS-SND-14 A + SND-08), luego SS-SND-31 y los huesos lejanos | Música; la respiración de Sunny (no respira) | 8 s | [✓ cap. 10] |
+| 8 | BG-P10–P12 · Shifty | Pie que resbala, golpe sordo, viento | Música y voz hasta N13 | 9 s | [◇] |
+| 9 | BH-P3–P7 · el cebo | SND-01, dos crujidos, el grito, el arrastre, gritos lejanos | Música | 14 s | [✓ cap. 12; ◇ cómo] |
+| 10 | BI-P2–P5 · la cueva | Piedra seca, viento fuera, la voz y la respiración de Héroe | Música; Sunny no se oye | 15 s | [✓ cap. 12; ◇] |
+| 11 | BI-P6–P7 · flashback | SND-07 | Cueva y viento | 8 s + 1 s tras N17 | [◇] |
+| 12 | **BJ-P5–P13 · la campana y su silencio** | P5–P8: la campana (SS-SND-28, SS-SND-18 + SND-08) y Héroe, cuyas D4 y D5 caen sobre la cola del eco. **P9–P13 (SS-SND-29): solo la voz de Héroe, seca y cercana** (D6 a D9), sobre un tono de sala a -60 dB | Música, narrador, viento, la respiración y los pasos de Sunny. **El Rey no hace ningún ruido** hasta P14: ni pasos, ni olfateo, ni SS-SND-31 (aunque en P13 se vean sus ojos). Sin latido en P12 | 9 s (P5–P8) + 16 s (P9–P13) | [✓ cap. 13–14]; un solo toque [◇] |
+| 13 | BK-P3 · el guardián | El viento se detiene (SS-SND-27) | Viento y música, un instante | 2 s | [◇] |
+| 14 | BK-P9–P10 · la ofrenda | La tos y, después, la voz del Hechizo con eco (H2) | Música | 7 s | [✓ cap. 14] |
+| 15 | BK-P14 | SND-01 y negro antes del estallido | Todo | 0,5 s | [◇] |
+| 16 | BK-P15 · **N23** | Nada, unos 2 s; luego H3 con eco | Música y narrador | 6 s | [◇] |
+
+### Casting y tono de voz
+Cada voz se graba (o se genera) en su propia pista. Las pistas en inglés son para un motor de voz.
+
+| Voz | Líneas | Casting y tono | Pista para motor de voz |
+|---|---|---|---|
+| **Narrador** | N1–N26 | Hombre, barítono grave, español neutro, sin modismos de un país. Pausado (unas 2,5 palabras por segundo), seco, cerca del micrófono, sin gritar nunca. Duro y sobrio: cuenta, no actúa. Baja aún más en N22 y N25 [◇] | `deep male baritone narrator, neutral Spanish, calm and measured, dry close mic, grave and restrained, never shouting, cinematic` |
+| **Héroe** (Auro of the Nine) | D2–D9, D11, gritos | Hombre adulto joven, voz clara y cálida, educada: amable en apariencia [✓ cap. 2], estoico [✓ cap. 2]. D2 y D11, en calma y fríos. En la campana sube de molesto (D4) a furioso (D7–D8) sin perder del todo el control; D9 se corta en seco. Seco, sin reverberación, en el silencio [◇] | `youthful adult male voice, clear and warm, polite and composed on the surface, cold underneath; in the bell scene rising from irritation to fury, dry close voice, no reverb` |
+| **Scholar** (Erudito) | D10 | Hombre de unos cuarenta, voz suave e inteligente, aire de académico [✓ cap. 2–3]; noble ("Su Gracia" [✓ cap. 12]). Propone el cebo como quien da un consejo razonable: sin prisa, sin crueldad aparente [✓ cap. 3, 5, 11] | `refined middle-aged male voice, soft, intelligent, aristocratic, unhurried and persuasive, gentle tone over a cold idea` |
+| **Policía viejo** | D1 | Hombre mayor, ronco y cansado, severo pero humano [◇, coherente con cap. 1]. Habla bajo, con la alarma detrás | `older male voice, gravelly and tired, stern but humane, low and deliberate` |
+| **El Hechizo** | H0, H2–H6 (H1 es silencio) | Voz "levemente familiar" [✓ cap. 2]: neutra, ni claramente de hombre ni de mujer, tranquila, sin emoción pero no robótica [◇]. Cuatro tratamientos de SS-SND-22: A mente (H0, H5), B susurro al oído (H6) [✓ cap. 8], C templo con eco (H2, H3) [✓ cap. 14], D universo (H4) [✓ cap. 15] | `calm neutral androgynous voice, faintly familiar, intimate, emotionless but human, subtle shimmer` |
+| Fondo (sin subtítulo) | — | Shifty: maldiciones en un idioma inventado, rezos, risa nerviosa (SS-SND-04) [✓ cap. 2, 5]. El veterano regaña de lejos (sunny-rey-BL-P6). Héroe grita sin palabras al lanzar el tizón (sunny-rey-BE-P7) [◇]. Prisioneros: murmullo y gemidos | `walla, unintelligible muttering` |
+
+### Guion de voz final
+Pausas: `/` = 0,3 s · `//` = 0,6 s · `[1 s]` = un segundo de silencio antes del siguiente sonido. Duración a unas 2,5 palabras por segundo. Textos del Esqueleto; los de H0, H2 y H4 son propuesta de sonido-voz sobre lo que dicen las notas [◇ texto], hasta que el guionista los fije. **⚠** = la línea no cabe en sus planos y el editor la deja correr al plano siguiente o alarga el plano.
+
+| # | Planos (sunny-rey-…) | Voz | Texto con pausas | Tono | Dur. |
+|---|---|---|---|---|---|
+| N1 | B0-P1–P2 | Narrador | "Sunny se entregó solo. // Llevaba una semana / con el Hechizo dentro." | Bajo, frío | 5 s |
+| D1 | B0-P3–P4 ⚠ | Policía viejo | "No mueras. / Al menos, / no enseguida. // Si mueres, / abres una puerta. // Y algo sale por ella." | Cansado, grave; la última frase casi en susurro | 8 s (B0-P3 dura 5 s; termina antes del latido de B0-P4) |
+| H0 | B0-P5 | Hechizo (A) | "Prepárate para tu Primera Prueba." [◇ texto] | Neutro, cercano, sobre negro | 3 s |
+| N2 | BL-P1 | Narrador | "A Sunny no le tocó un poder. // Le tocaron cadenas." | Seco | 4,5 s |
+| N3 | BL-P2–P3 ⚠ | Narrador | "Casi diecisiete años. // Nada a su nombre. // Y no iba a llegar / a cumplir los diecisiete." | Sin pena, como un hecho | 7 s |
+| N4 | BL-P3–P4 | Narrador | "Su primera Pesadilla: / una caravana de esclavos, / de noche, / subiendo una montaña negra. // Su Aspecto: / Esclavo del Templo. // Inútil." | "Inútil", más bajo y solo | 10 s |
+| N5 | BL-P7–P9 | Narrador | "Junto al fuego, / Sunny vio lo que iba a pasar. // Huesos humanos. / Bajo la nieve. // Allí mismo." [1 s] | Lento, cada vez más bajo | 8 s + 1 s |
+| N6 | BA-P1 | Narrador | "Y esa noche, // algo cayó del cielo." | Bajo; termina antes de la primera roca | 3,5 s |
+| N7 | BA-P10 | Narrador | "Un Tirano. // Sunny no sabía pelear. // Pero no se quedó quieto." | Firme | 5 s |
+| H5 | BB-P6 | Hechizo (A) | "Has matado a una bestia dormida: / Larva del Rey de la Montaña." | Neutro, casi dulce: el sonido más hermoso | 5 s |
+| N8 | BB-P7 ⚠ | Narrador | "El esclavo acababa de matar / por primera vez. // No sería la última." | Duro | 5 s |
+| N9 | BD-P7–P9 | Narrador | "El acero resbalaba en su pelaje. // Así que Sunny miró el carro. // Y la cadena." | Se aviva en "Y la cadena" | 7 s |
+| H1 | BF-P10 | Hechizo | (silencio: no hay mensaje) | — | — |
+| N10 | BF-P10–P11 | Narrador | "Un Tirano. / Un carro. / Un abismo. // Y el Hechizo… // no dijo nada." [1 s] | Triunfo que se corta en "no dijo nada" | 7 s + 1 s |
+| H6 | BR-P4 | Hechizo (B, susurro) | "Has matado a un humano dormido. // Has recibido un Recuerdo: / Campana de Plata." | Susurro al oído | 5 s |
+| N11 | BR-P5–P6 ⚠ | Narrador | "Esa noche / mató a su primer hombre. // El Hechizo le dio / una campana de plata." | Sobrio | 6 s |
+| N12 | BG-P8 ⚠ | Narrador | "Una piedra. / Un giro de cabeza. // Y siguió comiendo. // El Rey de la Montaña / era ciego." | Casi en susurro: es de noche y es un secreto | 7 s (BG-P8 dura 5 s: alargarlo; no debe pasar al día de BG-P9) |
+| N13 | BG-P12 | Narrador | "Al día siguiente, / la montaña empezó a cobrar. // Primero, / Shifty." | Seco, sin pena | 5 s |
+| N14 | BG-P14–P15 | Narrador | "Desde el sendero miraron atrás. // Sangre en las rocas. / Ni rastro del cuerpo. // Los seguía." | "Los seguía", bajo | 7 s (empieza en BG-P14) |
+| D10 | BH-P1 | Scholar | "Te aconsejaría / que lo hiciéramos sangrar. // Y que lo dejáramos aquí, / de cebo." | Suave, razonable | 6 s |
+| D11 | BH-P2 | Héroe | "Sé quién eres, // Su Gracia." | Calma helada | 2,5 s |
+| N15 | BH-P7 | Narrador | "En la montaña no había aliados. // Solo gente que todavía / no te había traicionado." | Duro, despacio | 6 s |
+| N16 | BI-P4 | Narrador | "Una cueva sin fuego. // Un deber sagrado. // Y Sunny sobraba." | Bajo, seco (la cueva no tiene eco) | 5 s |
+| N17 | BI-P6–P7 ⚠ | Narrador | "Pero Sunny los había visto venir. // Bayas rojas. // Todas las cantimploras, / menos la suya. // Shifty no murió por la altura." [1 s] | La revelación: firme y despacio, sin subir | 9 s + 1 s |
+| D2 | BI-P8 | Héroe | "Lo haré rápido." | Frío, casi amable | 1,5 s |
+| N18 | BI-P10 | Narrador | "El veneno mató a Shifty. // Héroe / no era Shifty." | Grave | 4 s |
+| N19 | BI-P13–P14 | Narrador | "Costillas rotas. / Sangre en la boca. // Y la noche entera / por delante." | Cansado | 5,5 s (empieza al final de BI-P13) |
+| D3 | BJ-P2 | Héroe | "¿Unas últimas palabras?" | Tranquilo, con la hoja fuera | 2 s |
+| N20 | BJ-P3 | Narrador | "El Rey de la Montaña no veía. // Pero oía. // Y a Sunny / le quedaba una campana." | Última línea antes del silencio; baja hasta casi nada | 7 s |
+| D4 | BJ-P8 | Héroe | "¿Dónde tenías eso escondido?" | Molesto, sobre la cola del eco | 1,5 s |
+| D5 | BJ-P8 | Héroe | "¡Para! / ¡Deja eso!" | Grita | 1,5 s |
+| D6 | BJ-P9 | Héroe | "¿Qué acabas de hacer? / ¡Dímelo!" | Exige; ya en el silencio total | 2 s |
+| D7 | BJ-P10 | Héroe | "Habla ahora, // o te arrepentirás." | Amenaza, más fuerte | 2,5 s |
+| D8 | BJ-P11 | Héroe | "¿Por qué no dices nada? / ¿Por qué no contestas?" | Furioso: es el único ruido de la montaña | 3 s |
+| D9 | BJ-P13 | Héroe | "Qué…" | Se corta; luego SND-01 | 0,5 s |
+| N21 | BK-P1–P3 | Narrador | "Arriba esperaba un templo en ruinas. // Miles de huesos en sus escalones. // Algo invisible guardaba la puerta. / Olió en él algo divino. // Y lo dejó pasar." | Lento, con asombro contenido | 12 s |
+| H2 | BK-P10 | Hechizo (C, templo) | "Te has ofrecido en sacrificio." [◇ texto] | Resuena en la piedra | 3,5 s |
+| N22 | BK-P11 ⚠ | Narrador | "Los dioses estaban muertos. // Pero él seguía siendo / un esclavo del templo." | Lo más bajo del video; la música crece debajo | 5,5 s |
+| N23 | BK-P15 | Narrador | (silencio) | — | 2 s |
+| H3 | BK-P15 | Hechizo (C, templo) | "Has matado a un tirano despierto, // Rey de la Montaña." | Neutro, con eco largo | 4 s |
+| N24 | BZ-P1–P2 | Narrador | "Una larva. / Tres hombres. / Un Despertado. / Un Tirano. // Esa noche murió el Esclavo del Templo. // Nació Shadow Slave." | Crece con la música; "Shadow Slave" en inglés, sin traducir | 10 s |
+| H4 | BZ-P3 ⚠ | Hechizo (D, universo) | "Aspecto: / Shadow Slave. / Rango: / Divino. // Nombre Verdadero: / Lost from Light. // Recuerdo: / Puppeteer's Shroud." [◇ texto] | Enorme, como si hablara el universo | 7 s |
+| N25 | BZ-P4–P5 | Narrador | "Un nombre que nadie debe oír: // Lost from Light. // Y el Hechizo / todavía no le había cobrado." | Casi en confidencia | 7 s |
+| N26 | BZ-P6 | Narrador | "Shadow Slave, / de Guiltythree. // Esto fue solo el comienzo." | Firme; crédito claro y entero | 4 s |
+
+Nombres en inglés (Shadow Slave, Lost from Light, Puppeteer's Shroud, Guiltythree, Shifty) se dicen en inglés, sin castellanizar [◇].
+
+### Hoja de sonido por plano
+Golpes y sonidos por ID; el ambiente base de cada bloque va en la primera línea y sigue en todos los planos que no lo cambian.
+
+- **B0** · amb. SS-SND-32 (P1) → SS-SND-33 (P2–P4) · P2 SS-SND-30, SS-SND-23 · P3 SS-SND-23 muy baja bajo D1 · P4 SND-09 · P5 negro, SS-SND-22 A (H0).
+- **BL** · amb. SS-SND-01 A + SS-SND-02 + SND-17 · P3 SS-SND-05 · P4 viento -6 dB bajo las runas (sin voz) · P5 SND-03 → SS-SND-03 · P6 SS-SND-05, voz del veterano de fondo · P7–P8 SS-SND-06 + SS-SND-01 B · P8 SND-09 · P9 SS-SND-01 D, nada más.
+- **BA** · amb. SS-SND-06 + SS-SND-01 B · P2 SS-SND-07 + SND-06 · P3 silencio · P4 SS-SND-31 · P5 SS-SND-25 + SS-SND-08 (aullido) · P6 SND-01 · P7 SND-03 + SND-02 + SND-13 · P8 SND-15, SS-SND-06 · P9 SS-SND-10 + SS-SND-09 · P10 SND-09, SND-14.
+- **BB** · amb. SS-SND-06 + SS-SND-01 B · P1 SS-SND-09 lentos, SS-SND-02 · P2 SS-SND-02 + SND-04 · P3 SND-01 · P4 SND-11 + SND-02 · P5 SS-SND-09 que se apagan · P6 SS-SND-22 A (H5) · P7 SND-14, SS-SND-02.
+- **BC** · amb. SS-SND-06 + SS-SND-01 B · P1 SS-SND-10 + SS-SND-09 · P2 SS-SND-04 (rezos) + SS-SND-09 · P3 SS-SND-09 (ráfaga) + SND-04 + SND-03, cortado por SND-01 · P4 SND-03 + SND-02 · P5 SND-03 + SND-05, SS-SND-09 cortados · P7 SND-04 (la llave) + SND-12 pequeño · P8 SS-SND-02 (clic) · P9 SS-SND-02, SS-SND-04 (risa).
+- **BD** · amb. SS-SND-01 B + SS-SND-06 · P1 SND-19 + SND-15 + SND-16 · P2 SS-SND-37 · P3 SND-13 → SND-18 + SND-15 · P5 SND-03 · P6 SND-12 · P7 SND-09 · P8 SS-SND-11, SS-SND-01 A del abismo.
+- **BE** · amb. SS-SND-01 B + SS-SND-06 · P1 SS-SND-11 (cuñas) · P2 SS-SND-11 + SND-14 · P3 SS-SND-02 (clic) · P4 SS-SND-02 (clac) · P5 SND-03 + SND-04 + SND-17 · P6 SND-12 · P7 grito de Héroe + SND-10 · P8 SS-SND-31; el grito al centro · P9 SS-SND-02 (silba) + SND-04 · P10 SND-04 → SND-01 · P11 SND-11 + SND-02 · P12 SS-SND-02 (rasca) + SS-SND-08 (gruñido) + SS-SND-11.
+- **BF** · amb. SS-SND-01 B · P1 SS-SND-11 · P2 SND-04 + SND-12 · P3 SS-SND-11 (gime) · P4 SND-12 · P5 SND-01 · P6 SS-SND-11 (CRAC) + SND-02 · P7 SS-SND-12 + SND-18 + SND-06 · P8 SS-SND-31; el carro al centro · P9 SND-11 + SS-SND-12 + SS-SND-08 (aullido que cae) + SND-06 lejano · P10–P11 solo SS-SND-01 B (H1).
+- **BR** · amb. SS-SND-06 + SS-SND-01 B · P2 SND-14 (moribundo) · P3 SND-12 + SND-17 · P4 SS-SND-22 B (H6) · P5 SS-SND-28 · P6 SND-17 (capa) · P7 tapones de cuero, nada más · P8 SS-SND-13 · P9 SS-SND-01 C + SS-SND-14 B · P10 SND-05 (variante).
+- **BG** · noche: SS-SND-06 pequeña + SS-SND-01 C · P2 SND-09 · P3 SS-SND-25 · P4 SS-SND-24 A · P5 SS-SND-14 A + SND-08 → SND-01 · P6 SS-SND-31; la piedra al centro · P7 SS-SND-24 A · P8 SS-SND-01 C bajo N12 · día: SS-SND-01 C · P9 SS-SND-14 B, SND-14 · P10 SND-17 + grito cortado · P11 SND-04 + SND-12 · P12–P15 SS-SND-01 C.
+- **BH** · amb. SS-SND-01 C · P1–P2 voces (D10, D11) · P3 SND-04 + SND-03 + SND-05 → SND-01 · P4 SND-13 · P5 SND-13 + SS-SND-16 (cortado) · P6 SND-17 (arrastre) · P7 SS-SND-16 + SND-15.
+- **BI** · P1 SS-SND-01 C que se corta · amb. SS-SND-34 (P2–P13) · P2–P3 SND-14 de Héroe, su voz · P5 SND-09 · P6–P7 SND-07 · P9 SND-16 · P10 SND-14 (pesada) · P11 SND-01 · P12 SND-02 + SS-SND-17 · P13 SND-14 (rota) · P14 SS-SND-01 D + SND-14 + SND-17.
+- **BJ** · amb. SS-SND-01 D · P1 SND-14 · P2 SND-05 · P3 SND-14 · P4 SND-09 · P5 SS-SND-28 · P6 SS-SND-18 + SND-08 · P7 SND-08 que se aleja · P8 la cola del eco bajo D4–D5 · **P9–P13 SS-SND-29** (P9 la campana se deshace sin sonido; P12 sin latido; P13 sin SS-SND-31) · P13 D9 → SND-01 · P14 SND-03 + SND-02 + SS-SND-08 (rugido) · P15 SS-SND-19 con SND-15 (gritos), SND-17.
+- **BK** · amb. SS-SND-01 D (P1–P3) → SS-SND-35 (P4–P15) · P2 SS-SND-24 B + SND-14 · P3 SS-SND-27 · P5–P6 SND-14 (que se apaga) · P7 SS-SND-31 + SS-SND-15 · P8 SS-SND-25 + SS-SND-15 · P9 SS-SND-20 → nada · P10 SS-SND-22 C (H2) · P11 SND-09 · P12 SS-SND-21 · P13 SS-SND-21 + SS-SND-26 (tirón) · P14 SND-01 → SND-02 + SS-SND-26 (estallido) · P15 silencio (N23) → SS-SND-22 C (H3).
+- **BZ** · amb. SS-SND-36 · P1–P2 sin voz del Hechizo: las victorias las cuenta N24 · P3 SS-SND-22 D (H4) · P4–P6 música y narrador.
+
+### Mezcla
+- **Pistas separadas** (para doblar sin rehacer el sonido, `produccion/flujo.md`): 1 narrador · 2 diálogos (D1–D11 y voces de fondo) · 3 Hechizo · 4 música · 5 efectos · 6 ambiente.
+- **Volumen final:** -14 LUFS integrado, pico real -1 dBTP, igual para YouTube, TikTok y Shorts. El narrador es la referencia; la música baja sola bajo cualquier voz (10 a 18 dB, según el nivel de la tabla), con entrada de 200 ms y salida de 600 ms [◇].
+- **Golpes:** SND-02 puede llegar a -1 dBTP; es lo más fuerte del video junto al clímax de BK-P12–P13. SND-01 es un corte seco a -60 dB, sin fundido, y todo vuelve en el cuadro del golpe.
+- **Graves:** todo lo grave (SS-SND-31, SS-SND-21, SS-SND-26, SND-02, T3) lleva una capa de 150 a 400 Hz para que se oiga en el altavoz de un móvil.
+- **Espacio:** narrador seco y centrado, siempre. Héroe, seco en la cueva y en el silencio de la campana. El Hechizo cambia según SS-SND-22 (A a D). La campana suena abierta y se va lejos, a los dos lados.
+- **Vertical (TikTok y Shorts):** mezcla propia, más comprimida y que funcione en mono; voz +2 dB; mismos silencios. Si un corte vertical empieza en un golpe, empieza con su SND-02, sin el SND-01 previo. Las líneas de Héroe en el silencio (D4–D9) van subtituladas, porque mucha gente lo ve sin sonido (subtítulos: editor y marketing).
+
+### Faltantes y avisos para otros puestos
+- **Editor:** la sección "Montaje (Editor)" sigue con la numeración vieja de 45 planos. Esta hoja se hizo sobre las duraciones del plano a plano v1; los tiempos de voz se ajustan con la lista de montaje real. Líneas que no caben en sus planos (⚠): D1, N3, N8, N11, N12, N17, N22, H4.
+- **Storyboard (columna Sonido):** sunny-rey-BZ-P1 dice "Voz del Hechizo: las victorias", pero las cuenta N24 y el Hechizo no se pisa con el narrador: queda sin voz del Hechizo. sunny-rey-BC-P3 dice "CHILLIDO": la larva hace chasquidos [✓ cap. 4]; va una ráfaga de chasquidos (SS-SND-09). sunny-rey-BJ-P13 lleva SS-FX-02, pero sin su sonido: el silencio no se rompe. sunny-rey-BG-P8 necesita unos 7 s para N12 sin pasar al día. N14 empieza en sunny-rey-BG-P14.
+- **Guionista:** sunny-rey-BI-P3 ("Héroe confiesa", con "Voz de Héroe") no tiene línea en el Esqueleto. Mientras no la haya, va su voz en murmullo bajo, sin subtítulo, y N16 cuenta la confesión. También quedan por fijar los textos de H0, H2 y H4 (aquí hay una propuesta [◇]).
+- **Investigador:** en qué capítulo aúlla y ruge el Rey (las notas lo dicen sin capítulo).
+- **Productor:** quién pone las voces (actores o motor de voz) y la licencia de la música; anotar en `registro.md`.
+- **Supervisor de calidad:** esta hoja entra en la revisión 3 (el sonido cae en el golpe) cuando haya planos montados.
 
 ## Publicación (Marketing)
 - **Título:** "Un esclavo sin poderes contra un Tirano | Shadow Slave: Sunny vs. el Rey de la Montaña"

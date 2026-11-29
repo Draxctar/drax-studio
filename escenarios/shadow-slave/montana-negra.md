@@ -47,7 +47,14 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Día gris | `#A7AEB5` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el fondo de todos los planos generales de la montaña.
+
+| Momento | Base | Planos |
+|---|---|---|
+| Caps. 2–4 · llegada y ataque | **SS-SND-01 A**, amplio y lejano, con silbidos en las crestas [✓ cap. 2] | sunny-rey-BL-P3 |
+| Caps. 8–9 · días de subida | SS-SND-01 C, ventisca intermitente | sunny-rey-BR-P9 |
+| Cap. 10 · noche del Rey | SS-SND-01 D (calma helada); solo así se oyen los huesos de abajo (SS-SND-24 A) | sunny-rey-BG-P1 a P8 |
+| Caps. 13–14 · campana y templo | **SS-SND-01 D**, casi nada: Héroe es la única fuente de ruido de la montaña [✓ cap. 14]. La campana (SS-SND-18) rebota en ella con SND-08 | sunny-rey-BJ-P1 a P15, sunny-rey-BK-P1 a P3 |
 
 ## 8. No hacer
 - Montaña gris, marrón o redondeada: es negra y dentada [✓ cap. 2].
@@ -71,6 +78,16 @@ a lone jagged black mountain with a sharp crooked peak and three smaller teeth o
 **Variante cap. 10**
 ```
 the same jagged black mountain under a thin crescent moon and faint stars, almost dark, frozen still air
+```
+
+**Variante de día · caps. 8–9 (días de subida)** (BR-P9, BR-P10) [◇]
+```
+the same lone jagged black mountain by day, a sharp crooked main peak with three smaller teeth on the right ridge lost in low clouds, black basalt streaked with ice and snow, flat grey-white daylight with no visible sun, gusts of blowing snow coming and going across the slopes, muted cold colors, tiny figures climbing far below
+```
+
+**Fondo limpio · de día · caps. 8–9**
+```
+the same lone jagged black mountain by day, crooked peak with three smaller teeth on the right ridge, low clouds over the summit, black basalt and snow, flat grey-white daylight with no visible sun, intermittent blowing snow, no people
 ```
 
 ## 10. Referencias

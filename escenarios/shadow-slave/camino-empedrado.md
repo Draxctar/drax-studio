@@ -42,7 +42,13 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Nieve bajo luna | `#B9C6D6` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Cap. 2 · subida | **SS-SND-01 A**: viento muy fuerte y racheado [✓ cap. 2]; entra más por el lado del abismo (izquierda) que por el de la pared [◇] | SS-SND-02 (la cadena larga, constante, al ritmo de los pasos), SND-17 (pasos en la nieve), SS-SND-05 (cascos), SS-SND-03 (látigo), SS-SND-04 (Shifty maldiciendo, de fondo) | sunny-rey-BL-P1 a P6 |
+
+Las runas del Aspecto (sunny-rey-BL-P4) no tienen voz: el viento baja 6 dB mientras se leen [◇].
 
 ## 8. No hacer
 - Pared y abismo cambiados de lado [✓ cap. 2].

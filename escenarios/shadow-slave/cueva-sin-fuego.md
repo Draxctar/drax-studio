@@ -44,7 +44,14 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇
 | Grieta de noche | `#1B2433` |
 
 ## 7. Sonido ambiente
-Lo completa sonido-voz.
+IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
+
+| Momento | Base | Capas | Planos |
+|---|---|---|---|
+| Entrada por la grieta | SS-SND-01 C que se corta de golpe al entrar [✓ datos finales §5: a salvo del viento] | SND-17 (roce de capa contra la roca) | sunny-rey-BI-P1 |
+| Caps. 12–13 · confesión y veneno | **SS-SND-34**: silencio de piedra muy seco; el viento solo se oye fuera, por la grieta. Ni fuego ni brasas [✓ cap. 12] | SND-14 de Héroe (se oye); Sunny casi no se oye [◇, coherente con SUNNY-P03] | sunny-rey-BI-P2 a P5, P8 a P13 |
+| Flashback del veneno | **SND-07** (sordina): la cueva desaparece | Tapones de cuero muy bajos [◇] | sunny-rey-BI-P6, P7 |
+| Salida al sendero | Vuelve SS-SND-01, ya casi quieto (variante D) | SND-14 (respiración rota), SND-17 | sunny-rey-BI-P14 |
 
 ## 8. No hacer
 - Fuego, antorchas o brasas [✓ cap. 12].
