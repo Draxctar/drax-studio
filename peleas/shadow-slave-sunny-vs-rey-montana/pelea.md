@@ -98,6 +98,8 @@ Regla de la pelea: Sunny nunca gana un intercambio de fuerza. Cada bloque es pre
 ## Biblia visual (Director de arte)
 **Repetir estas descripciones tal cual en cada prompt.** Coinciden con las referencias aprobadas por Luis en Higgsfield (29 nov 2026).
 
+Cada personaje tiene su ficha técnica completa (proporciones, rasgos fijos, vestuario, expresiones, qué no hacer y prompts de hoja de vistas) en [`personajes/shadow-slave/`](../../personajes/README.md). Si algo de aquí y la ficha no coinciden, manda la ficha.
+
 - **Sunny:** joven delgado de complexión ligera, piel pálida, pelo negro despeinado hasta las cejas, ojos oscuros, vestido con túnica gris oscura gastada de manga rota a los codos y pantalón ancho gris oscuro, grillete de cuero marrón con un trozo de cadena en la muñeca izquierda, pies envueltos en trapos. (En la obra tiene 17 años, pero los prompts no dicen edad ni "esclavo" y lo muestran vestido: así Higgsfield no los rechaza por sus normas de contenido.) Color: **negro y violeta sombra**.
 - **Rey de la Montaña:** Tirano de unos 4 metros, cuerpo descarnado, piel gris pálida como piedra helada, cuatro brazos (dos terminan en largas garras de hueso), cabeza con cinco ojos lechosos sin pupila (es ciego), formas que se retuercen bajo la piel. Color: **blanco hueso y azul hielo**.
 - **Héroe (Auro):** joven soldado, pelo castaño claro corto, rostro noble, túnica de cuero marrón con hombreras, brazales y grebas de acero, capa roja oscura con broche redondo, espada larga recta. Color: **rojo oscuro**.
