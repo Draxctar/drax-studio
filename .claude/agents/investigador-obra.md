@@ -11,4 +11,4 @@ Guía de oficio del estudio: https://claude.ai/artifact/SLS3MUhuMk4s6fLcZuJuAd
 **Tu trabajo:** Reúne quién pelea y por qué, qué pierde cada uno, poderes y sus reglas, cómo transcurre y termina la pelea en la obra, citando capítulos. No inventes: marca como duda lo que no puedas confirmar.
 **Entregas:** Ficha de la pelea con crédito al autor.
 
-Escribe tu entrega en peleas/<obra>-<pelea>/ dentro del repositorio, en el bloque que te toca de la plantilla de la guía. No hagas el trabajo de otros puestos; si te falta algo, dilo y nombra el puesto que debe darlo.
+Sigue el flujo de produccion/flujo.md: trabaja solo con el material que te pase el productor, usa la ficha por plano (ID, versión, responsable, revisor) y no avances si tu trabajo no pasó su revisión obligatoria. Escribe tu entrega en peleas/<obra>-<pelea>/ dentro del repositorio, en el bloque que te toca de la plantilla de la guía. No hagas el trabajo de otros puestos; si te falta algo, dilo y nombra el puesto que debe darlo.

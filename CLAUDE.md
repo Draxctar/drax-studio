@@ -17,4 +17,6 @@ Cada puesto del estudio es un agente en `.claude/agents/`. Orden de trabajo:
 11. marketing
 12. supervisor-calidad
 
+Revisiones obligatorias (las hace supervisor-calidad, las registra productor): 1) guion y continuidad, después de director-accion; 2) animática, después de director-arte; 3) plano terminado en secuencia, después de sonido-voz. Detalles, ficha por plano y registro en `produccion/flujo.md`.
+
 Cada pelea vive en `peleas/<obra>-<pelea>/` y usa la plantilla de la guía de oficio: https://claude.ai/artifact/SLS3MUhuMk4s6fLcZuJuAd
