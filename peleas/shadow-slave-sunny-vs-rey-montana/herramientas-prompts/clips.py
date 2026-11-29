@@ -2,7 +2,7 @@
 # Los planos de un solo clip reutilizan el prompt de imagen a video de shots.py.
 # Los clips compartidos llevan un prompt propio que pide toda la acción en orden (lo pide el editor en su §3).
 import os, re
-from gen import S, REFD, estado, archivo
+from gen import S, REFD, estado, archivo, SAFE, version
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRES = os.path.join(HERE, '..', 'presupuesto-video.md')
@@ -26,6 +26,10 @@ SHARED = {
  'C50': 'Black ink tentacles with violet edges lash up from the floor and coil around the monster\'s four arms and legs. Then the tentacles pull hard in opposite directions and its silhouette bursts into scattering black ink that drifts and fades, full color throughout, camera shake on the pull. Static low camera otherwise.',
 }
 NOTAS = {}
+# Variantes seguras de video (2026-11-29), para los clips cuyo prompt tiene el mismo riesgo que las imágenes bloqueadas
+SAFE_CLIPS = {
+ 'C03': 'The long many-jointed arm rises slowly above the camp, joints unfolding one by one, the bone claw in silhouette catching the firelight; Sunny looks up; hold half a second at the top. Then Sunny dives sideways yanking the chain, the claw sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the claw never touching anyone in frame, the chain jerks taut, full color throughout. Static camera until a camera shake in the direction of the blow.',
+}
 
 def table():
     rows = []
@@ -71,7 +75,17 @@ def render_clip(c):
         L.append(f'- **Golpe clave** (modelo mejor): `{key[0]}`.')
     if c['id'] in NOTAS:
         L.append('- **Nota:** ' + NOTAS[c['id']])
-    L += ['', '```', prompt(c), '```', '']
+    fs = first[1]
+    safe_txt = SAFE_CLIPS.get(c['id'])
+    if safe_txt is None and len(c['rows']) == 1 and SAFE.get(fs, {}).get('motion'):
+        safe_txt = SAFE[fs]['motion'].replace(' ' + KEEP, '')
+    if fs in SAFE:
+        L.append(f'- **Si la imagen salió con la variante segura** (`sunny-rey-{fs}-{version(fs)}b.png`), úsala como fotograma inicial' + (' con el prompt seguro de debajo.' if safe_txt else ' con el mismo prompt.'))
+    if safe_txt:
+        L += ['', f'**Prompt** · Posible rechazo del filtro (2026-11-29). Se deja como está.', '```', prompt(c), '```', '',
+              f'**Prompt · variante segura {version(fs)}b**', '```', safe_txt + ' ' + KEEP + ' ' + END, '```', '']
+    else:
+        L += ['', '```', prompt(c), '```', '']
     return '\n'.join(L)
 
 C03_CHECK = '''**Qué mirar**, por orden de importancia (la lista del editor para la primera prueba, en `presupuesto-video.md` §0, aplicada a este clip):
@@ -104,7 +118,7 @@ def render():
     for c in CLIPS:
         ideal[c['ideal']] = ideal.get(c['ideal'], 0) + 1
     L = ['# Clips de video · Sunny vs. el Rey de la Montaña', '',
-         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v9 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
+         'Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts, sobre el orden de generación del editor (`presupuesto-video.md`) y los prompts v10 (`prompts.md`). Los planos con FX-01 van en color: el blanco y negro lo pone el editor. Las etiquetas [VIDEO] e [IMAGEN FIJA] de `prompts.md` no cambian.', '',
          '## Prueba de modelo · clip C03 (`BA-P6` + `BA-P7`, el zarpazo)', '',
          'Luis va a probar **Seedance 2.0 Mini, Kling 3.0 Omni y PixVerse V6**, todos con fotograma inicial y prompt. El editor propone hacer primero `BA-P1` (una imagen fija, sirve para ver el aspecto) y repetir este clip, que es un golpe clave, en los dos modelos que mejor salgan. Genera los modelos con **la misma imagen, el mismo prompt y la misma duración**.', '',
          render_clip(c03), C03_CHECK, '---', '',

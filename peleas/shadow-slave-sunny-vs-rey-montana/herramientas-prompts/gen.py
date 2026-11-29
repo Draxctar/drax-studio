@@ -373,6 +373,48 @@ V2 = {
  'BA-P9': {'set_sub': [('a night camp in a clearing', 'a night camp in chaos, trampled snow, the bonfire flaring and scattered, dark blurred figures fleeing in the background, in a clearing')], 'opcional': True},
 }
 V2_ORDEN = ['BA-P1', 'BA-P3', 'BA-P6', 'BA-P7', 'BA-P8', 'BA-P10', 'BA-P9']
+# ---- Variantes seguras (2026-11-29): el generador bloqueó por violencia algunos rehaceres del bloque A.
+# Regla del estudio: el prompt vigente se deja como está, marcado «Posible rechazo del filtro», y debajo va la variante segura (v2b o v1b).
+# Misma escena y misma fidelidad a la novela; violencia fantástica sugerida: el impacto se intuye por el polvo de nieve, el movimiento y la reacción.
+LARVA_SAFE = 'a humanoid larval creature, unsettling but not graphic: a hulking human-shaped silhouette, a crest of bone spikes along the spine, long arms ending in long curved jet-black claws seen as clear dark shapes, ash-grey skin with a faint yellowish tint and no purple or mauve tones, its face a dark shape in shadow with a hint of needle-like teeth in silhouette, '
+LARVA_B = {
+ 'LARVA-F1': LARVA_SAFE + 'wearing a ragged grey tunic, iron shackles on its wrists trailing a long chain, sluggish, head hanging',
+ 'LARVA-F2': LARVA_SAFE + 'wearing ragged clothing, crouched low on all fours, fast and tense',
+}
+NO_STAINS = [(' with dark stains along the tear', ''), (' with dark stains', ''), (', with dried dark rust-brown stains on the collar', '')]
+SAFE = {
+ 'BA-P7': {'action': 'medium shot, eye level, framed from the waist up: Sunny throws himself sideways yanking the chain, a huge bone claw in silhouette sweeping down past the burly man beside him, a burst of snow powder hiding the moment, full color',
+           'action_txt': 'Sunny dives sideways out of the path of a huge descending bone claw in silhouette, the claw never touching anyone in frame, a burst of snow powder and the jerk of the chain showing the force of the blow, campfire backlight',
+           'char_textsub': NO_STAINS,
+           'motion': 'Sunny dives sideways, a long bone claw in silhouette sweeps down in a single frame with a smear and a burst of snow powder fills the space beside him, the chain jerks taut; full color throughout; camera shake in the direction of the blow. Keep character designs identical to the reference image.'},
+ 'BA-P8': {'action': "wide shot, eye level, static: the camp in chaos after the attack, in the foreground Sunny on the ground on his elbows, chained, dragging himself back from the burly man lying motionless, face down, half in shadow, about one and a half meters from him, recognizable by his bald head and broad back, the chain between them slack and tangled in the snow, Sunny's legs hidden in churned snow, the monster far away at the opposite end of the stone platform among fleeing prisoners, the moon behind it",
+           'char_suffix': {'CORPULENTO-F1': 'lying motionless, face down, half in shadow'},
+           'char_textsub': NO_STAINS,
+           'extra': 'The only bald man in the scene is the one lying motionless; every other prisoner has hair. The snow clean, white and trampled.'},
+ 'BA-P10': {'action': 'close-up, eye level: Sunny not frozen, coldly studying something just out of frame in front of him, the monster looming out of focus in the far background',
+            'extra': 'The snow behind him clean, white and trampled. No marks on his face, only soot on his cheek. The monster in the background out of focus but solid, not transparent, clearly the Mountain King: four arms, two long arms with long bone claws in silhouette, five milky eyes, at the far end of the stone platform. No tents in the camp.'},
+ 'BA-P9': {'action': 'medium shot, high angle looking down: a fallen figure in a ragged tunic rising in silhouette against the firelight, becoming a humanoid larval creature, unsettling but not graphic, a crest of bone spikes and long claws as clear dark shapes, always backlit',
+           'action_txt': 'a dark figure in a ragged tunic slowly changing shape in silhouette against a campfire, a crest of bone spikes rising along the spine, becoming a humanoid larval creature, nothing graphic',
+           'char_block': LARVA_B,
+           'motion': 'The dark figure stirs and slowly grows larger in silhouette, a crest of bone spikes rises along the spine, the long claws take shape; static camera, firelight flickering behind it. Keep character designs identical to the reference image.'},
+ 'BC-P1': {'action': 'medium shot, high angle: four more dark figures rising in silhouette against the bonfire, becoming humanoid larval creatures',
+           'action_txt': 'dark figures in ragged clothing slowly changing shape in silhouette against a campfire, crests of bone spikes rising along their spines, becoming humanoid larval creatures, nothing graphic',
+           'char_block': LARVA_B,
+           'motion': 'Four dark shapes stir and rise in silhouette against the fire, bone spikes and claws taking shape; static camera, flickering firelight. Keep character designs identical to the reference image.'},
+ 'BC-P4': {'action': 'medium shot, low angle: Hero bursting into frame and cutting down the leaping larva with one stroke, both in silhouette against the bonfire, the stroke hidden in a flash of black ink, the creature dropping out of frame',
+           'char_block': LARVA_B},
+ 'BR-P1': {'action': 'wide shot, eye level, static: the platform after the attack, still shapes out of focus in deep shadow or under snow, the veteran officer lying motionless in silhouette beside his broken sword'},
+ 'BR-P8': {'action': 'wide shot, eye level: nobody sleeps, Hero sharpening his short sword with a whetstone, Shifty crouched among still shapes in the shadows gathering rings, Scholar staring into the dark, Sunny apart'},
+ 'BG-P15': {'action': 'wide shot, high angle: the three seen from behind peering over the edge, the rocks far below dark and empty',
+            'set_sub': [(' with dark stains on the nearby rocks', '')], 'light': 'grey afternoon'},
+}
+for _sid in ['BB-P1', 'BB-P2', 'BB-P3', 'BB-P4', 'BB-P5', 'BB-P6', 'BC-P2', 'BC-P3', 'BC-P5']:
+    SAFE[_sid] = {'char_block': LARVA_B}
+SAFE['BC-P5']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in black ink')]
+SAFE['BC-P4']['mv_sub'] = [('the hit hidden in black ink', 'the stroke hidden in black ink')]
+for _v in SAFE.values():
+    _v['char_textsub'] = NO_STAINS
+
 def version(sid): return 'v2' if sid in V2 else 'v1'
 def archivo(sid): return f'sunny-rey-{sid}-{version(sid)}.png'
 FX_EDICION = 'FX-01'  # el impact frame en blanco y negro lo pone el editor: la imagen y el video van en color
@@ -383,7 +425,7 @@ def render_shot(sh):
     tagtxt = '[VIDEO]' if tag == 'V' else '[IMAGEN FIJA + movimiento en edición]'
     L = [f'### N.º {n} · `{full}` · {dur} s · {tagtxt}', '']
     v2 = V2.get(sid)
-    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v9 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2 parcial' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
+    L.append(f'- **Ficha:** plano v1 (storyboard) · prompts v10 (artista-prompts) · imagen **{version(sid)}**' + (' (corregida en la revisión 2 parcial' + (', opcional: solo si se regenera' if v2.get('opcional') else '') + ')' if v2 is not None else '') + ' · revisor supervisor-calidad · estado pendiente.')
     if action is not None:
         L.append(f'- **Archivo que entrega Luis:** `{archivo(sid)}` (PNG suelto, a resolución completa, sin rótulos ni recortes).' + (' La v1 en blanco y negro también se entrega suelta (`sunny-rey-BA-P7-v1.png`): el editor la usa como los 2 fotogramas del FX-01.' if sid == 'BA-P7' else ''))
     if refs:
@@ -399,9 +441,7 @@ def render_shot(sh):
         return '\n'.join(L)
     groups = phase_groups(chars)
     img_chars, phase_note, idlist = [], [], []
-    suf = (V2.get(sid) or {}).get('char_suffix', {})
     for who, cs in groups:
-        img_chars.append(CH[cs[0]][1] + (', ' + suf[cs[0]] if cs[0] in suf else ''))
         idlist.append(' → '.join(f'`{CHNAME.get(c, c)}`' for c in cs))
         if len(cs) > 1:
             phase_note.append(f'{cs[0]} → {cs[-1]}')
@@ -409,8 +449,6 @@ def render_shot(sh):
         setk = '+'.join('CAMP_G' if p == 'CAMP_F' else p for p in setk.split('+'))
     st, stc = set_text(setk)
     v2 = V2.get(sid) or {}
-    for a, b in v2.get('set_sub', []):
-        assert a in st, (sid, a); st = st.replace(a, b)
     cite = []
     if idlist: cite.append('fases ' + ', '.join(idlist))
     if mvs: cite.append('golpes/poderes ' + ', '.join(f'`{m}`' for m in mvs))
@@ -431,25 +469,53 @@ def render_shot(sh):
         L.append(f'- **Duración:** {dur} s en montaje. Genera el clip más corto que dé el modelo y recorta a {dur} s.')
     else:
         L.append(f'- **Duración:** {dur} s.')
-    parts = [action[0].upper() + action[1:] + '.']
-    if img_chars: parts.append('Characters: ' + '; '.join(img_chars) + '.')
-    if v2.get('action_txt'):
-        parts.append('Action: ' + v2['action_txt'] + '.')
-    elif mvs:
-        at = '; '.join(MV[m] for m in mvs)
-        for a, b in v2.get('mv_sub', []):
-            assert a in at, (sid, a); at = at.replace(a, b)
-        parts.append('Action: ' + at + '.')
-    if st: parts.append('Set: ' + st + '.')
-    if objs: parts.append('Objects: ' + '; '.join(OB[o][2] for o in objs) + '.')
-    fx_txt = [FX[f][1] for f in fxs if f != FX_EDICION]
-    if fx_txt: parts.append('Effects: ' + '; '.join(fx_txt) + '.')
-    parts.append('Light and color: ' + light + '.')
-    if v2.get('extra'): parts.append(v2['extra'])
-    parts.append(STYLE + ', 16:9')
-    L += ['', '**Imagen**', '```', ' '.join(parts), '```']
+    def compose(ov, st0):
+        act = ov.get('action', action)
+        parts = [act[0].upper() + act[1:] + '.']
+        ch = []
+        for who, cs in groups:
+            t = ov.get('char_block', {}).get(cs[0], CH[cs[0]][1])
+            for a, b in ov.get('char_textsub', []):
+                t = t.replace(a, b)
+            sf = ov.get('char_suffix', {})
+            ch.append(t + (', ' + sf[cs[0]] if cs[0] in sf else ''))
+        if ch: parts.append('Characters: ' + '; '.join(ch) + '.')
+        if ov.get('action_txt'):
+            parts.append('Action: ' + ov['action_txt'] + '.')
+        elif mvs:
+            at = '; '.join(MV[m] for m in mvs)
+            for a, b in ov.get('mv_sub', []):
+                assert a in at, (sid, a); at = at.replace(a, b)
+            parts.append('Action: ' + at + '.')
+        stx = st0
+        if stx:
+            for a, b in ov.get('set_sub', []):
+                assert a in stx, (sid, a); stx = stx.replace(a, b)
+            parts.append('Set: ' + stx + '.')
+        if objs: parts.append('Objects: ' + '; '.join(OB[o][2] for o in objs) + '.')
+        fx_txt = [FX[f][1] for f in fxs if f != FX_EDICION]
+        if fx_txt: parts.append('Effects: ' + '; '.join(fx_txt) + '.')
+        parts.append('Light and color: ' + ov.get('light', light) + '.')
+        if ov.get('extra'): parts.append(ov['extra'])
+        parts.append(STYLE + ', 16:9')
+        return ' '.join(parts)
+    base = dict(V2.get(sid) or {})
+    st_raw = set_text(setk)[0]
+    img = compose(base, st_raw)
+    sv = SAFE.get(sid)
+    if sv:
+        ver = version(sid)
+        L += ['', f'**Imagen** · {ver} · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura {ver}b de debajo.', '```', img, '```']
+        merged = dict(base); merged.update(sv)
+        for k in ('char_textsub',):
+            merged[k] = base.get(k, []) + sv.get(k, [])
+        L += ['', f'**Imagen · variante segura {ver}b** (archivo `sunny-rey-{sid}-{ver}b.png`): la misma escena, con el lenguaje suavizado. Violencia sugerida, nunca explícita.', '```', compose(merged, st_raw), '```']
+    else:
+        L += ['', '**Imagen**', '```', img, '```']
     if tag == 'V':
         L += ['', '**Imagen a video** (solo movimiento y cámara)', '```', motion, '```']
+        if sv and sv.get('motion'):
+            L += ['', f'**Imagen a video · variante segura {version(sid)}b** (con la imagen {version(sid)}b)', '```', sv['motion'], '```']
     else:
         L += ['', '**Movimiento en edición:** ' + motion]
     return '\n'.join(L)
