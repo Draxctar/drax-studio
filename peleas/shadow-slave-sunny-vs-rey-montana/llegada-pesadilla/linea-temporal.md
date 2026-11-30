@@ -510,6 +510,35 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 - **Montaje:** el corte cae en el chasquido (3,0–4,0 s del clip).
 - **Continuidad:** el golpe va de su derecha hacia la izquierda de cuadro, donde está Sunny en C25.
 
+##### Sonido y voz · detalle (sonido-voz)
+- **Ficha:** `sunny-rey-BL-P5` sonido · v1 · responsable **sonido-voz** · revisor **supervisor-calidad** (revisión 3, plano terminado en secuencia) · estado **pendiente**. Es el ejemplo que pidió Luis. Es **provisional** mientras la revisión 2 de esta línea de tiempo siga pendiente: si cambia el tramo montado, se ajustan los tiempos.
+- **Qué dice la novela** [✓ Vol 01 pág. 13]: Sunny «estaba a punto de tomar la cantimplora cuando un látigo crujió en el aire, y de repente Sunny estaba en un mundo de dolor». El veterano «detuvo su caballo unos pasos atrás». **El golpe llega por sorpresa**: no hay aviso ni pausa antes. Después del golpe, Sunny tropieza, tira de la cadena y Shifty maldice; eso pasa en C25.
+- **Corte de montaje:** el chasquido cae en el último cuadro del smear, hacia **3,4 s**. El cuadro manda, no el reloj. El editor corta a C25 dos cuadros después, hacia **3,5 s** (dentro de la ventana de 3,0 a 4,0 s de la tarjeta). El tramo montado va de 0,5 a 3,5 s (3 s). Si el editor mueve el corte, el chasquido se queda pegado al smear y el eco va detrás de él.
+- **Volumen:** en dB respecto a la referencia del narrador (0 dB, -14 LUFS integrado; ver `pelea.md`, «Mezcla»). C24 no lleva narración, pero la referencia se mantiene para que el plano case con los de al lado.
+
+| Seg. del clip | Pista | Qué se oye | ID | Vol. | Respecto al corte (3,5 s) |
+|---|---|---|---|---|---|
+| 0,0–6,0 | 6 · ambiente | Viento de la montaña, racheado; entra más por el lado del abismo [✓ pág. 11, 13: viento y frío; ◇ lado] | SS-SND-01 A | -12 dB; baja a -16 de 2,0 a 3,4 para dejar sitio al silbido | Antes y después: cruza el corte sin salto y sigue igual en C25 |
+| 0,0–6,0 | 6 · ambiente | La cadena larga de la fila, que arrastra al ritmo de los pasos, de fondo | SS-SND-02 (arrastre) | -20 dB | Cruza el corte; en C25 pasa a primer plano (la cadena de Sunny) |
+| 0,0–6,0 | 6 · ambiente | Pasos de la caravana en la nieve pisada, de fondo | SND-17 (pasos) | -22 dB | Cruza el corte |
+| 0,0–1,5 | 5 · efectos | El veterano frena el caballo: los cascos raspan la losa nevada y se paran [✓ pág. 13] | SS-SND-05 · frena | -10 dB | Antes del corte (en el montaje, desde 0,5 s) |
+| 1,5–2,0 | 5 · efectos | Resoplido corto del caballo; la capa de piel roza cuando alza el brazo | SS-SND-05 + SND-17 (capa) | -14 dB / -20 dB | Antes del corte |
+| 2,0–3,0 | 5 · efectos | **Silbido** del látigo, que gira sobre su cabeza y sube de tono [◇] | SND-03 · látigo en vuelo | De -24 a -8 dB, en crescendo | Antes del corte: es la única anticipación del plano |
+| 3,0–3,4 | 5 · efectos | La descarga: barrido rápido de arriba abajo | SND-03 | -6 dB | Antes del corte |
+| **3,4** | 5 · efectos | **Chasquido**: seco, alto, sin cuerpo grave. Lo acompaña la sacudida de cámara [✓ pág. 13: «crujió en el aire»] | SS-SND-03 | **Pico -3 dBFS** (+3 dB sobre la referencia): lo más fuerte del conjunto. SND-02 (-1 dBTP) queda reservado a los FX-01 | Dos cuadros antes del corte: se oye sobre el smear de C24 |
+| 3,45–5,0 | 5 · efectos | **Eco en el abismo**: dos rebotes rápidos y se pierde, abierto hacia el lado del abismo [◇] | SND-08 · corta · abismo | De -14 a -40 dB | **Cruza el corte** (L-cut): la cola suena sobre los primeros 1,5 s de C25, debajo de la reacción de Sunny |
+| 3,5 | — | **CORTE a C25** | — | — | — |
+| 3,5–6,0 | 5 · efectos | El látigo vuelve a la mano y roza la nieve | SS-SND-03 · recogido | -18 dB | Fuera del montaje: va en la pista de efectos por si el editor alarga el plano |
+| 4,0–6,0 | 5 · efectos | El caballo se agita: patea y resopla | SS-SND-05 · se agita | -12 dB | Fuera del montaje (igual) |
+| 0,0–6,0 | 4 · música | **T1 la montaña**, nivel **bajo**: cuerdas graves sostenidas (la tabla de BL, «Música por bloque») | T1 | -18 dB; -3 dB más de 2,0 a 3,4, y vuelve en 600 ms tras el chasquido | El chasquido no lleva acento musical: el golpe lo da el látigo solo. Cruza el corte sin cambiar |
+
+- **Voces y respiración: ninguna.** Ninguna voz cae sobre el latigazo (línea de tiempo general). El veterano no gruñe ni respira al golpear [◇]: el golpe no le cuesta nada. Sunny está fuera de cuadro; su respiración entrecortada (SND-14) va en C25. Las pistas 1, 2 y 3 (narrador, diálogos y Hechizo) quedan vacías en este conjunto.
+- **Silencio dramático: no aplica.** Este golpe no decide un giro (sin FX-01), así que no lleva SND-01. Además, la novela lo cuenta como sorpresa («de repente»), y un silencio delante lo anunciaría. El silbido de 2,0 a 3,0 s y la bajada de viento y música son la única preparación.
+- **Lo que pasa justo después del golpe** [✓ pág. 13] va en el detalle de C25 (sonido-voz), no aquí: el tirón de la cadena de Sunny al tropezar (SS-SND-02, tirón) y la maldición de Shifty (SS-SND-04), hacia 0,3 s de C25, sobre la cola del eco.
+- **Móvil:** el chasquido y el silbido son medios y agudos, y se oyen en el altavoz de un teléfono sin capa extra. No hay graves en este conjunto.
+- **Pistas separadas** (`produccion/flujo.md`, Entrega): 4 · música (T1), 5 · efectos (caballo, látigo, eco), 6 · ambiente (viento, cadenas, pasos). El audio que genere el modelo de video sirve solo de guía: en la mezcla final cada ID sale de su propia pista.
+- **Audio cues for video model:** strong gusting mountain wind; faint iron chains dragging and footsteps crunching in snow in the background; a horse reined to a halt on stone with a short snort; a leather whip whirls overhead with a rising airy whistle, then one loud sharp whip crack at about 3.4 s with a camera shake, followed by a short echo fading into a deep chasm; afterwards the horse stamps restlessly. No music, no speech, no voices.
+
 #### C25 · `sunny-rey-BL-P14` · La espalda abierta · NUEVO
 - **Momento:** el látigo «abrió la parte trasera de la túnica de Sunny e hizo brotar sangre» [✓ pág. 13]. **Duración:** clip 6 s, se montan 3 s. **9:16:** V.
 - **Acción:** Sunny, de espaldas, se encoge; la túnica queda abierta en diagonal; la cantimplora se aleja del cuadro.

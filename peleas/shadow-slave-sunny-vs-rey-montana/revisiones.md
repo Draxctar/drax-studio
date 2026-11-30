@@ -345,3 +345,62 @@ Se cambia solo lo que se indica. Los bloques de personaje (Sunny, corpulento, Re
 | investigador-obra | `detalle-visual.md` §mundo real: «cama médica reforzada» y «silla de plástico», de la pág. 63 a la 64 (no lo he tocado porque no es una entrega de hoy) | `detalle-visual.md` |
 | Luis | La noche del ataque es sin luna (pág. 25), pero REF-12 v2 y los prompts del bloque A llevan luna llena. Hay que decidir si se rehace o se acepta como licencia | `campamento-hoguera.md`, bloque A |
 | productor | Anotar en `registro.md`: «Revisión de fichas de la llegada, 30 nov 2026: aprobadas con cambios; 4 correcciones del supervisor; devoluciones a artista-prompts, director-arte e investigador-obra; decisión de luna para Luis» | — |
+
+---
+
+## Revisión · conjunto de ejemplo C24
+**Fecha:** 30 nov 2026 · **Revisado:** `llegada-pesadilla/conjuntos/C24.md` (`C24-prompts` v1, artista-prompts) y la tarjeta C24 de `llegada-pesadilla/linea-temporal.md` (storyboard, v1), con su detalle de sonido (sonido-voz, v1). Contra: Vol 01 pág. 13–14 (PDF de LatamNovels), las fichas del veterano, látigo, capa y botas, camino empedrado (REF-77) y la hoja REF-35 v1.
+
+### Veredicto: **APROBADO CON CAMBIOS** (se puede enseñar a Luis como ejemplo; antes de pasarlo a la otra IA, quitar las dependencias del punto 6)
+
+### 1. Novela (pág. 13)
+- Cumple: el veterano para el caballo «unos pasos atrás», detrás de Sunny (fuera de cuadro a la izquierda); golpe sin grito ni voz; golpe fuera de cuadro; sin sangre; Sunny no sale; solo lleva caballo, látigo, capa, coraza y espada corta.
+- Hora: la novela solo da «Pararemos para pasar la noche pronto» (de día, antes de acampar); lo encapotado es [◇] de la ficha de escenario. El prompt lo respeta: tarde, gris acero, sin luna, sin sol a la vista.
+- **Corregido:** «Sin siquiera mirar a los esclavos, el soldado mayor atravesó a su joven colega con una mirada desdeñosa». El prompt de video tenía al veterano mirando a Sunny hasta el final (3,4–6,0 s). Ahora, tras el chasquido, sube la vista y mira al otro jinete fuera de cuadro a la izquierda. Queda fuera del tramo montado, pero vale si el editor alarga y prepara C26.
+- Sorpresa: el espectador ve 2,5 s de preparación (0,5–3,0 s), pero el corte seco desde C23 y la ausencia de pausa o silencio mantienen la sorpresa para Sunny. Aceptable tal como lo pide la tarjeta.
+
+### 2. Continuidad C23 → C24 → C25
+- Dirección del golpe: de arriba a la derecha a abajo a la izquierda, sale por la izquierda; casa con el rasgón de C25 (hombro derecho a cintura izquierda, visto de espaldas). Correcto.
+- Geografía: cámara en el lado del abismo, algo cuesta abajo, mirando en diagonal cuesta arriba: pared a la derecha, cielo y abismo a la izquierda, luz desde la izquierda. Coherente con REF-77.
+- Fase de Sunny: fuera de cuadro en C24; `F1a` en C23, `F1b` desde C25. Correcto.
+- Cantimplora: en manos de Héroe, fuera de cuadro en C24; en C25 se retira hacia arriba; en C26 la guarda (pág. 14). Correcto.
+- **Devuelto a storyboard:** C26 dice que el veterano «sale por el borde por el que entró en C24» (la derecha, desde atrás), pero en la novela «pasó junto a ellos» (pág. 14): sigue hacia delante. En C24.md se quitó esa promesa.
+
+### 3. Bloques copiados
+- Veterano, cuerpo y vestuario F1: iguales salvo `old scar` → `pale scar` (justificado por el filtro) y el látigo, que pasa del cinto a la mano (justificado).
+- **Corregido:** el prompt de video describía al veterano con una frase propia, sin pelo ni cara. Ahora lleva la «Descripción completa · fase 1 · a caballo» de la ficha, con `pale scar` y sin `a coiled leather whip on his hip`. Anotado como cambio 3 en la cabecera.
+- Caballo: la ficha solo dice pardo oscuro, silla sencilla y manta oliva; la estrella blanca, las crines negras y el fleco de la manta salen de REF-35 v1 (comprobado en la imagen). Justificado.
+- Látigo: el arranque del fragmento es igual; la cola cambia por la pose, como permite la ficha. Capa y botas: el texto del vestuario del veterano y la frase de la capa de pelo largo cubren el fragmento de la ficha. REF-77: igual, sin `no people` (justificado).
+
+### 4. Filtro de Higgsfield
+- Ni edades, ni `old`, `slave`, `young`, sangre ni gore dentro de los prompts. Golpe fuera de cuadro. 4 imágenes en cada prompt. Hay variante segura para la imagen y para el video.
+- **Corregido:** la variante segura del video mandaba cambiar frases que no existen en 0,0–1,0 ni en 3,4–4,0; solo está `the target out of frame left` (1,0–2,0).
+- Riesgo, sin cambio: `chained captives` y `no wound` pueden hacer saltar el filtro; la variante segura ya quita `captive`.
+
+### 5. Detalle y tiempos
+- Meticuloso de verdad: tramos de 0,4 a 1 s, rider y caballo movimiento a movimiento, ropa, viento, aliento, luz y audio por tramo. Sin cambios de vista ni voces, como piden la tarjeta (cámara fija) y sonido-voz (sin voz).
+- Tiempos: smear 3,0–3,4, chasquido y sacudida a 3,4, se asienta en unos 3 cuadros, corte a 3,5 (dos cuadros después). El silbido de 2,0–3,0 casa. Las pistas de audio y las de video coinciden. Diferencia menor: el frenazo dura 0,0–1,0 en video y 0,0–1,5 en sonido. Aceptable, porque el montaje empieza en 0,5.
+- Riesgo para director-arte: el estilo común dice `hard shadows` y la luz pide `no hard cast shadows`. El modelo puede leerlo como contradicción. Si hay sombras duras en la prueba, el director de arte decide la redacción.
+
+### 6. Autonomía del PDF (pedido del coordinador)
+Estas partes dependen de otros archivos y no se entienden solas:
+- **C24.md:** enlaces a `linea-temporal.md`, a las fichas del veterano, látigo, capa, camino y campamento, y a `biblioteca/efectos.md`, con «§17», «§8», «§9» (cabecera, líneas 6–15). `clips-video.md` y la prueba `BA-P1` (fila del modelo). Códigos de atlas `L08-P01`, `L08-E01`, `L10-O31–O34`, `L12-O28–O32`, `L08-D05`, `L08-D07`, `L13-G44` (fila de atlas). `VETERANO-F1`, `REF-35/58/06/77/47` sin descripción en el texto de algunos pasos. «FX-10» en la variante segura. Referencias a C23, C25 y C26 en la continuidad.
+- **Dentro de los prompts:** ya no hay ninguna. Se quitaron `VETERANO-F1`, «REF-77 block» y los seis códigos del atlas que iban en el texto en inglés (la pose ya estaba descrita con palabras).
+- **Tarjeta C24:** enlace a la ficha del veterano y, en la cabecera de la escena, a `camino-empedrado` «§5». En el detalle de sonido: `pelea.md` «Mezcla», `produccion/flujo.md` «Entrega», «la tabla de BL, Música por bloque», y los IDs de sonido (SS-SND-01 a 05, SND-03, -08, -14, -17, T1), que no se explican.
+→ artista-prompts y storyboard: versión para el PDF con las REF descritas en una línea, sin rutas, sin §, sin `.md` y sin códigos de atlas. Los IDs de sonido, con su descripción al lado.
+
+### Correcciones hechas por el supervisor (sin commit)
+1. Prompt de video: la descripción del veterano se sustituye por el bloque de la ficha («a caballo»), con `pale scar` y sin el látigo enrollado. Se añade como cambio 3 a la cabecera.
+2. Prompt de video, 3,4–6,0 s: tras el chasquido, mira al otro jinete y no vuelve a mirar abajo (pág. 13).
+3. Variante segura del video: corregidas las frases que hay que cambiar.
+4. Se quitan `VETERANO-F1`, «REF-77 block» y los códigos del atlas de los prompts en inglés.
+5. Continuidad de salida: se quita «en C26 sale por ese mismo borde» y se citan las págs. 13 y 14.
+
+### Devoluciones
+| Puesto | Qué | ID |
+|---|---|---|
+| storyboard | C26: el veterano «pasó junto a ellos» (pág. 14); revisar «sale por el borde por el que entró en C24». Tarjeta C24 sin dependencias externas para el PDF (punto 6) | `sunny-rey-BL-P15`, `sunny-rey-BL-P5` |
+| artista-prompts | Versión para el PDF de C24.md sin rutas, §, `.md` ni códigos de atlas (punto 6); subir a v2 | `C24-prompts` |
+| sonido-voz | IDs de sonido, con su descripción, en la versión para el PDF (punto 6) | `sunny-rey-BL-P5` sonido |
+| director-arte | `hard shadows` del estilo común frente a `no hard cast shadows` en la luz encapotada | estilo común |
+| productor | Anotar en `registro.md`: «Revisión · conjunto de ejemplo C24, 30 nov 2026: aprobado con cambios; 5 correcciones del supervisor; devoluciones a storyboard, artista-prompts, sonido-voz y director-arte» | — |
