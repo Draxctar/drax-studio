@@ -23,7 +23,7 @@
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
 1. **Referencia 1 · Los grilletes y la cadena, hoja de objeto**: los grilletes de hierro con cerradura de caja remachada, la cadena corta entre las muñecas y la cadena larga de eslabones ovalados. La IA debe copiar el hierro, la cerradura y los eslabones. [img:REF-17]
-2. **Referencia 2 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-77]
+2. **Referencia 2 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Aprobada; se adjunta la versión retocada (sin el disco pálido del cielo).** [img:REF-77 v2]
 ## Guía de pose del atlas (no se adjunta)
 - **L03-D02**: la textura de la nieve pisada. Solo el material. [pose:L03-D02]
 - **L12-O06**: las losas grandes con nieve entre las juntas. [pose:L12-O06]

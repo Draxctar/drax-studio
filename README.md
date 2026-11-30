@@ -16,6 +16,7 @@ biblioteca/                    diseños reutilizables, uno por archivo, con sus 
   escenarios/<obra>/           fichas de escenario + referencias/
   objetos/<obra>/              fichas de objeto + referencias/
   efectos.md                   FX-01…
+  referencias-efectos/<obra>/  REF de las hojas de efecto (ej. ref-78-runas-hechizo-v1.png)
   sonidos.md                   sonidos por ID
 peleas/<obra>-<pelea>/
   00-produccion/               tablero.md (estado de cada toma), registro.md, revisiones.md,
@@ -28,7 +29,7 @@ peleas/<obra>-<pelea>/
 
 ## Nombres de archivo
 
-- **REF de la biblioteca:** `ref-<nn>-<slug>-v<versión>.png`, en la carpeta `referencias/` de su tipo. Ejemplo: `ref-12-campamento-hoguera-v2.png`.
+- **REF de la biblioteca:** `ref-<nn>-<slug>-v<versión>.png`, en la carpeta `referencias/` de su tipo; las de efectos, en `biblioteca/referencias-efectos/<obra>/`. Ejemplo: `ref-12-campamento-hoguera-v2.png`.
 - **Fotograma de un plano:** `<pelea>-<ID>-v<versión>.png`, en `fotogramas/` de su escena. Ejemplo: `sunny-rey-BA-P4-v1.png`.
 - **Poses del atlas:** el código de la lámina, `L08-P01`, en `atlas/` de su escena.
 - **PDF de un conjunto:** `C<nn>.pdf`, en `conjuntos/` de su escena; solo la versión vigente. Las anteriores quedan en el historial del repositorio.

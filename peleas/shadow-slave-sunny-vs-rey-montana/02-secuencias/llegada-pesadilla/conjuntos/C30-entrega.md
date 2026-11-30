@@ -22,7 +22,7 @@
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
-1. **Referencia 1 · El campamento sin luna, fondo limpio**: el claro bajo la roca saliente con carámbanos, la gran hoguera, la franja de nieve libre hasta la pared, el carro de lado con la trasera al abismo y las matas de bayas donde acaba el empedrado, de noche sin luna. La IA debe copiar la planta del claro y la luz de hoguera. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-12 v3]
+1. **Referencia 1 · El campamento sin luna, fondo limpio**: el claro bajo la roca saliente con carámbanos, la gran hoguera, la franja de nieve libre hasta la pared, el carro de lado con la trasera al abismo y las matas de bayas donde acaba el empedrado, de noche sin luna. La IA debe copiar la planta del claro y la luz de hoguera. **Aprobada** (revisión del 30 nov 2026). [img:REF-12 v3]
 2. **Referencia 2 · Las bayas, hoja de objeto**: matas bajas de ramas negras retorcidas, casi sin hojas, con racimos de bayas del tamaño de un guisante, rojo brillante y con escarcha. La IA debe copiar la forma y el color. [img:REF-60]
 3. **Referencia 3 · El escurridizo, hoja de vistas**: el hombre flaco y encorvado de cara huesuda, nariz torcida, ojos pequeños castaño claro, pelo castaño ratón mal rapado y una cicatriz en la ceja izquierda, con túnica sin mangas pardo barro. La IA debe copiar la cara y la ropa. [img:REF-25]
 4. **Referencia 4 · El protagonista encadenado, con la espalda abierta (hoja de vistas)**: el joven flaco y pálido con la túnica gris ceniza ya abierta en diagonal por detrás. La IA debe copiar la cara, el pelo negro, la ropa y el rasgón de la espalda. [img:REF-03]

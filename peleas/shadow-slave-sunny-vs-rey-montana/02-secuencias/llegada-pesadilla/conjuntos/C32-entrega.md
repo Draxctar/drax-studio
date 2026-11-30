@@ -22,8 +22,8 @@
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
-1. **Referencia 1 · Los huesos en el camino (el sueño)**: cómo son los huesos: grises, limpios, viejos, esparcidos y medio hundidos, nunca amontonados y sin cráneos de frente. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-76]
-2. **Referencia 2 · El campamento sin luna, fondo limpio**: el claro bajo la roca saliente con carámbanos, la gran hoguera, la franja de nieve libre hasta la pared, el carro de lado con la trasera al abismo y las matas de bayas donde acaba el empedrado, de noche sin luna. La IA debe copiar la planta del claro y la luz de hoguera. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-12 v3]
+1. **Referencia 1 · Los huesos en el camino (el sueño)**: cómo son los huesos: grises, limpios, viejos, esparcidos y medio hundidos, nunca amontonados y sin cráneos de frente. **Aprobada** (revisión del 30 nov 2026). [img:REF-76]
+2. **Referencia 2 · El campamento sin luna, fondo limpio**: el claro bajo la roca saliente con carámbanos, la gran hoguera, la franja de nieve libre hasta la pared, el carro de lado con la trasera al abismo y las matas de bayas donde acaba el empedrado, de noche sin luna. La IA debe copiar la planta del claro y la luz de hoguera. **Aprobada** (revisión del 30 nov 2026). [img:REF-12 v3]
 
 Si entró el sueño, adjunta también el **fotograma final aprobado de los huesos del sueño**, para que sean los mismos huesos. Son tres imágenes.
 ## Guía de pose del atlas (no se adjunta)

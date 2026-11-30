@@ -24,7 +24,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 
 1. **Referencia 1 · El camino de noche, fondo limpio**: solo por el encuadre, las losas y la geografía (pared a la derecha, abismo a la izquierda, sin pretil). Su luz de luna **no vale**: adjúntalo recortado sin el cielo si la luna se cuela. [img:REF-45]
 2. **Referencia 2 · La montaña negra de día gris**: solo por la luz: cielo blanco grisáceo plano, sin sol directo, sin sombras duras. [img:REF-47]
-3. **Referencia 3 · Los huesos en el camino**: las losas al descubierto con huesos grises, limpios y viejos, esparcidos y medio hundidos entre ellas, nunca amontonados y sin cráneos de frente. **Solo para el fotograma final**: en el inicial no se adjunta. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-76]
+3. **Referencia 3 · Los huesos en el camino**: las losas al descubierto con huesos grises, limpios y viejos, esparcidos y medio hundidos entre ellas, nunca amontonados y sin cráneos de frente. **Solo para el fotograma final**: en el inicial no se adjunta. **Aprobada** (revisión del 30 nov 2026). [img:REF-76]
 
 Además, adjunta como primera imagen el **fotograma inicial aprobado del camino bajo la luna**, para que el encuadre sea idéntico (así son cuatro). En el fotograma final, adjunta también el fotograma inicial aprobado de este conjunto.
 ## Guía de pose del atlas (no se adjunta)

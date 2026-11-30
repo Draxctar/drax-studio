@@ -24,7 +24,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Zona | Distribución | Cámaras [◇ recomendado] |
 |---|---|---|
 | A · Parque | Parque pequeño de cemento y un árbol enfermo sin hojas; el banco oxidado, con el contenedor a su izquierda, mira a la fachada de la comisaría al otro lado de una calle; barreras de hormigón con franjas amarillas delante de la entrada; torres de cristal detrás [✓ banco, parque, comisaría, contenedor, calle; resto ◇, REF-43] | C1 · tres cuartos desde detrás del banco hacia la comisaría (REF-43) · C2 · contraplano: Sunny sentado, la acera y los oficinistas que pasan (por generar si hace falta) |
-| B · Vestíbulo | Entrada por puertas blindadas; mostrador de acero gris frente a la puerta, con la terminal y el botón de alarma; detrás, el oficial; paredes forradas de placas de blindaje; en el techo, trampillas mal disimuladas de torretas; un banco atornillado a la pared lateral; suelo de baldosa gris rayada [✓ placas, torretas, terminal y botón; resto ◇ recomendado] | C1 · desde la puerta hacia el mostrador · C2 · contraplano del oficial desde el lado de Sunny |
+| B · Vestíbulo | Entrada por puertas blindadas; mostrador de acero gris frente a la puerta, con la terminal y el botón de alarma (el botón en el extremo derecho del mostrador, a la **derecha de cuadro** en C1 y C2; la terminal y el vaso a su izquierda, como en REF-75); detrás, el oficial; paredes forradas de placas de blindaje; en el techo, trampillas mal disimuladas de torretas; un banco atornillado a la pared lateral; suelo de baldosa gris rayada [✓ placas, torretas, terminal y botón; resto ◇ recomendado] | C1 · desde la puerta hacia el mostrador · C2 · contraplano del oficial desde el lado de Sunny |
 | C · Sala blindada | Sótano cuadrado y bajo, de techo blindado; la silla en el centro bajo una luz cenital; la puerta de bóveda redonda en la pared del fondo, a la derecha de cuadro en C1 (como en REF-44); la silla de plástico blanca junto a la silla grande; policías con rifles en las paredes laterales, en penumbra [✓ sótano, muros, puerta, techo, silla de plástico; disposición ◇, REF-44] | C1 · tres cuartos de la silla con la puerta al fondo (REF-44) · C2 · cenital sobre Sunny atado (para el fundido) · C3 · desde la silla hacia la puerta que se abre |
 
 ## 4. Elementos fijos
@@ -37,7 +37,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Fachada de la comisaría | Bloque de hormigón gris fortificado, cámaras en las esquinas, alambre de espino, barreras de hormigón | [◇, REF-43] |
 | Placas de blindaje | Paneles rectangulares de acero mate atornillados, del suelo al techo | [✓ Vol 01 pág. 6; forma ◇] |
 | Torretas | Trampillas en el techo con cañones asomando, «mal escondidas» | [✓ Vol 01 pág. 6] |
-| Mostrador | Acero gris, alto, con una terminal de pantalla y un botón de alarma grande y rojo a la derecha del oficial | Terminal y botón [✓ Vol 01 pág. 7]; forma y color [◇ recomendado] |
+| Mostrador | Acero gris, alto, con una terminal de pantalla y un botón de alarma grande y rojo en el **extremo derecho del mostrador visto desde la puerta: a la derecha de cuadro** en C1 y C2 (REF-75). El oficial lo tiene a su izquierda y lo pulsa con la mano izquierda. Solo un contraplano desde detrás del oficial lo pondría a la izquierda de cuadro, y no hay ninguno previsto | Terminal y botón [✓ Vol 01 pág. 7]; forma, color y lado [◇ recomendado; lado fijado por REF-75] |
 | Banco del vestíbulo | Banco de acero atornillado a la pared | [◇ recomendado] |
 | Suelo del vestíbulo | Baldosa gris rayada, gastada en el paso de la puerta al mostrador | [◇ recomendado] |
 | Taza de café del oficial | Taza de plástico con café sintético, junto a la terminal | [◇ recomendado]: contrasta con el café auténtico de Sunny [✓ Vol 01 pág. 6] |
@@ -46,6 +46,8 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Puerta de bóveda | Redonda, de acero, unos 2,2 m de diámetro, con volante de cierre en el centro, pernos radiales y dos bisagras enormes; el acero gris oscuro, gastado y más brillante alrededor del volante | Puerta de cámara acorazada imponente [✓ Vol 01 pág. 7]; se abre para que entre el policía [✓ Vol 01 pág. 8]; forma [◇, REF-44]; medida y desgaste [◇ recomendado] |
 | Panel de control | Caja de acero en la pared, con pantalla pequeña y botones, junto a la puerta | [◇, REF-44] |
 | Techo y suelo de la sala | Techo blindado con vigas; suelo de acero con rejillas de ventilación | Techo blindado [✓ Vol 01 pág. 63]; rejillas [◇, REF-44] |
+
+**Corrección del 30 nov 2026 (director de arte):** la ficha ponía el botón «a la derecha del oficial», y con el oficial mirando a cámara eso es la izquierda de cuadro. REF-75 (aprobada) y el Prompt A de C02 lo tienen a la derecha de cuadro. Queda un solo lado, el de la imagen aprobada: **derecha de cuadro** desde la puerta y desde el lado de Sunny, que es la izquierda del oficial. A partir de ahora, los lados del vestíbulo se dan siempre por el cuadro, no por el personaje. Los bloques de §9 no nombran el lado y no cambian. Afecta al bloque de objetos y al gesto de la alarma de [oficial-vestibulo](../../personajes/shadow-slave/oficial-vestibulo.md) (§10 y §17).
 
 Personajes: [Sunny fase 0](../../personajes/shadow-slave/sunny.md) (`SUNNY-F0`), [oficial del vestíbulo](../../personajes/shadow-slave/oficial-vestibulo.md) (`OFICIAL-F1`), [policías de la sala blindada](../../personajes/shadow-slave/policias-sala-blindada.md) (`POLICIAS-F1`), [policía viejo](../../personajes/shadow-slave/policia-viejo.md) (`POLICIA-F1`).
 
@@ -155,7 +157,7 @@ a small empty concrete park in a futuristic city, a rusty peeling green metal be
 an empty police station lobby in a futuristic city, walls lined with matte steel armor plates bolted from floor to ceiling, badly hidden turret hatches in the ceiling, a tall grey steel front desk facing the armored entrance doors with a screen terminal and a large red alarm button, a plastic cup of coffee by the terminal, a steel bench bolted to the side wall, scratched grey tile floor worn along the path from the door to the desk, an unlit red beacon on the ceiling, flat white fluorescent light with no shadows, no readable text, no people
 ```
 v anterior (superada): ~~`an empty police station lobby with walls lined with matte steel armor plates and badly hidden turret hatches in the ceiling, a front desk, flat white fluorescent light, no people`~~
-- **Adjuntar:** ninguna (no hay REF del vestíbulo). Cámara C1 de §3: desde la puerta hacia el mostrador.
+- **Adjuntar:** REF-75 (`ref-75-mundo-real-sunny-vestibulo-v1.png`, aprobada en la R2a del 30 nov 2026) como referencia del vestíbulo: puertas, placas, mostrador, terminal, botón de alarma a la derecha de cuadro, banco y suelo. Cámara C1 de §3: desde la puerta hacia el mostrador. *Antes: «ninguna (no hay REF del vestíbulo)».*
 
 **Fondo limpio · C · sala blindada** (sin personajes) · zona C v2 (para regenerar REF-44 solo si un plano ve la silla de cerca; REF-44 sigue aprobada con nota)
 ```

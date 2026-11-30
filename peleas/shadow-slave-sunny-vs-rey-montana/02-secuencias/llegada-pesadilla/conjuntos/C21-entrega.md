@@ -22,7 +22,7 @@
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
-1. **Referencia 1 · El protagonista encadenado, túnica entera (hoja de vistas)**: el joven flaco y pálido en cuatro vistas, con la túnica de lana basta gris ceniza **entera por detrás**, sin rasgón ni manchas, las mangas rotas sobre el codo, el pantalón gris oscuro, los pies envueltos en trapos, los grilletes de hierro y la cadena. La IA debe copiar la cara, el pelo negro y la ropa pieza por pieza. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-72]
+1. **Referencia 1 · El protagonista encadenado, túnica entera (hoja de vistas)**: el joven flaco y pálido en cuatro vistas, con la túnica de lana basta gris ceniza **entera por detrás**, sin rasgón ni manchas, las mangas rotas sobre el codo, el pantalón gris oscuro, los pies envueltos en trapos, los grilletes de hierro y la cadena. La IA debe copiar la cara, el pelo negro y la ropa pieza por pieza. **Aprobada** (revisión del 30 nov 2026). [img:REF-72]
 2. **Referencia 2 · El escurridizo, hoja de vistas**: el hombre flaco y encorvado de cara huesuda, nariz torcida, ojos pequeños castaño claro, pelo castaño ratón mal rapado y una cicatriz en la ceja izquierda, con túnica sin mangas pardo barro. La IA debe copiar la cara y la ropa. [img:REF-25]
 3. **Referencia 3 · Expresiones del escurridizo**: la cara del escurridizo en varios gestos. La IA debe copiar el gesto de los ojos muy abiertos y la boca a punto de gritar. [img:REF-64]
 

@@ -22,10 +22,10 @@
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
-1. **Referencia 1 · El protagonista encadenado, túnica entera (hoja de vistas)**: el joven flaco y pálido en cuatro vistas, con la túnica de lana basta gris ceniza **entera por detrás**, sin rasgón ni manchas, las mangas rotas sobre el codo, el pantalón gris oscuro, los pies envueltos en trapos, los grilletes de hierro y la cadena. La IA debe copiar la cara, el pelo negro y la ropa pieza por pieza. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-72]
+1. **Referencia 1 · El protagonista encadenado, túnica entera (hoja de vistas)**: el joven flaco y pálido en cuatro vistas, con la túnica de lana basta gris ceniza **entera por detrás**, sin rasgón ni manchas, las mangas rotas sobre el codo, el pantalón gris oscuro, los pies envueltos en trapos, los grilletes de hierro y la cadena. La IA debe copiar la cara, el pelo negro y la ropa pieza por pieza. **Aprobada** (revisión del 30 nov 2026). [img:REF-72]
 2. **Referencia 2 · El hombre corpulento, hoja de vistas**: el hombre enorme y calvo, de cuello de toro, con la túnica gris oscuro sin mangas rasgada en diagonal por detrás. La IA debe copiar el cuerpo, la cabeza y la ropa. [img:REF-36]
 3. **Referencia 3 · El escurridizo, hoja de vistas**: el hombre flaco y encorvado de cara huesuda, nariz torcida, ojos pequeños castaño claro, pelo castaño ratón mal rapado y una cicatriz en la ceja izquierda, con túnica sin mangas pardo barro. La IA debe copiar la cara y la ropa. [img:REF-25]
-4. **Referencia 4 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-77]
+4. **Referencia 4 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Aprobada; se adjunta la versión retocada (sin el disco pálido del cielo).** [img:REF-77 v2]
 
 Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 ## Guía de pose del atlas (no se adjunta)

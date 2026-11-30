@@ -22,7 +22,7 @@
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
-1. **Referencia 1 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-77]
+1. **Referencia 1 · El camino de tarde encapotada, fondo limpio**: el camino vacío de losas grandes, cuesta arriba, con la pared negra a la derecha, el abismo sin pretil a la izquierda y el cielo gris acero de tarde. La IA debe copiar el suelo, el borde y la luz. **Aprobada; se adjunta la versión retocada (sin el disco pálido del cielo).** [img:REF-77 v2]
 2. **Referencia 2 · Los prisioneros de la caravana, hoja de grupo**: hombres y mujeres demacrados, con ropa gris y parda raída, algunos con mantas, los pies envueltos en trapos y los grilletes unidos a la cadena larga. La IA debe copiar la ropa y la gama de colores. [img:REF-38]
 3. **Referencia 3 · Los soldados imperiales, hoja de grupo**: soldados curtidos con corazas de cuero endurecido, faldar de tiras de cuero, túnica verde oliva apagado, algunos con capucha de lana parda, lanzas de punta de hoja y espada corta. La IA debe copiar el uniforme de cuero y el oliva. [img:REF-37]
 ## Guía de pose del atlas (no se adjunta)

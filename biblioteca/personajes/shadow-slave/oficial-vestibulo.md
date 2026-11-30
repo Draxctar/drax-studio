@@ -55,7 +55,7 @@ El mismo uniforme que el [policía viejo](policia-viejo.md) (REF-39), pero mal l
 ## 7. Objetos y armas que lleva
 | Objeto | Ficha |
 |---|---|
-| Mostrador, terminal y botón de alarma | [mundo-real-sunny](../../escenarios/shadow-slave/mundo-real-sunny.md), zona B [✓ Vol 01 pág. 7] |
+| Mostrador, terminal y botón de alarma | [mundo-real-sunny](../../escenarios/shadow-slave/mundo-real-sunny.md), zona B [✓ Vol 01 pág. 7]. El botón está en el extremo derecho del mostrador, a la **derecha de cuadro** visto desde la puerta o desde Sunny (REF-75): a la izquierda del oficial |
 
 ## 8. Color
 Color propio: **el azul noche de la policía, apagado y arrugado** [◇ recomendado]. Comparte el uniforme con los demás policías; lo distinguen el desorden y la piel sin color.
@@ -82,7 +82,7 @@ Color propio: **el azul noche de la policía, apagado y arrugado** [◇ recomend
 
 ## 10. Silueta y lenguaje corporal
 - Hundido en la silla tras el mostrador, un codo apoyado, sin levantarse para hablar con Sunny [◇ recomendado].
-- Al oír «hace una semana» se incorpora de golpe, echa la silla atrás y golpea el botón con la palma [◇ recomendado; pulsa el botón con prisa ✓ Vol 01 pág. 7].
+- Al oír «hace una semana» se incorpora de golpe, echa la silla atrás y golpea el botón con la palma de la **mano izquierda**, la del lado del botón (derecha de cuadro) [◇ recomendado; pulsa el botón con prisa ✓ Vol 01 pág. 7]. Antes, si la mano ronda el botón, es también la izquierda.
 
 ## 11. Estilo de pelea
 No pelea. Solo aparece en el vestíbulo, en el gancho del cap. 1.
@@ -123,8 +123,12 @@ fully clothed in a wrinkled dark navy futuristic tactical police jacket worn com
 ```
 
 **Objetos** · `OFICIAL-F1` v1 (son del escenario, zona B; solo en planos del vestíbulo)
+
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** este bloque dice `on his right`, y el botón va a la **derecha de cuadro**, que es la izquierda del oficial (REF-75; `mundo-real-sunny` §4). Hay que quitar `on his right` y dar el lado por el cuadro, por ejemplo `a large red alarm button at the right end of the desk, on the right side of the frame`. El fragmento «Da la alarma» no nombra mano ni lado; si se quiere fijar, la mano es la izquierda (§10).
+> **Hecho (artista-prompts, 30 nov 2026):** v2 con el lado dado por el cuadro. v anterior (superada, v1): ~~`… a large red alarm button on his right, …`~~.
+
 ```
-a tall grey steel front desk with a screen terminal and a large red alarm button on his right, a plastic cup of synthetic coffee next to the terminal, no readable text on the screen or the cup
+a tall grey steel front desk with a screen terminal and a large red alarm button at the right end of the desk, on the right side of the frame, a plastic cup of synthetic coffee next to the terminal, no readable text on the screen or the cup
 ```
 
 **Descripción completa · fase 1** (la que se pega en los planos) · `OFICIAL-F1` v1
