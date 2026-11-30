@@ -112,6 +112,7 @@ Color propio de Héroe: **verde oliva imperial y cuero** [◇ decisión de Luis 
 | Amable | Media sonrisa serena: le ofrece agua a Sunny y lo llama "niño" (cap. 2). |
 | Concentración | Ceño recto, labios cerrados: combate contra larvas y el Rey (caps. 5–7). |
 | Desafío | Boca abierta gritando, ojos fijos: lanza el tizón (cap. 6). |
+| Pensativo | Cabeza algo baja, mano en el mentón, mirada perdida en la montaña: al acampar, «observando la montaña con una expresión complicada» [✓ Vol 01 pág. 16; gesto ◇ recomendado, del atlas L05-E05]. |
 | Calma estoica | Cara quieta, ojos bajos: afilando la espada junto al fuego (cap. 8). |
 | Frialdad | Cara sin emoción, mirada fija: rompe las piernas a Scholar; confiesa en la cueva (caps. 12–13). |
 | Envenenado | Sudor, mandíbula apretada, ojos fríos todavía: tras el veneno (cap. 13). |
@@ -412,3 +413,7 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v3 | Hoja de vistas fase 2 (REF-08): [`ref-08-heroe-f2-v3.png`](referencias/ref-08-heroe-f2-v3.png) | 2026-11-29 | **Aprobada, vigente**: tres arañazos paralelos en el peto, manga izquierda rota, hollín en la mejilla derecha, sin lanza ni capa [✓ cap. 7; detalles ◇] |
 | v3 | Hoja de vistas fase 3 (REF-09): [`ref-09-heroe-f3-v3.png`](referencias/ref-09-heroe-f3-v3.png) | 2026-11-29 | **Aprobada con nota, vigente**: piel gris, ojeras, sudor y de pie [✓ cap. 13; signos ◇]; la mancha del cuello sale rojiza: en color, bajarla a oscura (el rojo saturado es solo del Bloodbane) |
 | v3 | REF-07 y REF-21 de la tanda v3 | 2026-11-29 | Iguales a las v1 (no se regeneraron): **siguen vigentes las v1** |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L05](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L05-heroe.jpg): **L05-P05** (de pie con la lanza vertical), caps. 2–3 [✓ Vol 01 pág. 13]; **L05-E05** (cabeza baja, mano en el mentón), «observando la montaña con una expresión complicada» al acampar [✓ Vol 01 pág. 16]; **L05-P01** (postura baja con el arma), guardia, ya con la espada corta.
+- No sirve: capa granate, pelo rubio, ojos claros, guantes, coraza con hombreras y laurel, espada larga, arañazo en la mejilla y la lanza como arma de combate (manda REF-07, con el oliva).

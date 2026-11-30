@@ -95,6 +95,10 @@
 | REF-76 | Fondo C3 del sueño: huesos en el camino | `sueno-entrada.md` | Solo si el guion mete el sueño |
 | REF-77 | Fondo limpio del camino de tarde encapotada | `camino-empedrado.md` | Ya: sunny-rey-BL-P1 a BL-P6 |
 
+## Material externo: atlas de poses de Luis (30 nov 2026)
+
+Luis subió un atlas de 13 láminas (L01–L13). Revisión completa, lámina por lámina, en [`atlas-revision.md`](atlas-revision.md); las láminas, en [`atlas/`](atlas/). Vale **solo como referencia de pose, gesto o encuadre**: su ropa, su color y su estilo chocan con la novela y con las REF aprobadas (botas en los prisioneros, sin oliva, carromato jaula, «Sistema» azul, Rey como larva gigante). Se añadió la referencia de pose en la sección de referencias de 13 fichas; no cambia nada aprobado ni ningún bloque de prompt. Se añadieron, como [◇ recomendado], la expresión «Pensativo» de Héroe (pág. 16) y el gesto de frío de Sunny en `SUNNY-F1a` (pág. 11); falta su fragmento de prompt (artista-prompts).
+
 ## Pendiente de otros puestos
 
 1. **artista-prompts:** escribir la sección 17 de `oficial-vestibulo.md` y `policias-sala-blindada.md`, la §9 de `sueno-entrada.md`, los fragmentos de SS-FX-10 a SS-FX-13 y los bloques de REF-72 a REF-77. Corregir los bloques que dicen noche y luna para la marcha (`camino-empedrado.md`, `montana-negra.md`), la luz roja de «Establishing · C» en `mundo-real-sunny.md`, y «an old police officer» y «a holstered sidearm» en `policia-viejo.md` (edad en el prompt; la REF no lleva pistola). **Hecho el 30 nov 2026** (commit de artista-prompts); quedan las devoluciones de la revisión del supervisor ([`revisiones.md`](../revisiones.md), «Revisión · fichas de la llegada (30 nov 2026)»).

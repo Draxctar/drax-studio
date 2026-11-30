@@ -172,3 +172,7 @@ character turnaround sheet, single character only, [descripción completa fase 1
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de vistas fase 1, a caballo (REF-35): [`ref-35-veterano-latigo-v1.png`](referencias/ref-35-veterano-latigo-v1.png) | 2026-11-29 | Aprobada. Su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29] |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L08](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L08-veterano.jpg): **L08-P01** (látigo alzado sobre la cabeza), el latigazo [✓ Vol 01 pág. 13], **siempre a caballo** como en REF-35; **L08-P04** (látigo recogido), el restallido al pasar de largo [✓ Vol 01 pág. 14]; **L08-P03** (brazo que señala) y **L08-E02** (boca muy abierta), «¡Cierra la boca!» [✓ Vol 01 pág. 14]; **L08-E01** y **L08-E06**, furioso [✓ Vol 01 pág. 13].
+- No sirve: poses a pie, capa de tela con cuello de piel (manda REF-06), pelo largo, falta de oliva y de la placa de oficial, espuelas.

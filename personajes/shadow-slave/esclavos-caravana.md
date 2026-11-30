@@ -127,3 +127,7 @@ character lineup sheet, five different background figures side by side, [descrip
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de grupo (REF-38): [`ref-38-esclavos-caravana-v1.png`](referencias/ref-38-esclavos-caravana-v1.png) | 2026-11-29 | Aprobada |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L11](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L11-caravana.jpg): **L11-P01 a P10** (marcha encorvada, tropiezos y caídas de rodillas), «más y más esclavos tropezando y cayendo» [✓ Vol 01 pág. 15]; **L11-E01 a E05**, variedad de caras para el fondo; [L10](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L10-vestuario-objetos.jpg) **L10-O57 a O64** (poses con cadena).
+- No sirve: botas, túnicas beige iguales, el carromato jaula detrás de la fila y la fila arrastrando el carro (manda REF-38, con trapos).

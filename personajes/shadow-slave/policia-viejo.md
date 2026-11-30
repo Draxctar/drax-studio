@@ -151,3 +151,7 @@ character turnaround sheet, single character only, [descripción completa], fron
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de vistas (REF-39): [`ref-39-policia-viejo-v1.png`](referencias/ref-39-policia-viejo-v1.png) | 2026-11-29 | Aprobada (el uniforme sale casi negro; en edición se puede subir hacia el azul noche `#1E2A3A`) |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L06](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L06-policia-viejo.jpg): **L06-P03** (entra por la puerta acorazada abierta), **L06-P01** (de rodillas junto a la silla, revisa las ataduras) y **L06-P02** (mira el reloj), en el orden del texto [✓ Vol 01 pág. 8]; **L06-E01**, **E03** y **E06**, «rostro curtido y ojos severos» [✓ Vol 01 pág. 8].
+- No sirve: abrigo largo, chaleco con rótulo legible, rifle, pistola, ropa embarrada y correa de reloj de cuero (manda REF-39).

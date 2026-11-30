@@ -156,3 +156,7 @@ character lineup sheet, three different imperial soldiers side by side, [variant
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de grupo (REF-37): [`ref-37-soldados-imperiales-v1.png`](referencias/ref-37-soldados-imperiales-v1.png) | 2026-11-29 | Aprobada con nota: las lanzas no llevan la tira verde (en los planos, pegar el fragmento de [lanza-imperial](../../objetos/shadow-slave/lanza-imperial.md)); su verde oliva es el color del Imperio [◇ decisión de Luis 2026-11-29]; las capas pardas con capucha valen [◇] |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L12](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L12-entornos-equipo.jpg): **L12-O67 a O69**, postura del jinete (erguido, inclinado, bajo).
+- No sirve: armadura de metal con faldar azul, lanza con banderín azul y águila, soldado con casco (L11). Manda REF-37, con cuero y oliva.

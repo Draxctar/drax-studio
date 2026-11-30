@@ -175,3 +175,7 @@ Y si aún falla, sin armas en la hoja: `hands clasped in front of the belt`; el 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 · por generar | Hoja de grupo `POLICIAS-F1`, 3 figuras (REF-74): `ref-74-policias-sala-blindada-v1.png` | — | **Generar.** Bloque en §17 (artista-prompts, 30 nov 2026) |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L04](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L04-policia-tactico.jpg): solo **L04-P01** (paso con el rifle bajo y el cañón al suelo).
+- No sirve: barro, escudo en la manga, pistolera, caras de pánico y gritos, poses de alarma y L04-P05 (apunta con el rifle).

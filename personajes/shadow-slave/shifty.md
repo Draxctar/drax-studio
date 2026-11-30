@@ -236,3 +236,7 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 | v3 | Hoja de vistas fase 3 (REF-27) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque reforzado de §17 |
 | v5 | Hoja de vistas fase 3 (REF-27): [`ref-27-shifty-f3-v5.png`](referencias/ref-27-shifty-f3-v5.png) | 2026-11-29 | **Aprobada, vigente**: débil y tiritando, piel gris, ojeras hondas, encorvado [✓ cap. 10]; túnica sin mangas, anillos en los dedos y en el cordón, espada corta en el cinturón de cuerda, pies en trapos [✓ cap. 8; ◇] |
 | v3 | REF-25 y REF-64 de la tanda v3 | 2026-11-29 | Iguales a las v1: **siguen vigentes las v1** |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L07](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L07-shifty.jpg): **L07-E01** y **L07-E04** (mirada de lado, ojos muy abiertos), «ojos rápidos y desesperados» [✓ Vol 01 pág. 11]; **L07-E02** (sonrisa torcida); **L07-P04** (agachado, una mano en el suelo), a cuatro patas hacia las bayas [✓ Vol 01 pág. 17]; **L07-P01** (avance agachado).
+- No sirve: capucha, pelo largo, mangas largas, botas, ropa gris parda y grilletes con la cadena suelta (manda REF-25).

@@ -42,3 +42,7 @@ En el latigazo (cap. 2): cambiar `coiled on his right hip` por `uncoiling throug
 | Versión | Archivo | Estado |
 |---|---|---|
 | v3 | Hoja de objeto (REF-58): [`ref-58-latigo-veterano-v3.png`](referencias/ref-58-latigo-veterano-v3.png) | **Aprobada, vigente** (2026-11-29): cuero oscuro trenzado, mango forrado, punta deshilachada sin metal, enrollado y suelto [✓ cap. 2; forma ◇] |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L10](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L10-vestuario-objetos.jpg): **L10-O30 a O38**, trenzado, mango forrado y punta deshilachada, como §3 y REF-58; **L10-O31 a O34**, fases del golpe para FX-02.
+- [L12](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L12-entornos-equipo.jpg): **L12-O28 a O32**, curvas del restallido [✓ Vol 01 pág. 14].

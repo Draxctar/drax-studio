@@ -101,3 +101,7 @@ creature turnaround sheet, single animal only, [descripción completa], front vi
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Hoja de vistas (REF-40): [`ref-40-caballo-blanco-heroe-v1.png`](referencias/ref-40-caballo-blanco-heroe-v1.png) | 2026-11-29 | Aprobada |
+
+**Atlas de poses de Luis** (30 nov 2026; [revisión](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
+- [L12](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/atlas/L12-entornos-equipo.jpg): **L12-O58 a O61**, ciclo de paso del caballo junto a la fila.
+- No sirve: manta azul y cabezada blanca con flor de lis (L10-O42 a O48); manda REF-40, con la manta oliva.
