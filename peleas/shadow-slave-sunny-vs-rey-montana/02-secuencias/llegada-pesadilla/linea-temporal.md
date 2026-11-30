@@ -794,7 +794,7 @@ Personaje, prenda, escenario, objeto o efecto que alguna toma necesita y que no 
 | `PRISIONEROS-F0` (caravana fantasma) | Personaje, fase | Es un efecto, sin lámina; se cubre con L10-O64 en silueta | C14 | director-arte (confirmar el recorte) |
 | Marcas de la nuca de Sunny | Detalle | Bloque de prompt en `sunny.md`; sin hoja; decisión 10c de Luis | Ninguna hoy (C22 si se enseñan) | director-arte |
 | Esposas de policía | Objeto | **Sin ficha** | Ninguna: en C03 ya está atado con correas | Solo si se añade un plano de las esposas |
-| Expresión «Pensativo» de Héroe (L05-E05) | Gesto | Pendiente de Luis | Ninguna hoy | Luis, luego director-arte |
+| Expresión «Pensativo» de Héroe (L05-E05) | Gesto | Aprobada por Luis 30-nov-2026 (decisión 12); lámina por hacer | N4 | director-arte |
 
 ## Pendiente de otros puestos
 
