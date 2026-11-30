@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | La habitación blindada se oscurece y el protagonista cae en un sueño profundo. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 9: «La habitación blindada se volvía más oscura» · «Sunny finalmente cayó en un sueño profundo. Todo se volvió negro.» |
 | Antes | El policía de pelo gris, en primer plano, le pide que no muera; mira hacia la derecha de cuadro, donde está el protagonista. |
 | Después | Negro total y la voz del Hechizo (lo hace el editor). Si entra el sueño, después se ve la montaña bajo la luna. |
-| Clip | 6 s; se usan 3 s. Vertical 9:16. En el clip: lucha por mantener los ojos abiertos, los párpados caen, la cabeza se ladea y la sala se oscurece desde los bordes hasta dejar solo la cara. |
+| Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: lucha por mantener los ojos abiertos, los párpados caen, la cabeza se ladea y la sala se oscurece desde los bordes hasta dejar solo la cara. |
 | Qué fija esta imagen | El primer plano de la cara, los párpados a medio cerrar, la luz cenital y los bordes del cuadro ya algo más oscuros. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -27,7 +28,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Guía de pose del atlas (no se adjunta)
 - **L01-E04**: la cabeza inclinada con los ojos cerrados. Solo el gesto, a medio camino: en la imagen los ojos aún se ven un poco. El pelo es negro, no castaño. [pose:L01-E04]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista en el mundo real, la de sus expresiones y la de la sala blindada. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista en el mundo real, la de sus expresiones y la de la sala blindada. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - la cara y el pelo negro son los de la referencia 1;
    - los ojos están a medio cerrar, no cerrados del todo;
@@ -39,7 +40,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, a locked-off camera, 85mm lens.
+horizontal 16:9 cinematic anime frame, close-up at eye level, a locked-off camera, 85mm lens.
 
 SCENE: the underground armored room; the young man strapped into the reclined chair fights to keep his eyes open as a deep sleep pulls him under; in a moment the room will go dark from the edges of the frame.
 
@@ -64,7 +65,7 @@ NEGATIVE: no brown hair, the hair is black; no red light; no other faces; no tea
 ### Variante segura
 Quita la correa del pecho y la palabra «strapped». El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, a locked-off camera, 85mm lens.
+horizontal 16:9 cinematic anime frame, close-up at eye level, a locked-off camera, 85mm lens.
 
 SCENE: the underground armored room; the young man lying in the reclined chair fights to keep his eyes open as a deep sleep pulls him under; in a moment the room will go dark from the edges of the frame.
 

@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 4 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Tirita de frío; «su túnica deshilachada era casi inútil contra el viento cortante»; delante, un hombre de hombros anchos y espalda ensangrentada; detrás, un tipo escurridizo de ojos rápidos que maldice en un idioma que el protagonista no conoce, pero entiende. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11. |
 | Antes | El detalle de las gotas oscuras en la nieve con la cadena que se arrastra de izquierda a derecha. |
 | Después | El detalle de sus manos: el grillete helado golpea la muñeca a cada paso, en el mismo lado y con la misma luz. |
-| Clip | 6 s; se usan los 6 s. Vertical 9:16 (la imagen ancha se recorta para el travelling lateral en edición). En el clip: avanzan al mismo paso, el protagonista tirita, la cadena tira de las muñecas, el escurridizo mueve los labios y mira a todos lados, y una ráfaga de nieve los golpea de lado. |
+| Clip | 6 s; se usan los 6 s. Horizontal 16:9 (el travelling lateral lo hace el clip; sin formato panorámico). En el clip: avanzan al mismo paso, el protagonista tirita, la cadena tira de las muñecas, el escurridizo mueve los labios y mira a todos lados, y una ráfaga de nieve los golpea de lado. |
 | Qué fija esta imagen | Los tres de perfil, de rodillas arriba, de izquierda a derecha, con la pared negra detrás. La túnica del protagonista, **entera por detrás**. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -37,7 +38,7 @@ Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 - **L13-G43**: el ángulo: plano medio. Solo el ángulo. [pose:L13-G43]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la túnica entera, la del hombre corpulento, la del escurridizo y la del camino de tarde encapotada. Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la túnica entera, la del hombre corpulento, la del escurridizo y la del camino de tarde encapotada. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - la túnica del protagonista está entera por detrás;
    - los tres van de izquierda a derecha, cortados por las rodillas: no se ven los pies;
@@ -50,7 +51,7 @@ Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; a long column of chained captives climbs at a measured pace; a slight pale young man shivers in the cutting wind between a huge broad-shouldered man ahead of him, whose back is torn open, and a scrawny shifty man behind him who mutters curses under his breath.
 
@@ -79,7 +80,7 @@ NEGATIVE: no tear on Sunny's tunic, his back is whole; no boots, no rope belts, 
 ### Variante segura
 Quita el rasgón de la espalda del corpulento, las manchas y las maldiciones. Si se usa, el rasgón se vuelve a pedir en el video.
 ```text
-vertical 9:16 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; a long column of travellers in chains climbs at a measured pace; a slight pale young man shivers in the cutting wind between a huge broad-shouldered man ahead of him, and a scrawny shifty man behind him who mutters under his breath.
 

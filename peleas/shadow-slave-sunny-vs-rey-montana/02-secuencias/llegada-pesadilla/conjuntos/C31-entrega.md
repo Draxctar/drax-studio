@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 17: «finalmente reconoció el lugar del campamento». |
 | Antes | El campamento: la hoguera, el círculo y el escurridizo arrastrándose hacia las bayas. |
 | Después | El suelo del campamento con los huesos de su sueño bajo la nieve, desaturado y sin fuego: es un recuerdo. |
-| Clip | 6 s; se usan 2 s. Vertical 9:16. En el clip: la mirada perdida en el fuego; luego los ojos se abren del todo y se mueven hacia el suelo de la plataforma, y se quedan quietos. |
+| Clip | 6 s; se usan 2 s. Horizontal 16:9. En el clip: la mirada perdida en el fuego; luego los ojos se abren del todo y se mueven hacia el suelo de la plataforma, y se quedan quietos. |
 | Qué fija esta imagen | El primer plano extremo de los ojos, a medio abrir, con el naranja de la hoguera reflejado. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -26,7 +27,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Guía de pose del atlas (no se adjunta)
 - **L13-G46**: el ángulo: plano detalle. Solo el ángulo. [pose:L13-G46]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja de expresiones del protagonista y la del protagonista encadenado. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja de expresiones del protagonista y la del protagonista encadenado. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - solo se ven los ojos, las cejas y el arranque de la nariz;
    - el naranja de la hoguera se refleja en los ojos, que no brillan por sí solos;
@@ -37,7 +38,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, extreme close-up of the eyes, eye level, 100mm lens, a fast push-in in the edit.
+horizontal 16:9 cinematic anime frame, extreme close-up of the eyes, eye level, 100mm lens, a fast push-in in the edit.
 
 SCENE: night in the mountain camp by the bonfire; the slight young man stares into the fire, lost, and is about to recognize this place.
 
@@ -60,7 +61,7 @@ NEGATIVE: no glowing eyes, no magic light in the eyes beyond the reflection of t
 ### Variante segura
 Este plano no tiene riesgo de filtro; la variante es igual, sin la palabra «chained».
 ```text
-vertical 9:16 cinematic anime frame, extreme close-up of the eyes, eye level, 100mm lens, a fast push-in in the edit.
+horizontal 16:9 cinematic anime frame, extreme close-up of the eyes, eye level, 100mm lens, a fast push-in in the edit.
 
 SCENE: night in the mountain camp by the bonfire; the slight young man stares into the fire, lost, and is about to recognize this place.
 

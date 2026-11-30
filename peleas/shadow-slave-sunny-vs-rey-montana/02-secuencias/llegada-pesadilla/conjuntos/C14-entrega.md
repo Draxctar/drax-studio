@@ -3,6 +3,7 @@
 | Ajuste | Valor |
 |---|---|
 | Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | 3 imágenes: primero el fotograma final aprobado de los huesos y después las 2 de la lista de abajo, en ese orden. Ninguna lámina del atlas se sube salvo la que la lista marca como silueta, y esa ya recortada a silueta negra plana |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |

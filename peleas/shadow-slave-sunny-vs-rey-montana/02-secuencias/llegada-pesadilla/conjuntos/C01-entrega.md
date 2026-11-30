@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Por la mañana, el protagonista está sentado en un banco oxidado frente a la comisaría con un café auténtico, no sintético, que le ha costado casi todos sus ahorros; da un sorbo pequeño y hace una mueca. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 6: «Un joven de aspecto frágil, piel pálida y ojeras oscuras estaba sentado en un banco oxidado frente a la comisaría». Es el primer plano del video. |
 | Antes | Nada: abre el video. El rótulo de crédito al autor entra a los 0,5 s. |
 | Después | El protagonista ya está dentro de la comisaría (o, sin el plano del vestíbulo, atado en la sala blindada del sótano). Aquí mira hacia la comisaría, a la derecha de cuadro, que es la dirección por la que entra en el plano siguiente. |
-| Clip | 6 s; se usan del 0,5 al 3,5 s. Vertical 9:16. En el clip: aspira el aroma, da un sorbo pequeño con cautela y hace una mueca de amargor; detrás pasan dos oficinistas desenfocados. |
+| Clip | 6 s; se usan del 0,5 al 3,5 s. Horizontal 16:9. En el clip: aspira el aroma, da un sorbo pequeño con cautela y hace una mueca de amargor; detrás pasan dos oficinistas desenfocados. |
 | Qué fija esta imagen | El encuadre de plano medio sentado, el vaso en las dos manos a la altura de la barbilla con su hilo de vapor, la luz fría y baja de la mañana y la comisaría desenfocada a la derecha. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -29,7 +30,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L01-E04**: la cabeza un poco inclinada con los ojos casi cerrados, para el gesto de aspirar el aroma. Solo el gesto; el pelo es negro, no castaño, y la cara es la de la referencia 1. [pose:L01-E04]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista en el mundo real, la del parque y la del vaso de café. Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista en el mundo real, la del parque y la del vaso de café. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - es un vaso de papel blanco con tapa marrón, sin logotipo, sin funda y sin asa, sujeto con las dos manos;
    - la ropa es la de la referencia 1: sudadera gris parda con la capucha bajada, pantalón negro gastado;
@@ -42,7 +43,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level, seated figure framed from the knees up, 50mm lens, shallow depth of field, a very slow sideways drift in the edit later, so the subject sits slightly left of center with breathing room on the right.
+horizontal 16:9 cinematic anime frame, medium shot at eye level, seated figure framed from the knees up, 50mm lens, shallow depth of field, a very slow sideways drift in the edit later, so the subject sits slightly left of center with breathing room on the right.
 
 SCENE: early morning in a rich futuristic city, a frail young man sits alone on a rusty bench in a small concrete park facing the police station across the street, holding a cup of real coffee that cost him almost all his savings, lifting it toward his face to breathe in the aroma before the first sip.
 
@@ -69,7 +70,7 @@ NEGATIVE: no ceramic mug, no handle, no saucer, no cardboard sleeve, no logo on 
 ### Variante segura
 Sin cambios de fondo: solo quita la frase de los ahorros y «frail». Úsala si el filtro rechaza la normal.
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level, seated figure framed from the knees up, 50mm lens, shallow depth of field, a very slow sideways drift in the edit later, so the subject sits slightly left of center with breathing room on the right.
+horizontal 16:9 cinematic anime frame, medium shot at eye level, seated figure framed from the knees up, 50mm lens, shallow depth of field, a very slow sideways drift in the edit later, so the subject sits slightly left of center with breathing room on the right.
 
 SCENE: early morning in a rich futuristic city, a pale tired young man sits alone on a rusty bench in a small concrete park facing the police station across the street, holding a cup of real coffee, lifting it toward his face to breathe in the aroma before the first sip.
 

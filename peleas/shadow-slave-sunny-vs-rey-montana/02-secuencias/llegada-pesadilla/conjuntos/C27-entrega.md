@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 14: «No sé cómo, pero veré cómo mueres primero. […] Y a ti, segundo.» Lo jura en silencio. **Es una toma opcional.** |
 | Antes | El regaño: el veterano restalla el látigo en el aire y los dos jinetes se alejan. |
 | Después | El anochecer: la luz se apaga tras la montaña y la caravana se para. |
-| Clip | 6 s; se usan 3 s. Vertical 9:16. En el clip: la mirada sigue a los jinetes, la mandíbula se aprieta y el viento le mueve el pelo. |
+| Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: la mirada sigue a los jinetes, la mandíbula se aprieta y el viento le mueve el pelo. |
 | Qué fija esta imagen | El primer plano con la cabeza algo baja y la mirada dura al frente, hacia la derecha de cuadro. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -26,7 +27,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Guía de pose del atlas (no se adjunta)
 - **L01-E06**: la cabeza baja con la mirada al frente: desconfiado. Solo el gesto; la cara es la de la referencia 1. [pose:L01-E06]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la espalda abierta y la de sus expresiones. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la espalda abierta y la de sus expresiones. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - la cara y el pelo negro son los de la referencia 1;
    - mira al frente, hacia la derecha de cuadro, con la mandíbula apretada;
@@ -37,7 +38,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, a slow push-in in the edit.
+horizontal 16:9 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, a slow push-in in the edit.
 
 SCENE: late afternoon during the march; the slight young man, the back of his tunic torn open, watches the two riders move away up the column and silently swears to himself that he will see them both die, the veteran officer first.
 
@@ -62,7 +63,7 @@ NEGATIVE: no tears, no open mouth; no glowing eyes; no moon, no stars, no night 
 ### Variante segura
 Quita la frase del juramento de muerte. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, a slow push-in in the edit.
+horizontal 16:9 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, a slow push-in in the edit.
 
 SCENE: late afternoon during the march; the slight young man, watches the two riders move away up the column with a silent cold resolve.
 

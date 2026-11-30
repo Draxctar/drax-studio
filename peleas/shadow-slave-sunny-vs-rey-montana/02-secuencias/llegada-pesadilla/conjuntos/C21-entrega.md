@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | «Perdió el ritmo de sus pasos y tropezó, tirando de la cadena»; el escurridizo le grita «¡Hijo de puta! ¡Mira por dónde andas!»; el protagonista deshace las runas, «que solo eran visibles para él», y vuelve a tirar de la cadena sin querer. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 12. |
 | Antes | El primer plano del protagonista leyendo su Aspecto en las runas; se le cae la cara. |
 | Después | (Opcional) el hombre corpulento dice sin girarse que la montaña lo matará; si no entra, el joven soldado del caballo blanco le ofrece agua. Después de este plano ya no hay runas en el aire. |
-| Clip | 6 s; se usan 5 s. Vertical 9:16. En el clip: pierde el paso y se va hacia delante, la cadena da un tirón y el escurridizo se tambalea, le grita; él barre las runas con la mano, que se deshacen en polvo de plata, y recupera el paso. |
+| Clip | 6 s; se usan 5 s. Horizontal 16:9. En el clip: pierde el paso y se va hacia delante, la cadena da un tirón y el escurridizo se tambalea, le grita; él barre las runas con la mano, que se deshacen en polvo de plata, y recupera el paso. |
 | Qué fija esta imagen | El protagonista a media caída hacia delante, las últimas runas aún en el aire delante de su cara, la cadena tensa y el escurridizo detrás, desequilibrado. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -34,7 +35,7 @@ Las runas no caben en las cuatro imágenes: van descritas en el texto del prompt
 - **L13-G43**: el ángulo: plano medio. Solo el ángulo. [pose:L13-G43]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la túnica entera, la del escurridizo y la de sus expresiones. Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la túnica entera, la del escurridizo y la de sus expresiones. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - la túnica del protagonista está entera por detrás;
    - las runas son plata fría, sin marco, sin panel y sin texto legible;
@@ -46,7 +47,7 @@ Las runas no caben en las cuatro imágenes: van descritas en el texto del prompt
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
 
 SCENE: late afternoon during the march; the slight pale young man, distracted by the glowing runes in front of him, loses the rhythm of his steps and stumbles forward, jerking the chain; behind him the scrawny shifty man is yanked off balance and starts to shout at him.
 
@@ -75,7 +76,7 @@ NEGATIVE: no tear on Sunny's tunic, his back is whole; no blue interface, no win
 ### Variante segura
 Suaviza el grito y el tirón. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
 
 SCENE: late afternoon during the march; the slight pale young man, distracted by the glowing runes in front of him, loses the rhythm of his steps and stumbles forward, tugging the chain; behind him the scrawny shifty man is pulled off balance and turns on him.
 

@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | La marcha. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «Paso. Paso. Otro paso.»; los pies le sangran. Aquí se cuenta con el espejo de imagen: unas gotas oscuras, como tinta, en la nieve pisada, sin pies en cuadro. |
 | Antes | Con el sueño: la caravana fantasma recupera el color y echa a andar cuesta arriba. Sin el sueño: fundido desde negro tras la voz del Hechizo. |
 | Después | El protagonista caminando encadenado entre el hombre corpulento y el escurridizo, de izquierda a derecha, con la misma cadena. |
-| Clip | 6 s; se usan 4 s. Vertical 9:16. En el clip: caen tres gotas oscuras, la cadena entra por la izquierda y se arrastra por encima, con escarcha en los eslabones, y la nieve de lado borra el borde de las gotas. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: caen tres gotas oscuras, la cadena entra por la izquierda y se arrastra por encima, con escarcha en los eslabones, y la nieve de lado borra el borde de las gotas. |
 | Qué fija esta imagen | El detalle en picado de la nieve pisada entre dos losas, las tres gotas negras y la cadena quieta en el borde izquierdo, con la luz gris de tarde. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -29,7 +30,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L13-G46**: el ángulo: plano detalle. Solo el ángulo. [pose:L13-G46]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja de los grilletes y la cadena y la del camino de tarde encapotada (mientras no esté aprobada, el camino de noche ya aprobado vale solo como planta, recortado sin el cielo). Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja de los grilletes y la cadena y la del camino de tarde encapotada (mientras no esté aprobada, el camino de noche ya aprobado vale solo como planta, recortado sin el cielo). Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - las gotas son negras como tinta, nunca rojas;
    - no hay pies, piernas ni personas;
@@ -41,7 +42,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field.
+horizontal 16:9 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field.
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march; three dark drops have just fallen onto the trampled snow between the flagstones, and a long heavy iron chain is about to drag across them; nobody is in frame.
 
@@ -64,7 +65,7 @@ NEGATIVE: no red drops, the drops are black like ink; no feet, no legs, no peopl
 ### Variante segura
 Las gotas pasan a «manchitas» oscuras y se quita la mención del rojo. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field.
+horizontal 16:9 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field.
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march; three dark specks have appeared onto the trampled snow between the flagstones, and a long heavy iron chain is about to drag across them; nobody is in frame.
 

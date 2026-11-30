@@ -2,12 +2,13 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Duración | **6 s**. Si la herramienta no deja elegir 6 s, genera la duración más corta que dé y quédate con el tramo útil (ver la línea de tiempo) |
 | Primer fotograma | **Obligatorio:** sube la Imagen 1 (fotograma inicial) en la casilla de *primer fotograma* o *imagen inicial*, no como simple referencia. Sin ella el clip no arranca con el látigo alzado ni en contrapicado |
 | Referencias | Las imágenes 2, 3 y 4, en ese orden, si la herramienta admite referencias además del primer fotograma |
 | Modelo | **Kling 3.0 Omni** (o Seedance 2.0 Mini de segunda opción) |
-| Si usas Gemini | Sube **solo la Imagen 1** como primer fotograma si no admite más imágenes; pon 9:16 en los ajustes; pega el Prompt B entero (las reglas clave ya van al principio); si genera más de 6 s, todo lo que va después del segundo 4 suele traer giros y repeticiones, y no se usa |
+| Si usas Gemini | Sube **solo la Imagen 1** como primer fotograma si no admite más imágenes; pon 16:9 en los ajustes; pega el Prompt B entero (las reglas clave ya van al principio); si genera más de 6 s, todo lo que va después del segundo 4 suele traer giros y repeticiones, y no se usa |
 | Archivo de salida | `C24-<modelo>-t<n>.mp4`, por ejemplo `C24-gemini-t5.mp4`. Junto al archivo, una línea: «Prompt B normal» o «Prompt B variante segura» |
 
 ## Línea de tiempo del clip
@@ -27,7 +28,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
 | Momento | En la marcha por la montaña, un soldado veterano a caballo detiene su montura unos pasos detrás del protagonista y, sin aviso, le da un latigazo; el golpe cae fuera de cuadro. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 13: «Estaba a punto de tomar la cantimplora cuando un látigo crujió en el aire». |
 | Antes | Un joven soldado amable, montado en un caballo blanco, le tiende su cantimplora al protagonista; se ven las manos encadenadas del protagonista a punto de tocarla. El clip anterior termina con un corte seco, sin pausa, y este empieza en mitad del gesto del veterano. Misma luz de tarde encapotada y misma nieve que cruza de lado. |
 | Después | El protagonista, visto de espaldas, se encoge de dolor: la parte trasera de su túnica gris queda abierta en diagonal, del hombro derecho a la cintura izquierda, y la cantimplora se aleja. Está fuera de cuadro a la izquierda en este clip, así que el látigo sale de cuadro por el borde izquierdo. El eco del chasquido sigue sonando sobre el principio de ese plano. |
-| Clip | 6 s, vertical 9:16; se usa del 0,5 al 3,5 s (versión de entrega v2) |
+| Clip | 6 s, horizontal 16:9; se usa del 0,5 al 3,5 s (versión de entrega v2) |
 | Modelo recomendado | **Kling 3.0 Omni**. Acepta un fotograma inicial y varias imágenes de referencia en la misma toma, así que la capa, el látigo y el caballo salen iguales a las imágenes que se adjuntan, y suele aguantar bien un gesto rápido de brazo con tela y pelo al viento. Segunda opción: **Seedance 2.0 Mini**, si Kling deforma el látigo; es más barata para repetir. Es una recomendación provisional hasta comparar los modelos con este mismo prompt. |
 ## Imágenes que se adjuntan (en este orden)
 1. **Imagen 1 · Fotograma inicial**: la imagen fija del plano: el veterano a caballo, visto desde abajo, con el látigo alzado sobre la cabeza y el cielo gris detrás. Fija el encuadre, la pose, la luz y el color de todo el clip; el video arranca exactamente de ella. Se genera antes con el Prompt A. [img:inicial]
@@ -49,7 +50,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
 - **L12-O32**: el látigo estirado en el instante del chasquido, saliendo de cuadro por abajo a la izquierda (segundo 3,4). [pose:L12-O32]
 - **L13-G44**: el ángulo de cámara: contrapicado, desde abajo, para que el jinete domine el cuadro. Se toma solo el ángulo, no los personajes ni el fondo del dibujo. [pose:L13-G44]
 ## Cómo se usa, paso a paso
-1. Genera el fotograma inicial: pega el **Prompt A** y adjunta, en este orden, la hoja del veterano a caballo, la del látigo, la de la capa y las botas y la de la montaña de día gris. Formato vertical 9:16.
+1. Genera el fotograma inicial: pega el **Prompt A** y adjunta, en este orden, la hoja del veterano a caballo, la del látigo, la de la capa y las botas y la de la montaña de día gris. Formato horizontal 16:9.
 2. Revisa la imagen antes de seguir:
    - el veterano va a caballo, con el látigo alzado y la mirada abajo a la izquierda;
    - lleva capa de piel entera, coraza con la placa de bronce verdoso, túnica verde oliva y pelo gris corto, sin espuelas;
@@ -57,7 +58,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
    - no sale nadie más.
    Si falla algo, repite la imagen.
 3. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
-4. Genera el video: pega el **Prompt B**, pon la imagen buena como **fotograma inicial** y adjunta, en este orden, la hoja del veterano, la del látigo y la de la capa y las botas. Duración: 6 s, vertical 9:16.
+4. Genera el video: pega el **Prompt B**, pon la imagen buena como **fotograma inicial** y adjunta, en este orden, la hoja del veterano, la del látigo y la de la capa y las botas. Duración: 6 s, horizontal 16:9.
 5. Revisa el video:
    - la cámara no se mueve salvo una sacudida corta en el chasquido, hacia 3,4 s;
    - el látigo baja de arriba a la derecha hacia abajo a la izquierda y sale por la izquierda;
@@ -68,7 +69,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
 ## Prompt A · Imagen del fotograma inicial
 v2 (30 nov 2026, tras la prueba con Gemini): látigo sin borla en el mango y con la punta fina, nieve horizontal más fuerte, y sin disco de sol ni figuras en los bordes.
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
+horizontal 16:9 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march, a column of chained captives walking just out of frame below, one mounted officer of the escort has just reined in his horse a few steps behind a captive who is off-screen to the left, and he is raising his whip to strike without any warning.
 
@@ -96,7 +97,7 @@ NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no vis
 ```
 #### v anterior (superada)
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
+horizontal 16:9 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march, a column of chained captives walking just out of frame below, one mounted officer of the escort has just reined in his horse a few steps behind a captive who is off-screen to the left, and he is raising his whip to strike without any warning.
 
@@ -124,7 +125,7 @@ NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no vis
 ```
 ### Variante segura
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
+horizontal 16:9 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
 
 SCENE: late afternoon on an ancient snow-covered mountain road, a mounted officer of an escort has just reined in his horse and raises his whip high to crack it in the air, a stern display of authority.
 
@@ -152,7 +153,7 @@ NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no vis
 ```
 #### v anterior (superada)
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
+horizontal 16:9 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
 
 SCENE: late afternoon on an ancient snow-covered mountain road, a mounted officer of an escort has just reined in his horse and raises his whip high to crack it in the air, a stern display of authority.
 
@@ -182,7 +183,7 @@ NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no vis
 v2 (30 nov 2026, tras la prueba con Gemini): las reglas clave van **al principio**, en frases cortas, porque Gemini pierde las órdenes del final: caballo quieto mirando a la izquierda, cámara fija, un solo golpe, látigo siempre en la mano, nadie en los bordes, boca cerrada, sin sol y chasquido antes de 3,5 s.
 ```text
 KEY RULES FOR THE WHOLE CLIP (most important first):
-1. Start exactly from the attached first frame: same low-angle medium shot, same pose with the whip already raised, vertical 9:16.
+1. Start exactly from the attached first frame: same low-angle medium shot, same pose with the whip already raised, horizontal 16:9.
 2. Static camera, no zoom, no dolly, no reframing. The only camera motion is one short shake at the whip crack.
 3. The horse stands still and keeps facing frame left for the whole clip; it never turns toward the camera.
 4. One single whip strike only; after it he does not raise the whip again.
@@ -193,7 +194,7 @@ KEY RULES FOR THE WHOLE CLIP (most important first):
 9. No visible sun, no sun disc, no glowing circle in the sky; flat overcast steel-grey sky.
 10. Strong wind, heavy horizontal snow from left to right, fur cloak streaming.
 
-vertical 9:16, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip down toward the left edge of the frame at someone out of frame. The strike lands out of frame; nobody else appears. Late afternoon, overcast steel-grey sky with no visible sun, cold diffuse light from the left, strong wind, heavy horizontal snow blowing from left to right, the fur cloak streaming to the right.
+horizontal 16:9, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip down toward the left edge of the frame at someone out of frame. The strike lands out of frame; nobody else appears. Late afternoon, overcast steel-grey sky with no visible sun, cold diffuse light from the left, strong wind, heavy horizontal snow blowing from left to right, the fur cloak streaming to the right.
 
 0.0-1.0 s: the horse finishes its halt in place, facing frame left, front hooves planting on the snowy flagstones with a small scrape and a spray of snow, head tossed up against the short reins, ears back, a thick puff of steaming breath from its nostrils torn sideways by the wind, tail swishing once. The officer sways back in the saddle with the stop, left hand pulling the reins tight to the horse's neck, right arm already raised above his head with the whip handle in his fist, the lash hanging back over his right shoulder. His head is turned to frame left, eyes locked down and to the left, scowl fixed, mouth shut. The fur cloak and the horse's mane stream to the right in the wind. Camera completely still.
 
@@ -217,7 +218,7 @@ Style: dark cinematic anime, action manhwa style, clean linework, soft diffuse s
 ```
 #### v anterior (superada)
 ```text
-vertical 9:16, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip down toward the left edge of the frame at someone out of frame. The strike lands out of frame; nobody else appears. Late afternoon, overcast steel-grey sky, cold diffuse light from the left, fierce wind blowing snow horizontally from left to right.
+horizontal 16:9, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip down toward the left edge of the frame at someone out of frame. The strike lands out of frame; nobody else appears. Late afternoon, overcast steel-grey sky, cold diffuse light from the left, fierce wind blowing snow horizontally from left to right.
 
 0.0-1.0 s: the horse finishes its halt, front hooves planting on the snowy flagstones with a small scrape and a spray of snow, head tossed up against the short reins, ears back, a thick puff of steaming breath from its nostrils torn sideways by the wind, tail swishing once. The officer sways back in the saddle with the stop, left hand pulling the reins tight to the horse's neck, right arm already raised above his head with the whip handle in his fist, the lash hanging back over his right shoulder. His head is turned to frame left, eyes locked down and to the left, scowl fixed, mouth shut. The fur cloak and the horse's mane stream to the right in the wind. Camera completely still.
 
@@ -242,7 +243,7 @@ Style: dark cinematic anime, action manhwa style, clean linework, soft diffuse s
 ### Variante segura
 ```text
 KEY RULES FOR THE WHOLE CLIP (most important first):
-1. Start exactly from the attached first frame: same low-angle medium shot, same pose with the whip already raised, vertical 9:16.
+1. Start exactly from the attached first frame: same low-angle medium shot, same pose with the whip already raised, horizontal 16:9.
 2. Static camera, no zoom, no dolly, no reframing. The only camera motion is one short shake at the whip crack.
 3. The horse stands still and keeps facing frame left for the whole clip; it never turns toward the camera.
 4. One single whip strike only; after it he does not raise the whip again.
@@ -253,7 +254,7 @@ KEY RULES FOR THE WHOLE CLIP (most important first):
 9. No visible sun, no sun disc, no glowing circle in the sky; flat overcast steel-grey sky.
 10. Strong wind, heavy horizontal snow from left to right, fur cloak streaming.
 
-vertical 9:16, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip sharply in the air toward the left edge of the frame, a harsh display of authority. Nobody else appears. Late afternoon, overcast steel-grey sky with no visible sun, cold diffuse light from the left, strong wind, heavy horizontal snow blowing from left to right, the fur cloak streaming to the right.
+horizontal 16:9, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip sharply in the air toward the left edge of the frame, a harsh display of authority. Nobody else appears. Late afternoon, overcast steel-grey sky with no visible sun, cold diffuse light from the left, strong wind, heavy horizontal snow blowing from left to right, the fur cloak streaming to the right.
 
 0.0-1.0 s: the horse finishes its halt in place, facing frame left, front hooves planting on the snowy flagstones with a small scrape and a spray of snow, head tossed up against the short reins, ears back, a thick puff of steaming breath from its nostrils torn sideways by the wind, tail swishing once. The officer sways back in the saddle with the stop, left hand pulling the reins tight to the horse's neck, right arm already raised above his head with the whip handle in his fist, the lash hanging back over his right shoulder. His head is turned to frame left, eyes locked down and to the left, scowl fixed, mouth shut. The fur cloak and the horse's mane stream to the right in the wind. Camera completely still.
 
@@ -277,7 +278,7 @@ Style: dark cinematic anime, action manhwa style, clean linework, soft diffuse s
 ```
 #### v anterior (superada)
 ```text
-vertical 9:16, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip sharply in the air toward the left edge of the frame, a harsh display of authority. Nobody else appears. Late afternoon, overcast steel-grey sky, cold diffuse light from the left, fierce wind blowing snow horizontally from left to right.
+horizontal 16:9, 6 seconds, locked-off low-angle medium shot continuing exactly from the attached start frame, same framing, same characters, same lighting, no cut, no zoom, no pan. The veteran officer: burly weathered soldier, broad square-jawed face with a pale scar across the upper lip, small grey eyes, short grey hair and beard, fully clothed in a heavy grey-brown fur cloak, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, riding a dark bay horse with a dark olive green saddle blanket. He cracks a long braided dark leather whip sharply in the air toward the left edge of the frame, a harsh display of authority. Nobody else appears. Late afternoon, overcast steel-grey sky, cold diffuse light from the left, fierce wind blowing snow horizontally from left to right.
 
 0.0-1.0 s: the horse finishes its halt, front hooves planting on the snowy flagstones with a small scrape and a spray of snow, head tossed up against the short reins, ears back, a thick puff of steaming breath from its nostrils torn sideways by the wind, tail swishing once. The officer sways back in the saddle with the stop, left hand pulling the reins tight to the horse's neck, right arm already raised above his head with the whip handle in his fist, the lash hanging back over his right shoulder. His head is turned to frame left, eyes locked down and to the left, scowl fixed, mouth shut. The fur cloak and the horse's mane stream to the right in the wind. Camera completely still.
 

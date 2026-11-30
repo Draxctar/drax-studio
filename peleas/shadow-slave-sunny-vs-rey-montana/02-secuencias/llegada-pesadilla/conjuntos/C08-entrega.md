@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | El sueño de entrada empieza. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «Sunny soñó con una montaña. […] Una luna radiante bañaba sus laderas con una luz fantasmal y pálida». Un viejo camino se aferra a la ladera, con un acantilado a un lado y «un silencioso mar negro de la nada» al otro; el viento grita «con ira impotente». El protagonista no sale en cuadro: es quien sueña. |
 | Antes | Negro total y la voz del Hechizo, que le da la bienvenida a la Pesadilla. |
 | Después | El mismo cuadro, sin mover la cámara: después de un parpadeo rápido de días y noches (lo hace el editor), el camino aparece de día gris, cubierto de nieve, y la nieve se retira dejando al descubierto los huesos. |
-| Clip | 6 s; se usan del 1,0 al 4,0 s. Vertical 9:16. En el clip: ráfagas de nieve de lado, un penacho que se desprende de la cumbre y el viento que vela un instante el camino. La luna y la cámara no se mueven. |
+| Clip | 6 s; se usan del 1,0 al 4,0 s. Horizontal 16:9. En el clip: ráfagas de nieve de lado, un penacho que se desprende de la cumbre y el viento que vela un instante el camino. La luna y la cámara no se mueven. |
 | Qué fija esta imagen | El cuadro fijo de todo el sueño: el camino cuesta arriba, la pared a la derecha, el abismo a la izquierda, la cumbre en cuerno arriba y la luna llena arriba a la izquierda. Los dos conjuntos siguientes del sueño parten de este mismo encuadre. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -31,7 +32,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L03-D05**: la nieve que el viento arrastra a ras de suelo. [pose:L03-D05]
 - **L13-G42**: el ángulo: plano general. Se toma solo el ángulo, no los personajes ni el fondo del dibujo. [pose:L13-G42]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del camino de noche y la de la montaña negra con luna. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del camino de noche y la de la montaña negra con luna. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - no hay nadie: ni figuras, ni huellas, ni animales;
    - la pared está a la derecha y el abismo a la izquierda, sin pretil;
@@ -44,7 +45,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, locked-off wide shot looking uphill along the road at eye level, slightly tilted up toward the summit, 24mm lens; the sheer black rock wall on the right, the open edge of the abyss on the left, the road climbing through the center toward the mountain, the summit and the road kept in the center of the frame so the shot can be used vertically.
+horizontal 16:9 cinematic anime frame, locked-off wide shot looking uphill along the road at eye level, slightly tilted up toward the summit, 24mm lens; the sheer black rock wall on the right, the open edge of the abyss on the left, the road climbing through the center toward the mountain, the summit and the road kept in the center of the wide frame, the wall and the abyss opening out on both sides.
 
 SCENE: a dream: an empty ancient road clings to the side of a lone black mountain at night under a radiant full moon; the mountain is taller than all the other peaks and cuts the night sky with its sharp edges; on the left a silent black sea of nothing; the wind screams with impotent rage; nobody is there.
 
@@ -67,7 +68,7 @@ NEGATIVE: no people, no figures, no footprints, no animals; no railing, no parap
 ### Variante segura
 Este plano no tiene riesgo de filtro; la variante solo quita la palabra «dream», por si acaso.
 ```text
-vertical 9:16 cinematic anime frame, locked-off wide shot looking uphill along the road at eye level, slightly tilted up toward the summit, 24mm lens; the sheer black rock wall on the right, the open edge of the abyss on the left, the road climbing through the center toward the mountain, the summit and the road kept in the center of the frame so the shot can be used vertically.
+horizontal 16:9 cinematic anime frame, locked-off wide shot looking uphill along the road at eye level, slightly tilted up toward the summit, 24mm lens; the sheer black rock wall on the right, the open edge of the abyss on the left, the road climbing through the center toward the mountain, the summit and the road kept in the center of the wide frame, the wall and the abyss opening out on both sides.
 
 SCENE: an empty ancient road clings to the side of a lone black mountain at night under a radiant full moon; the mountain is taller than all the other peaks and cuts the night sky with its sharp edges; on the left a silent black sea of nothing; the wind screams with impotent rage; nobody is there.
 

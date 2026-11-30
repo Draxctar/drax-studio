@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | El policía le advierte de que, si muere, abrirá una puerta para que una Criatura de la Pesadilla aparezca en el mundo real, y le pide que no muera. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 9: «por favor, no mueras, Sunless». Segunda toma del plano. |
 | Antes | El mismo policía aprieta la correa, se levanta y mira el reloj; la cámara ha empujado hasta el primer plano. |
 | Después | El protagonista, atado, en primer plano, lucha por no dormirse y la sala se oscurece desde los bordes. |
-| Clip | 6 s; se usan 4 s. Vertical 9:16. En el clip: se inclina, la cara entra en la luz cenital, habla bajo y despacio sin gestos y parpadea una vez; la boca se mueve poco, porque la voz va en edición. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: se inclina, la cara entra en la luz cenital, habla bajo y despacio sin gestos y parpadea una vez; la boca se mueve poco, porque la voz va en edición. |
 | Qué fija esta imagen | El primer plano del policía inclinado hacia la derecha de cuadro, la luz cenital dura en la cara y los ojos gris acero. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -27,7 +28,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L06-E03**: la mirada lateral con la boca cerrada. Solo el gesto; la cara es la de la referencia 1. [pose:L06-E03]
 - **L06-E06**: la cara curtida con los ojos severos. Solo el gesto. [pose:L06-E06]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del policía de pelo gris y la de la sala blindada. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del policía de pelo gris y la de la sala blindada. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - la cara, el pelo gris y los ojos son los de la referencia 1;
    - mira hacia la derecha de cuadro, hacia abajo;
@@ -39,7 +40,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, shallow depth of field, a slow push-in continues in the edit.
+horizontal 16:9 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, shallow depth of field, a slow push-in continues in the edit.
 
 SCENE: the underground armored room; the grey-haired police officer leans over the strapped-in young man, who is off screen to frame right, and is about to tell him quietly not to die, because if he dies he will open a door for a Nightmare Creature into the real world.
 
@@ -64,7 +65,7 @@ NEGATIVE: no open shouting mouth, no hands raised; no insignia, no POLICE letter
 ### Variante segura
 Quita la frase de la advertencia (morir, criatura). El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, shallow depth of field, a slow push-in continues in the edit.
+horizontal 16:9 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, shallow depth of field, a slow push-in continues in the edit.
 
 SCENE: the underground armored room; the grey-haired police officer leans over the young man in the reclined chair, who is off screen to frame right and is about to speak to him quietly.
 

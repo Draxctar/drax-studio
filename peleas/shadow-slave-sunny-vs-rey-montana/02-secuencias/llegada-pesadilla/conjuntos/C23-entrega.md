@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 4 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 13: «un joven soldado montado en un hermoso caballo blanco. Vestido con una simple coraza de cuero, armado con una lanza y una espada corta»; le ofrece su cantimplora al protagonista. |
 | Antes | (Opcional) el hombre corpulento y el elegante hablan del protagonista; si no entran, el tropiezo. |
 | Después | Corte seco, sin pausa: el veterano a caballo, en contrapicado, con el látigo alzado. |
-| Clip | 6 s; se usan 4 s. Vertical 9:16. En el clip: para el caballo junto al protagonista, descuelga la cantimplora, se inclina y se la tiende; las manos encadenadas suben hacia ella y terminan **a punto de tocarla**. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: para el caballo junto al protagonista, descuelga la cantimplora, se inclina y se la tiende; las manos encadenadas suben hacia ella y terminan **a punto de tocarla**. |
 | Qué fija esta imagen | El joven soldado inclinado desde el caballo blanco con la cantimplora tendida en el centro, y las manos encadenadas del protagonista subiendo hacia ella. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -35,7 +36,7 @@ El protagonista va de espaldas y la describe el prompt, con la túnica entera.
 - **L12-O60**: paso del caballo, fase 3. [pose:L12-O60]
 - **L12-O61**: paso del caballo, fase 4. Las cuatro son para el video (el caballo llega y para). [pose:L12-O61]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del joven soldado, la del caballo blanco, la de las cantimploras y la de la lanza. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del joven soldado, la del caballo blanco, la de las cantimploras y la de la lanza. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - el soldado no lleva capa, lleva coraza de cuero sencilla y pelo castaño claro;
    - la cantimplora es de cuero en forma de pera;
@@ -48,7 +49,7 @@ El protagonista va de espaldas y la describe el prompt, con la túnica entera.
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level, 50mm lens, static camera with a slight breathing movement in the edit; the rider does not dominate the frame: he is kind.
+horizontal 16:9 cinematic anime frame, medium shot at eye level, 50mm lens, static camera with a slight breathing movement in the edit; the rider does not dominate the frame: he is kind.
 
 SCENE: late afternoon during the march; a young soldier on a beautiful white horse, dressed in a simple leather cuirass and armed with a spear and a short sword, has reined in beside the slight young man in chains and leans down from the saddle to offer him his water flask.
 
@@ -81,7 +82,7 @@ NEGATIVE: no tear on Sunny's tunic, his back is whole; no cape on the rider, no 
 ### Variante segura
 Quita «in chains» y «armed». El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level, 50mm lens, static camera with a slight breathing movement in the edit; the rider does not dominate the frame: he is kind.
+horizontal 16:9 cinematic anime frame, medium shot at eye level, 50mm lens, static camera with a slight breathing movement in the edit; the rider does not dominate the frame: he is kind.
 
 SCENE: late afternoon during the march; a young soldier on a beautiful white horse, dressed in a simple leather cuirass and carrying a spear and a short sword, has reined in beside the slight young man and leans down from the saddle to offer him his water flask.
 

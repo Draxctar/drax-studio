@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | El policía de pelo gris revisa las ataduras y mira rápidamente su reloj de pulsera. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 8: «después de revisar las ataduras», «miró rápidamente su reloj de pulsera». Es la primera de dos tomas del mismo plano. |
 | Antes | La puerta redonda se abre y el policía entra por la izquierda de cuadro. |
 | Después | La segunda toma del plano: el policía, en primer plano, se inclina hacia el protagonista y le habla bajo («No mueras»). Esta toma termina en primer plano para que la siguiente empiece ahí. |
-| Clip | 6 s; se usan 4 s. Vertical 9:16. En el clip: aprieta la correa, se levanta, gira la muñeca y mira el reloj; la cámara empuja despacio. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: aprieta la correa, se levanta, gira la muñeca y mira el reloj; la cámara empuja despacio. |
 | Qué fija esta imagen | El policía de rodillas junto a la silla, las dos manos en la correa de la muñeca del protagonista, el reloj de acero a la vista y media cara en sombra. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -31,7 +32,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L10-O91**: la esfera clara del reloj, de cerca. [pose:L10-O91]
 - **L06-P02**: el gesto de mirar el reloj. Es para el final del video, no para esta imagen. [pose:L06-P02]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del policía de pelo gris, la de la sala blindada y la del protagonista en el mundo real. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del policía de pelo gris, la de la sala blindada y la del protagonista en el mundo real. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - el policía está de rodillas, con las dos manos en la correa;
    - lleva la chaqueta azul noche de la referencia 1, sin chaleco, rifle ni abrigo, y el reloj es de acero;
@@ -43,7 +44,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level of a man kneeling beside a reclined chair, 50mm lens, a slow push-in will follow in the edit.
+horizontal 16:9 cinematic anime frame, medium shot at eye level of a man kneeling beside a reclined chair, 50mm lens, a slow push-in will follow in the edit.
 
 SCENE: the underground armored room; the grey-haired police officer who has just come in kneels beside the reclined restraint chair and checks the strap on the strapped-in young man's wrist before the young man falls asleep.
 
@@ -70,7 +71,7 @@ NEGATIVE: no tactical vest, no rifle, no long coat, no sidearm, no POLICE letter
 ### Variante segura
 Cambia «restraint chair» por silla médica y la correa ya no «sujeta» la muñeca. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, medium shot at eye level of a man kneeling beside a reclined chair, 50mm lens, a slow push-in will follow in the edit.
+horizontal 16:9 cinematic anime frame, medium shot at eye level of a man kneeling beside a reclined chair, 50mm lens, a slow push-in will follow in the edit.
 
 SCENE: the underground armored room; the grey-haired police officer who has just come in kneels beside the reclined reclined medical chair and checks the strap on the young man's wrist before the young man falls asleep.
 

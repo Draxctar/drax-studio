@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 13: el látigo «abrió la parte trasera de la túnica de Sunny». Desde este plano el protagonista lleva la túnica abierta por detrás hasta el final de la llegada. |
 | Antes | El veterano a caballo descarga el látigo hacia la izquierda de cuadro; el chasquido y su eco siguen sonando sobre el principio de este plano. |
 | Después | El veterano regaña de cerca al joven soldado del caballo blanco, con el protagonista encogido y la fila. |
-| Clip | 6 s; se usan 3 s. Vertical 9:16. En el clip: los hombros se le suben de golpe, la túnica se abre despacio por el rasgón con el viento y la mano con la cantimplora sale de cuadro por arriba. |
+| Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: los hombros se le suben de golpe, la túnica se abre despacio por el rasgón con el viento y la mano con la cantimplora sale de cuadro por arriba. |
 | Qué fija esta imagen | El protagonista de espaldas con los hombros encogidos y el rasgón en diagonal del hombro derecho a la cintura izquierda, con la cantimplora alejándose arriba a la derecha. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -26,7 +27,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Guía de pose del atlas (no se adjunta)
 - **L01-E07**: los ojos cerrados con los hombros elevados. Solo el gesto; la ropa es la de la referencia 1. [pose:L01-E07]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la espalda abierta y la de sus expresiones. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la espalda abierta y la de sus expresiones. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - el rasgón va del hombro derecho a la cintura izquierda, como en la referencia 1;
    - no hay rojo ni herida a la vista: solo manchas oscuras;
@@ -38,7 +39,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot from behind at eye level, from the waist up, 50mm lens, static camera.
+horizontal 16:9 cinematic anime frame, medium shot from behind at eye level, from the waist up, 50mm lens, static camera.
 
 SCENE: late afternoon during the march; a whip has just cracked across the slight young man's back; he flinches and hunches in pain, seen from behind, the back of his tunic now torn open diagonally; the water flask he almost touched is being pulled away out of frame.
 
@@ -65,7 +66,7 @@ NEGATIVE: no red, only a thin dark line along the tear, nothing graphic; no whip
 ### Variante segura
 Quita el latigazo en la espalda y las manchas: solo queda la túnica rasgada. Úsala si el filtro rechaza la normal.
 ```text
-vertical 9:16 cinematic anime frame, medium shot from behind at eye level, from the waist up, 50mm lens, static camera.
+horizontal 16:9 cinematic anime frame, medium shot from behind at eye level, from the waist up, 50mm lens, static camera.
 
 SCENE: late afternoon during the march; a sudden crack in the air has made the slight young man flinch and hunch, seen from behind, the back of his tunic now torn open diagonally; the water flask he almost touched is being pulled away out of frame.
 

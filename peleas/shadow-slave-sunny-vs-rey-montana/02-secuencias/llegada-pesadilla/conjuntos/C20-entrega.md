@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 primeras de la lista de abajo (la hoja del protagonista y la de sus expresiones), en ese orden, como referencias de diseño. La 3, la de las runas, se guarda para el video. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Se concentra en «estado», «yo mismo», «información»; «runas brillantes aparecieron en el aire frente a él», de un alfabeto que no conoce, pero entiende; su Aspecto es [Esclavo del Templo], «un miserable inútil», y pierde la compostura. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 12. |
 | Antes | La caravana entera subiendo la montaña (o, si entra, el jinete que pasa mirando a la fila). |
 | Después | Tropieza, la cadena da un tirón, el escurridizo le grita y él deshace las runas con un gesto. |
-| Clip | 6 s; se usan los 6 s. Vertical 9:16. En el clip: el primer segundo son los ojos que se fijan en el aire; luego las runas se encienden una a una, se ordenan en líneas, las lee y al final se le cae la cara. |
+| Clip | 6 s; se usan los 6 s. Horizontal 16:9. En el clip: el primer segundo son los ojos que se fijan en el aire; luego las runas se encienden una a una, se ordenan en líneas, las lee y al final se le cae la cara. |
 | Qué fija esta imagen | Los ojos antes del poder: el primer plano con la mirada fija en el aire vacío delante de la cara. **En esta imagen todavía no hay runas.** |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -29,7 +30,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L01-E05**: el mismo gesto, más marcado. Para el final del video. [pose:L01-E05]
 ## Cómo se usa, paso a paso
 1. La hoja de las runas (referencia 3) no hace falta para esta imagen: puede generarse después con su **Prompt previo** (al final), pero tiene que estar aprobada antes de la animática.
-2. Pega el **Prompt A** y adjunta, en este orden, solo la hoja del protagonista encadenado y la de sus expresiones (la de las runas se guarda para el video). Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, solo la hoja del protagonista encadenado y la de sus expresiones (la de las runas se guarda para el video). Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - todavía no hay runas ni nada brillante en el aire;
    - la mirada está fija en un punto delante de la cara, un poco por debajo de los ojos;
@@ -41,7 +42,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, close-up of a face at eye level, 85mm lens, shallow depth of field, a slow push-in in the edit.
+horizontal 16:9 cinematic anime frame, close-up of a face at eye level, 85mm lens, shallow depth of field, a slow push-in in the edit.
 
 SCENE: late afternoon during a march on a mountain road; the slight pale young man, still walking in chains, focuses hard on the empty air in front of him, concentrating on words like status, myself, information; in a moment glowing runes will appear there that only he can see.
 
@@ -66,7 +67,7 @@ NEGATIVE: no runes yet, no glowing symbols, no interface, no window, no panel, n
 ### Variante segura
 Este plano tiene poco riesgo; la variante quita la mención de las cadenas en la escena.
 ```text
-vertical 9:16 cinematic anime frame, close-up of a face at eye level, 85mm lens, shallow depth of field, a slow push-in in the edit.
+horizontal 16:9 cinematic anime frame, close-up of a face at eye level, 85mm lens, shallow depth of field, a slow push-in in the edit.
 
 SCENE: late afternoon during a march on a mountain road; the slight pale young man, focuses hard on the empty air in front of him, concentrating on words like status, myself, information; in a moment glowing runes will appear there that only he can see.
 

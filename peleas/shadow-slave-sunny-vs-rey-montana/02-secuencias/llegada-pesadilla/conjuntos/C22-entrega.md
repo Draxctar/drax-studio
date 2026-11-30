@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | El corpulento: «El debilucho estará muerto al amanecer de todas formas. La montaña lo matará.» (pág. 12). Desde atrás, el hombre elegante: «¿No has visto las marcas en su piel? […] Un esclavo del templo» (pág. 13). Novela *Shadow Slave*, de Guiltythree, Vol 01. **Es una toma opcional.** |
 | Antes | El tropiezo: el protagonista recupera el paso y las runas ya no están. |
 | Después | El joven soldado del caballo blanco se inclina desde la silla y le ofrece su cantimplora al protagonista. |
-| Clip | 6 s; se usan 5 s. Vertical 9:16. En el clip: el corpulento camina y habla sin volver la cabeza; luego el foco pasa al hombre elegante, que levanta la vista hacia la nuca del protagonista. |
+| Clip | 6 s; se usan 5 s. Horizontal 16:9. En el clip: el corpulento camina y habla sin volver la cabeza; luego el foco pasa al hombre elegante, que levanta la vista hacia la nuca del protagonista. |
 | Qué fija esta imagen | El corpulento nítido en primer término, el protagonista de espaldas desenfocado en el centro y el hombre elegante pequeño al fondo, mirando hacia arriba. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -30,7 +31,7 @@ La túnica entera del protagonista, de espaldas, la describe el prompt.
 - **L02-E04**: la cabeza baja con la mirada al suelo del corpulento. Solo el gesto; la cara es la de la referencia 1. [pose:L02-E04]
 - **L02-E05**: los dientes a la vista: gruñe al hablar. Solo el gesto. [pose:L02-E05]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja del hombre corpulento, la del hombre elegante y la de sus expresiones. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja del hombre corpulento, la del hombre elegante y la de sus expresiones. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - el corpulento no gira la cabeza y mira al suelo;
    - el hombre elegante no lleva gafas ni libro;
@@ -42,7 +43,7 @@ La túnica entera del protagonista, de espaldas, la describe el prompt.
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot in depth along the column, eye level, 50mm lens, static camera, the focus on the burly man in the foreground.
+horizontal 16:9 cinematic anime frame, medium shot in depth along the column, eye level, 50mm lens, static camera, the focus on the burly man in the foreground.
 
 SCENE: late afternoon during the march; the huge burly man walks on without turning his head and grumbles that the weakling will not last until dawn, the mountain will finish him; two or three places further back in the line, a tall elegant man raises his eyes toward the back of the slight young man's neck.
 
@@ -71,7 +72,7 @@ NEGATIVE: no glasses, no book on Scholar; no tear on Sunny's tunic, his back is 
 ### Variante segura
 Quita la frase de la muerte. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, medium shot in depth along the column, eye level, 50mm lens, static camera, the focus on the burly man in the foreground.
+horizontal 16:9 cinematic anime frame, medium shot in depth along the column, eye level, 50mm lens, static camera, the focus on the burly man in the foreground.
 
 SCENE: late afternoon during the march; the huge burly man walks on without turning his head and grumbles something without looking back; two or three places further back in the line, a tall elegant man raises his eyes toward the back of the slight young man's neck.
 

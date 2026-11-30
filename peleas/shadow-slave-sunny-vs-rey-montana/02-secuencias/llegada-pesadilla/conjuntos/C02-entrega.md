@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | El protagonista se presenta en el mostrador para entregarse como portador del Hechizo de la Pesadilla; el oficial, cansado, da la alarma. Novela *Shadow Slave*, de Guiltythree, Vol 01, págs. 6–7: «Estoy aquí para entregarme como portador del Hechizo de la Pesadilla» · «¡Código Negro en el vestíbulo!». **Es una toma opcional.** |
 | Antes | El protagonista, en el banco del parque, con su café, mirando hacia la comisaría (a la derecha de cuadro). |
 | Después | La sala blindada del sótano: lo han atado a una cama médica reforzada y la puerta redonda se abre. Allí abajo no hay luz roja: la alarma se queda en el vestíbulo. |
-| Clip | 6 s; se usan 3 s. Vertical 9:16. En el clip: el oficial lo mira con fastidio, pulsa el botón y la baliza roja empieza a girar y barre las placas y la cara del protagonista, que no se mueve. |
+| Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: el oficial lo mira con fastidio, pulsa el botón y la baliza roja empieza a girar y barre las placas y la cara del protagonista, que no se mueve. |
 | Qué fija esta imagen | El mostrador alto, el oficial detrás con la mano sobre el botón rojo, el protagonista de tres cuartos de espaldas a la izquierda y la luz fluorescente plana con la baliza todavía apagada. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -30,7 +31,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L09-D02**: la torreta desplegada. No sale en esta imagen: es para el video, si la torreta llega a bajar. [pose:L09-D02]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja del vestíbulo, la del oficial y la del protagonista en el mundo real. Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja del vestíbulo, la del oficial y la del protagonista en el mundo real. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - la baliza del techo está apagada: todavía no hay luz roja;
    - el oficial lleva la chaqueta abierta, la camiseta con la mancha y la tarjeta en blanco, y tiene la mano sobre el botón rojo;
@@ -42,7 +43,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot over a tall steel front desk at eye level, 40mm lens, static camera.
+horizontal 16:9 cinematic anime frame, medium shot over a tall steel front desk at eye level, 40mm lens, static camera.
 
 SCENE: inside an armored police station lobby in a futuristic city, a pale tired young man stands in front of the desk and has just told the lobby officer that he is here to turn himself in as a carrier of the Nightmare Spell; the officer behind the desk stares back at him with weary annoyance, one hand already hovering over the large red alarm button.
 
@@ -69,7 +70,7 @@ NEGATIVE: no red light yet, the beacon is off; no readable text, no insignia, no
 ### Variante segura
 Quita la mención del Hechizo, por si el filtro la lee como amenaza. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, medium shot over a tall steel front desk at eye level, 40mm lens, static camera.
+horizontal 16:9 cinematic anime frame, medium shot over a tall steel front desk at eye level, 40mm lens, static camera.
 
 SCENE: inside an armored police station lobby in a futuristic city, a pale tired young man stands in front of the desk and has just told the lobby officer that he is here to turn himself in; the officer behind the desk stares back at him with weary annoyance, one hand already hovering over the large red alarm button.
 

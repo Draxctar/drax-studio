@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «Lo que más le dolía eran las muñecas, maltratadas por los grilletes de hierro»; cada roce del metal helado le da una punzada. |
 | Antes | Los tres prisioneros de perfil, de izquierda a derecha, con la pared negra detrás. |
 | Después | La caravana entera subiendo la montaña negra, en gran plano general. |
-| Clip | 6 s; se usan 3 s. Vertical 9:16. En el clip: las manos se balancean con el paso y la cadena corta tintinea; el grillete golpea la muñeca y los dedos se cierran y se abren despacio. |
+| Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: las manos se balancean con el paso y la cadena corta tintinea; el grillete golpea la muñeca y los dedos se cierran y se abren despacio. |
 | Qué fija esta imagen | El detalle de las dos manos colgando delante de la cintura, los grilletes con su cerradura de caja, la piel enrojecida en el borde del hierro y la escarcha. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -33,7 +34,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L10-O29**: tramo de cadena con escarcha. [pose:L10-O29]
 - **L13-G46**: el ángulo: plano detalle. Solo el ángulo. [pose:L13-G46]
 ## Cómo se usa, paso a paso
-1. Pega el **Prompt A** y adjunta, en este orden, la hoja de los grilletes y la cadena y la del protagonista encadenado. Formato vertical 9:16.
+1. Pega el **Prompt A** y adjunta, en este orden, la hoja de los grilletes y la cadena y la del protagonista encadenado. Formato horizontal 16:9.
 2. Revisa la imagen antes de darla por buena:
    - los grilletes tienen cerradura de caja remachada, como la referencia 1;
    - la piel está enrojecida, sin sangre ni heridas abiertas;
@@ -45,7 +46,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, detail shot of two shackled hands at waist height, eye level, 85mm lens, shallow depth of field, a locked-off camera with only a slight breathing movement in the edit.
+horizontal 16:9 cinematic anime frame, detail shot of two shackled hands at waist height, eye level, 85mm lens, shallow depth of field, a locked-off camera with only a slight breathing movement in the edit.
 
 SCENE: late afternoon on a mountain road during a march; the slight pale young man's wrists hurt most of all, battered by the iron shackles; every touch of the frozen metal against the raw skin sends a stab of pain.
 
@@ -72,7 +73,7 @@ NEGATIVE: only chafed skin at the wrists, nothing graphic; no hinged shackles, n
 ### Variante segura
 Quita el dolor y la piel irritada. El resto, igual.
 ```text
-vertical 9:16 cinematic anime frame, detail shot of two shackled hands at waist height, eye level, 85mm lens, shallow depth of field, a locked-off camera with only a slight breathing movement in the edit.
+horizontal 16:9 cinematic anime frame, detail shot of two shackled hands at waist height, eye level, 85mm lens, shallow depth of field, a locked-off camera with only a slight breathing movement in the edit.
 
 SCENE: late afternoon on a mountain road during a march; the slight pale young man's wrists hurt most of all, weighed down by the iron shackles; every touch of the frozen metal against the raw skin is painful.
 

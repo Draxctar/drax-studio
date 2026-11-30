@@ -2,7 +2,8 @@
 ## Ajustes
 | Ajuste | Valor |
 |---|---|
-| Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
+| Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
@@ -16,7 +17,7 @@
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «jinetes armados con armaduras de estilo antiguo pasaban, lanzando miradas amenazantes». **Es una toma opcional.** |
 | Antes | El gran plano general de la caravana subiendo la montaña. |
 | Después | Las runas delante de la cara del protagonista. |
-| Clip | 6 s; se usan 4 s. Vertical 9:16. En el clip: el caballo entra al paso por un lado y sale por el otro, el jinete gira la cabeza hacia la fila y los prisioneros bajan la mirada. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: el caballo entra al paso por un lado y sale por el otro, el jinete gira la cabeza hacia la fila y los prisioneros bajan la mirada. |
 | Qué fija esta imagen | El jinete en contrapicado cruzando de derecha a izquierda, a contramano de la fila, con dos cabezas gachas desenfocadas en la esquina. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -33,7 +34,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L12-O61**: paso del caballo, fase 4. [pose:L12-O61]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
-2. Pega el **Prompt A** y adjunta, en este orden, la hoja de los soldados, la de los prisioneros y la del camino de tarde encapotada. Formato vertical 9:16.
+2. Pega el **Prompt A** y adjunta, en este orden, la hoja de los soldados, la de los prisioneros y la del camino de tarde encapotada. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - el jinete lleva coraza de cuero, faldar de tiras y túnica oliva, sin placas ni capa;
    - cruza de derecha a izquierda;
@@ -45,7 +46,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 ## Prompt A · Imagen del fotograma inicial
 v1 (30 nov 2026).
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low angle looking up at a passing rider, 35mm lens, static camera, the rider dominating the frame.
+horizontal 16:9 cinematic anime frame, medium shot, low angle looking up at a passing rider, 35mm lens, static camera, the rider dominating the frame.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; an armed imperial rider in ancient-style leather armor passes at a walk along the abyss side of the column, casting a threatening look down at the chained captives.
 
@@ -72,7 +73,7 @@ NEGATIVE: no metal plate armor, no blue banner, no eagle, no red cape; no moon, 
 ### Variante segura
 Suaviza la mirada amenazante y quita «armed» y «captives».
 ```text
-vertical 9:16 cinematic anime frame, medium shot, low angle looking up at a passing rider, 35mm lens, static camera, the rider dominating the frame.
+horizontal 16:9 cinematic anime frame, medium shot, low angle looking up at a passing rider, 35mm lens, static camera, the rider dominating the frame.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; an imperial rider in ancient-style leather armor passes at a walk along the abyss side of the column, looking down sternly at the column.
 
