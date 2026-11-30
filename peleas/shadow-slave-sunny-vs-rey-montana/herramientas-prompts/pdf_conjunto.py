@@ -65,6 +65,8 @@ def main():
 
     title = ent.splitlines()[0].lstrip('# ').strip()
     body = '\n'.join(ent.splitlines()[1:])
+    # Las versiones superadas se quedan en el repo, no en el PDF de entrega
+    body = re.sub(r'^#{2,4} [^\n]*v anterior[^\n]*\n.*?(?=^#{2,4} |\Z)', '', body, flags=re.S | re.M | re.I)
     h = md2html(body)
 
     seen = set()
