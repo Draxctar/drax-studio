@@ -15,7 +15,7 @@
 | Campo | Valor |
 |---|---|
 | Momento | Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «Lo que más le dolía eran las muñecas, maltratadas por los grilletes de hierro»; cada roce del metal helado le da una punzada. |
-| Antes | Los tres prisioneros de perfil, de izquierda a derecha, con la pared negra detrás. |
+| Antes | Los tres prisioneros de perfil, de derecha a izquierda, con la pared negra detrás. |
 | Después | La caravana entera subiendo la montaña negra, en gran plano general. |
 | Clip | 6 s; se usan 3 s. Horizontal 16:9. En el clip: las manos se balancean con el paso y la cadena corta tintinea; el grillete golpea la muñeca y los dedos se cierran y se abren despacio. |
 | Qué fija esta imagen | El detalle de las dos manos colgando delante de la cintura, los grilletes con su cerradura de caja, la piel enrojecida en el borde del hierro y la escarcha. |
@@ -44,13 +44,13 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 3. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 4. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): sentido de la marcha corregido (con la cámara del lado del abismo, la fila va de derecha a izquierda). v2: formato horizontal 16:9.
 ```text
 horizontal 16:9 cinematic anime frame, detail shot of two shackled hands at waist height, eye level, 85mm lens, shallow depth of field, a locked-off camera with only a slight breathing movement in the edit.
 
 SCENE: late afternoon on a mountain road during a march; the slight pale young man's wrists hurt most of all, battered by the iron shackles; every touch of the frozen metal against the raw skin sends a stab of pain.
 
-LAYOUT: the two hands and wrists in the center of the frame, hanging in front of his waist, swinging slightly with the step; the heavy iron shackles on both wrists joined by the short chain; the long chain leaving the shackles toward frame right; the ash-grey wool of the tunic and the ragged sleeve edges above the elbows at the top of the frame; the snowy road out of focus far below.
+LAYOUT: the two hands and wrists in the center of the frame, hanging in front of his waist, swinging slightly with the step; the heavy iron shackles on both wrists joined by the short chain; the long chain leaving the shackles toward frame left, the way the column walks; the ash-grey wool of the tunic and the ragged sleeve edges above the elbows at the top of the frame; the snowy road out of focus far below.
 
 CHARACTER (only his hands and forearms, Sunny chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles; only the hands, wrists and forearms are in frame.
 
@@ -77,7 +77,7 @@ horizontal 16:9 cinematic anime frame, detail shot of two shackled hands at wais
 
 SCENE: late afternoon on a mountain road during a march; the slight pale young man's wrists hurt most of all, weighed down by the iron shackles; every touch of the frozen metal against the raw skin is painful.
 
-LAYOUT: the two hands and wrists in the center of the frame, hanging in front of his waist, swinging slightly with the step; the heavy iron shackles on both wrists joined by the short chain; the long chain leaving the shackles toward frame right; the ash-grey wool of the tunic and the ragged sleeve edges above the elbows at the top of the frame; the snowy road out of focus far below.
+LAYOUT: the two hands and wrists in the center of the frame, hanging in front of his waist, swinging slightly with the step; the heavy iron shackles on both wrists joined by the short chain; the long chain leaving the shackles toward frame left, the way the column walks; the ash-grey wool of the tunic and the ragged sleeve edges above the elbows at the top of the frame; the snowy road out of focus far below.
 
 CHARACTER (only his hands and forearms, Sunny chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles; only the hands, wrists and forearms are in frame.
 

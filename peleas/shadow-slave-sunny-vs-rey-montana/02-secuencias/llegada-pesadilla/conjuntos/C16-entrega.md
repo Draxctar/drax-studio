@@ -15,10 +15,10 @@
 | Campo | Valor |
 |---|---|
 | Momento | Tirita de frío; «su túnica deshilachada era casi inútil contra el viento cortante»; delante, un hombre de hombros anchos y espalda ensangrentada; detrás, un tipo escurridizo de ojos rápidos que maldice en un idioma que el protagonista no conoce, pero entiende. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11. |
-| Antes | El detalle de las gotas oscuras en la nieve con la cadena que se arrastra de izquierda a derecha. |
+| Antes | El detalle de las gotas oscuras en la nieve con la cadena que se arrastra de derecha a izquierda. |
 | Después | El detalle de sus manos: el grillete helado golpea la muñeca a cada paso, en el mismo lado y con la misma luz. |
 | Clip | 6 s; se usan los 6 s. Horizontal 16:9 (el travelling lateral lo hace el clip; sin formato panorámico). En el clip: avanzan al mismo paso, el protagonista tirita, la cadena tira de las muñecas, el escurridizo mueve los labios y mira a todos lados, y una ráfaga de nieve los golpea de lado. |
-| Qué fija esta imagen | Los tres de perfil, de rodillas arriba, de izquierda a derecha, con la pared negra detrás. La túnica del protagonista, **entera por detrás**. |
+| Qué fija esta imagen | Los tres de perfil, de rodillas arriba, de derecha a izquierda, con la pared negra detrás. La túnica del protagonista, **entera por detrás**. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
@@ -41,7 +41,7 @@ Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 2. Pega el **Prompt A** y adjunta, en este orden, la hoja del protagonista con la túnica entera, la del hombre corpulento, la del escurridizo y la del camino de tarde encapotada. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - la túnica del protagonista está entera por detrás;
-   - los tres van de izquierda a derecha, cortados por las rodillas: no se ven los pies;
+   - los tres van de derecha a izquierda, cortados por las rodillas: no se ven los pies;
    - la espalda del corpulento está rasgada en diagonal con manchas oscuras, nada rojo;
    - nadie lleva botas, cinturón de cuerda ni capucha;
    - luz gris de tarde, sin sol ni luna.
@@ -49,13 +49,13 @@ Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): sentido de la marcha corregido (con la cámara del lado del abismo, la fila va de derecha a izquierda). v2: formato horizontal 16:9.
 ```text
-horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame right to frame left; framed for a lateral travelling in the edit.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; a long column of chained captives climbs at a measured pace; a slight pale young man shivers in the cutting wind between a huge broad-shouldered man ahead of him, whose back is torn open, and a scrawny shifty man behind him who mutters curses under his breath.
 
-LAYOUT: three figures walking in single file from left to right across the frame, all cut at the knees by the lower edge: the burly man on the right, partly leaving frame, seen from behind and three-quarter so the diagonal tear across his back shows; the young man in the center, in profile facing right, the most visible; the shifty man on the left, half a step behind, in three-quarter view; the long iron chain running at wrist height from one to the next; the sheer black rock wall filling the background behind them, the snowy flagstones under their knees.
+LAYOUT: three figures walking in single file from right to left across the frame, all cut at the knees by the lower edge: the burly man on the left, partly leaving frame, seen from behind and three-quarter so the diagonal tear across his back shows; the young man in the center, in profile facing left, the most visible; the shifty man on the right, half a step behind, in three-quarter view; the long iron chain running at wrist height from one to the next; the sheer black rock wall filling the background behind them, the snowy flagstones under their knees.
 
 CHARACTER 1 (Sunny, chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles.
 
@@ -80,11 +80,11 @@ NEGATIVE: no tear on Sunny's tunic, his back is whole; no boots, no rope belts, 
 ### Variante segura
 Quita el rasgón de la espalda del corpulento, las manchas y las maldiciones. Si se usa, el rasgón se vuelve a pedir en el video.
 ```text
-horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame left to frame right; framed for a lateral travelling in the edit.
+horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, the camera on the abyss side of the road looking across at the rock wall, the column moving from frame right to frame left; framed for a lateral travelling in the edit.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; a long column of travellers in chains climbs at a measured pace; a slight pale young man shivers in the cutting wind between a huge broad-shouldered man ahead of him, and a scrawny shifty man behind him who mutters under his breath.
 
-LAYOUT: three figures walking in single file from left to right across the frame, all cut at the knees by the lower edge: the burly man on the right, partly leaving frame, seen from behind and three-quarter so his broad back shows; the young man in the center, in profile facing right, the most visible; the shifty man on the left, half a step behind, in three-quarter view; the long iron chain running at wrist height from one to the next; the sheer black rock wall filling the background behind them, the snowy flagstones under their knees.
+LAYOUT: three figures walking in single file from right to left across the frame, all cut at the knees by the lower edge: the burly man on the left, partly leaving frame, seen from behind and three-quarter so his broad back shows; the young man in the center, in profile facing left, the most visible; the shifty man on the right, half a step behind, in three-quarter view; the long iron chain running at wrist height from one to the next; the sheer black rock wall filling the background behind them, the snowy flagstones under their knees.
 
 CHARACTER 1 (Sunny, chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles.
 

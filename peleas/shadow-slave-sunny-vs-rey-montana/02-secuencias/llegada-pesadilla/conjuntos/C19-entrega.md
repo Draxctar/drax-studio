@@ -18,7 +18,7 @@
 | Antes | El gran plano general de la caravana subiendo la montaña. |
 | Después | Las runas delante de la cara del protagonista. |
 | Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: el caballo entra al paso por un lado y sale por el otro, el jinete gira la cabeza hacia la fila y los prisioneros bajan la mirada. |
-| Qué fija esta imagen | El jinete en contrapicado cruzando de derecha a izquierda, a contramano de la fila, con dos cabezas gachas desenfocadas en la esquina. |
+| Qué fija esta imagen | El jinete en contrapicado cruzando de izquierda a derecha, a contramano de la fila, con dos cabezas gachas desenfocadas en la esquina. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
@@ -37,20 +37,20 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 2. Pega el **Prompt A** y adjunta, en este orden, la hoja de los soldados, la de los prisioneros y la del camino de tarde encapotada. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - el jinete lleva coraza de cuero, faldar de tiras y túnica oliva, sin placas ni capa;
-   - cruza de derecha a izquierda;
+   - cruza de izquierda a derecha, a contramano de la fila;
    - los prisioneros solo asoman en la esquina, desenfocados;
    - luz gris de tarde.
    Si falla algo, repite la imagen.
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): sentido de la marcha corregido (con la cámara del lado del abismo, la fila va de derecha a izquierda y el jinete, a contramano, de izquierda a derecha). v2: formato horizontal 16:9.
 ```text
 horizontal 16:9 cinematic anime frame, medium shot, low angle looking up at a passing rider, 35mm lens, static camera, the rider dominating the frame.
 
 SCENE: late afternoon on an ancient snow-covered mountain road; an armed imperial rider in ancient-style leather armor passes at a walk along the abyss side of the column, casting a threatening look down at the chained captives.
 
-LAYOUT: the rider and his horse in the center of the frame, crossing from frame right toward frame left, the horse in side view mid-stride, the rider's upper body against the grey sky, his head turned toward the column; in the lower right corner, out of focus and cut at the shoulders, two bowed heads of captives looking down; the rock wall dark at the far right edge.
+LAYOUT: the rider and his horse in the center of the frame, crossing from frame left toward frame right, against the flow of the column, the horse in side view mid-stride, the rider's upper body against the grey sky, his head turned toward the column; in the lower right corner, out of focus and cut at the shoulders, two bowed heads of captives looking down; the rock wall dark at the far right edge.
 
 CHARACTER (imperial rider): one imperial soldier: a weathered grown man with short hair and short beards, a brown wool hood down on his shoulders, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying a wooden spear with iron leaf-shaped heads and short swords at the hip, riding a dark bay horse with a dark olive green saddle blanket.
 
@@ -77,7 +77,7 @@ horizontal 16:9 cinematic anime frame, medium shot, low angle looking up at a pa
 
 SCENE: late afternoon on an ancient snow-covered mountain road; an imperial rider in ancient-style leather armor passes at a walk along the abyss side of the column, looking down sternly at the column.
 
-LAYOUT: the rider and his horse in the center of the frame, crossing from frame right toward frame left, the horse in side view mid-stride, the rider's upper body against the grey sky, his head turned toward the column; in the lower right corner, out of focus and cut at the shoulders, two bowed heads of travellers looking down; the rock wall dark at the far right edge.
+LAYOUT: the rider and his horse in the center of the frame, crossing from frame left toward frame right, against the flow of the column, the horse in side view mid-stride, the rider's upper body against the grey sky, his head turned toward the column; in the lower right corner, out of focus and cut at the shoulders, two bowed heads of travellers looking down; the rock wall dark at the far right edge.
 
 CHARACTER (imperial rider): one imperial soldier: a weathered grown man with short hair and short beards, a brown wool hood down on his shoulders, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, carrying a wooden spear with iron leaf-shaped heads and short swords at the hip, riding a dark bay horse with a dark olive green saddle blanket.
 

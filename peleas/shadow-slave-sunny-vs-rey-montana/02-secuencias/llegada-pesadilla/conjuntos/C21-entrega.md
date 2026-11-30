@@ -40,18 +40,18 @@ Las runas no caben en las cuatro imágenes: van descritas en el texto del prompt
    - la túnica del protagonista está entera por detrás;
    - las runas son plata fría, sin marco, sin panel y sin texto legible;
    - no se ven los pies;
-   - el escurridizo va detrás, a la izquierda, tirado por la cadena.
+   - el escurridizo va detrás, a la derecha, tirado por la cadena.
    Si falla algo, repite la imagen.
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): sentido de la marcha corregido (con la cámara del lado del abismo, la fila va de derecha a izquierda). v2: formato horizontal 16:9.
 ```text
 horizontal 16:9 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
 
 SCENE: late afternoon during the march; the slight pale young man, distracted by the glowing runes in front of him, loses the rhythm of his steps and stumbles forward, jerking the chain; behind him the scrawny shifty man is yanked off balance and starts to shout at him.
 
-LAYOUT: Sunny in the center of the frame in three-quarter view facing frame right, pitching forward mid-stumble, one knee buckling, his shackled hands thrown forward; a few faint silver runes still hanging in the air just in front of his face on the right; the shifty man behind him on the left, half a step back, jerked forward by the chain, arms out for balance; the long chain pulled taut between them at wrist height; the dark rock wall behind them; both cut by the lower edge of the frame at the knees.
+LAYOUT: Sunny in the center of the frame in three-quarter view facing frame left, pitching forward mid-stumble, one knee buckling, his shackled hands thrown forward; a few faint silver runes still hanging in the air just in front of his face on the left; the shifty man behind him on the right, half a step back, jerked forward by the chain, arms out for balance; the long chain pulled taut between them at wrist height; the dark rock wall behind them; both cut by the lower edge of the frame at the knees.
 
 CHARACTER 1 (Sunny, chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles.
 
@@ -80,7 +80,7 @@ horizontal 16:9 cinematic anime frame, medium shot from the knees up, eye level,
 
 SCENE: late afternoon during the march; the slight pale young man, distracted by the glowing runes in front of him, loses the rhythm of his steps and stumbles forward, tugging the chain; behind him the scrawny shifty man is pulled off balance and turns on him.
 
-LAYOUT: Sunny in the center of the frame in three-quarter view facing frame right, pitching forward mid-stumble, one knee buckling, his shackled hands thrown forward; a few faint silver runes still hanging in the air just in front of his face on the right; the shifty man behind him on the left, half a step back, pulled forward by the chain, arms out for balance; the long chain pulled taut between them at wrist height; the dark rock wall behind them; both cut by the lower edge of the frame at the knees.
+LAYOUT: Sunny in the center of the frame in three-quarter view facing frame left, pitching forward mid-stumble, one knee buckling, his shackled hands thrown forward; a few faint silver runes still hanging in the air just in front of his face on the left; the shifty man behind him on the right, half a step back, pulled forward by the chain, arms out for balance; the long chain pulled taut between them at wrist height; the dark rock wall behind them; both cut by the lower edge of the frame at the knees.
 
 CHARACTER 1 (Sunny, chained, before the whip): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles, shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles.
 

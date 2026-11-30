@@ -16,8 +16,8 @@
 |---|---|
 | Momento | La marcha. Novela *Shadow Slave*, de Guiltythree, Vol 01, pág. 11: «Paso. Paso. Otro paso.»; los pies le sangran. Aquí se cuenta con el espejo de imagen: unas gotas oscuras, como tinta, en la nieve pisada, sin pies en cuadro. |
 | Antes | Con el sueño: la caravana fantasma recupera el color y echa a andar cuesta arriba. Sin el sueño: fundido desde negro tras la voz del Hechizo. |
-| Después | El protagonista caminando encadenado entre el hombre corpulento y el escurridizo, de izquierda a derecha, con la misma cadena. |
-| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: caen tres gotas oscuras, la cadena entra por la izquierda y se arrastra por encima, con escarcha en los eslabones, y la nieve de lado borra el borde de las gotas. |
+| Después | El protagonista caminando encadenado entre el hombre corpulento y el escurridizo, de derecha a izquierda, con la misma cadena. |
+| Clip | 6 s; se usan 4 s. Horizontal 16:9. En el clip: caen tres gotas oscuras, la cadena entra por la derecha y se arrastra por encima hacia la izquierda, con escarcha en los eslabones, y la nieve de lado borra el borde de las gotas. |
 | Qué fija esta imagen | El detalle en picado de la nieve pisada entre dos losas, las tres gotas negras y la cadena quieta en el borde izquierdo, con la luz gris de tarde. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
@@ -40,13 +40,13 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): sentido de la marcha corregido (con la cámara del lado del abismo, la fila va de derecha a izquierda). v2: formato horizontal 16:9.
 ```text
 horizontal 16:9 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field.
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march; three dark drops have just fallen onto the trampled snow between the flagstones, and a long heavy iron chain is about to drag across them; nobody is in frame.
 
-LAYOUT: trampled grey snow and the edge of two large worn flagstones filling the frame, three small dark drops like spots of black ink on the snow in the center, the first links of a long thick iron chain lying slack along the left edge, entering from frame left, about to be pulled across toward the right; no feet, no legs, no people in frame.
+LAYOUT: trampled grey snow and the edge of two large worn flagstones filling the frame, three small dark drops like spots of black ink on the snow in the center, the first links of a long thick iron chain lying slack along the right edge, entering from frame right, about to be pulled across toward the left; no feet, no legs, no people in frame.
 
 CHAIN: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line; here only the long thick chain is in frame, frost on its oval links.
 
@@ -69,7 +69,7 @@ horizontal 16:9 cinematic anime frame, extreme close detail shot looking down at
 
 SCENE: late afternoon on an ancient snow-covered mountain road during a march; three dark specks have appeared onto the trampled snow between the flagstones, and a long heavy iron chain is about to drag across them; nobody is in frame.
 
-LAYOUT: trampled grey snow and the edge of two large worn flagstones filling the frame, three small dark specks like spots of black ink on the snow in the center, the first links of a long thick iron chain lying slack along the left edge, entering from frame left, about to be pulled across toward the right; no feet, no legs, no people in frame.
+LAYOUT: trampled grey snow and the edge of two large worn flagstones filling the frame, three small dark specks like spots of black ink on the snow in the center, the first links of a long thick iron chain lying slack along the right edge, entering from frame right, about to be pulled across toward the left; no feet, no legs, no people in frame.
 
 CHAIN: heavy iron shackles on both wrists joined by a short thin iron chain, fixed to a long thick iron chain linking the line; here only the long thick chain is in frame, frost on its oval links.
 

@@ -35,7 +35,7 @@ s(6,'BL-P1',4,'F',True,['REF-14','REF-38'],
 s(7,'BL-P2',5,'F',True,['REF-03','REF-30','REF-21','REF-14','REF-38'],
   'medium shot framed from the knees up, side view: Sunny walking in a chained line between the burly man in front of him and Shifty behind him, the diagonal tear across the back of his tunic visible, breath steaming in the cold',
   ['SUNNY-F1','CORPULENTO-F1','SHIFTY-F1'],[],'CAMINO_F',['GRIL'],[],'moonlight from the abyss side, the rock wall in half shadow',
-  'Travelling lateral simulado: paneo lento de izquierda a derecha sobre una imagen ancha en 7 s. Vaho y nieve en partículas.')
+  'Travelling lateral simulado: paneo lento de derecha a izquierda, siguiendo la fila (cámara del lado del abismo), sobre una imagen ancha en 7 s. Vaho y nieve en partículas.')
 s(8,'BL-P3',6,'F',False,['REF-32','REF-31','REF-06','REF-34','REF-29','REF-19','REF-39','REF-38','REF-49','REF-50'],
   'wide high-angle shot: the caravan climbing the black mountain at night, dozens of prisoners on one long chain, riders in ancient-style armor, Hero on his white horse holding a spear, the veteran officer on horseback, Scholar among the chained',
   ['PRISIONEROS-F1','SOLDADOS-F1C','HEROE-F1','CABALLO-F1','VETERANO-F1','ERUDITO-F1'],[],'CAMINO_E+MONT_E',['LANZA','LATIGO'],[],'bright high moon, cold silver, snow flying from the crests',
