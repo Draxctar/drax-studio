@@ -1,0 +1,667 @@
+[
+ {
+  "code": "C15",
+  "tipo": "rehacer (opcional: solo si el etalonaje no iguala la luz)",
+  "escena": 3,
+  "que_muestra": "Detalle en picado: tres gotas oscuras en la nieve pisada y la cadena que va a arrastrarse encima; luz ya desde el lado del abismo.",
+  "storyboard": "C15 2/2 · Detalle en picado del suelo · 3,0 s",
+  "prompt": "Reference images: Image 1 (the approved C15 frame) sets the exact framing, the drops, the flagstones and the chain; keep them, only the light changes side and the exposure drops one stop. Image 2 (REF-17 shackles and chain sheet) for the oval iron links. Image 3 (REF-77 overcast road) only for the snow and the grey late-afternoon light. Horizontal 16:9 cinematic anime frame, extreme close detail shot looking down at the snowy road surface, high angle, 50mm macro feel, shallow depth of field. SCENE: late afternoon on an ancient snow-covered mountain road during a march; three dark drops have just fallen onto the trampled snow between the flagstones, and a long heavy iron chain is about to drag across them; nobody is in frame. LAYOUT: trampled grey snow and the edge of two large worn flagstones filling the frame, three small dark drops like spots of black ink on the snow in the center, the first links of a long thick iron chain lying slack along the right edge, entering from frame right, about to be pulled toward the left; no feet, no legs, no people. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C), the chain's shadows falling toward frame right; the whole image one stop darker than a bright snow scene, the snow mid-grey, never white. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, iron #3A3A3E, snow #B9C0C8, the drops near-black #1A1012. HERO DETAIL: the three dark drops in the snow next to the frosted iron links, one thin highlight on the wet iron. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: light from the right; red drops (they are black like ink); bright white snow; feet, legs or people; wrist shackles; moon, night, sunset colors, blue sky, sun disc, sun rays; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C15",
+    "archivo": "C15 Las tres gotas",
+    "uso": "encuadre, gotas y cadena (solo cambia la luz)"
+   },
+   {
+    "codigo": "REF-17",
+    "archivo": "R13 Grilletes y cadena",
+    "uso": "eslabones"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "nieve y luz gris"
+   }
+  ],
+  "continuidad": "Igual que el C15 aprobado; solo la luz pasa a la izquierda (lado del abismo) y baja un paso, para casar con C16. Si el etalonaje basta (voltear la luz no se puede: hay que regenerar o aceptar), no se gasta esta generación.",
+  "novela": "✅ «Paso. Paso. Otro paso.» (cap. 2). ◇ Las tres gotas son diseño (la novela dice que le sangran los pies). ◇ Luz desde el abismo: decisión 1 aprobada.",
+  "n": 1,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C17",
+  "tipo": "rehacer (opcional: solo si el etalonaje no iguala la luz)",
+  "escena": 3,
+  "que_muestra": "Detalle de las muñecas de Sunny en carne viva bajo los grilletes; la fila al fondo; luz desde el lado del abismo.",
+  "storyboard": "C17 1/1 · Detalle de las manos · 5,0 s",
+  "prompt": "Reference images: Image 1 (the approved C17 frame) sets the framing of the wrists and the column in the background; keep it, only the light changes side and the sleeves are corrected. Image 2 (REF-72 Sunny chained, before the whip) for the tunic and the hands. Image 3 (REF-17 shackles and chain sheet) for the box-lock shackles. Image 4 (REF-77 overcast road) for the grey light and the road. Horizontal 16:9 cinematic anime frame, detail shot of two shackled wrists at waist height, eye level, 85mm lens, shallow depth of field. SCENE: late afternoon during the march; the slight young man's wrists are raw under heavy iron shackles; every time the frozen metal touches the irritated skin his hands close a little. LAYOUT: both wrists and hands in the center of the frame, held in front of the body, the short iron chain sagging between them and the long chain leaving to frame left; behind them, out of focus, the ragged ash-grey tunic; on the right, far out of focus, the column of hunched captives climbing the road along the dark rock wall. CHARACTER (only hands, wrists and tunic in frame): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic whole and intact with no tear and no stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; sleeves torn above the elbows, only the forearms bare; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. POSE: fingers half closed in pain, the shackles heavy on the wrist bones, a little frost on the iron. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C). PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, iron #3A3A3E, ash-grey tunic #4A4A50, chafed skin red as the only accent. HERO DETAIL: the keyhole of the box lock on one shackle catching a thin line of light. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: light from the right; long sleeves or a long robe; open wounds; sun rays, blue sky, sunset; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C17",
+    "archivo": "C17 Las munecas",
+    "uso": "encuadre"
+   },
+   {
+    "codigo": "REF-72",
+    "archivo": "R15 Sunny encadenado",
+    "uso": "túnica y manos (F1a)"
+   },
+   {
+    "codigo": "REF-17",
+    "archivo": "R13 Grilletes y cadena",
+    "uso": "grilletes con cerradura de caja"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "luz y fondo"
+   }
+  ],
+  "continuidad": "Corrige dos cosas del C17 aprobado: la luz pasa a la izquierda (abismo) y las mangas quedan por encima del codo. Túnica #4A4A50.",
+  "novela": "✅ «maltratadas por los grilletes de hierro, enviaban una punzada de dolor cada vez que el metal helado tocaba su piel irritada» (cap. 2). ◇ Las manos que se cierran.",
+  "n": 2,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C20b",
+  "tipo": "falta (obligatoria)",
+  "escena": 3,
+  "que_muestra": "Subjetivo de Sunny: los nueve grupos de runas de plata en el aire, a un antebrazo; detrás, desenfocados, la espalda del Corpulento y el camino.",
+  "storyboard": "C20b 1/3 a 3/3 · subjetivo fijo, las runas se encienden de arriba abajo; empuje rápido; 36,5 s en total (el texto lo pone el editor)",
+  "prompt": "Reference images: Image 1 (REF-78 rune effect sheet) only for the shape of the glyphs, the silver color and the layout of nine groups; if it is not attached, follow the RUNES description. Image 2 (REF-36 burly man sheet) for the bald head, broad shoulders and torn back of the man walking ahead. Image 3 (REF-77 overcast road) for the flagstones, the rock wall on the right, the abyss edge on the left and the grey light. Image 4 (the approved C20 frame) only for the light and mood of the moment. Horizontal 16:9 cinematic anime frame, point-of-view shot through the eyes of a captive walking uphill in a chained column, eye level, 50mm lens, very shallow depth of field: the focus on the runes about 45 cm from the eyes, everything behind them soft. SCENE: late afternoon on the mountain road; the young man has concentrated on words like status and myself, and glowing runes of an ancient alphabet have appeared in the air in front of him, only visible to him; he finds the rune of his Aspect. LAYOUT: a narrow column of nine short groups of glowing runes floating in the empty air in the center of the frame, slightly below eye level, narrower than a pair of shoulders, each group one to three lines of four to twelve tightly spaced glyphs, the lines at slightly different depths and not perfectly aligned, the ninth group set a little apart at the bottom and glowing slightly brighter; behind them, out of focus, the broad back and bald head of the burly man walking ahead with the diagonal tear across his tunic, the long iron chain sagging toward him; the black rock wall on the right, the open edge of the abyss on the left with no railing, the snowy flagstones climbing; at the bottom edge the viewer's own two shackled hands, soft, the short chain between them. RUNES (the Nightmare Spell, seen only by him): glowing ancient runes of one single invented writing system hanging in the empty air, faint silver light, every glyph built from two to four thin strokes of exactly even width, like lines chiselled into stone, short flat angled serifs, each glyph fitting inside a square, not Norse runes, not Latin letters, not numbers, not Asian characters, no magic circles; a near-white core (#F2F5FA), a cold silver body (#CFDAE8) and a short soft halo (#8FA3BD) at low opacity; nothing between the lines, empty air, no frame, no panel, no window, no border, no grid, no glass, no hologram, no screen, no icons, no readable text; the runes light nothing else in the scene: not the snow, not the chain, not the man ahead. BACKGROUND CHARACTER (soft, from behind): the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); the runes are the brightest small shapes, read by contrast against the grey, not by glare. PALETTE (only these): rune silver #CFDAE8, rune core #F2F5FA, halo #8FA3BD, pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C. HERO DETAIL: the ninth, separate group glowing a touch brighter than the other eight. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: a blue or cyan game interface, a 'System' window, panel, frame, border, glass, hologram, grid, icons, progress bars, scan lines, cursor; readable letters, numbers or words in any language; runes stuck to the rock wall, projected on the ground or circling him; glare or lens flare; anyone else looking at the runes; violet, gold, red or green light; sun rays, sun disc, blue sky; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-78",
+    "archivo": "hoja de runas (NO EXISTE: Luis tiene que generarla y subirla)",
+    "uso": "forma y color de los glifos"
+   },
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "la espalda que va delante"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "camino, pared a la derecha, luz"
+   },
+   {
+    "codigo": "C20",
+    "archivo": "C20 Sunny se concentra",
+    "uso": "luz y tono del momento"
+   }
+  ],
+  "continuidad": "Sale justo después de C20 (Sunny mira al aire delante de él). Subjetivo cuesta arriba: pared a la derecha, abismo a la izquierda, luz desde la izquierda. Túnica entera (F1a). El Corpulento va delante con la espalda ya rasgada [✓]. Sin REF-78, el motor tiende al «Sistema» azul: si sale azul o con panel, no se acepta. El texto en español lo pone el editor encima de cada grupo.",
+  "novela": "✅ «runas brillantes aparecieron en el aire frente a él», «alfabeto antiguo», «solo eran visibles para él», «encontró la runa que describía su Aspecto» (cap. 2). ◇ Nueve grupos en columna, distancia de un antebrazo, color plata y el subjetivo (diseño SS-FX-03).",
+  "n": 3,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C21",
+  "tipo": "rehacer",
+  "escena": 4,
+  "que_muestra": "Sunny tropieza y tira de la cadena; las últimas runas se deshacen en polvo de plata delante de su cara; Shifty, detrás, se tambalea y empieza a gritar.",
+  "storyboard": "C21 1/1 · PM de los dos · 6,0 s",
+  "prompt": "Reference images: Image 1 (REF-72 Sunny chained, before the whip) for his face, hair, ash-grey tunic and shackles. Image 2 (REF-25 Shifty sheet) for the scrawny man behind him. Image 3 (the approved C20 frame) only for Sunny's face, his very dark grey eyes and the light. Image 4 (REF-78 rune sheet, if available; otherwise REF-77 overcast road) for the runes or for the road and wall. Horizontal 16:9 cinematic anime frame, medium shot from the knees up, side view at eye level, 50mm lens, static camera; the camera on the abyss side of the road looking across at the rock wall, the column moving from frame right to frame left. SCENE: late afternoon during the march; distracted by the runes, the slight pale young man loses the rhythm of his steps and stumbles, jerking the chain with his weight; as he catches himself he hastily dismisses the runes with his hand and they break into fine silver dust; behind him the scrawny shifty man is yanked off balance and starts to shout at his back. LAYOUT: Sunny left of center in three-quarter view facing frame left, pitching forward mid-stumble, one knee bending; in front of his face on the left, the last two or three short lines of glowing runes breaking apart into fine silver dust as his shackled right hand sweeps through them; Shifty on the right, half a step behind, jerked forward by the chain, arms out for balance; the long chain pulled taut between them at wrist height; the black rock wall filling the background behind them; both cut at the knees by the lower edge. CHARACTER 1: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic whole and intact with no tear and no stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. CHARACTER 2: Shifty: wiry scrawny man, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy stubble, a thin scar through his left eyebrow, fully clothed in a sleeveless mud-brown tunic (#6B5A45) torn at the right side, ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, nothing around his neck, no collar. RUNES: only the last short lines remain, about a forearm's length in front of his face, slightly below his eyes, dissolving into fine silver dust that fades in the air without falling (#CFDAE8 fading to #5C6B80); the faint silver glow touches only his cheekbones, the bridge of his nose and a small point in each eye, nothing else; thin even strokes like lines chiselled in stone, no frame, no panel, no readable text. POSE: Sunny falling forward, torso over his front knee, head up, eyes wide with surprise but normal: very dark grey irises fully visible, the eyes reflecting the silver only as two tiny points, mouth closed; his right hand passing through the dissolving runes; Shifty stumbling forward a step, eyes very wide, mouth opening to yell. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left and slightly from the camera side, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C). PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, ash-grey tunic #4A4A50, mud-brown tunic #6B5A45, rune silver #CFDAE8 as the only accent. HERO DETAIL: the silver dust trailing through his open fingers. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: white, blank, glowing or rolled-back eyes; blue, cyan or electric lightning-like runes; runes on the rock wall or behind him; a panel or window; tear or stains on Sunny's back; a collar or anything around Shifty's neck; feet in frame; light from the right; sun rays, blue sky, sunset colors; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-72",
+    "archivo": "R15 Sunny encadenado",
+    "uso": "Sunny F1a"
+   },
+   {
+    "codigo": "REF-25",
+    "archivo": "R17 Shifty",
+    "uso": "Shifty"
+   },
+   {
+    "codigo": "C20",
+    "archivo": "C20 Sunny se concentra",
+    "uso": "cara, ojos y luz"
+   },
+   {
+    "codigo": "REF-78 / REF-77",
+    "archivo": "hoja de runas (no existe aún) · si no, R14 Camino nublado",
+    "uso": "runas · o camino y pared"
+   }
+  ],
+  "continuidad": "Mismo eje que C16 (cámara del lado del abismo, fila de derecha a izquierda). Luz desde la izquierda/cámara, la pared detrás más oscura: así casa con C16, C20 y C23. Después de C21 no queda ninguna runa en el aire. NO adjuntar el C21 viejo (copiaría los rayos azules y los ojos en blanco).",
+  "novela": "✅ «perdió el ritmo de sus pasos y tropezó, tirando de la cadena con su peso», «el tipo escurridizo detrás de él gritó», «disipó apresuradamente las runas, que solo eran visibles para él» (cap. 2). ◇ El polvo de plata y la mano que pasa a través (SS-FX-03).",
+  "n": 4,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C21b",
+  "tipo": "falta",
+  "escena": 4,
+  "que_muestra": "Contraplano: Shifty detrás de Sunny, con la cadena tensa y la cara torcida de rabia, grita «¡Te voy a matar!»; el hombro de Sunny desenfocado delante.",
+  "storyboard": "C21b 1/1 · reacción del Escurridizo · 5,0 s (se reutiliza en C22 3/7)",
+  "prompt": "Reference images: Image 1 (REF-25 Shifty sheet) for his face, hair, tunic and shackles. Image 2 (REF-64 Shifty expressions) for the rage expression with crooked teeth. Image 3 (REF-72 Sunny chained) only for the out-of-focus shoulder, black hair and ash-grey tunic in the foreground. Image 4 (REF-77 overcast road) for the rock wall and grey light. Horizontal 16:9 cinematic anime frame, medium close shot over the shoulder, eye level, 85mm long lens, shallow depth of field; the camera just ahead of the young man in the chained column, looking back down the road past his shoulder at the man behind him. SCENE: late afternoon during the march; the young man has just jerked the chain a second time by accident and now walks on steadily, eyes ahead; the scrawny shifty man behind him lunges half a step forward and screams that he will kill him. LAYOUT: in the left foreground, large and out of focus, the side of the young man's head and his shoulder, black hair with frost, the ragged ash-grey collar, his face turned toward the camera direction and away from Shifty, unreadable in soft focus; in the right two thirds, in sharp focus, Shifty from the chest up, leaning forward against the chain; the long chain stretched taut diagonally from Shifty's shackles toward the foreground; behind Shifty, far out of focus, a few hunched captives further down the line with bowed heads and unreadable faces, and the black rock wall on the left side of the frame. CHARACTER 1 (in focus): Shifty: wiry scrawny man, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy stubble, a thin scar through his left eyebrow, fully clothed in a sleeveless mud-brown tunic (#6B5A45) torn at the right side, ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, nothing around his neck, no collar. CHARACTER 2 (soft foreground, only head and shoulder): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic whole and intact with no tear and no stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. POSE: Shifty's face twisted with rage and fear, mouth wide open mid-shout showing crooked teeth, eyes bulging and fixed on the young man's back, one fist clenched and raised to chest height, the chain stopping him short; breath bursting out as steam. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame right (looking back downhill the abyss is on the right), defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); Shifty's face lit from the right, the wall behind him on the left in shadow. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, mud-brown tunic #6B5A45, iron #3A3A3E. HERO DETAIL: the cloud of breath bursting from his open mouth. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: runes or any glow in the air; a collar on Shifty; Sunny turning to face Shifty; a tall elegant man or any readable face behind Shifty; sun rays, blue sky, sunset; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-25",
+    "archivo": "R17 Shifty",
+    "uso": "cara y vestuario"
+   },
+   {
+    "codigo": "REF-64",
+    "archivo": "R23 Expresiones de Shifty",
+    "uso": "«Rabia hostil»"
+   },
+   {
+    "codigo": "REF-72",
+    "archivo": "R15 Sunny encadenado",
+    "uso": "hombro desenfocado (F1a)"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "pared y luz"
+   }
+  ],
+  "continuidad": "Contraplano de C21: mirando cuesta abajo, la pared queda a la IZQUIERDA y el abismo a la derecha, así que la luz entra por la derecha. No es un salto: es la misma luz del abismo vista desde el otro lado. Sin runas (ya se deshicieron en C21). Nadie reconocible detrás de Shifty: el Erudito no sale hasta N6. Storyboard reutiliza este encuadre para «¡Habla por ti mismo, idiota!» (C22 3/7).",
+  "novela": "✅ «¡Pequeña mierda! ¡Te voy a matar!»; Sunny «ya caminaba de nuevo con firmeza» y no contesta (cap. 2); el escurridizo va detrás. ◇ Puño cerrado y la cadena que lo frena; ◇ encuadre por encima del hombro con Sunny mirando al frente.",
+  "n": 5,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C22",
+  "tipo": "rehacer",
+  "escena": 4,
+  "que_muestra": "Por detrás del hombro de Sunny: la espalda rasgada del Corpulento delante, caminando con paso medido sin girar la cabeza mientras se burla. Sin Erudito.",
+  "storyboard": "C22 1/7, 2/7 y 5/7 · por detrás del hombro de Sunny · el Erudito solo como voz que llega de atrás",
+  "prompt": "Reference images: Image 1 (REF-36 burly man sheet) for the bald head, bull neck, scars, dark grey tunic and the torn back. Image 2 (REF-72 Sunny chained, before the whip) for the soft foreground shoulder, black hair and intact ash-grey tunic. Image 3 (REF-77 overcast road) for the flagstones, the rock wall on the right, the abyss on the left and the grey light. Image 4 (REF-38 caravan captives) only for the small soft figures further up the line. Horizontal 16:9 cinematic anime frame, medium shot over the shoulder, eye level, 85mm long lens, static camera, the focus on the burly man. SCENE: late afternoon during the march; walking just ahead of the young man in the chained column, the broad-shouldered man chuckles without turning his head and says the weakling will be dead by dawn, the mountain will kill him. LAYOUT: camera behind the young man's left shoulder looking uphill; in the left foreground, large and out of focus, the back of his head with messy black frosted hair and his left shoulder in the intact ash-grey tunic; in the center and right, in sharp focus, the burly man seen from behind from the waist up, two steps ahead, his broad back filling the frame, the diagonal tear across the back of his tunic with dark stains; the long iron chain sagging between them; further up the road, small and soft, the hunched backs of other captives; the black rock wall on the right; the open edge of the abyss on the left with no railing; the snowy flagstones climbing. CHARACTER 1 (in focus, from behind): the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. CHARACTER 2 (soft foreground): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic whole and intact with no tear and no stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. POSE: the burly man walking with a heavy measured stride, head facing forward up the road, NOT turning, only the edge of his cheek visible lifted in a low mocking chuckle, shoulders rolling with the step; the young man hunched, walking. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); the burly man's back lit from the left, the wall on the right in deep shadow. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, dark grey tunic #3F3F45, ash-grey tunic #4A4A50. HERO DETAIL: grime and a thin highlight along the scars on the burly man's neck. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: a tall elegant man or any third chained man with a visible face; the burly man behind the young man or turned toward camera; a tear or stains on the young man's tunic; marks visible on the young man's neck; feet in frame; sun rays, blue sky, sunset; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "espalda rasgada"
+   },
+   {
+    "codigo": "REF-72",
+    "archivo": "R15 Sunny encadenado",
+    "uso": "hombro y pelo en primer término (F1a)"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "camino y luz"
+   },
+   {
+    "codigo": "REF-38",
+    "archivo": "R20 Prisioneros de la caravana",
+    "uso": "fila al fondo"
+   }
+  ],
+  "continuidad": "Cuesta arriba: pared a la derecha, abismo a la izquierda, luz desde la izquierda. Orden de la fila: Corpulento delante, Sunny, Shifty detrás (como C16). Túnica de Sunny entera (F1a). NO adjuntar el C22 viejo ni REF-22: el Erudito no sale en cuadro antes de N6. El mismo plano sirve para 5/7 (la voz del Erudito entra por detrás).",
+  "novela": "✅ «El hombre de hombros anchos delante de Sunny rió entre dientes sin girar la cabeza» (cap. 2). ✅ El Erudito habla «desde algún lugar más atrás» y Sunny lo ve «por primera vez» en el campamento (cap. 3). ◇ Encuadre por encima del hombro.",
+  "n": 6,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C22b",
+  "tipo": "falta",
+  "escena": 4,
+  "que_muestra": "El Corpulento lanza una mirada hacia atrás por encima del hombro, ceño fruncido, la espalda rasgada a la vista; mira más allá de Sunny, hacia la voz del Erudito.",
+  "storyboard": "C22b 1/2 y 2/2 · 29,5 s (incluye la réplica del Erudito F.C. y el gruñido)",
+  "prompt": "Reference images: Image 1 (REF-36 burly man sheet) for his face, scars, tunic and torn back. Image 2 (the new C22 frame, once approved) for the same camera axis, light and road. Image 3 (REF-72 Sunny chained) only for the soft foreground shoulder and hair. Image 4 (REF-77 overcast road) for the wall and grey light. Horizontal 16:9 cinematic anime frame, medium close shot over the shoulder, eye level, 85mm long lens, static camera, same axis as the previous shot but tighter. SCENE: late afternoon during the march; the broad-shouldered man, walking ahead, throws a glance back over his shoulder for the first time, scowling, to answer a soft voice coming from further back in the line: why should anyone fear a half-forgotten weak god. LAYOUT: in the left foreground, soft and partly cut by the frame, the young man's black frosted hair and shoulder; in the center-right, sharp, the burly man from the chest up seen from behind, his head turned over his right shoulder in profile toward the camera side, the diagonal tear across the back of his tunic clearly visible; his eyes looking past the camera and past the young man, toward the back of the line; the chain sagging between them; the black rock wall dark on the right. CHARACTER 1 (in focus): the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. CHARACTER 2 (soft foreground): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic whole and intact with no tear and no stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles. POSE: the burly man still walking with his measured stride, only his head and the top of his shoulders turned back, a deep frown, heavy brows pulled down, lips curled with contempt, jaw set; his gaze over everyone's head toward the voice behind. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); his turned face caught in the pale light, the far side of his face in cold shadow. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, dark grey tunic #3F3F45, skin in muted brown. HERO DETAIL: a puff of breath leaving his curled lip. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: the burly man turning his whole body; him looking straight into the lens; any third man with a visible face; a tear on the young man's tunic; sun rays, blue sky; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "cara y espalda"
+   },
+   {
+    "codigo": "C22 (nuevo)",
+    "archivo": "el C22 rehecho, cuando esté aprobado",
+    "uso": "mismo eje y luz"
+   },
+   {
+    "codigo": "REF-72",
+    "archivo": "R15 Sunny encadenado",
+    "uso": "hombro desenfocado"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "pared y luz"
+   }
+  ],
+  "continuidad": "Generar después de aprobar el nuevo C22 y adjuntarlo, para que eje, luz y fila coincidan. Es la única vez que el Corpulento gira la cabeza en la marcha. Mismo lado de luz que C22.",
+  "novela": "✅ «El hombre de hombros anchos lanzó una mirada hacia atrás» y «gruñó, sin querer responder» (cap. 2). ◇ Ceño y gesto de desprecio.",
+  "n": 7,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C26",
+  "tipo": "rehacer (señala; corrección 37)",
+  "escena": 5,
+  "que_muestra": "El veterano frena su caballo unos pasos atrás y atraviesa al soldado joven con una mirada de desprecio, sin mirar a los esclavos y SIN señalar; Héroe con la cantimplora aún en la mano; Sunny encogido con la túnica rota.",
+  "storyboard": "C26 1/6 y 5/6 · PMA de los dos jinetes y Sunny (6/6 sigue con el paneo del veterano que se va)",
+  "prompt": "Reference images: Image 1 (the approved C26 frame) only for the composition: the two riders face to face and the young man on the left; do NOT copy the veteran's pointing arm, the reddish horse, the sun rays or the red stains. Image 2 (REF-35 veteran on horseback) for his face, fur cloak, cuirass and whip. Image 3 (REF-07 Hero) for the young soldier. Image 4 (REF-40 white horse) for the white horse. Horizontal 16:9 cinematic anime frame, wide medium shot at eye level, 35mm lens, static camera; the camera on the abyss side of the road looking across at the rock wall, the column moving from frame right to frame left. SCENE: late afternoon, right after the whip strike: the older, angrier veteran officer has reined in his dark bay horse a few steps behind and, without even looking at the captives, pierces his young colleague on the white horse with a contemptuous stare; the young soldier still holds the water flask, his face darkening; in front of the column, the slight young man stands hunched in pain with the back of his tunic torn open. LAYOUT: the young man in the left third in three-quarter back view so the diagonal tear shows, cut at the knees, with a few captives on the chain behind him out of focus; the young soldier on the white horse in the center, turned toward frame right; the veteran on the dark bay horse on the right, slightly further back up the frame, turned toward frame left, facing the young soldier; the black rock wall behind everyone. CHARACTER 1: the veteran officer: burly weathered soldier, broad square-jawed face with an old pale scar across the upper lip, flat nose reddened by cold, small grey eyes, short grey hair and a short hard grey beard, fully clothed in a heavy grey-brown fur cloak (#6B5B4B) to mid-calf tied with a cord, a worn brown leather cuirass with a small verdigris bronze plate on the chest, a faded dark olive green tunic, dark leather officer's boots, a braided leather whip, riding a dark bay horse (#4A3324, plain dark coat, no white blaze, no white socks) with a dark olive green saddle blanket. CHARACTER 2: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, no cape, spotless; a wooden spear with an iron leaf-shaped head and a strip of olive cloth held upright in his left hand; a flattened pear-shaped brown leather water flask still in his right hand, not yet on his belt. HORSE: a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils. CHARACTER 3: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. CAPTIVES (soft background): gaunt weary men and women fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, iron shackles on their wrists fixed to a long iron chain linking the whole line, heads bowed, frost in their hair. POSE: the veteran sitting rigid in the saddle, chin raised, both hands low on the reins, the coiled whip in his right fist resting on his thigh, NO pointing, no arm raised, his small grey eyes fixed with contempt only on the young soldier, never on the captives, breath steaming; the young soldier upright, jaw set, eyes lowered, the face darkening, the flask held low; the young man hunched with his shoulders up and his head down, not looking at them. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left and slightly from the camera side, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); the white horse the brightest shape. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, white horse #E6E4DE, fur grey-brown #6B5B4B, dark bay #4A3324, stains #3E1F1C. HERO DETAIL: the veteran's breath steaming in the cold air past his scarred lip. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: any pointing finger or outstretched arm; the veteran looking at the captives; a chestnut or reddish horse, a white blaze; red on the young man's back (only dark rust-brown stains); sun rays, light shafts, sun disc, blue sky, sunset colors; helmets; a cape on the young soldier; feet in frame; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C26",
+    "archivo": "C26 El veterano regana",
+    "uso": "solo composición"
+   },
+   {
+    "codigo": "REF-35",
+    "archivo": "R30 Veterano a caballo",
+    "uso": "veterano"
+   },
+   {
+    "codigo": "REF-07",
+    "archivo": "R26 Heroe",
+    "uso": "Héroe"
+   },
+   {
+    "codigo": "REF-40",
+    "archivo": "R27 Caballo blanco",
+    "uso": "caballo blanco"
+   }
+  ],
+  "continuidad": "Corrige el C26 aprobado: quita el brazo que señala (corrección 37), los rayos de sol, el caballo castaño y el rojo de la espalda; añade la lanza de Héroe. Sunny ya en F1b (rasgón desde C25). Luz desde la izquierda, como C23 y C25. Si Luis prefiere no gastar: el plano viejo vale para 6/6 (el paneo), pero el gesto de señalar sigue a la vista.",
+  "novela": "✅ «detuvo su caballo unos pasos atrás», «Sin siquiera mirar a los esclavos, atravesó a su joven colega con una mirada desdeñosa», «El rostro del joven soldado se oscureció» (cap. 2). ✅ Corrección 37: no señala. ◇ Barbilla alta y manos en las riendas.",
+  "n": 8,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C26b",
+  "tipo": "falta",
+  "escena": 5,
+  "que_muestra": "Por encima del hombro rasgado de Sunny: el soldado joven se queda atrás en su caballo blanco, con la cabeza gacha y la cantimplora ya en el cinturón.",
+  "storyboard": "C26b 1/1 · PM por encima del hombro rasgado de Sunny · fijo · 4,5 s",
+  "prompt": "Reference images: Image 1 (REF-07 Hero) for the young soldier. Image 2 (REF-40 white horse) for the horse. Image 3 (the approved C25 frame) for the young man's torn ash-grey tunic from behind. Image 4 (the approved C27 frame) for the light and the road. Horizontal 16:9 cinematic anime frame, medium shot over the shoulder, eye level, 85mm long lens, static camera; the camera on the abyss side of the road, slightly behind the young man, looking along the column toward frame right, where it comes from. SCENE: late afternoon during the march; the veteran has ridden away; the slight young man turns his head and looks at the young soldier on the white horse, who stays behind with his head still bowed, the flask back on his belt; silently, the young man swears that he will see him die too, second. LAYOUT: in the left foreground, large and slightly soft, the young man's right shoulder and the back of his head turned toward frame right, three-quarter back view, the diagonal tear across the back of his tunic visible from the right shoulder down; in the right half, in focus, the young soldier on the white horse, halted a few steps behind the walking column, seen in three-quarter view, small but clear; between them, soft and partly cut by the frame, the hunched scrawny man walking on the chain with his head down; the black rock wall behind; the grey sky at the top. CHARACTER 1 (in focus): Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a flattened pear-shaped brown leather water flask hanging on his belt, no cape, spotless; a wooden spear with an iron leaf-shaped head held upright, resting. HORSE: a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils, standing still. CHARACTER 2 (foreground, from behind): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. BACKGROUND CHARACTER (soft): Shifty: wiry scrawny man, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy stubble, a thin scar through his left eyebrow, fully clothed in a sleeveless mud-brown tunic (#6B5A45) torn at the right side, ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, nothing around his neck, no collar. POSE: the young soldier sitting still in the saddle, head still bowed, eyes down, shoulders a little dropped, both hands on the reins, the flask hooked on his belt; the young man's head turned toward him, his face hidden, only the line of his jaw visible, still and tense. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left and from the camera side, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C); the white horse the brightest shape. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, white horse #E6E4DE, olive #423F35, stains #3E1F1C. HERO DETAIL: the leather flask hanging back on his belt, a thin highlight on its stopper. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: the flask in his hand; the young soldier looking at the camera or at the young man; the veteran in frame; red on the young man's back; sun rays, blue sky, sunset; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-07",
+    "archivo": "R26 Heroe",
+    "uso": "Héroe"
+   },
+   {
+    "codigo": "REF-40",
+    "archivo": "R27 Caballo blanco",
+    "uso": "caballo"
+   },
+   {
+    "codigo": "C25",
+    "archivo": "C25 El latigazo",
+    "uso": "túnica rota de espaldas (F1b)"
+   },
+   {
+    "codigo": "C27",
+    "archivo": "C27 El juramento",
+    "uso": "luz y fondo"
+   }
+  ],
+  "continuidad": "Va después de C27 (Sunny mira hacia donde se fue el veterano, cuadro derecha) y gira la cabeza hacia atrás: en el eje lateral, «atrás» en la fila es la DERECHA de cuadro, por eso Héroe queda a la derecha. Rasgón de la túnica del hombro derecho a la cintura izquierda (como C25). Cantimplora en el cinturón, ya no en la mano (C26 5/6).",
+  "novela": "✅ «miró en dirección al soldado más joven, que se quedaba atrás con la cabeza aún gacha»; antes «volvió a poner la cantimplora en su cinturón» (cap. 2). ◇ Shifty en medio, desenfocado (es quien va detrás de Sunny).",
+  "n": 9,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N1",
+  "tipo": "falta",
+  "escena": 6,
+  "que_muestra": "Primer plano de Sunny de perfil: ojos cerrados, barbilla un poco alzada, aspira hondo el aire de la montaña; nube de aliento, media sonrisa.",
+  "storyboard": "N1 1/2 PMC de perfil, el cielo detrás · 5,5 s · N1 2/2 la ráfaga le borra la sonrisa · 2,0 s",
+  "prompt": "Reference images: Image 1 (the approved C27 frame) for his face, very dark grey eyes, black hair, the light and the road behind. Image 2 (REF-20 Sunny expressions) for the face. Image 3 (REF-03 Sunny after the whip) for the ash-grey tunic. Image 4 (REF-77 overcast road) for the sky and the wall. Horizontal 16:9 cinematic anime frame, medium close-up in profile, head and shoulders, eye level, 85mm long lens, shallow depth of field. SCENE: the march goes on as the afternoon falls; after a few minutes of sulking, the slight young man recovers, closes his eyes and inhales the clean mountain air deeply, trying to enjoy it, a small half smile on his lips, as if he were a rich heir breathing filtered air for free. LAYOUT: his head and shoulders in profile facing frame left, placed in the right half of the frame, chin slightly raised; a cloud of breath leaving his nose and lips toward frame left; the overcast grey sky and the soft edge of the black rock wall behind him; the ragged collar and hunched shoulder at the bottom edge. CHARACTER: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; only head and shoulders in frame; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. POSE: eyes closed, eyelids relaxed, chest lifted by the long breath, shoulders dropping a little, the corner of his mouth lifted in a faint half smile despite the cold; the wind moving his black hair. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, in front of his face, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C), half a stop darker than earlier in the march, no warmth at all. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, black hair #121218, ash-grey tunic #4A4A50. HERO DETAIL: the cloud of breath lit by the pale light against the dark wall. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: open eyes, a big grin, teeth; warm sunset light, golden or orange tones, sun rays, sun disc, blue sky; glowing anything; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C27",
+    "archivo": "C27 El juramento",
+    "uso": "cara, luz y fondo (misma tarde)"
+   },
+   {
+    "codigo": "REF-20",
+    "archivo": "R08 Expresiones de Sunny",
+    "uso": "cara"
+   },
+   {
+    "codigo": "REF-03",
+    "archivo": "R18 Sunny tras el latigo",
+    "uso": "túnica F1b"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "cielo y pared"
+   }
+  ],
+  "continuidad": "Abre la escena 6, medio paso más oscura que la 5 y sin calor. Perfil hacia la izquierda = dirección de marcha en el eje lateral. Para N1 2/2 (la ráfaga borra la sonrisa) vale el mismo fotograma; el gesto lo hace el clip.",
+  "novela": "✅ «se recuperó e inhaló profundamente, tratando de disfrutar el aire fresco» (cap. 3). ◇ Media sonrisa y ojos cerrados.",
+  "n": 10,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N2",
+  "tipo": "falta",
+  "escena": 6,
+  "que_muestra": "Por encima del hombro rasgado de Sunny: tres grupos de runas de plata en el aire (los Atributos) y la fila desenfocada delante, que no mira. Luz más baja.",
+  "storyboard": "N2 1/3 a 3/3 · PMC, las runas en el aire delante · 48,5 s (el texto lo pone el editor)",
+  "prompt": "Reference images: Image 1 (REF-78 rune effect sheet) only for the glyphs and their color; if it is not attached, follow the RUNES description. Image 2 (REF-03 Sunny after the whip) for the torn ash-grey tunic, black hair and shackles. Image 3 (REF-36 burly man sheet) for the soft back walking ahead. Image 4 (REF-77 overcast road) for the road, wall and light. Horizontal 16:9 cinematic anime frame, medium close shot over the shoulder, eye level, 50mm lens, shallow depth of field, focus on the runes. SCENE: the afternoon is falling during the march; this time the young man summons the runes again without breaking stride and calmly reads his Attributes: three groups of runes floating in the air in front of him; nobody else sees them. LAYOUT: camera behind the young man's right shoulder looking uphill; in the right foreground, soft, his right shoulder with the start of the diagonal tear, the back of his head and frosted black hair; in the center-left, about a forearm's length in front of his face and slightly below his eyes, three short groups of glowing runes stacked in a narrow column, each one to three lines of glyphs at slightly different depths; beyond them, out of focus, the broad back of the burly man and the hunched column climbing, heads down, nobody looking back; the black rock wall on the right; the abyss edge on the left. RUNES (the Nightmare Spell, seen only by him): glowing ancient runes of one single invented writing system hanging in the empty air, faint silver light, every glyph built from two to four thin strokes of exactly even width, like lines chiselled into stone, short flat angled serifs, each glyph fitting inside a square, not Norse runes, not Latin letters, not numbers, not Asian characters, no magic circles; a near-white core (#F2F5FA), a cold silver body (#CFDAE8) and a short soft halo (#8FA3BD) at low opacity; nothing between the lines, empty air, no frame, no panel, no window, no border, no grid, no glass, no hologram, no screen, no icons, no readable text; only three groups; the faint silver glow touches only the edge of his cheek, nothing else. CHARACTER (foreground, from behind): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, cracked lips, reddened nose and ears from the cold, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles. BACKGROUND (soft): the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; gaunt weary men and women fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, iron shackles on their wrists fixed to a long iron chain linking the whole line, heads bowed, frost in their hair. LIGHTING (most important): overcast late afternoon, steel-grey cloud cover, no sun, no sun disc, no sun rays, no god rays; ONE dominant pale cold-neutral light (#D8D4C8) coming from the open abyss side, from frame left, defining clear hard-edged shadows; the black rock wall always darker than the figures; the far side of every form falling into deep cold blue-black shadow (#0E1217) with a thin cold blue-grey rim light (#7C8C9C), lower and dimmer than at the start of the march, the sky darker grey, no warmth. PALETTE (only these): rune silver #CFDAE8, halo #8FA3BD, pale light #D8D4C8 dimmed, shadow #0E1217, cold rim #7C8C9C. HERO DETAIL: the third group, a single short line, floating a little lower than the others. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: more than three groups; any panel, window, frame, blue or cyan glow; readable text; anyone looking at the runes; runes on the wall or ground; red stains (only dark rust-brown); sun rays, sunset colors; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-78",
+    "archivo": "hoja de runas (NO EXISTE: generarla y subirla)",
+    "uso": "glifos"
+   },
+   {
+    "codigo": "REF-03",
+    "archivo": "R18 Sunny tras el latigo",
+    "uso": "túnica rota (F1b)"
+   },
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "espalda delante"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "camino y luz"
+   }
+  ],
+  "continuidad": "Mismo diseño de runas que C20b, pero tres grupos. Va después de C28 (con el destello de C11 F) y antes de N3. Cuesta arriba: luz desde la izquierda. Ya F1b: el rasgón empieza en el hombro derecho, que es el que está en primer término.",
+  "novela": "✅ «convocó las runas nuevamente», «no estudió bien los Atributos» (cap. 3). ◇ Tres grupos y el encuadre por encima del hombro; ◇ «no pierde el paso».",
+  "n": 11,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N3",
+  "tipo": "falta",
+  "escena": 6,
+  "que_muestra": "Subjetivo de Sunny al anochecer: la fila que sube y tropieza en la penumbra, vista nítida con luz gris de día plana (el editor hace el paso desde casi negro).",
+  "storyboard": "N3 1/2 y 2/2 · fijo; fundido de casi negro a nítido dentro del plano (1 s) · 8,5 s",
+  "prompt": "Reference images: Image 1 (the approved C29 frame) for the dusk geometry: the road climbing with the wall on the right, the abyss on the left, the band of lighter sky above the ridge on the right. Image 2 (REF-77 overcast road) for the flagstones and the wall. Image 3 (REF-38 caravan captives) for the captives. Image 4 (REF-36 burly man sheet) for the back right in front. Horizontal 16:9 cinematic anime frame, point-of-view shot of a captive walking uphill in the chained column, eye level, 35mm lens, deep focus, everything sharp. SCENE: the sun has gone behind the mountain and the sky has darkened; the other captives stumble and squint in the gloom, but the young man sees perfectly in the dark, as if it were still bright day: we see the dusk road through his eyes, unnaturally clear. LAYOUT: the broad back of the burly man two steps ahead in the lower center, the chain sagging toward him; beyond him the line of hunched captives climbing the road, several stumbling, one on one knee, others squinting with a hand raised; the black rock wall on the right; the open edge of the abyss on the left with no railing; the sky above the ridge on the right a little lighter than the rest; every stone, link and fold perfectly readable. CHARACTERS: the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles; gaunt weary men and women fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, iron shackles on their wrists fixed to a long iron chain linking the whole line, heads bowed, frost in their hair; small mounted imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, wooden spears with iron leaf-shaped heads, short swords at the hip riding at a walk along the abyss side. LIGHTING (most important, the exception of this film): flat grey daylight-like clarity with no visible source, almost no cast shadows, slightly desaturated, cold, crisp edges and detail everywhere, as if it were an overcast day, while the sky itself is dusk blue-grey (#3E4756) with a faint lighter band above the ridge on the right; no glow, no tint. PALETTE (only these): flat grey #9AA0A8, dusk sky #3E4756, rock black #15161A, snow #B9C0C8, cold rim #7C8C9C. HERO DETAIL: a captive ahead squinting into the gloom that the viewer sees clearly. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: green night-vision, violet or blue tint, glowing eyes, vignette tunnel, scope effect; warm colors, sunset orange or pink, sun disc, sun rays, moon, stars; a bonfire; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no muddy low detail.",
+  "referencias": [
+   {
+    "codigo": "C29",
+    "archivo": "C29 Llegada al claro",
+    "uso": "geometría y cielo del anochecer"
+   },
+   {
+    "codigo": "REF-77",
+    "archivo": "R14 Camino nublado",
+    "uso": "losas y pared"
+   },
+   {
+    "codigo": "REF-38",
+    "archivo": "R20 Prisioneros de la caravana",
+    "uso": "esclavos"
+   },
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "espalda delante"
+   }
+  ],
+  "continuidad": "Una sola imagen; el primer grado (casi negro azulado) lo hace el editor oscureciendo esta misma imagen y abriendo en 1 s (decisión de storyboard). Es la única luz plana sin sombras del video, a propósito (ficha SUNNY-P01 y camino-empedrado §5b). Corte a C29. REF-79 (anochecer y fin del empedrado) no existe: por eso se adjunta C29.",
+  "novela": "✅ «el sol se escondió detrás de la montaña y el cielo comenzó a oscurecerse… capaz de ver perfectamente en la oscuridad, como si aún fuera tan brillante como el día» (cap. 3). ◇ Los demás tropiezan en la penumbra (contraste de diseño). ◇ Sin efecto en los ojos.",
+  "n": 12,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N4",
+  "tipo": "falta",
+  "escena": 7,
+  "que_muestra": "Héroe a pie junto a los caballos, de perfil, quieto, mirando la cumbre oscura con expresión pensativa y seria; la primera luz de la hoguera por un lado.",
+  "storyboard": "N4 1/2 PM del soldado de perfil, la montaña detrás · 2,0 s",
+  "prompt": "Reference images: Image 1 (REF-07 Hero) for his face, hair and leather uniform. Image 2 (REF-40 white horse) for the horse. Image 3 (REF-57 imperial spear) for the spear. Image 4 (the approved C31 frame) only for the style of light: one warm fire light against near-black. Horizontal 16:9 cinematic anime frame, medium shot in profile, slight low angle, 85mm long lens, shallow depth of field. SCENE: night is falling over the camp in the clearing; the soldiers have just tended to their horses and the great bonfire is catching; standing alone beside the horses, the young soldier gazes up at the dark mountain with a complicated, unreadable expression. LAYOUT: the young soldier in profile facing frame right, from the thighs up, in the left half of the frame; the head and neck of his white horse behind him on the left, and the dark shape of another horse beyond; on the right, empty dark space and, far up and out of focus, the jagged black summit barely separated from the black sky; his spear standing upright beside him. CHARACTER: Hero: strikingly handsome young soldier, athletic lean build, perfect symmetrical features, calm amber-brown eyes, short clean light-brown hair swept to one side, fully clothed in a plain hardened brown leather cuirass with no metal plates over a dark olive green wool tunic, dark brown trousers and leather boots, a short sword on the left hip, a flattened pear-shaped brown leather water flask hanging on his belt, no cape, spotless; a wooden spear with an iron leaf-shaped head and a strip of olive cloth below the head held upright in his left hand, its butt on the snow. HORSE: a clean white warhorse with a long white mane, plain brown leather saddle and bridle with a small bronze badge, a dark olive green saddle blanket, breath steaming from its nostrils. POSE: standing perfectly still, upright, head tilted slightly up toward the summit, eyes steady and thoughtful, brows a little drawn, lips closed, serious and pensive, his right hand resting on the horse's neck. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; here the fire is just starting: warm firelight from low frame left grazing one side of his face and the horse, the side toward the mountain in near-black with a thin cold rim. PALETTE (only these): fire #E8742A, darkness #07080B, cold rim #6F8296, white horse #E6E4DE, olive #423F35. HERO DETAIL: the firelight catching the iron spearhead above his head. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: a hand on the chin; a smile; looking at the camera; moon, moonlight, stars; sunset glow; a cape; glowing eyes; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-07",
+    "archivo": "R26 Heroe",
+    "uso": "Héroe"
+   },
+   {
+    "codigo": "REF-40",
+    "archivo": "R27 Caballo blanco",
+    "uso": "caballo"
+   },
+   {
+    "codigo": "REF-57",
+    "archivo": "R28 Lanza imperial",
+    "uso": "lanza"
+   },
+   {
+    "codigo": "C31",
+    "archivo": "C31 Los ojos",
+    "uso": "estilo de luz"
+   }
+  ],
+  "continuidad": "Primer plano de noche sin luna después de C29 (anochecer azul). Expresión aprobada (decisión 12): pensativo y serio, quieto, mirando la cumbre; sin la mano en el mentón de L05-E05. Héroe impecable (F1).",
+  "novela": "✅ «notó al joven soldado de antes observando la montaña con una expresión complicada en su rostro» (cap. 3). ◇ Junto a los caballos, a pie, la mano en el cuello del caballo.",
+  "n": 13,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N8",
+  "tipo": "falta",
+  "escena": 7,
+  "que_muestra": "Borde del círculo, a ras de suelo desde fuera: los fuertes junto al fuego en naranja; delante, Sunny y el Corpulento de espaldas en gris azulado; el Corpulento tira hacia la llama, la cadena lo frena, y sisea.",
+  "storyboard": "N8 1/1 · PM a ras de suelo desde fuera del círculo · 3,5 s",
+  "prompt": "Reference images: Image 1 (the approved C30 frame) for the camp, the circle, the bonfire and the light. Image 2 (REF-36 burly man sheet) for the burly man. Image 3 (REF-03 Sunny after the whip) for the young man's torn tunic. Image 4 (REF-38 caravan captives) for the captives around the fire. Horizontal 16:9 cinematic anime frame, medium shot from low at ground level, 50mm lens, static camera, from outside the circle on the side of the rock wall, looking toward the bonfire. SCENE: night in the camp; the bonfire burns fiercely; the stronger captives have pushed close to the fire; the weakest, like the slight young man, are left on the outer edge of the circle with their backs freezing; the burly man strains toward the flame but the chain drags him back to exactly where he started, and he hisses: damned Imperials. LAYOUT: in the foreground, seen from behind and from low, the young man sitting on the snow hugging his knees on the left, and the burly man on the right half risen on one knee, leaning toward the fire, his head turned in profile toward the flames; the chain pulled tight from his shackles back toward the ground behind him; in the middle ground, a packed ring of captives' backs and shoulders lit orange; the great bonfire in the center background; beyond it, pitch-black darkness where the abyss is. CHARACTER 1: the burly man: very broad-shouldered muscular bald man, bull neck, heavy brows, deep frown, scars on his arms and one across his forehead, fully clothed in a sleeveless dark grey tunic (#3F3F45) stretched tight across the shoulders, the back of the tunic torn open diagonally with dark stains along the tear, ragged dark grey trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, a long iron chain running from the shackles. CHARACTER 2: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; shivering, frost in his hair. CAPTIVES: gaunt weary men and women fully clothed in ragged faded grey and brown tunics and trousers, some with tattered blankets over their shoulders, iron shackles on their wrists fixed to a long iron chain linking the whole line, heads bowed, frost in their hair, sitting packed around the fire. POSE: the burly man straining forward, teeth bared in a hiss, brows knotted, the taut chain stopping him; the young man still, curled up, not looking at him. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; backlight from the fire: the captives near it rimmed in orange, the two in the foreground with their backs in cold blue-grey shadow lit only by the faint snow glow, a thin orange rim along the burly man's profile. PALETTE (only these): fire #E8742A, darkness #07080B, cold blue-grey #6F8296, iron #3A3A3E, dark grey tunic #3F3F45. HERO DETAIL: the taut chain link catching a line of orange light. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: benches, logs to sit on, tree stumps, barrels, crates, tents or stone circles; red on the young man's back; moon, moonlight, stars; the young man inside the warm ring; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C30",
+    "archivo": "C30 La hoguera",
+    "uso": "campamento y luz"
+   },
+   {
+    "codigo": "REF-36",
+    "archivo": "R16 Hombre corpulento",
+    "uso": "Corpulento"
+   },
+   {
+    "codigo": "REF-03",
+    "archivo": "R18 Sunny tras el latigo",
+    "uso": "Sunny F1b"
+   },
+   {
+    "codigo": "REF-38",
+    "archivo": "R20 Prisioneros de la caravana",
+    "uso": "círculo"
+   }
+  ],
+  "continuidad": "Contraluz de la hoguera (cámara del lado de la pared mirando al fuego y al abismo, como la C2 de la ficha del campamento). Sunny en el borde exterior, del lado de la pared [✓]. No adjuntar REF-12: su versión aprobada tiene bancos, tocón y barriles, que la ficha prohíbe.",
+  "novela": "✅ «los más débiles, como Sunny, fueron forzados a sentarse en el extremo exterior del círculo, con la espalda congelándose», «el esclavo de hombros anchos terminó justo donde empezó», «siseó, claramente irritado» (cap. 3). ◇ Abrazado a las rodillas.",
+  "n": 14,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N5",
+  "tipo": "falta",
+  "escena": 7,
+  "que_muestra": "Detalle de las manos encadenadas de Sunny con un trozo de pan oscuro, duro como una piedra y con moho; una cantimplora de cuero que se retira; el fuego lejos.",
+  "storyboard": "N5 1/2 · PM de Sunny comiendo; detalle del pan · 2,0 s",
+  "prompt": "Reference images: Image 1 (REF-17 shackles and chain sheet) for the shackles. Image 2 (REF-59 canteens sheet) for the leather flask. Image 3 (the approved C31 frame) for the light: one warm fire light against near-black. Image 4 (REF-03 Sunny after the whip) for the hands, wrists and ash-grey tunic. Horizontal 16:9 cinematic anime frame, close detail shot of two hands at chest height, slightly high angle, 100mm long lens, very shallow depth of field. SCENE: night in the camp; the soldiers walk among the captives handing out water and food; the young man has just been given a few sips of ice-cold water and a small piece of bread as hard as stone and moldy; he forces himself to eat all of it. LAYOUT: his two shackled hands in the center holding a small fist-sized chunk of dark coarse bread with a bite taken out of it, the short chain hanging between his wrists over his knees; at the upper right edge, a gloved soldier's hand pulling a pear-shaped brown leather flask away out of frame; behind, far out of focus, the bonfire as a warm orange blur. CHARACTER (only hands, wrists, knees): Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; thin bony fingers, chafed red skin at the edge of the shackles. OBJECT: a small piece of dark rye-colored bread, dry and hard as stone, a cracked crust, a few dull grey-green patches of mold, crumbs on his fingers (design: the bread has no library reference yet). LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; warm firelight from the far side grazing the knuckles and the bread, the near side of the hands in deep shadow with a cold rim. PALETTE (only these): fire #E8742A, darkness #07080B, cold rim #6F8296, iron #3A3A3E, bread brown #4A3A2A, mold #7C8670. HERO DETAIL: the grey-green mold on the hard crust next to the bite mark. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: soft fresh bread, a plate, a bowl, butter, meat; a soldier's face; a wooden cup; moon, moonlight; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-17",
+    "archivo": "R13 Grilletes y cadena",
+    "uso": "grilletes"
+   },
+   {
+    "codigo": "REF-59",
+    "archivo": "R29 Cantimploras",
+    "uso": "cantimplora"
+   },
+   {
+    "codigo": "C31",
+    "archivo": "C31 Los ojos",
+    "uso": "luz"
+   },
+   {
+    "codigo": "REF-03",
+    "archivo": "R18 Sunny tras el latigo",
+    "uso": "manos y túnica"
+   }
+  ],
+  "continuidad": "Es el detalle del estilo C31: una luz cálida, fondo casi negro, un solo detalle cuidado (el moho). El pan no tiene ficha (la debe director-arte): este prompt fija su diseño provisional.",
+  "novela": "✅ «Los soldados caminaban entre los esclavos, dándoles agua y comida», «unos sorbos de agua helada y un pequeño pedazo de pan duro como una piedra y mohoso», «se obligó a comerlo todo» (cap. 3). ◇ La cantimplora que se retira (la novela no dice en qué le dan el agua) y el bocado.",
+  "n": 15,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N5b",
+  "tipo": "falta (nueva, propuesta de storyboard)",
+  "escena": 7,
+  "que_muestra": "Plano medio de Shifty en el borde del círculo: mira a todos lados con angustia y escupe al suelo («¡incluso en las mazmorras me daban mejor comida!»).",
+  "storyboard": "N5 2/2 · PM del Escurridizo · 15,5 s (sin fotograma: storyboard propone N5b)",
+  "prompt": "Reference images: Image 1 (REF-25 Shifty sheet) for his face, hair, tunic and shackles. Image 2 (REF-64 Shifty expressions) for the distressed face. Image 3 (the approved C30 frame) for the camp light and the dark around the circle. Image 4 (REF-17 shackles and chain sheet) for the shackles. Horizontal 16:9 cinematic anime frame, medium shot from the waist up, eye level, 85mm long lens, shallow depth of field. SCENE: night in the camp at the cold outer edge of the circle; after the miserable ration, the scrawny shifty man looks around in distress and spits on the ground in despair, complaining that even in the dungeons they fed him better. LAYOUT: Shifty sitting on the snow in the center-right of the frame, three-quarter view, hunched, a bitten crust of dark bread in his shackled hand; his head turned sharply to the side, looking around; behind him, out of focus, the dark backs of other captives and the black of the night; on the left, the warm blur of the bonfire out of focus at the edge of the frame. CHARACTER: Shifty: wiry scrawny man, hunched forward with raised shoulders, long thin arms, narrow bony face with hollow cheeks, crooked once-broken nose, small quick darting light-brown eyes, crooked teeth, unevenly shaved mousy-brown hair, patchy stubble, a thin scar through his left eyebrow, fully clothed in a sleeveless mud-brown tunic (#6B5A45) torn at the right side, ragged dark brown trousers, feet wrapped in cloth rags, iron shackles on both wrists joined by a short chain, nothing around his neck, no collar. POSE: shoulders up to his ears, darting eyes wide with anguish, brows raised in the middle, lips pursed as he spits to the side toward the ground, one hand clutching the edge of his tunic. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; warm firelight from frame left on one side of his face, the other side falling into near-black with a thin cold rim. PALETTE (only these): fire #E8742A, darkness #07080B, cold rim #6F8296, mud-brown tunic #6B5A45, iron #3A3A3E. HERO DETAIL: a fleck of spit catching the firelight in mid-air, tiny and clean. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: vomit or anything gross; benches, barrels, stumps, tents; a tall elegant man's face in frame; moon, moonlight; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-25",
+    "archivo": "R17 Shifty",
+    "uso": "Shifty"
+   },
+   {
+    "codigo": "REF-64",
+    "archivo": "R23 Expresiones de Shifty",
+    "uso": "angustia"
+   },
+   {
+    "codigo": "C30",
+    "archivo": "C30 La hoguera",
+    "uso": "luz del campamento"
+   },
+   {
+    "codigo": "REF-17",
+    "archivo": "R13 Grilletes y cadena",
+    "uso": "grilletes"
+   }
+  ],
+  "continuidad": "Shifty está sentado junto a Sunny, en el borde del lado de la pared (C30). Va antes de C30 (el gateo hacia las bayas). Fuego a la izquierda de cuadro, igual que en N5. Sin Erudito en cuadro (aparece en N6).",
+  "novela": "✅ «miró a su alrededor con angustia», «Escupió al suelo, desesperado» (cap. 3). ◇ El trozo de pan en la mano; ◇ encuadre propio (propuesta de storyboard).",
+  "n": 16,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N6",
+  "tipo": "falta",
+  "escena": 7,
+  "que_muestra": "Primer plano del Erudito, la primera vez que se le ve la cara: alto, unos 40, delgado, extrañamente apuesto, sonrisa de disculpa; la hoguera de lado.",
+  "storyboard": "N6 1/6 y 3/6 · empuje lento al PP cuando Sunny se da la vuelta · (las réplicas de Shifty, recorte de C30)",
+  "prompt": "Reference images: Image 1 (REF-22 Scholar sheet) for his face, hair, tunic and shackles. Image 2 (REF-63 Scholar expressions) for the courteous apologetic smile. Image 3 (the approved C31 frame) for the light: one warm fire light against near-black. Image 4 (REF-17 shackles and chain sheet) for the shackles. Horizontal 16:9 cinematic anime frame, close-up from the chest up, eye level, 100mm long lens, shallow depth of field. SCENE: night by the bonfire; the soft-voiced captive who has been giving advice is finally seen in person: a tall man of about forty, thin and strangely handsome, with the dignified look of a scholar, sitting upright in chains among the captives; he smiles apologetically as he explains what those red berries are and why no one should eat them. LAYOUT: his face and shoulders in the center-left, three-quarter view turned toward frame right, toward the camera side; his shackled hands at the bottom edge, one making a small economical gesture; behind him, darkness and the soft dark shapes of other captives' shoulders. CHARACTER: Scholar: tall, thin, elegant man, long neck and long refined hands, unsettlingly handsome long face with high cheekbones and a thin long nose, fine lines around pale grey eyes, dark brown hair with grey at the temples swept back to the nape, short neatly kept stubble, upright dignified posture, fully clothed in a knee-length slate blue-grey tunic cinched neatly with a cord, ragged dark grey trousers, iron shackles on both wrists joined by a short chain, no cloak, no glasses, no book. POSE: seated very upright, calm and still, head slightly inclined, a thin courteous apologetic smile, pale grey eyes steady and attentive, one hand lifted a few centimeters in a small open gesture toward frame right, where the berries are. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; warm firelight from low frame right sculpting his high cheekbones and long nose, the other half of his face in deep shadow with a thin cold rim along the jaw and swept-back hair. PALETTE (only these): fire #E8742A, darkness #07080B, cold rim #6F8296, slate blue-grey tunic #4F5866, iron #3A3A3E. HERO DETAIL: the grey at his temples catching the firelight. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: a cloak or fur, glasses, a book, a scroll; a sinister grin or narrowed scheming eyes (that is for later chapters); moon, moonlight; benches; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "REF-22",
+    "archivo": "R24 Erudito",
+    "uso": "cara y vestuario F1"
+   },
+   {
+    "codigo": "REF-63",
+    "archivo": "R25 Expresiones del erudito",
+    "uso": "«Cortesía»"
+   },
+   {
+    "codigo": "C31",
+    "archivo": "C31 Los ojos",
+    "uso": "luz"
+   },
+   {
+    "codigo": "REF-17",
+    "archivo": "R13 Grilletes y cadena",
+    "uso": "grilletes"
+   }
+  ],
+  "continuidad": "Primera vez del Erudito en cuadro en todo el video (antes, solo voz). Mira hacia la derecha de cuadro, donde están las bayas y Shifty (C30). Fuego desde la derecha baja. Sin capa (la capa es del cap. 9).",
+  "novela": "✅ «Sunny se dio la vuelta y finalmente lo vio en persona por primera vez. Era un hombre alto de unos cuarenta años, delgado y extrañamente apuesto, con el aspecto digno de un erudito», «El erudito sonrió con disculpa» (cap. 3). ◇ Ojos gris pálido, canas, barba corta y el gesto de la mano (ficha).",
+  "n": 17,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "C32",
+  "tipo": "rehacer",
+  "escena": 7,
+  "que_muestra": "FLASH: el mismo claro, vacío y frío como en la visión: sin fuego, sin carro, sin bancos ni barriles; la roca saliente con carámbanos, la pared a la derecha y huesos viejos que asoman bajo la nieve. Luz gris del sueño (la de C11 F).",
+  "storyboard": "C32 1/1 · PG en picado, casi foto fija; entra y sale por corte seco con el filtro del sueño · 8,0 s",
+  "prompt": "Reference images: Image 1 (the approved C11 Final frame) sets the light, the color and the look of the bones: the grey dream daylight, clean weathered grey bones. Image 2 (REF-76 road bones) for how the bones look and lie. Image 3 (the approved C29 frame) only for the shape of the clearing: the overhanging black rock with icicles above the wall on the right and the abyss edge on the left; ignore its people, cart and dusk light. Image 4 (REF-47 black mountain, grey day) for the flat grey sky. Horizontal 16:9 cinematic anime frame, wide high-angle shot looking along the empty snowy platform from where the paved road ends, 28mm lens, locked-off, nearly a still image. SCENE: a memory of the dream: the camp clearing is seen as it was in the vision at the start of the Nightmare, empty and cold, centuries later, with the bones of the captives buried under the snow. LAYOUT: the last cracked flagstones at the bottom edge; the wide snowy platform filling the middle of the frame, smooth and untouched; ancient pale bones half buried under a thin layer of snow, only their tops showing: the curve of a few ribs, two or three long bones, scattered thinly across the platform, never piled, none close to the lens, no skull facing the camera; the sheer black rock wall on the right with the overhanging black rock ledge and its icicles above; the open straight edge of the abyss on the left with no railing; nothing else on the platform. LIGHTING (most important): the grey dream daylight of the vision, overcast, no sun; ONE pale light (#D8D4C8) from frame left over the abyss, clear hard-edged shadows of the bones on the snow, the wall and the underside of the ledge in deep cold shadow (#0E1217), a thin cold rim (#7C8C9C); slightly desaturated and very still. PALETTE (only these): pale light #D8D4C8, shadow #0E1217, cold rim #7C8C9C, bone #A39E93, snow #C9D0D8, black basalt #15161A. HERO DETAIL: one long bone breaking the snow with a thin line of light along it. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: a fire, a fire pit, a ring of stones, ashes, embers; a cart, wagon or wheels; benches, logs, tree stumps, barrels, crates, tents; people or silhouettes; bones lying on top of the snow or piled; skulls facing the camera, flesh, anything graphic; warm or orange light; moon, night; red berries; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C11 F",
+    "archivo": "C11 Final Los huesos del camino",
+    "uso": "luz, color y huesos del sueño"
+   },
+   {
+    "codigo": "REF-76",
+    "archivo": "R12 Huesos del camino",
+    "uso": "huesos"
+   },
+   {
+    "codigo": "C29",
+    "archivo": "C29 Llegada al claro",
+    "uso": "solo la forma del claro (roca saliente, pared, abismo)"
+   },
+   {
+    "codigo": "REF-47",
+    "archivo": "R11 Montana negra dia gris",
+    "uso": "cielo gris"
+   }
+  ],
+  "continuidad": "Sale de C31 (los ojos ante el fuego) y vuelve a N7. Se lee como la misma visión que C11 F: misma luz gris y mismo hueso. NO adjuntar REF-12 ni el C32 viejo: REF-12 v3 trae bancos, tocón, barriles y carro de radios, y de ahí salió el error. Pared a la derecha (planta reflejada del campamento).",
+  "novela": "✅ «reconoció el lugar del campamento como el lugar donde, en su visión al comienzo de la Pesadilla, los huesos de los esclavos estaban enterrados bajo la nieve» (cap. 3). Ojo: en la visión del cap. 2 la nieve se retira y los huesos quedan «esparcidos por el suelo» sobre el camino (C11 F); C32 los enseña bajo la nieve, como dice el cap. 3. ◇ Encuadre y luz del recuerdo.",
+  "n": 18,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N7",
+  "tipo": "falta",
+  "escena": 7,
+  "que_muestra": "De vuelta al fuego, estilo C31: suena un trueno desde arriba y Sunny alza la cara hacia el cielo negro, en calma; la hoguera desde abajo, borde frío, ojos sin brillo; caen copos y polvo de hielo.",
+  "storyboard": "N7 1/1 · PP en contrapicado, empuje lento mientras alza la vista · 3,0 s",
+  "prompt": "Reference images: Image 1 (the approved C31 frame) sets the style, the light and the face: same warm fire from below, same near-black, same very dark grey eyes. Image 2 (REF-20 Sunny expressions) for the face. Image 3 (REF-03 Sunny after the whip) for the hair and the ash-grey collar. Image 4 (the approved C30 frame) only for the icicles of the overhanging rock. Horizontal 16:9 cinematic anime frame, close-up from a low angle, 100mm long lens, shallow depth of field. SCENE: night by the bonfire; a thunderous sound echoes from high above; while everyone else startles, the slight young man calmly lifts his face toward the black moonless sky; ice dust and a few snowflakes begin to fall. LAYOUT: his face in the lower center of the frame, tilted up toward the top of the frame, three-quarter view, the ragged collar at the bottom edge; above him, a black sky and the dark underside of the overhanging rock with the tips of icicles at the top edge; fine ice dust and snowflakes drifting down through the dark, lit orange where they cross the firelight. CHARACTER: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes with clearly visible dark irises, messy black hair to his eyebrows that does not cover his eyes, fully clothed in a ragged ash-grey coarse wool tunic (#4A4A50) with sleeves torn above the elbows, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark rust-brown stains (#3E1F1C) along the tear, never red, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles; only face, neck and collar in frame; frost on his lashes. POSE: chin raised, eyes open and steady, looking straight up, calm and alert, lips closed, no fear; the firelight reflected as two small orange points in the very dark grey irises. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; the bonfire below and in front of him lighting his face from beneath, the top of the frame in black, a thin cold blue-grey edge along his cheek and hair. PALETTE (only these): fire #E8742A, darkness #07080B, cold rim #6F8296, black hair #121218, ice dust #BFD0DE. HERO DETAIL: a single flake of ice catching the firelight just in front of his eye. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: glowing eyes or any light in the eyes except the fire reflection; a scream or open mouth; fear; any creature or shape in the sky; moon, moonlight, stars; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C31",
+    "archivo": "C31 Los ojos",
+    "uso": "estilo, luz y cara"
+   },
+   {
+    "codigo": "REF-20",
+    "archivo": "R08 Expresiones de Sunny",
+    "uso": "cara"
+   },
+   {
+    "codigo": "REF-03",
+    "archivo": "R18 Sunny tras el latigo",
+    "uso": "pelo y cuello de la túnica"
+   },
+   {
+    "codigo": "C30",
+    "archivo": "C30 La hoguera",
+    "uso": "carámbanos de la roca saliente"
+   }
+  ],
+  "continuidad": "Rima directa con C31 (mismo fuego, misma cara) después del flash frío de C32. Va a N9 y a negro sin golpe. En el cielo todavía no se ve nada.",
+  "novela": "✅ «un sonido atronador resonó desde arriba» (cap. 3); ✅ «Calmado y sereno, miró al cielo nocturno» y «muchos esclavos levantaron la cabeza» (cap. 4, adelantado un instante). ◇ Copos y polvo de hielo.",
+  "n": 19,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ },
+ {
+  "code": "N9",
+  "tipo": "falta (recomendada)",
+  "escena": 7,
+  "que_muestra": "Contrapicado del cielo negro: una silueta enorme sin detalle cae entre bloques de roca y hielo, iluminada desde abajo por la hoguera. Sin enseñar al Rey. Corte a negro.",
+  "storyboard": "N9 1/1 · contrapicado del cielo negro · 3,5 s · corte a negro sin golpe",
+  "prompt": "Reference images: Image 1 (the approved C30 frame) only for the overhanging black rock ledge with icicles and the warm bonfire light. Image 2 (the approved C31 frame) only for the style: one warm light against near-black. No creature reference. Horizontal 16:9 cinematic anime frame, extreme low-angle wide shot looking straight up into the night sky, 24mm lens, static camera. SCENE: in the next second, something massive falls out of the black sky toward the camp, amid a rain of rocks and heavy chunks of ice. LAYOUT: the dark underside of the overhanging rock ledge with icicles cutting across the bottom right corner; the rest of the frame pitch-black sky; in the upper center, an enormous dark shape plunging downward, a pure silhouette with no readable features, only its huge mass and a vague irregular outline, its lower edge barely touched by orange firelight from below; around it, falling blocks of black rock and pale ice chunks of many sizes, their undersides lit orange, sharp against the black. LIGHTING (most important): a moonless night under a pitch-black overcast sky with no stars, the great bonfire (#E8742A) the only light and the only warm color, hard orange light, deep near-black darkness (#07080B) beyond the reach of the fire, a faint cold blue-grey glow (#6F8296) reflected off the snow on the edges away from the fire, no moon, no moonlight; everything lit only from below by the unseen bonfire: the undersides of the rocks, ice and the giant shape glow faint orange, their tops lost in black. PALETTE (only these): fire #E8742A, darkness #07080B, ice #BFD0DE, rock black #15161A. HERO DETAIL: one large chunk of ice in the foreground, sharp and lit orange from below. STYLE: dark cinematic anime, action manhwa style, crisp clean linework with varied line weight, hard cel shadows with sharp edges, high contrast, premium key-art finish. Avoid: eyes, faces, teeth, claws, fur, horns, limbs or any readable creature anatomy; glowing eyes; a dragon, a bird, a meteor with flames; moon, stars; people; impact or explosion; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page, no flat even lighting, no low-contrast washed-out image.",
+  "referencias": [
+   {
+    "codigo": "C30",
+    "archivo": "C30 La hoguera",
+    "uso": "roca saliente y luz del fuego"
+   },
+   {
+    "codigo": "C31",
+    "archivo": "C31 Los ojos",
+    "uso": "estilo de luz"
+   }
+  ],
+  "continuidad": "Nunca adjuntar REF-01 ni REF-02 (el Rey): el diseño no se enseña hasta el cap. 4. El corte a negro va en el pico de la ráfaga, sin golpe (decisión 4). Si el motor dibuja ojos o garras, no se acepta.",
+  "novela": "✅ «Y al segundo siguiente, algo masivo cayó del cielo…» (fin del cap. 3); ✅ «rocas y pesados fragmentos de hielo lloviendo» (cap. 4). ◇ Silueta sin detalle e iluminada desde abajo.",
+  "n": 20,
+  "modelo": "Higgsfield · GPT Image 2.6 · 16:9 · calidad Medium · 1 imagen"
+ }
+]
