@@ -108,9 +108,9 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 - **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+- **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 1 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
-  - **image 2** · fondo: REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - **image 2** · fondo: REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
 - **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
@@ -135,8 +135,8 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (2 de 3 aprobadas):
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
@@ -518,20 +518,9 @@ Close-up, eye level: Sunny not frozen, coldly studying something just out of fra
 
 ## Estado de las hojas
 
-**63 de 70 aprobadas**, **6 por generar** (REF-65, REF-66, REF-68, REF-69, REF-70, REF-71; cada una dice qué referencia de imagen lleva) y la REF-67 descartada; **1 por rehacer**. Las notas de las que van «con nota» están en cada ficha.
+**64 de 70 aprobadas**, **6 por generar** (REF-65, REF-66, REF-68, REF-69, REF-70, REF-71; cada una dice qué referencia de imagen lleva) y la REF-67 descartada. Las notas de las que van «con nota» están en cada ficha.
 
-### Por rehacer (1)
-
-#### REF-12 v2 · Campamento de la hoguera
-- **Fuente:** `biblioteca/escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio»` (el motivo está en la tabla de referencias de la ficha).
-- **Adjuntar como referencia de imagen:** ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha
-- **La usan:** 8 planos. Es la planta del campamento que adjuntan todos ellos: genérala antes que sus planos.
-
-```
-an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people
-```
-
-### Aprobadas (63) · adjuntar este archivo, no volver a generar
+### Aprobadas (64) · adjuntar este archivo, no volver a generar
 
 | Hoja | Qué es | Archivo |
 |---|---|---|
@@ -546,6 +535,7 @@ an empty night camp in a clearing on a black mountainside, seen from where the p
 | REF-09 · con nota | Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3) | `biblioteca/personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png` |
 | REF-10 | Templo de la cima · exterior | `biblioteca/escenarios/shadow-slave/referencias/ref-10-templo-cima-exterior-v1.png` |
 | REF-11 · con nota | Templo de la cima · interior | `biblioteca/escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png` |
+| REF-12 | Campamento de la hoguera | `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png` |
 | REF-13 | Objeto · el carro y sus cuñas | `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png` |
 | REF-14 · con nota | Sunny · hoja de vistas, fase 4 herido (SUNNY-F4) | `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png` |
 | REF-15 · con nota | Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2) | `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png` |
@@ -599,7 +589,7 @@ an empty night camp in a clearing on a black mountainside, seen from where the p
 | REF-63 | Erudito (Scholar) · hoja de expresiones | `biblioteca/personajes/shadow-slave/referencias/ref-63-erudito-expresiones-v1.png` |
 | REF-64 | Shifty · hoja de expresiones | `biblioteca/personajes/shadow-slave/referencias/ref-64-shifty-expresiones-v1.png` |
 
-Planos con todas sus hojas ya aprobadas: **135** de 152 que llevan hojas.
+Planos con todas sus hojas ya aprobadas: **143** de 152 que llevan hojas.
 
 ## Resumen
 
@@ -796,9 +786,9 @@ an empty vast ruined black marble hall, colossal columns, five circles of silver
 
 ### 6 · Campamento y carro
 
-#### REF-12 (por regenerar) · Campamento de la hoguera
+#### REF-12 · Campamento de la hoguera
 - **Fuente:** `biblioteca/escenarios/shadow-slave/campamento-hoguera.md §9 «Fondo limpio»`
-- **Estado:** **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Estado:** **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **La usan:** `BL-P7`, `BL-P9`, `BA-P2`, `BC-P1`, `BD-P1`, `BD-P4`, `BD-P8`, `BE-P7` (8 planos)
 
 ```
@@ -821,7 +811,7 @@ prop design sheet, a heavy four-wheeled wooden supply cart with solid iron-rimme
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C1 de §3; la usan `BA-P1` y `BA-P3` a `BA-P8`.
 
 ```
-background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: an empty night camp on a black mountainside seen from beside a great bonfire looking straight at the mountain wall, a sheer black rock wall filling the whole background, an overhanging black rock ledge with long icicles above it, a wide strip of open trampled snow between the fire and the foot of the wall, completely clear, the end of an ancient paved road with sharp rocks and a few small red berry bushes scattered in the snow on the right, a heavy wooden cart parked sideways on the left with its front toward the wall, the edge of the bonfire flames in the lower foreground throwing warm orange light from below up onto the black rock, a moonless night, the only cold light a faint blue-grey glow reflected off the snow along the edges of the rocks, everything beyond the firelight falling into black, no moon, no moonlight, no sky, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: an empty night camp on a black mountainside seen from beside a great bonfire looking straight at the mountain wall, a sheer black rock wall filling the whole background, an overhanging black rock ledge with long icicles above it, a wide strip of open trampled snow between the fire and the foot of the wall, completely clear, the end of an ancient paved road with sharp rocks and a few small red berry bushes scattered in the snow on the right, a heavy wooden cart parked sideways on the left with its front toward the wall, the edge of the bonfire flames in the lower foreground, the bonfire the only light, throwing warm orange light from below up onto the black rock and the underside of the ledge, a moonless and starless night, the only cold tone a faint blue-grey glow reflected off the snow along the edges of the rocks, everything beyond the firelight falling into black, no moon, no moonlight, no stars, no sky, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-66 · Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)
@@ -831,7 +821,7 @@ background plate, use the attached reference image only for the design of the bl
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C2 de §3; la usan `BA-P9` y `BA-P10`.
 
 ```
-background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: the reverse view of the same empty night camp, seen from the foot of the black rock wall looking out toward the abyss, the tips of icicles hanging from the rock ledge at the top of the frame, a wide strip of open trampled snow in the foreground, a great bonfire in the middle ground backlighting the scene, its flames throwing long shadows toward the camera, beyond it the snowy stone platform ending at a straight sheer edge with no railing and no parapet, a bottomless pitch-black abyss beyond the edge untouched by the firelight, merging with a pitch-black overcast sky with no moon and no stars, no clear horizon, warm orange firelight on the snow around the bonfire, a faint cold blue-grey glow reflected off the snow at the edges, no moon, no moonlight, the heavy wooden cart parked sideways at the right edge with its back toward the abyss, a few small red berry bushes scattered in the snow on the left, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: the reverse view of the same empty night camp, seen from the foot of the black rock wall looking out toward the abyss, the tips of icicles hanging from the rock ledge at the top of the frame, a wide strip of open trampled snow in the foreground, a great bonfire in the middle ground, the bonfire the only light, backlighting the scene, its flames throwing long shadows toward the camera, beyond it the snowy stone platform ending at a straight sheer edge with no railing and no parapet, a bottomless pitch-black abyss beyond the edge untouched by the firelight, merging with a pitch-black overcast sky, no clear horizon, warm orange firelight on the snow around the bonfire, a faint cold blue-grey glow reflected off the snow at the edges, the heavy wooden cart parked sideways at the right edge with its back toward the abyss, a few small red berry bushes scattered in the snow on the left, no moon, no moonlight, no stars, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -1581,8 +1571,8 @@ Medium shot, eye level: Hero on his white horse leaning down to offer his leathe
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BL-P7-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (3 de 4 aprobadas; máximo 4 imágenes por toma):
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Referencias que adjuntar** (4 de 4 aprobadas; máximo 4 imágenes por toma):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
@@ -1621,8 +1611,8 @@ Extreme close-up of Sunny's eyes, eye level: a wary, calculating stare, somethin
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BL-P9-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (0 de 1 aprobadas; máximo 4 imágenes por toma):
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Referencias que adjuntar** (1 de 1 aprobadas; máximo 4 imágenes por toma):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Bloques copiados:** escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Visión de huesos».
 - **Narración / diálogo (storyboard):** N5 (final).
 - **Duración:** 4 s.
@@ -1683,9 +1673,9 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
 
 - **Ficha:** plano v1 (storyboard) · prompts v17 (artista-prompts) · imagen **v3**, en composición (ficha + pose + fondo, método de Luis) · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v3.png` y el fotograma final `sunny-rey-BA-P2-v3-final.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 0 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
+- **Imágenes que adjuntar, en este orden** (2 de 4 como máximo; 1 aprobadas; las poses y los fondos se generan antes, ver «Orden de generación»):
   - **image 1** · pose recortada **REF-70 · L3-1**: REF-70 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
-  - **image 2** · fondo: REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - **image 2** · fondo: REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
 - **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
@@ -1710,8 +1700,8 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
 
 
 - **Archivo que entrega Luis:** `sunny-rey-BA-P2-v2.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (2 de 3 aprobadas):
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Referencias que adjuntar** (3 de 3 aprobadas):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
@@ -2302,9 +2292,9 @@ Detail shot, high angle: only Sunny's hands trembling in the iron shackles, knuc
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BC-P1-v1.png` (o `sunny-rey-BC-P1-v1b.png` si usa la variante) (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (1 de 2 aprobadas; máximo 4 imágenes por toma):
+- **Referencias que adjuntar** (2 de 2 aprobadas; máximo 4 imágenes por toma):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `REY-P01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
@@ -2531,11 +2521,11 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BD-P1-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (3 de 4 aprobadas; máximo 4 imágenes por toma):
+- **Referencias que adjuntar** (4 de 4 aprobadas; máximo 4 imágenes por toma):
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Bloques copiados:** fases `REY-F2`, `SOLDADOS-F1 · a pie, en el campamento`; golpes/poderes `SOLDADOS-G01`, `REY-P02`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/lanza-imperial.md` «Fragmento para planos».
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
@@ -2596,8 +2586,8 @@ The short grey hand closes on the spearman and flings him over the cliff edge in
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BD-P4-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (3 de 4 aprobadas; máximo 4 imágenes por toma):
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+- **Referencias que adjuntar** (4 de 4 aprobadas; máximo 4 imágenes por toma):
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
@@ -2679,9 +2669,9 @@ Extreme close-up of Sunny's eyes, eye level: searching for another way out. Char
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BD-P8-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (1 de 2 aprobadas; máximo 4 imágenes por toma):
+- **Referencias que adjuntar** (2 de 2 aprobadas; máximo 4 imágenes por toma):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Bloques copiados:** escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N9.
 - **Duración:** 4 s.
@@ -2850,10 +2840,10 @@ A sweeping arm knocks Hero through the air, he twists and lands on his feet in a
 
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Archivo que entrega Luis:** `sunny-rey-BE-P7-v1.png` (PNG suelto, a resolución completa, sin rótulos ni recortes).
-- **Referencias que adjuntar** (2 de 3 aprobadas; máximo 4 imágenes por toma):
+- **Referencias que adjuntar** (3 de 3 aprobadas; máximo 4 imágenes por toma):
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Bloques copiados:** fases `HEROE-F2`; golpes/poderes `HEROE-G06`; efectos `FX-11` (Estela de brasas); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente» + `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Tizón»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.

@@ -129,7 +129,7 @@ One single continuous shot, locked-off static camera from beside the bonfire loo
 - **Planos que salen de él:** N.º 16 `BA-P2` (2 s).
 - **Fotograma inicial:** `sunny-rey-BA-P2-v3.png`, la imagen de N.º 16 (prompt **Imagen** de ese plano en `prompts.md`, en composición). Genérala primero, con estas imágenes adjuntas, en este orden:
   - image 1: REF-70 · L3-1 (Sunny · hoja de poses L3, bajo la lluvia de rocas (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-03 y REF-17 como referencia de imagen).
-  - image 2: REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - image 2: REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Fotograma final** (si el modelo lo admite): `sunny-rey-BA-P2-v3-final.png`, pose REF-70 · L3-3 (prompt «fotograma final» de `BA-P2`). L3-4 queda como colchón del clip.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BA-P2` 0,5–2,5 s (se descarta el arranque).
@@ -253,7 +253,7 @@ Sunny holds still with clenched teeth, trembling with effort; out of focus behin
 - **Planos que salen de él:** N.º 32 `BC-P1` (3 s).
 - **Fotograma inicial:** `sunny-rey-BC-P1-v1.png`, la imagen de N.º 32 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BC-P1` 0,5–3,5 s (se descarta el arranque).
 - **Si la imagen salió con la variante segura** (`sunny-rey-BC-P1-v1b.png`), úsala como fotograma inicial con el prompt seguro de debajo.
@@ -345,7 +345,7 @@ Sunny turns the key in the other two pairs of shackles, the iron falls away, Shi
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Duración:** ideal 5 s; alternativa 6 s.
 - **Tramo que monta el editor:** `BD-P1` 0,5–4,5 s (se descarta el arranque).
 
@@ -471,7 +471,7 @@ Hero ducks between the four swinging arms and rolls across the snow, claws slici
 - **Fotograma inicial:** `sunny-rey-BE-P7-v1.png`, la imagen de N.º 56 (prompt **Imagen** de ese plano en `prompts.md`). Genérala primero, con estas hojas adjuntas:
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
-  - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
+  - REF-12 (Campamento de la hoguera): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-12-campamento-hoguera-v3.png`.
 - **Duración:** ideal 4 s; alternativa 5 s.
 - **Tramo que monta el editor:** `BE-P7` 0,5–2,5 s (se descarta el arranque).
 
