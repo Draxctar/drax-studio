@@ -257,3 +257,91 @@ Se cambia solo lo que se indica. Los bloques de personaje (Sunny, corpulento, Re
 | Luis | Generar primero REF-65, REF-68, REF-69 y `BA-P6` v4. Repetir C03 desde ese fotograma, con las 4 imágenes y el prompt de arriba. Decir el modelo |
 | artista-prompts | Añadir el bloque de arriba al prompt de C03 en `clips-video.md` (y a su variante segura) |
 | editor | No montar este clip. Silenciar el audio del modelo en todas las pruebas |
+
+---
+
+## Revisión · fichas de la llegada (30 nov 2026)
+**Revisor:** supervisor-calidad. **Material:** `git diff HEAD~2 HEAD` de la rama `pelea-sunny-rey-montana`: el commit `2a3ccf2` (director-arte, fichas) y el `16cdbc2` (artista-prompts, bloques de prompt). El índice es [`llegada-pesadilla/fichas.md`](llegada-pesadilla/fichas.md). Lo he cotejado con los PDF de LatamNovels (`Shadow Slave Vol 01.pdf` y `Vol 02.pdf`), leyendo solo la página citada en cada caso (la página del PDF coincide con la de las marcas), y con REF-03, REF-04 y REF-42 v3.
+
+### 1. Fidelidad a la novela: 24 citas comprobadas
+| Cita | Qué afirma la ficha | Resultado |
+|---|---|---|
+| Vol 01 pág. 6 | Banco oxidado, taza entre las manos, oficial cansado, desaliñado y malhumorado; placas de blindaje y torretas | ✓ |
+| Vol 01 pág. 7 | Terminal, botón, «Código Negro en el vestíbulo», esposas, silla «cama de hospital y dispositivo de tortura», rifles automáticos, expresiones severas | ✓ |
+| Vol 01 pág. 8 | «La puerta blindada se abrió», policía de cabello gris, reloj de pulsera | ✓ |
+| Vol 01 pág. 9 | «La habitación blindada se volvía más oscura»; luego «todo se volvió negro» | ✓ |
+| Vol 01 pág. 10 | La voz del Hechizo sobre negro | ✓ |
+| Vol 01 pág. 11 | Orden del sueño; acantilado a la derecha y abismo a la izquierda; sol por el oeste; huesos; caravana hacia atrás; túnica deshilachada, tirita; jinetes | ✓ |
+| Vol 01 pág. 12 | Runas, tropiezo, Scholar «más atrás» | ✓ |
+| Vol 01 pág. 13 | Coraza de cuero, lanza y espada corta, caballo blanco; «pararemos pronto para pasar la noche»; cantimplora → látigo; el veterano para el caballo «unos pasos atrás»; la túnica abierta | ✓ |
+| Vol 01 pág. 14 | El regaño y el látigo que restalla | ✓ |
+| Vol 01 pág. 15 | Abismo a la izquierda; micropolvo | ✓ |
+| Vol 01 pág. 16 | El sol se esconde tras la montaña; carromato que va al frente contra el viento; atienden a los caballos | ✓ |
+| Vol 01 pág. 17 | Fin del empedrado, rocas afiladas, bayas | ✓ (ver el hallazgo de las bayas en §2) |
+| Vol 01 pág. 20 | «Cadena corta y más delgada» (`thin` en F1a) | ✓ |
+| Vol 01 pág. 22 | Cierre «sofisticado», cada par en un eslabón | ✓ |
+| Vol 01 pág. 23 | «Barra de hierro corta y estrecha» | ✓ |
+| Vol 01 pág. 25 | «Cielo sin luna» en el ataque (cap. 5) | ✓ |
+| Vol 01 pág. 34 | Botas de oficial, «un nivel superior», «cálidas y resistentes» | ✓ |
+| Vol 01 pág. 54 | Piel pálida, cabello negro, túnica «tosca» | ✓ |
+| Vol 01 pág. 63 | Techo blindado | ✓ |
+| Vol 01 pág. 63 | «Cama médica reforzada» y «silla de plástico barata» | **✗ Están en la pág. 64.** Corregido |
+| `mundo-real-sunny.md` §2 | «Al despertar, meses después» | **✗ Son tres días** (Jet, «estos últimos tres días», Vol 01 pág. 65). Corregido |
+| Vol 01 pág. 64 | «Tan pálido como él» (Jet) | ✓ |
+| Vol 01 pág. 67 | «Cabello oscuro» | ✓ |
+| Vol 02 págs. 52, 123 y 616 | Ojos oscuros; pelo más largo sobre los ojos; rostro juvenil | ✓ |
+
+### 2. Valores [◇ recomendado] que chocan con la novela
+1. **Bayas «pequeñas y apagadas»** (`camino-empedrado.md` §6) y `small dull red berries` (§9, «Detalle · bayas»). La novela dice «bayas de color **rojo brillante**» y que Sunny ve «lo bonitas que se veían [...] en contraste con el blanco» (Vol 01 pág. 17). Las dos cosas lo contradicen. **No lo he cambiado** porque es una decisión de diseño. Propuesta: `bright red`, pequeñas, sobre nieve blanca, y mantener `#B3122E`.
+2. **Orientación del sueño** (`sueno-entrada.md` §3): el oeste está del lado del abismo, a la izquierda. Pero en la marcha el sol se pone «detrás de la montaña» (pág. 16), y el camino de la marcha usa el mismo encuadre (REF-45, pared a la derecha) y la luz con el «sol bajo tapado por la cresta», es decir, por el lado de la pared. Según la marcha, el oeste queda del lado de la pared. La novela no fija la orientación del camino, así que no es una contradicción directa, pero las dos fichas no casan. Lo tiene que decidir el director de arte. Si se invierte, el sol del tiempo al revés sale por la derecha (sobre la pared) y se pone por la izquierda, y hay que cambiar el fragmento de SS-FX-10 (`rising on the left ... set on the right`).
+3. Todo lo demás sí casa con el texto: la marcha de tarde, el anochecer sin colores de puesta, el cielo encapotado (los copos «regresan a las nubes», pág. 11), Sunny fuera de cuadro en el sueño, los huesos limpios, las policías mujeres, el café sintético del oficial, la llave al cinturón de Héroe y el carro a la cabeza de la caravana.
+
+### 3. Continuidad entre fichas
+| Punto | Resultado |
+|---|---|
+| `SUNNY-F1a` frente a `SUNNY-F1b` | §5 y §6 están bien: solo cambia la espalda, y el corte es el latigazo (pág. 13). **Fallo en los bloques:** el «Vestuario fase 1» (`F1b`) y el «Vestuario fase 2» dicen `trousers to mid-calf`, mientras que REF-03 y REF-04 (comprobadas a ojo) y la §5 («manda la referencia») los llevan **hasta el tobillo**, igual que el bloque F1a. Con los bloques así, el pantalón se acorta después del latigazo. Además, el bloque F1a trae detalles que F1b no tiene (lana basta, cuello en pico con desgarrón, rotos en las rodillas, trapos atados en cruz): el F1b tiene que repetirlos, cambiando solo la espalda. → artista-prompts |
+| Luz de tarde frente a la del sueño | §5 del sueño, camino, montaña, índice y README de escenarios dicen lo mismo: luna solo en los momentos 2–4, y desde el momento 7, tarde encapotada. **Fallo en los prompts:** los momentos 5, 6 y 7 del sueño pegan `[fondo limpio C2]`, que dice `at night ... bright moonlight from the abyss side`, y luego añaden `flat cold grey daylight`; el 7 añade además `no moon`. Son prompts que se contradicen a sí mismos. → artista-prompts |
+| Noche sin luna | Montaña negra ya tiene su variante sin luna (pág. 25). **Sigue abierto, y es grave:** el campamento (REF-12 v2, aprobada con nota) y los prompts del bloque A (desde la v12: «luna detrás de la cámara», «contraluz de luna desde el abismo») llevan luna llena en la noche del ataque. Ya estaba anotado en el pendiente 5 del índice; lo subo a decisión de Luis, porque toca imágenes ya aprobadas |
+| Baliza roja solo en el vestíbulo | Bien en las fichas y en los bloques: el «Establishing · C» v2 y el fondo C llevan `no red light`, y la variante «Código Negro» va solo en B. La baliza es [◇ recomendado]: el texto solo dice «presionó un botón» (pág. 7), y está bien marcado así |
+| La puerta que se abre | Bien: ficha de escenario, policía viejo y variante «C · la puerta se abre» (pág. 8). Siguen abiertos SS-SND-30 («se cierra») y B0-P2, que ya estaban en el índice (sonido-voz y storyboard) |
+| Pantalón de Sunny | Ver la primera fila |
+
+### 4. Filtro de Higgsfield y adjuntos
+- **Palabras prohibidas:** revisé todos los bloques de prompt de los 26 archivos tocados. No hay edades, `old` como edad, `boy`, `teen`, `child`, `slave`, `malnourished`, pies descalzos, sangre ni gore. «old» solo sale como `old scar` y `old iron key`, en bloques antiguos, y no es una edad. Desde la v2 de `policia-viejo.md` ya no hay ningún `old police officer`.
+- **`skulls`** en el fondo C3 del sueño (REF-76): no está prohibido y tiene su variante segura, pero choca con la §8 de la ficha («pilas de calaveras») y con `C3 · sin detalle de cráneos de frente`. Propuesta: quitar `and a few skulls turned away from the camera` también del bloque principal.
+- **Máximo 4 REF por toma:** se cumple en todos los «Adjuntar». En el camino corregí una frase que decía lo contrario de lo que quería (ver Correcciones).
+- **Variantes seguras:** las tienen los rifles (policías, sala C), los huesos (C3, SS-FX-11, SS-FX-12) y «police» (oficial). **Faltan** para las ataduras de Sunny en el sótano, que tienen el mismo riesgo que el zarpazo del bloque A: `strapped into a bulky reclined chair ... unable to move`, `black rigid hinged handcuffs on his wrists` y el video «C · se duerme» (`a figure strapped into a reclined chair`). → artista-prompts
+- **Bloque copiado sin cambios:** el «Establishing · C1» del sueño dice que reutiliza el bloque de montaña negra, pero es otro texto, más largo. O se copia sin cambios o se guarda como el bloque canónico en `montana-negra.md`. → artista-prompts
+
+### 5. Formato
+- `oficial-vestibulo.md` y `policias-sala-blindada.md` tienen las 18 secciones de `personajes/README.md`. `sueno-entrada.md` tiene las 10 del formato de escenarios.
+- Enlaces relativos de los 26 archivos: ninguno roto.
+- Índice (`fichas.md`): estaba desfasado tras el commit de artista-prompts. Seguía poniendo «Fragmento de prompt [...] pendientes» y, en el pendiente 1, «Ninguno de esos bloques se ha tocado». Actualizado.
+- Detalle menor: `SUNNY-F0` pide `ribbed cuffs covering half his hands`, pero REF-42 v3 tiene los puños en la muñeca. Hay que quitarlo o ajustar la §5 a la REF. → artista-prompts
+
+### Veredicto
+| Ficha o grupo | Veredicto |
+|---|---|
+| Mundo real: `mundo-real-sunny.md`, `oficial-vestibulo.md`, `policias-sala-blindada.md`, `policia-viejo.md` | **APROBADO CON CAMBIOS** (páginas y dato de los tres días corregidos; faltan las variantes seguras de las ataduras) |
+| `sunny.md`: F0 | **APROBADO CON CAMBIOS** (puños; variantes seguras de esposas y correas) |
+| `sunny.md`: F1a y F1b | **APROBADO CON CAMBIOS**: REF-72 se puede generar ya con su bloque; antes del primer plano de la marcha, corregir el pantalón de los bloques F1b y F2 |
+| Sueño de entrada y SS-FX-10 a SS-FX-13 | **APROBADO CON CAMBIOS**: base sin luna para los momentos 5–7, orientación, `skulls`, C1 copiado sin cambios. No bloquea nada, porque el sueño aún no está en el guion |
+| `camino-empedrado.md` | **APROBADO CON CAMBIOS** (bayas; frase de los adjuntos corregida). REF-77 se puede generar ya |
+| `montana-negra.md` y `sendero-peregrinos.md` | **APROBADO** |
+| Resto (Héroe, caballo, veterano, soldados, Shifty, Scholar, corpulento, prisioneros, grilletes, llave, carro, capa y botas) | **APROBADO** |
+| Índice `fichas.md` y READMEs | **APROBADO** (índice actualizado) |
+
+### Correcciones hechas por el supervisor (sin commit)
+1. `escenarios/shadow-slave/mundo-real-sunny.md` §2: «meses después [...] [✓ Vol 01 pág. 63]» pasa a «tres días después [✓ Vol 01 pág. 65] [...] techo blindado [✓ pág. 63] [...] cama médica reforzada y silla de plástico [✓ pág. 64]».
+2. El mismo archivo, §4 (silla y silla de plástico), §8 y §10: «cama médica reforzada» y «silla de plástico», de la pág. 63 a la pág. 64. En §10, las págs. 63, 64 y 65 por separado.
+3. `peleas/.../llegada-pesadilla/fichas.md`: «(pág. 63)» pasa a «(págs. 63–64)». La fila de efectos dice ahora que el fragmento está escrito. En el pendiente 1 se marca hecho, con un enlace a esta revisión.
+4. `escenarios/shadow-slave/camino-empedrado.md` §9, «Establishing · B»: «si se ve de cerca, cambiarlo por REF-40» pasa a «poner REF-13 en lugar de REF-40».
+
+### Devoluciones
+| Puesto | Qué | Ficha |
+|---|---|---|
+| artista-prompts | 1) `SUNNY-F1b` y `SUNNY-F2`: `trousers to the ankles` (como REF-03, REF-04 y F1a), y repetir en F1b los detalles de F1a salvo la espalda; subir la versión y tachar la anterior. 2) Sueño, momentos 5–7: una base C2 sin `at night` ni `bright moonlight`. 3) Variantes seguras de las correas, las esposas y «se duerme». 4) Quitar `skulls` del bloque C3. 5) C1 del sueño copiado sin cambios, o canónico en montaña negra. 6) Puños de F0 frente a REF-42 v3. 7) Si cambia la orientación del sueño, el fragmento SS-FX-10 | `sunny.md`, `sueno-entrada.md`, `mundo-real-sunny.md`, `biblioteca/efectos.md` |
+| director-arte | 1) Bayas: «rojo brillante» (pág. 17), no apagadas. 2) Orientación del sueño frente al sol de la marcha (pág. 16). 3) Sentido de la caravana fantasma en C2: el plano mira cuesta arriba, así que bajar es acercarse a cámara, no ir «de derecha a izquierda» | `camino-empedrado.md`, `sueno-entrada.md` |
+| investigador-obra | `detalle-visual.md` §mundo real: «cama médica reforzada» y «silla de plástico», de la pág. 63 a la 64 (no lo he tocado porque no es una entrega de hoy) | `detalle-visual.md` |
+| Luis | La noche del ataque es sin luna (pág. 25), pero REF-12 v2 y los prompts del bloque A llevan luna llena. Hay que decidir si se rehace o se acepta como licencia | `campamento-hoguera.md`, bloque A |
+| productor | Anotar en `registro.md`: «Revisión de fichas de la llegada, 30 nov 2026: aprobadas con cambios; 4 correcciones del supervisor; devoluciones a artista-prompts, director-arte e investigador-obra; decisión de luna para Luis» | — |

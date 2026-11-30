@@ -17,7 +17,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 - **Época:** un futuro sin año ni nombre de ciudad. El Hechizo apareció «hace unas décadas», cuando el mundo salía de desastres naturales y guerras por recursos [✓ Vol 01 pág. 7]. La policía actúa según la «Tercera Directiva Especial» [✓ Vol 01 pág. 6].
 - **A · parque:** por la mañana, en la zona rica de la ciudad, Sunny está sentado en un **banco oxidado frente a la comisaría**, junto a un **pequeño parque**, con una taza de café auténtico. Los ricos pasan deprisa camino del trabajo y lo miran raro; a Sunny todos le parecen muy altos. Tira la taza a un **contenedor de basura**, falla, la recoge, la echa y **cruza la calle** [✓ Vol 01 pág. 6]. Fuera de los barrios filtrados el aire es «áspero» por el micropolvo [✓ Vol 01 pág. 15].
 - **B · vestíbulo:** **placas de blindaje reforzado** en las paredes y **nidos de torretas mal escondidos** en el techo. Lo atiende un oficial cansado, desaliñado y malhumorado ([oficial del vestíbulo](../../personajes/shadow-slave/oficial-vestibulo.md)), que al oír «¿Hace una semana?» se pone pálido, **pulsa un botón de su terminal** y grita «¡Código Negro en el vestíbulo!» [✓ Vol 01 págs. 6–7].
-- **C · sala blindada:** en el **sótano**, con **gruesos muros blindados** y una **puerta de cámara acorazada imponente**. Varios policías lo **esposan** y lo sujetan a una **silla voluminosa**, «una extraña mezcla entre una cama de hospital y un dispositivo de tortura». Otros oficiales esperan junto a las paredes con **rifles automáticos** y expresiones severas ([policías de la sala blindada](../../personajes/shadow-slave/policias-sala-blindada.md)) [✓ Vol 01 pág. 7]. Después la **puerta blindada se abre** y entra el [policía viejo](../../personajes/shadow-slave/policia-viejo.md) [✓ Vol 01 pág. 8]. Al despertar, meses después en la novela, la llama «cama médica reforzada»; el techo es blindado y al lado hay una «silla de plástico barata» [✓ Vol 01 pág. 63].
+- **C · sala blindada:** en el **sótano**, con **gruesos muros blindados** y una **puerta de cámara acorazada imponente**. Varios policías lo **esposan** y lo sujetan a una **silla voluminosa**, «una extraña mezcla entre una cama de hospital y un dispositivo de tortura». Otros oficiales esperan junto a las paredes con **rifles automáticos** y expresiones severas ([policías de la sala blindada](../../personajes/shadow-slave/policias-sala-blindada.md)) [✓ Vol 01 pág. 7]. Después la **puerta blindada se abre** y entra el [policía viejo](../../personajes/shadow-slave/policia-viejo.md) [✓ Vol 01 pág. 8]. Al despertar, tres días después [✓ Vol 01 pág. 65], ve el techo blindado [✓ Vol 01 pág. 63] y llama a la silla «cama médica reforzada», con una «silla de plástico barata» al lado [✓ Vol 01 pág. 64].
 - **Fundido:** la voz del policía se aleja, la habitación blindada «se volvía más oscura» y todo se vuelve negro [✓ Vol 01 pág. 9]. Sobre el negro, la voz del Hechizo [✓ Vol 01 págs. 9–10]; sigue en [sueno-entrada](sueno-entrada.md).
 
 ## 3. Geografía y distribución
@@ -41,8 +41,8 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Banco del vestíbulo | Banco de acero atornillado a la pared | [◇ recomendado] |
 | Suelo del vestíbulo | Baldosa gris rayada, gastada en el paso de la puerta al mostrador | [◇ recomendado] |
 | Taza de café del oficial | Taza de plástico con café sintético, junto a la terminal | [◇ recomendado]: contrasta con el café auténtico de Sunny [✓ Vol 01 pág. 6] |
-| Silla («cama médica reforzada») | Respaldo reclinable de camilla, reposacabezas, brazos acolchados; correas negras con hebilla metálica en muñecas, tobillos y pecho; cables gruesos que salen de la base; armazón de acero gris mate sobre un pedestal; colchoneta negra de vinilo agrietado | Mezcla de cama de hospital y dispositivo de tortura [✓ Vol 01 pág. 7]; «cama médica reforzada» [✓ Vol 01 pág. 63]; diseño [◇]; colores [◇ recomendado] |
-| Silla de plástico | Blanca, barata, de una pieza, junto a la silla grande | [✓ Vol 01 pág. 63, al despertar]; color y que ya esté antes [◇ recomendado] |
+| Silla («cama médica reforzada») | Respaldo reclinable de camilla, reposacabezas, brazos acolchados; correas negras con hebilla metálica en muñecas, tobillos y pecho; cables gruesos que salen de la base; armazón de acero gris mate sobre un pedestal; colchoneta negra de vinilo agrietado | Mezcla de cama de hospital y dispositivo de tortura [✓ Vol 01 pág. 7]; «cama médica reforzada» [✓ Vol 01 pág. 64]; diseño [◇]; colores [◇ recomendado] |
+| Silla de plástico | Blanca, barata, de una pieza, junto a la silla grande | [✓ Vol 01 pág. 64, al despertar]; color y que ya esté antes [◇ recomendado] |
 | Puerta de bóveda | Redonda, de acero, unos 2,2 m de diámetro, con volante de cierre en el centro, pernos radiales y dos bisagras enormes; el acero gris oscuro, gastado y más brillante alrededor del volante | Puerta de cámara acorazada imponente [✓ Vol 01 pág. 7]; se abre para que entre el policía [✓ Vol 01 pág. 8]; forma [◇, REF-44]; medida y desgaste [◇ recomendado] |
 | Panel de control | Caja de acero en la pared, con pantalla pequeña y botones, junto a la puerta | [◇, REF-44] |
 | Techo y suelo de la sala | Techo blindado con vigas; suelo de acero con rejillas de ventilación | Techo blindado [✓ Vol 01 pág. 63]; rejillas [◇, REF-44] |
@@ -93,7 +93,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el único tram
 
 ## 8. No hacer
 - Logos, insignias o rótulos de policías o ciudades reales; texto legible (tampoco en la taza de café ni en la terminal).
-- Que la silla parezca una silla eléctrica real o un objeto de tortura explícito: es tecnológica y médica («cama médica reforzada» [✓ Vol 01 pág. 63]).
+- Que la silla parezca una silla eléctrica real o un objeto de tortura explícito: es tecnológica y médica («cama médica reforzada» [✓ Vol 01 pág. 64]).
 - Luz roja de alarma en la sala blindada: la alarma es del vestíbulo [✓ Vol 01 pág. 7; ◇ recomendado].
 - Puerta de bóveda cerrándose cuando entra el policía viejo: se abre [✓ Vol 01 pág. 8].
 - Color cálido en este escenario: el fuego es de la montaña. La única excepción es la baliza roja del vestíbulo.
@@ -161,7 +161,7 @@ v anterior (superada): ~~`an empty underground armored room with steel-plated wa
 - **Adjuntar:** REF-44 (encuadre C1, puerta a la derecha).
 
 ## 10. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (cama médica reforzada, techo blindado, silla de plástico).
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (techo blindado), 64 (cama médica reforzada, silla de plástico), 65 (despierta tres días después).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |
