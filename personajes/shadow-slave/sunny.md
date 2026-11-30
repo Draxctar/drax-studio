@@ -469,14 +469,52 @@ Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa
 Sunny: slight, lean young man, short and narrow-shouldered, thin neck and bony wrists, long thin fingers, pale skin, dark grey circles under his eyes, gaunt narrow face with sharp cheekbones and a small chin, very dark grey eyes with a wary, measuring gaze, messy black hair falling to his eyebrows and the nape of his neck
 ```
 
-**Vestuario fase 0 · mundo real**
+**Vestuario fase 0 · mundo real** · `SUNNY-F0` v2 (artista-prompts, 30 nov 2026: pieza por pieza según §5 y REF-42 v3; la taza sale del vestuario y pasa a «Objetos · fase 0», porque REF-42 tiene las manos vacías)
 ```
-fully clothed in a faded cheap grey hoodie with stretched cuffs, worn black cloth trousers, cheap grey canvas sneakers with a sole coming loose, holding a paper cup of coffee
+fully clothed in a faded cheap grey-brown pullover hoodie with wash stains and slight pilling, the hood down on his back, two light grey drawstrings with metal tips of uneven length, a front kangaroo pocket, dropped shoulders, wide stretched ribbed cuffs covering half his hands and a frayed ribbed hem, the neckline showing his collarbones, loose straight worn black cloth trousers faded at the knees with patch back pockets, falling over his shoes, low-top grey canvas sneakers with dirty white rubber toe caps and light laces, the sole coming loose at the toe, no logos
 ```
+v anterior (superada): ~~`fully clothed in a faded cheap grey hoodie with stretched cuffs, worn black cloth trousers, cheap grey canvas sneakers with a sole coming loose, holding a paper cup of coffee`~~ (la taza iba dentro del vestuario y se pegaba también en el vestíbulo y el sótano).
+
+**Objetos · fase 0** · `SUNNY-F0` v2 (cada uno solo en su zona, §5)
+- A · parque, la taza:
+```
+holding a white paper coffee cup with a brown plastic lid and no readable logo in both hands for warmth
+```
+- C · sótano, al bajar (esposas; ver [policías de la sala blindada](policias-sala-blindada.md)):
+```
+black rigid hinged handcuffs on his wrists, hands in front of him
+```
+- C · sótano, en la silla (correas, **sin esposas**):
+```
+strapped into a bulky reclined chair with black padded straps and metal buckles across his wrists, ankles and chest, no handcuffs, unable to move
+```
+
+**Estado · fase 0** · `SUNNY-F0` v2 (se añade en todos los planos de F0; la nariz roja solo en el parque)
+```
+heavy dark circles under his eyes, heavy drooping eyelids, sleepy
+```
+Solo en el parque: `, the tip of his nose slightly reddened by the morning cold`
+
+**Gestos · fase 0** · `SUNNY-F0` v2 (fragmentos de §10 y §2; uno por plano, detrás de la descripción completa. No hace falta lámina: REF-20 ya fija la cara)
+- `yawning widely, eyes watering`
+- `his head nodding forward, then jerking upright, half asleep`
+- `slapping his own cheek to stay awake`
+- `scratching the back of his neck, avoiding eye contact`
+- `lying perfectly still, strapped in, only his eyes moving`
 
 **Vestuario fase 1 · encadenado**
 ```
 fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
+```
+
+**Vestuario fase 1a · encadenado, antes del latigazo** · `SUNNY-F1a` v1 (artista-prompts, 30 nov 2026). Es el bloque de fase 1 con tres cambios: espalda entera, pantalón hasta el tobillo como en REF-03 y lana basta (§5). El bloque de fase 1 de arriba es `SUNNY-F1b` y no se toca.
+```
+fully clothed in a ragged ash-grey tunic of coarse undyed open-weave wool reaching mid-thigh, with a frayed jagged hem, loose threads and fuzz along the edges, short sleeves torn above the elbows at different lengths, a V-neck with a short tear at the center, the back of the tunic whole and intact with no tear and no stains, no belt, loose ragged dark grey trousers to the ankles with rips at the knees and the hem falling in tatters over the foot wrappings, feet wrapped in torn dirty brown cloth rags tied crosswise with cord, heavy iron shackles on both wrists joined by a short thin iron chain, a long iron chain running from the shackles
+```
+
+**Estado · frío de la marcha** · `SUNNY-F1a` v1 (vale también en `SUNNY-F1b` durante la marcha; se añade detrás de la descripción completa)
+```
+shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles
 ```
 
 **Vestuario fase 2 · sin grilletes**
@@ -506,15 +544,24 @@ heavy iron shackles on both wrists joined by a short iron chain; a small silver 
 three faint pale thin symbol-like marks in a short row on the back of his neck, half hidden under his black hair
 ```
 
-**Descripción completa · fase 0**
+**Descripción completa · fase 0** · `SUNNY-F0` v2 (artista-prompts, 30 nov 2026: añade capucha bajada, cordones, puños, rodillas gastadas y puntera de goma de REF-42 v3)
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey hoodie, worn black cloth trousers and cheap grey canvas sneakers
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey-brown hoodie with the hood down, light grey drawstrings and stretched ribbed cuffs covering half his hands, loose worn black cloth trousers faded at the knees, low-top grey canvas sneakers with dirty white rubber toe caps and a sole coming loose
 ```
+v anterior (superada): ~~`Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey hoodie, worn black cloth trousers and cheap grey canvas sneakers`~~
+- **Adjuntar en los planos de F0 (máx. 4):** REF-42 v3 + el fondo de la zona (REF-43 parque, REF-75 vestíbulo o REF-44 sala) + la pose. En el sótano, si salen policías: REF-74 en lugar de la pose.
 
 **Descripción completa · fase 1** (la que se pega en los planos)
 ```
 Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
 ```
+
+**Descripción completa · fase 1a** (la que se pega en los planos de la marcha **antes** del latigazo) · `SUNNY-F1a` v1
+```
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic whole and intact with no tear, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
+```
+- **Adjuntar en los planos (máx. 4):** REF-72 (cuando esté aprobada) + REF-17 (grilletes) + REF-77 (fondo de tarde) + la pose. Mientras REF-72 no esté aprobada, REF-03 solo vale si no se ve la espalda (§18).
+- Desde el latigazo (pág. 13) se pasa a la «Descripción completa · fase 1» de arriba (`SUNNY-F1b`).
 
 **Descripción completa · fase 2**
 ```
@@ -540,6 +587,14 @@ character turnaround sheet, single character only, [descripción completa fase 0
 ```
 character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, same outfit in every view, the tear across the back of the tunic visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
+
+**Hoja de vistas · fase 1a** · REF-72 · `ref-72-sunny-f1a-v1.png` · `SUNNY-F1a` v1
+```
+character turnaround sheet, single character only, [descripción completa fase 1a], front view, three-quarter view, side view and back view, full body, same outfit in every view, the back of the tunic whole and intact with no tear and no stains clearly visible in the back view, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar (máx. 4):** REF-03 v1 **recortada a las tres primeras vistas** (frente, tres cuartos y perfil: la de espaldas trae el rasgón y el modelo lo copiaría) + REF-17 (grilletes y cadena).
+- **Si la espalda sale rasgada igual:** generar solo la vista de espaldas con este bloque y `back view only, single figure` en lugar de las cuatro vistas, y montarla junto a las tres de REF-03.
+- Las tres primeras vistas tienen que salir iguales a REF-03 (cara, pelo, mangas, trapos, grilletes, cadena): solo cambia la espalda.
 
 **Hoja de vistas · fase 2** (`SUNNY-F2`)
 ```
@@ -579,7 +634,7 @@ Páginas del PDF de LatamNovels usadas en la llegada: Vol 01 págs. 6–9 (mundo
 | v3 | Hoja de vistas fase 0 (REF-42): [`ref-42-sunny-f0-v3.png`](referencias/ref-42-sunny-f0-v3.png) | 2026-11-29 | **Aprobada, vigente**: sudadera gris gastada, pantalón negro y zapatillas de lona grises, manos vacías, sin marcas [◇] |
 | v3 | Hoja de vistas fase 2 (REF-04): [`ref-04-sunny-f2-v3.png`](referencias/ref-04-sunny-f2-v3.png) | 2026-11-29 | **Aprobada, vigente**: sin grilletes, muñecas vendadas, pies en trapos (nunca descalzo), desgarro de la espalda en la vista trasera [✓ cap. 2, 5] |
 | v3 | REF-03, REF-05, REF-14 y REF-20 de la tanda v3 | 2026-11-29 | Iguales a las v1 (no se regeneraron): **siguen vigentes las v1** |
-| v1 · por generar | Hoja de vistas `SUNNY-F1a`, antes del latigazo (REF-72): `ref-72-sunny-f1a-v1.png` | 2026-11-30 | **Por generar.** Igual que REF-03 en todo (cara, pelo, túnica, mangas, pantalón, trapos, grilletes, cadena), salvo la vista de espaldas: túnica entera, sin rasgón ni manchas [✓ Vol 01 pág. 13]. Bloque de prompt: pendiente: artista-prompts |
+| v1 · por generar | Hoja de vistas `SUNNY-F1a`, antes del latigazo (REF-72): `ref-72-sunny-f1a-v1.png` | 2026-11-30 | **Por generar.** Igual que REF-03 en todo (cara, pelo, túnica, mangas, pantalón, trapos, grilletes, cadena), salvo la vista de espaldas: túnica entera, sin rasgón ni manchas [✓ Vol 01 pág. 13]. Bloque de prompt: §17, «Hoja de vistas · fase 1a» (artista-prompts, 30 nov 2026) |
 | v1 | Uso de REF-03 | 2026-11-30 | Vale solo para `SUNNY-F1b` (después del latigazo). En planos anteriores al látigo, solo si no se ve la espalda |
 | v1 · por generar | Hoja de poses del bloque A, L2 «encadenado al corpulento» (REF-69) | 2026-11-29 | **Por generar.** 5 poses (L2-1 a L2-5) de [`poses.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md), con la cámara C1, el formato de «Hoja de poses» de [`produccion/inventario-visual.md`](../../produccion/inventario-visual.md) y `SUNNY-F1` (REF-03 y REF-17). Va con el corpulento (REF-36) como figura en sombra: en cada pose, los dos forman una sola unidad. Sunny siempre a la derecha del corpulento. **Pies:** en la hoja, con trapos, como en REF-03 (nunca descalzo); el fotograma los saca de cuadro. Archivo: `ref-69-sunny-poses-ba-cadena-v1.png` |
 | v1 · por generar | Hoja de poses del bloque A, L3 «bajo la lluvia de rocas» (REF-70) | 2026-11-29 | **Por generar.** 4 poses (L3-1 a L3-4), con la cámara C3 y en contrapicado, con el mismo formato y `SUNNY-F1` (REF-03 y REF-17). La lluvia de rocas no va en la hoja (es fondo y FX-06): solo el cuerpo y la cadena, que sale por un lado. Archivo: `ref-70-sunny-poses-ba-rocas-v1.png` |

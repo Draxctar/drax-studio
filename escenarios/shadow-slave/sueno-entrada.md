@@ -94,7 +94,78 @@ Lo completa **sonido-voz**. Datos de la obra: la voz del Hechizo dos veces, sobr
 - En prompts: «slave», «slaves», edades, gore.
 
 ## 9. Bloques de prompt para Higgsfield
-Pendiente: artista-prompts. Fondos que ya sirven: REF-46 (C1) y REF-45 v5 (C2). Efectos: SS-FX-10 a SS-FX-13 de [`biblioteca/efectos.md`](../../biblioteca/efectos.md), con el fragmento también pendiente de artista-prompts.
+Escritos por **artista-prompts** el 30 nov 2026. Ficha `sueno-entrada` · v1. **No se genera nada** hasta que el guionista meta el sueño en el guion y el storyboard le dé planos (§1); las duraciones son [◇ recomendado] y las fija el storyboard. Sunny no está en cuadro en ningún bloque (§4). Fragmentos de efecto: los de [`biblioteca/efectos.md`](../../biblioteca/efectos.md), tal cual.
+
+Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+### Fondos
+
+**Establishing · C1 · la montaña bajo la luna** · reutiliza REF-46 v1 (el bloque de [montaña negra](montana-negra.md), «Establishing · sueño de entrada», con el texto de la pág. 11)
+```
+a lone jagged black mountain, steep and solitary, towering far above the lower peaks of a snowy mountain range and cutting the night sky with its sharp edges, a sharp crooked main peak curving to the right like a horn with three smaller teeth along the right ridge, black basalt streaked with ice and snow, a radiant full moon high in the sky bathing the slopes in pale ghostly silver light, snow blowing from the crests in a fierce wind, no people
+```
+- **Adjuntar:** REF-46 v1 (como primer fotograma o como referencia). Nada más.
+
+**Fondo limpio · C2 · el camino bajo la luna** · reutiliza REF-45 v5 (texto de [camino-empedrado](camino-empedrado.md), «Fondo limpio · A · sueño de entrada», tal cual)
+```
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
+```
+- **Adjuntar:** REF-45 v5. Es el primer fotograma de los momentos 3 y 4.
+
+**Fondo limpio · C3 · huesos en el camino** · REF-76 · `ref-76-sueno-entrada-huesos-v1.png` · v1
+```
+low angle at ground level on an ancient road of large irregular worn grey flagstones bared of snow on a black mountainside, ancient clean weathered grey bones scattered across the stones, ribs and long bones and a few skulls turned away from the camera, half sunk between the flagstones, never piled up, a sheer black rock wall on the right and the open edge of a black abyss on the left with no railing, flat cold grey daylight with no direct sun, still air, no snow falling, no people
+```
+- **Adjuntar (máx. 4):** REF-45 v5 (losas y geografía) + REF-47 v3 (luz de día gris).
+- **Riesgo de filtro:** medio (huesos humanos). **Variante segura:**
+```
+low angle at ground level on an ancient road of large irregular worn grey flagstones bared of snow on a black mountainside, pale weathered bone fragments and ribs like weathered driftwood scattered across the stones, half sunk between the flagstones, a sheer black rock wall on the right and the open edge of a black abyss on the left with no railing, flat cold grey daylight with no direct sun, still air, no people
+```
+
+### Video por momento
+Todos los momentos 3 a 7 van en **C2, cámara fija** (`locked-off camera, no camera movement`): si se mueve, se lee como cambio de lugar (§8). Cada plano arranca con el último fotograma aprobado del anterior.
+
+**Momento 1 · negro** · v1 · sin prompt: negro de edición, unos 3 s [◇ recomendado], con la voz del Hechizo (sonido-voz).
+
+**Momento 2 · la montaña** · C1 · v1 · unos 4 s [◇ recomendado]
+```
+[establishing C1], very slow push-in toward the crooked peak, wind tearing snow from the crests, the moonlight steady and pale, 4 seconds
+```
+- **Primer fotograma:** REF-46 v1.
+
+**Momento 3 · el camino** · C2 · v1 · unos 3 s [◇ recomendado]
+```
+[fondo limpio C2], locked-off camera, no camera movement, fierce wind screaming against the mountain, snow blowing sideways across the flagstones, 3 seconds
+```
+- **Primer fotograma:** REF-45 v5.
+
+**Momento 4 · el tiempo al revés** · C2 · SS-FX-10 · v1 · unos 6 s [◇ recomendado]
+```
+[fondo limpio C2], locked-off camera, no camera movement, time running backwards in a locked-off shot, the moon sinking below the horizon, a pale sun rising on the left and crossing the sky to set on the right, snowflakes rising from the ground back up into the clouds, clouds racing backwards, each day and night cycle faster than the last until the light flickers, cold silver and blue-grey tones, 6 seconds
+```
+- **Primer fotograma:** el último del momento 3 (o REF-45 v5).
+
+**Momento 5 · los siglos** · C2 · SS-FX-11 · v1 · unos 4 s [◇ recomendado]
+```
+[fondo limpio C2], locked-off camera, no camera movement, centuries passing in an instant in a locked-off shot, the snow draining off the ancient road like a receding tide toward the abyss, worn flagstones emerging with ancient clean weathered grey bones scattered on them, flat cold grey daylight, 4 seconds
+```
+- **Primer fotograma:** el último del momento 4. **Adjuntar además:** REF-76 (cómo son los huesos).
+- **Inserto opcional en C3** (unos 1,5 s, a ras de las losas): `[fondo limpio C3], locked-off camera, a faint drift of snow dust across the bones, 1.5 seconds`, con REF-76 de primer fotograma.
+
+**Momento 6 · huesos que se vuelven caravana** · C2 · SS-FX-12 · v1 · unos 5 s [◇ recomendado]
+```
+[fondo limpio C2] in flat cold grey daylight, locked-off camera, no camera movement, each cluster of ancient bones crumbling into a puff of snow dust and a flat dark featureless silhouette rising in its place, a line of silhouettes linked by a thin chain walking backwards downhill from right to left, no faces, no color, 5 seconds
+```
+- **Primer fotograma:** el último del momento 5.
+
+**Momento 7 · el tiempo se detiene** · C2 · SS-FX-13 + SS-FX-03 · v1 · unos 4 s [◇ recomendado]
+```
+[fondo limpio C2] in flat cold grey daylight, locked-off camera, no camera movement, time slowing down and stopping, the column freezing mid-step, snowflakes hanging motionless in the air, then time resuming its normal forward flow as the figures regain color under an overcast late-afternoon sky, glowing ancient runes hanging in the air, faint silver light, an unknown alphabet, no moon, 4 seconds
+```
+- **Primer fotograma:** el último del momento 6. **Último fotograma** (para enlazar con la marcha): REF-77 (camino de tarde encapotada). Desde aquí ya no hay luna (§5).
+- Al pegar, sustituir `[establishing C1]`, `[fondo limpio C2]` y `[fondo limpio C3]` por los bloques de arriba, tal cual.
+
+**Riesgo de filtro:** los momentos 5 y 6 dicen «bones». Si se rechazan, usar la variante segura de SS-FX-11 y SS-FX-12 de [`biblioteca/efectos.md`](../../biblioteca/efectos.md) (fragmentos de hueso «like weathered driftwood»).
 
 ## 10. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 9–11 (el sueño), 17 (los huesos eran el lugar del campamento), 18 y 57 (la montaña es negra).
@@ -104,4 +175,4 @@ Pendiente: artista-prompts. Fondos que ya sirven: REF-46 (C1) y REF-45 v5 (C2). 
 |---|---|---|---|
 | v1 | C1 · montaña bajo la luna: REF-46 v1 ([`ref-46-montana-negra-v1.png`](referencias/ref-46-montana-negra-v1.png)) | 2026-11-29 | **Reutilizada**, aprobada con nota |
 | v5 | C2 · camino bajo la luna: REF-45 v5 ([`ref-45-camino-empedrado-v5.png`](referencias/ref-45-camino-empedrado-v5.png)) | 2026-11-29 | **Reutilizada**, aprobada |
-| v1 · por generar | C3 · huesos en el camino (REF-76): `ref-76-sueno-entrada-huesos-v1.png` | — | **Generar** solo si el guion mete el sueño |
+| v1 · por generar | C3 · huesos en el camino (REF-76): `ref-76-sueno-entrada-huesos-v1.png` | — | **Generar** solo si el guion mete el sueño. Bloque en §9, «Fondo limpio · C3» |

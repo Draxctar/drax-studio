@@ -109,20 +109,34 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - En prompts: edad («old», «elderly» se cambian por rasgos: pelo gris, arrugas).
 
 ## 17. Bloques de prompt para Higgsfield
-**Cuerpo y cara**
-```
-an old police officer: weathered face with deep lines, stern steel-grey eyes under thick brows, short grey hair, clean-shaven, slightly stooped but broad-shouldered
-```
+Corrección de **artista-prompts** (30 nov 2026): fuera «old» (edad, filtro de Higgsfield; §16) y fuera «a holstered sidearm» (REF-39 no lleva funda; §7). Se cambia solo eso; el resto del texto queda igual. Ficha `POLICIA-F1` · v2.
 
-**Vestuario y objetos**
-```
-fully clothed in a dark navy futuristic tactical police jacket with thin armor plates on the shoulders and chest and no readable insignia, black tactical trousers and boots, a steel analog wristwatch on his left wrist, a holstered sidearm
-```
+Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
-**Descripción completa**
+**Cuerpo y cara** · `POLICIA-F1` v2
 ```
-an old police officer: weathered lined face, stern steel-grey eyes, short grey hair, fully clothed in a dark navy futuristic tactical police jacket with thin armor plates and no readable insignia, black trousers and boots, glancing at a steel wristwatch on his left wrist
+a grey-haired police officer: weathered face with deep lines, stern steel-grey eyes under thick brows, short grey hair, clean-shaven, slightly stooped but broad-shouldered
 ```
+v anterior (superada): ~~`an old police officer: weathered face with deep lines, stern steel-grey eyes under thick brows, short grey hair, clean-shaven, slightly stooped but broad-shouldered`~~
+
+**Vestuario y objetos** · `POLICIA-F1` v2
+```
+fully clothed in a dark navy futuristic tactical police jacket with thin armor plates on the shoulders and chest and no readable insignia, black tactical trousers and boots, a steel analog wristwatch on his left wrist, no visible weapon
+```
+v anterior (superada): ~~`fully clothed in a dark navy futuristic tactical police jacket with thin armor plates on the shoulders and chest and no readable insignia, black tactical trousers and boots, a steel analog wristwatch on his left wrist, a holstered sidearm`~~
+
+**Descripción completa** · `POLICIA-F1` v2
+```
+a grey-haired police officer: weathered lined face, stern steel-grey eyes, short grey hair, fully clothed in a dark navy futuristic tactical police jacket with thin armor plates and no readable insignia, black trousers and boots, glancing at a steel wristwatch on his left wrist
+```
+v anterior (superada): ~~`an old police officer: weathered lined face, stern steel-grey eyes, short grey hair, fully clothed in a dark navy futuristic tactical police jacket with thin armor plates and no readable insignia, black trousers and boots, glancing at a steel wristwatch on his left wrist`~~
+- **Adjuntar en los planos (máx. 4):** REF-39 v1 + REF-44 (sala) + la pose; si salen policías de fondo, REF-74.
+
+**Hoja de expresiones** · `POLICIA-F1` v2 (nueva; no lleva REF: generar solo si un plano le hace primer plano de cara)
+```
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a dark navy futuristic tactical police jacket over a black turtleneck, three expressions in a row: tired and stern, one eyebrow raised, dry restrained compassion, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar:** REF-39 v1.
 
 **Hoja de vistas**
 ```

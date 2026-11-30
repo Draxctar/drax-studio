@@ -108,7 +108,52 @@ Lo completa **sonido-voz**. Datos de la obra: su voz pasa de irritada a asustada
 - En prompts: edad.
 
 ## 17. Bloques de prompt para Higgsfield
-Pendiente: artista-prompts.
+Escritos por **artista-prompts** el 30 nov 2026. Ficha `OFICIAL-F1` · v1. Salen de §3 a §10 tal cual; no dicen edad.
+
+Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara** · `OFICIAL-F1` v1
+```
+the lobby officer: a tired, heavyset police officer of average height, soft build with a slight paunch and sagging shoulders, round puffy face with the start of a double chin, one-day stubble, small brown eyes with heavy eyelids and dark circles, short greasy flattened brown hair with a receding hairline, dull fair skin
+```
+
+**Vestuario fase 1 · vestíbulo** · `OFICIAL-F1` v1
+```
+fully clothed in a wrinkled dark navy futuristic tactical police jacket worn completely open, high collar folded down on one side, thin plain armor plates on the shoulders and chest, no readable insignia, a stretched black crew-neck t-shirt underneath with a dried coffee stain on the chest, a loose black tactical belt sagging below the belly, wrinkled black tactical cargo trousers, black tactical boots with sloppily tied laces, a blank white ID card clipped crooked to the chest of the jacket, no visible weapon
+```
+
+**Objetos** · `OFICIAL-F1` v1 (son del escenario, zona B; solo en planos del vestíbulo)
+```
+a tall grey steel front desk with a screen terminal and a large red alarm button on his right, a plastic cup of synthetic coffee next to the terminal, no readable text on the screen or the cup
+```
+
+**Descripción completa · fase 1** (la que se pega en los planos) · `OFICIAL-F1` v1
+```
+the lobby officer: a tired, heavyset police officer with a soft build and a slight paunch, round puffy face, one-day stubble, small brown eyes with heavy eyelids and dark circles, short greasy brown hair with a receding hairline, fully clothed in a wrinkled dark navy futuristic tactical police jacket worn completely open with thin plain armor plates and no readable insignia, a stretched black t-shirt with a dried coffee stain on the chest, a loose black belt, wrinkled black cargo trousers and black boots, a blank white ID card clipped crooked to his chest
+```
+
+**Fragmentos de estado y gesto** · `OFICIAL-F1` v1 (se añaden detrás de la descripción completa, solo en el plano que toca)
+- Hundido tras el mostrador (§10): `slumped in a chair behind the front desk, one elbow on the counter, not bothering to stand up`
+- Pálido de miedo, desde «hace una semana» (§4, §6): `his face suddenly drained of color, pale grey-beige skin, cold sweat on his forehead`
+- Da la alarma (§10; la baliza es del escenario, zona B): `jumping up and shoving his chair back, slamming the red alarm button with his palm while shouting, a red rotating beacon on the ceiling starting to spin`
+
+**Hoja de vistas** · REF-73 · `ref-73-oficial-vestibulo-v1.png` · `OFICIAL-F1` v1
+```
+character turnaround sheet, single character only, [descripción completa fase 1], front view, three-quarter view, side view and back view, full body, slouched posture with sagging shoulders, same outfit in every view, jacket open in every view, hands empty, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar (máx. 4):** REF-39 v1, **solo como modelo de la chaqueta** y recortada del cuello para abajo. Si se adjunta entera, el modelo copia el pelo gris y la cara curtida del policía viejo (§16).
+- **Cuándo:** solo si el storyboard le da plano al vestíbulo (§1).
+
+**Hoja de expresiones** · `OFICIAL-F1` v1 (dentro de la misma lámina REF-73 si hace falta: es secundario menor; ver [`inventario-visual.md`](../../produccion/inventario-visual.md), §1)
+```
+character expression sheet, single character only, head and shoulders, [cuerpo y cara], fully clothed in a wrinkled dark navy tactical police jacket worn open over a black t-shirt, five expressions in a row: irritated frown of distaste, impatient shout with mouth open, wary narrowed piercing stare, drained pale face with cold sweat on the forehead, shouting an alarm with mouth wide open and wide eyes, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar:** REF-73 aprobada (cara y pelo). Ninguna otra.
+- Orden de las cinco: las de §9, de arriba abajo.
+
+Al pegar, sustituir `[descripción completa fase 1]` y `[cuerpo y cara]` por el bloque de arriba, tal cual.
+
+**Riesgo de filtro:** bajo. No hay armas, sangre ni edad. Si Higgsfield rechaza «police», variante segura: cambiar `police officer` por `security officer` y `tactical police jacket` por `tactical uniform jacket`; el resto igual.
 
 ## 18. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 6 (el oficial cansado, desaliñado y malhumorado; el vestíbulo) y 7 (terminal, botón, Código Negro).
@@ -117,4 +162,4 @@ Pendiente: artista-prompts.
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 · por generar | Hoja de vistas `OFICIAL-F1` (REF-73): `ref-73-oficial-vestibulo-v1.png` | — | **Generar** solo si el storyboard le da plano |
+| v1 · por generar | Hoja de vistas `OFICIAL-F1` (REF-73): `ref-73-oficial-vestibulo-v1.png` | — | **Generar** solo si el storyboard le da plano. Bloque en §17 (artista-prompts, 30 nov 2026) |

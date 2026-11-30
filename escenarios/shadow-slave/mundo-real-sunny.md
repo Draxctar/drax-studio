@@ -102,7 +102,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el único tram
 - En prompts: "prisoner", edad.
 
 ## 9. Bloques de prompt para Higgsfield
-**Aviso del director de arte (30 nov 2026), para artista-prompts:** el «Establishing · C» termina con «a red alarm light sweeping the room», que ya no vale (ver §5). Faltan la colchoneta negra de vinilo, la silla de plástico blanca y el mostrador del vestíbulo con su terminal y su botón (§4). Pendiente: artista-prompts. Los bloques no se han tocado.
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** el «Establishing · C» termina con «a red alarm light sweeping the room», que ya no vale (ver §5). Faltan la colchoneta negra de vinilo, la silla de plástico blanca y el mostrador del vestíbulo con su terminal y su botón (§4). **Resuelto por artista-prompts el 30 nov 2026:** bloques corregidos abajo, con la versión anterior tachada debajo de cada uno.
 
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
@@ -111,25 +111,54 @@ Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard 
 a small concrete park in a rich futuristic city in the morning, a rusty peeling green metal bench facing an armored police station across the street, glass towers behind, cold low sunlight and long shadows, well-dressed commuters walking past
 ```
 
-**Establishing · C · sala blindada**
+**Establishing · B · vestíbulo** · zona B v1 (nuevo, artista-prompts, 30 nov 2026; solo si el storyboard le da plano)
 ```
-an underground armored room with steel-plated walls and a round vault door, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device with padded straps and cables, one harsh overhead light, armed police officers with rifles standing along the walls in shadow, a red alarm light sweeping the room
+a police station lobby in a futuristic city, walls lined with matte steel armor plates bolted from floor to ceiling, badly hidden turret hatches in the ceiling with gun barrels peeking out, a tall grey steel front desk facing the armored entrance doors with a screen terminal and a large red alarm button, a plastic cup of coffee by the terminal, a steel bench bolted to the side wall, scratched grey tile floor worn along the path from the door to the desk, an unlit red beacon on the ceiling, flat white fluorescent light with no shadows, no readable text, cold steel-blue tones
+```
+- **Adjuntar:** REF-75 (cuando esté aprobada) + `OFICIAL-F1` (REF-73) + la pose.
+
+**Variante · B · Código Negro** · zona B v1 (se añade al establishing o al fondo B, solo desde que el oficial pulsa el botón; es la **única luz roja** de la escena, §5)
+```
+the red beacon on the ceiling starting to rotate, sweeping red light across the steel armor plates, the fluorescent light still on
 ```
 
-**Fondo limpio · A · parque** (sin personajes)
+**Establishing · C · sala blindada** · zona C v2 (artista-prompts, 30 nov 2026: sin luz roja, que es del vestíbulo; colchoneta negra, silla de plástico, techo blindado y puerta de §4)
+```
+an underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts on the back wall, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device, black cracked vinyl padding, black padded straps with metal buckles and thick cables coming out of the base, a cheap white plastic chair beside it, one harsh overhead light on the chair, armed police officers with rifles held low standing along the walls in shadow, cold steel-blue tones, no red light
+```
+v anterior (superada): ~~`an underground armored room with steel-plated walls and a round vault door, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device with padded straps and cables, one harsh overhead light, armed police officers with rifles standing along the walls in shadow, a red alarm light sweeping the room`~~ (la luz roja no va en el sótano: §5).
+- **Adjuntar (máx. 4):** REF-44 + REF-74 (policías) + REF-42 v3 si Sunny está en la silla.
+- **Si rechaza por los rifles:** cambiar `armed police officers with rifles held low` por `police officers in tactical vests with slung rifles, muzzles down`.
+
+**Variante · C · la puerta se abre** · zona C v1 (nuevo; para B0-P2, el policía viejo entra: la puerta **se abre**, §8)
+```
+the round steel vault door swinging slowly open, its central wheel turned, a grey-haired police officer stepping in through the doorway
+```
+
+**Video · C · se duerme** · zona C v1 (nuevo; plano cenital fijo C2, unos 4 s [◇ recomendado]; para B0-P4 → B0-P5)
+```
+locked-off overhead shot of a figure strapped into a reclined chair under one harsh overhead light, the light slowly closing in from the edges of the frame toward the chair, the walls and the officers sinking into darkness until only the chair remains lit, then complete black, no red light, 4 seconds
+```
+- **Adjuntar:** el fotograma aprobado del plano anterior como primer fotograma; REF-44 + REF-42 v3.
+
+**Fondo limpio · A · parque** (sin personajes) · REF-43 (aprobado, sin cambios)
 ```
 a small empty concrete park in a futuristic city, a rusty peeling green metal bench and a trash bin facing an armored police station, glass towers behind, cold morning light, no people
 ```
 
-**Fondo limpio · B · vestíbulo** (sin personajes)
+**Fondo limpio · B · vestíbulo** (sin personajes) · REF-75 · `ref-75-mundo-real-sunny-vestibulo-v1.png` · zona B v2 (artista-prompts, 30 nov 2026: mostrador, terminal, botón, banco y suelo de §4)
 ```
-an empty police station lobby with walls lined with matte steel armor plates and badly hidden turret hatches in the ceiling, a front desk, flat white fluorescent light, no people
+an empty police station lobby in a futuristic city, walls lined with matte steel armor plates bolted from floor to ceiling, badly hidden turret hatches in the ceiling, a tall grey steel front desk facing the armored entrance doors with a screen terminal and a large red alarm button, a plastic cup of coffee by the terminal, a steel bench bolted to the side wall, scratched grey tile floor worn along the path from the door to the desk, an unlit red beacon on the ceiling, flat white fluorescent light with no shadows, no readable text, no people
 ```
+v anterior (superada): ~~`an empty police station lobby with walls lined with matte steel armor plates and badly hidden turret hatches in the ceiling, a front desk, flat white fluorescent light, no people`~~
+- **Adjuntar:** ninguna (no hay REF del vestíbulo). Cámara C1 de §3: desde la puerta hacia el mostrador.
 
-**Fondo limpio · C · sala blindada** (sin personajes)
+**Fondo limpio · C · sala blindada** (sin personajes) · zona C v2 (para regenerar REF-44 solo si un plano ve la silla de cerca; REF-44 sigue aprobada con nota)
 ```
-an empty underground armored room with steel-plated walls, a round vault door, a bulky reclined restraint chair like a hospital bed with straps and cables under one harsh overhead light, no people
+an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light, no people
 ```
+v anterior (superada): ~~`an empty underground armored room with steel-plated walls, a round vault door, a bulky reclined restraint chair like a hospital bed with straps and cables under one harsh overhead light, no people`~~
+- **Adjuntar:** REF-44 (encuadre C1, puerta a la derecha).
 
 ## 10. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (cama médica reforzada, techo blindado, silla de plástico).
@@ -140,4 +169,4 @@ an empty underground armored room with steel-plated walls, a round vault door, a
 | v1 | Establishing A y C | — | Pendiente |
 | v1 | Fondo limpio A · parque (REF-43): `referencias/ref-43-mundo-real-sunny-parque-v1.png` | 2026-11-29 | Aprobada |
 | v1 | Fondo limpio C · sala blindada (REF-44): `referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png` | 2026-11-29 | Aprobada con nota (quitar el lavanda en edición). **Nota nueva, 30 nov:** colchoneta gris claro; la ficha la pide negra de vinilo [◇ recomendado]: bajarla en edición o regenerar si se ve de cerca. Sin silla de plástico |
-| v1 · por generar | Fondo limpio B · vestíbulo (REF-75): `referencias/ref-75-mundo-real-sunny-vestibulo-v1.png` | — | **Generar** solo si el storyboard le da plano (ver §3 y §4) |
+| v1 · por generar | Fondo limpio B · vestíbulo (REF-75): `referencias/ref-75-mundo-real-sunny-vestibulo-v1.png` | — | **Generar** solo si el storyboard le da plano (ver §3 y §4). Bloque en §9, «Fondo limpio · B · vestíbulo» v2 |

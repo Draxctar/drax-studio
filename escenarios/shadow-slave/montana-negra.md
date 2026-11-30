@@ -80,15 +80,43 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el fondo de to
 ## 9. Bloques de prompt para Higgsfield
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
-**Establishing**
+Corrección de **artista-prompts** (30 nov 2026): la marcha del cap. 2 pasa a tarde avanzada con cielo encapotado; la luna queda solo en el sueño de entrada y en los caps. 13–14. Bloques nuevos para la marcha, el anochecer y la noche sin luna del ataque; los de luna conservan su texto y cambian de título.
+
+**Establishing · marcha del cap. 2 (tarde encapotada)** · v1
+```
+a lone jagged black mountain towering far above a snowy mountain range in the late afternoon, a sharp crooked main peak curving to the right like a horn with three smaller teeth along the right ridge, black basalt streaked with ice and snow, overcast steel-grey sky, the low sun hidden behind the ridge, cold diffuse light with no hard shadows, snow blowing from the crests in a fierce wind, a tiny thin line of a caravan on an ancient road along the lower slope, no moon, no stars
+```
+- **Adjuntar:** REF-47 v3 (luz de día gris) + REF-46 (silueta). En edición, oscurecer un punto hacia `#7A828C`.
+
+**Fondo limpio · marcha del cap. 2 (tarde encapotada)** · v1 (solo si REF-47 oscurecida no basta; §1)
+```
+a lone jagged black mountain with a sharp crooked peak curving to the right and three smaller teeth on the right ridge, black basalt and snow, overcast steel-grey sky in the late afternoon, the low sun hidden behind the ridge, cold diffuse light with no hard shadows, blowing snow, no moon, no people
+```
+- **Adjuntar:** REF-47 v3.
+
+**Variante · anochecer del cap. 3** · v1
+```
+the same lone jagged black mountain at dusk, the sun gone behind the peak, the overcast sky darkening to a deep blue-grey, fading cold light, no sunset colors, no moon
+```
+- **Adjuntar:** REF-47 v3.
+
+**Variante · noche del ataque, caps. 4–7 (sin luna)** · v1 (lo pedía el aviso de §10)
+```
+the same lone jagged black mountain on a moonless night, an endless black sky with no moon, only a faint cold glow from the open sky outlining the crooked peak and the ridge, black basalt and snow barely visible, fierce wind
+```
+- **Adjuntar:** REF-46 (solo la silueta). Si la luna de REF-46 se cuela, recortar el cielo. La luz cálida es de la hoguera ([campamento-hoguera](campamento-hoguera.md)), no de este bloque.
+
+**Establishing · sueño de entrada y caps. 13–14 (luna llena)** · REF-46 (mismo texto, solo cambia el título)
 ```
 a lone jagged black mountain towering far above a snowy mountain range at night, a sharp crooked main peak with three smaller teeth along the right ridge, black basalt streaked with ice and snow, bright moonlight outlining the ridge, snow blowing from the crests in a fierce wind
 ```
+v anterior (superada): el mismo bloque se titulaba «Establishing», sin momento, y valía para toda la llegada y el ataque. Desde hoy, **solo** el sueño de entrada ([sueno-entrada](sueno-entrada.md), C1) y los caps. 13–14.
 
-**Fondo limpio**
+**Fondo limpio · sueño de entrada y caps. 13–14 (luna llena)** · REF-46 v1 (mismo texto, solo cambia el título)
 ```
 a lone jagged black mountain with a sharp crooked peak and three smaller teeth on the right ridge, black basalt and snow, night sky, cold moonlight, no people
 ```
+v anterior (superada): se titulaba «Fondo limpio», sin momento. Desde hoy, **solo** el sueño de entrada y los caps. 13–14.
 
 **Variante cap. 10**
 ```
@@ -108,7 +136,7 @@ the same lone jagged black mountain by day, crooked peak with three smaller teet
 ## 10. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Caps. 2, 10, 14. Vol 01 (LatamNovels), págs. 11 (sueño), 13 y 16 (marcha de día, anochecer), 18 y 43 (roca negra), 25 (cielo sin luna), 39 (media luna), 53 y 57 («escarpada y orgullosa», «Montaña Negra»).
 
-**Aviso para artista-prompts (30 nov 2026):** el «Establishing» y el «Fondo limpio» de §9 son de noche con luna: valen para el sueño de entrada y los caps. 13–14. Para la marcha del cap. 2 sirve la variante de día (REF-47), más oscura y encapotada. La noche del ataque necesita su variante sin luna: pendiente: artista-prompts. Los bloques no se han tocado.
+**Aviso para artista-prompts (30 nov 2026):** el «Establishing» y el «Fondo limpio» de §9 son de noche con luna: valen para el sueño de entrada y los caps. 13–14. Para la marcha del cap. 2 sirve la variante de día (REF-47), más oscura y encapotada. La noche del ataque necesita su variante sin luna: pendiente: artista-prompts. Los bloques no se han tocado. **Resuelto por artista-prompts el 30 nov 2026** (§9: marcha, anochecer, noche sin luna; los de luna, con su momento en el título).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |

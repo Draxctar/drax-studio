@@ -82,19 +82,41 @@ Las runas del Aspecto (sunny-rey-BL-P4) no tienen voz: el viento baja 6 dB mient
 - Empedrado hasta el campamento: se acaba antes, donde empiezan las rocas afiladas [✓ Vol 01 pág. 17].
 
 ## 9. Bloques de prompt para Higgsfield
-**Aviso del director de arte (30 nov 2026), para artista-prompts:** los dos bloques de abajo dicen «at night» y «bright moonlight». Así valen solo para el **sueño de entrada**. La marcha (momento B de §5) necesita su establishing y su fondo limpio de tarde encapotada (REF-77): pendiente: artista-prompts. Los bloques no se han tocado.
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** los dos bloques de abajo dicen «at night» y «bright moonlight». Así valen solo para el **sueño de entrada**. La marcha (momento B de §5) necesita su establishing y su fondo limpio de tarde encapotada (REF-77): pendiente: artista-prompts. Los bloques no se han tocado. **Resuelto por artista-prompts el 30 nov 2026:** la marcha pasa a tarde avanzada encapotada; la luna queda solo en el bloque del sueño (momento A). Versiones anteriores tachadas debajo.
 
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
-**Establishing**
+**Establishing · B · marcha (tarde encapotada)** · momento B v2
 ```
-an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, large irregular worn flagstones, plain weathered half-fallen stone markers without carvings at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side
+an ancient snow-covered road paved with large irregular worn grey flagstones climbing a black mountain in the late afternoon, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, plain weathered half-fallen stone markers without carvings at the edge, a trampled grey strip of snow down the middle, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers on horseback with spears and a rider on a white horse, a heavy covered cart pulled by oxen at the head of the column, fierce wind blowing snow sideways, visible breath, overcast steel-grey sky, the low sun hidden behind the ridge, cold diffuse light with no hard shadows coming from the abyss side, the rock wall darker, no moon, no stars
+```
+v anterior (superada): ~~`an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, large irregular worn flagstones, plain weathered half-fallen stone markers without carvings at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side`~~ (noche con luna: la marcha es de tarde [✓ Vol 01 págs. 13 y 16]; además decía «cobblestone», y son losas grandes).
+- **Adjuntar (máx. 4):** REF-77 (cuando esté aprobada) + REF-38 (prisioneros) + REF-37 (soldados) + REF-40 (caballo blanco). El carro (REF-13) no cabe: si se ve de cerca, cambiarlo por REF-40.
+- Cámara C2 de §3: lateral desde el lado del abismo, la fila de izquierda a derecha.
+
+**Fondo limpio · B · marcha (tarde encapotada)** · REF-77 · `ref-77-camino-empedrado-tarde-v1.png` · momento B v1
+```
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside in the late afternoon, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, a trampled grey strip of snow down the middle, wind-blown snow, overcast steel-grey sky, the low sun hidden behind the ridge, cold diffuse light with no hard shadows coming from the abyss side, the rock wall darker, no moon, no stars, no people
+```
+- **Adjuntar:** REF-45 v5 (encuadre y geografía) + REF-47 v3 (luz de día gris). Si la luna de REF-45 se cuela, adjuntar REF-45 recortada sin el cielo.
+- Cámara C1 de §3: el mismo encuadre que REF-45 v5.
+
+**Variante · C · anochecer (cap. 3)** · momento C v1 (se añade al establishing B o al fondo B en lugar de su luz)
+```
+at dusk, the sun gone behind the mountain, the overcast sky darkening to a deep blue-grey, fading cold light, no sunset colors, no moon
+```
+En el bloque, sustituye desde `overcast steel-grey sky` hasta `the rock wall darker`.
+
+**Detalle · bayas y fin del empedrado** · momentos B y C v1 (solo en los planos cercanos al campamento, §4)
+```
+low clumps of small dull red berries clinging to the base of the rock wall here and there, the flagstones ending ahead where sharp jagged rocks begin
 ```
 
-**Fondo limpio**
+**Fondo limpio · A · sueño de entrada (noche con luna)** · REF-45 v5 (aprobado; mismo texto, solo cambia el título)
 ```
 an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
 ```
+v anterior (superada): el mismo bloque se titulaba «Fondo limpio», sin momento, y se usaba también para la marcha. Desde hoy, **solo el sueño de entrada** ([sueno-entrada](sueno-entrada.md), C2).
 
 ## 10. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (sueño y marcha), 13 (pararán «pronto» para pasar la noche; frío anormal), 15 (el abismo), 16 (anochecer y campamento), 17 (fin del empedrado, bayas), 36 (carretera del Imperio sobre el camino de peregrinos).
@@ -107,4 +129,4 @@ an empty ancient road paved with large irregular worn grey flagstones half cover
 | v3 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9 |
 | v5 | Fondo limpio (REF-45): [`ref-45-camino-empedrado-v5.png`](referencias/ref-45-camino-empedrado-v5.png) | 2026-11-29 | **Aprobada, vigente**: losas grandes irregulares, borde abierto sin pretil [✓ cap. 2], pared a la derecha y abismo a la izquierda mirando cuesta arriba, mojones lisos medio caídos, luna del lado del abismo, nieve con viento [◇] |
 | v5 | Uso de REF-45 v5 | 2026-11-30 | **Solo para el sueño de entrada** (noche con luna [✓ Vol 01 pág. 11]). No vale para la marcha, que es de tarde [✓ Vol 01 págs. 13 y 16] |
-| v1 · por generar | Fondo limpio de la marcha, tarde encapotada (REF-77): `ref-77-camino-empedrado-tarde-v1.png` | — | **Generar.** Mismo encuadre y geografía que REF-45 v5 (cuesta arriba, pared a la derecha, losas grandes, sin pretil, mojones lisos), con la luz del momento B de §5 |
+| v1 · por generar | Fondo limpio de la marcha, tarde encapotada (REF-77): `ref-77-camino-empedrado-tarde-v1.png` | — | **Generar.** Mismo encuadre y geografía que REF-45 v5 (cuesta arriba, pared a la derecha, losas grandes, sin pretil, mojones lisos), con la luz del momento B de §5. Bloque en §9, «Fondo limpio · B · marcha» |

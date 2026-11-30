@@ -101,7 +101,71 @@ Lo completa **sonido-voz**. No tienen línea de diálogo en la novela [✓ Vol 0
 - En prompts: edad, «prisoner».
 
 ## 17. Bloques de prompt para Higgsfield
-Pendiente: artista-prompts.
+Escritos por **artista-prompts** el 30 nov 2026. Ficha `POLICIAS-F1` · v1. Salen de §3 a §10 tal cual; no dicen edad ni «prisoner».
+
+Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa style, clean linework, hard shadows`
+
+**Cuerpo y cara** · `POLICIAS-F1` v1
+```
+armored-room police officers: fit grown men and women with varied features, trained build without exaggerated muscle, short or tied-back hair, faces fully visible with no helmet and no visor, stern, still, unsmiling expressions
+```
+
+**Vestuario fase 1 · sala blindada** · `POLICIAS-F1` v1
+```
+fully clothed in closed dark navy futuristic tactical police jackets with high collars and thin plain armor plates on the shoulders, matte dark grey bulletproof vests over the jackets with plain flat magazine pouches and no text or emblem, black tactical cargo trousers, black rigid knee pads, black mid-calf tactical boots, black full-finger tactical gloves, no helmets, clean well-fitted uniforms
+```
+
+**Objetos** · `POLICIAS-F1` v1
+- Rifle (los cuatro de las paredes):
+```
+compact matte black automatic rifles with no markings or logos on single-point slings, held low with the muzzle pointed at the floor and the finger off the trigger
+```
+- Esposas (solo los dos que lo esposan):
+```
+a pair of black rigid hinged handcuffs
+```
+
+**Descripción completa · fase 1 · con rifle** (la que se pega en los planos; los cuatro de las paredes) · `POLICIAS-F1` v1
+```
+armored-room police officers: fit grown men and women with varied features, faces fully visible with stern, still expressions, no helmets, fully clothed in closed dark navy futuristic tactical police jackets with thin plain armor plates, matte dark grey bulletproof vests with no text or emblem, black cargo trousers, black knee pads, black boots and black gloves, holding compact matte black unmarked rifles low with the muzzles pointed at the floor
+```
+
+**Descripción completa · fase 1 · los dos que lo esposan y lo atan** · `POLICIAS-F1` v1
+```
+two armored-room police officers: fit grown man and woman, faces fully visible with focused expressions, no helmets, fully clothed in closed dark navy futuristic tactical police jackets with thin plain armor plates, matte dark grey bulletproof vests with no text or emblem, black cargo trousers, black knee pads, black boots and black gloves, no rifles in hand, one holding a pair of black rigid hinged handcuffs
+```
+
+**Fragmento de posición** (§10; se añade en los planos de la sala)
+```
+standing straight and still along the walls in the dim shadows outside the cone of overhead light, two on each side of the chair, only their outlines, the rifles held low and part of their stern faces visible
+```
+
+**Hoja de grupo** · REF-74 · `ref-74-policias-sala-blindada-v1.png` · `POLICIAS-F1` v1 (es la lámina que pide §1)
+```
+character lineup sheet, three different police officers side by side, two men and one woman, [descripción completa fase 1 · con rifle], front view, full body, standing straight, same uniform and gear on all three, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar (máx. 4):** REF-39 v1, **solo como modelo de la chaqueta**, recortada del cuello para abajo (si va entera, copian el pelo gris del policía viejo).
+- **Cuándo:** ya, para sunny-rey-B0-P2 a P4.
+
+**Hoja de vistas · una figura** · `POLICIAS-F1` v1 (no lleva REF propia: **no generar** salvo que un plano los saque en plano medio o más cerca; hoy son fondo, §4)
+```
+character turnaround sheet, single character only, one police officer, [descripción completa fase 1 · con rifle], front view, three-quarter view, side view and back view, full body, same outfit and gear in every view, plain dark grey vest back with no text, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar:** REF-74 aprobada (la figura que se elija) y REF-39 v1 recortada.
+
+**Hoja de expresiones** · `POLICIAS-F1` v1 (tampoco lleva REF: **no generar** mientras no haya primeros planos; §4 dice que nunca los hay)
+```
+character expression sheet, three different police officers, head and shoulders, [cuerpo y cara], fully clothed in dark navy tactical police jackets and dark grey bulletproof vests, two expressions each in a grid: stern and perfectly still, focused concentration looking down at their hands, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar:** REF-74 aprobada.
+
+Al pegar, sustituir `[descripción completa …]` y `[cuerpo y cara]` por el bloque de arriba, tal cual.
+
+**Riesgo de filtro:** medio, por los rifles. Si Higgsfield rechaza el bloque, variante segura del rifle (en la descripción completa y en la hoja de grupo, en lugar de `holding compact matte black unmarked rifles low with the muzzles pointed at the floor`):
+```
+compact matte black rifles slung across their chests on single-point slings, both hands resting on the sling, muzzles pointed at the floor
+```
+Y si aún falla, sin armas en la hoja: `hands clasped in front of the belt`; el rifle se añade luego en el plano con la variante segura.
 
 ## 18. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), pág. 7 (lo esposan; policías con rifles y expresiones severas); pág. 9 (para qué están).
@@ -110,4 +174,4 @@ Pendiente: artista-prompts.
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
-| v1 · por generar | Hoja de grupo `POLICIAS-F1`, 3 figuras (REF-74): `ref-74-policias-sala-blindada-v1.png` | — | **Generar** |
+| v1 · por generar | Hoja de grupo `POLICIAS-F1`, 3 figuras (REF-74): `ref-74-policias-sala-blindada-v1.png` | — | **Generar.** Bloque en §17 (artista-prompts, 30 nov 2026) |
