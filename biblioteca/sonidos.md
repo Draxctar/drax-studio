@@ -2,7 +2,7 @@
 
 Sonidos compartidos por todas las peleas, en el mismo formato que [`efectos.md`](efectos.md). Cada uno tiene un ID, una pista en inglés para buscarlo en un banco de sonidos o generarlo con un motor de IA, el efecto visual al que acompaña y los planos que ya lo usan. Antes de crear un sonido nuevo, busca aquí: **reutilizar antes de crear**. Si un plano necesita una variante, se anota la variante en el mismo ID; no se abre otro. La escribe y la cuida **sonido-voz**. Fuente del oficio: la [guía de peleas](https://claude.ai/artifact/SLS3MUhuMk4s6fLcZuJuAd).
 
-Marcas: `[✓ cap. N]` lo dice la obra · `[◇]` diseño del estudio (la obra no lo dice). Planos: IDs `sunny-rey-B<bloque>-P<n>` de la sección "Plano a plano" de [`pelea.md`](../peleas/shadow-slave-sunny-vs-rey-montana/pelea.md), v1.
+Marcas: `[✓ cap. N]` lo dice la obra · `[◇]` diseño del estudio (la obra no lo dice). Planos: IDs `sunny-rey-B<bloque>-P<n>` de la sección "Plano a plano" de [`pelea.md`](../peleas/shadow-slave-sunny-vs-rey-montana/01-guion/pelea.md), v1.
 
 **Reglas de la casa**
 - **Un golpe de sonido por impacto.** Todo plano con FX-01 lleva SND-01 (silencio) justo antes y SND-02 en el cuadro del golpe. Los demás impactos llevan SND-12 o SND-13.

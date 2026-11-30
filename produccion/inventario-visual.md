@@ -8,7 +8,7 @@ Norma del estudio para saber **qué referencias visuales hacen falta antes de ge
 Las cantidades de abajo son un **máximo**, no un mínimo. Cada lámina o foto que se pida tiene que poder nombrar la decisión que resuelve y los planos a los que sirve. Si no, se marca «no hace falta todavía» y se deja para cuando un plano la necesite.
 
 ## Cómo trabajamos
-1. **Reutilizar antes de crear.** Antes de pedir nada se busca en `personajes/<obra>/`, `escenarios/<obra>/`, `objetos/<obra>/` y `biblioteca/efectos.md`. Una REF aprobada de otra pelea de la misma obra vale tal cual. Solo se genera lo que no tenga referencia aprobada (ver [`personajes/README.md`](../personajes/README.md)).
+1. **Reutilizar antes de crear.** Antes de pedir nada se busca en `biblioteca/personajes/<obra>/`, `biblioteca/escenarios/<obra>/`, `biblioteca/objetos/<obra>/` y `biblioteca/efectos.md`. Una REF aprobada de otra pelea de la misma obra vale tal cual. Solo se genera lo que no tenga referencia aprobada (ver [`biblioteca/personajes/README.md`](../biblioteca/personajes/README.md)).
 2. **Las láminas son hojas de referencia generadas en Higgsfield.** El prompt va en inglés y sale de la ficha, que a su vez sale de la **novela** (y del **webcomic oficial**, que sirve como guía de diseño, sin copiar viñetas). Siguen las reglas del filtro: nadie va desnudo ni descalzo, no se dan edades ni se usan "boy", "teen", "child", "slave" ni "malnourished", y no hay sangre ni gore. Cada lámina **cuesta créditos**.
 3. **Cada lámina lleva su ID `REF-NN`**, que es único en la obra y nunca se reutiliza. El archivo se llama `ref-NN-<slug>-vN.png` y se guarda en la carpeta `referencias/` de su ficha, con una fila (versión, fecha y estado) en la tabla de referencias de la ficha. Una versión nueva de la misma lámina mantiene el ID y sube la `vN`.
 4. **Las fotos reales solo sirven para material, luz y textura.** Por ejemplo: cómo brilla el hierro oxidado con la luz de una hoguera, cómo queda la nieve pisada de noche o cómo es la roca negra mojada. **Nunca** se usan para la cara, el cuerpo ni el diseño de un personaje, ni de su vestuario como diseño, porque todo eso sale de la novela. Tampoco se suben como imagen de referencia de un personaje ni salen en el video. No llevan `REF`: se anotan en la ficha que las usa, con su fuente y la decisión que resuelven. No cuestan créditos, pero sí tiempo.
@@ -94,4 +94,4 @@ pose sheet, a single row of separate full-body poses from left to right in story
 4. El artista de prompts la pasa a `prompts.md` y Luis la genera en Higgsfield.
 5. El supervisor la revisa sobre el PNG original y el productor la registra.
 
-Ejemplo aplicado: [piloto del bloque A](../peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/inventario.md).
+Ejemplo aplicado: [piloto del bloque A](../peleas/shadow-slave-sunny-vs-rey-montana/02-secuencias/piloto-bloque-a/inventario.md).
