@@ -47,7 +47,7 @@ v1 (30 nov 2026).
 ```text
 horizontal 16:9 cinematic anime frame, wide medium shot at eye level, 35mm lens, static camera.
 
-SCENE: late afternoon during the march; right after the whip strike, the older, angrier mounted officer has ridden up close to the young soldier on the white horse and scolds him face to face, pointing at the column: these captives are not your friends, they are not even people; the young soldier listens in silence with the water flask still in his hand; between them, the slight young man stands hunched in pain with the back of his tunic torn open.
+SCENE: late afternoon during the march; right after the whip strike, the gruff, angrier veteran officer on horseback has ridden up close to the young soldier on the white horse and scolds him face to face, pointing at the column: these captives are not your friends, they are not even people; the young soldier listens in silence with the water flask still in his hand; nearby, in front of the column, the slight young man stands hunched in pain with the back of his tunic torn open.
 
 LAYOUT: the two riders face to face in the right two thirds of the frame, the veteran on the dark bay horse on the far right turned toward frame left, the young soldier on the white horse in the center turned toward frame right; the slight young man hunched in the left third in front of the line, three-quarter back view so the diagonal tear shows, cut at the knees; a few captives in the chain behind him, out of focus; the black rock wall behind everyone.
 
@@ -80,7 +80,7 @@ Quita la frase del regaño y el latigazo de la escena. El resto, igual.
 ```text
 horizontal 16:9 cinematic anime frame, wide medium shot at eye level, 35mm lens, static camera.
 
-SCENE: late afternoon during the march; the older, angrier mounted officer has ridden up close to the young soldier on the white horse and scolds him face to face, pointing at the column; the young soldier listens in silence with the water flask still in his hand; between them, the slight young man stands hunched with the back of his tunic torn.
+SCENE: late afternoon during the march; the gruff, angrier veteran officer on horseback has ridden up close to the young soldier on the white horse and scolds him face to face, pointing at the column; the young soldier listens in silence with the water flask still in his hand; nearby, in front of the column, the slight young man stands hunched with the back of his tunic torn.
 
 LAYOUT: the two riders face to face in the right two thirds of the frame, the veteran on the dark bay horse on the far right turned toward frame left, the young soldier on the white horse in the center turned toward frame right; the slight young man hunched in the left third in front of the line, three-quarter back view so the diagonal tear shows, cut at the knees; a few travellers in the chain behind him, out of focus; the black rock wall behind everyone.
 

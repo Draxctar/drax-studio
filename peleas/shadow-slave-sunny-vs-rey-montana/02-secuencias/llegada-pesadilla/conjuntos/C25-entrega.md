@@ -60,7 +60,7 @@ ATMOSPHERE: fierce cutting mountain wind, snow blowing sideways across the frame
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no red, no visible wound, no exposed flesh beyond a thin dark line, nothing graphic; no whip in frame, no rider in frame; no feet in frame; no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
+NEGATIVE: no red, only a thin dark line along the tear, nothing graphic; no whip in frame, no rider in frame; no feet in frame; no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
 ```
 ### Variante segura
 Quita el latigazo en la espalda y las manchas: solo queda la túnica rasgada. Úsala si el filtro rechaza la normal.

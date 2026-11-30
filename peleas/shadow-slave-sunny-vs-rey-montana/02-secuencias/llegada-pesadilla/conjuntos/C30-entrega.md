@@ -65,7 +65,7 @@ CAPTIVES: a long line of gaunt, weary men and women, fully clothed in ragged fad
 
 SOLDIERS: imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, short swords at the hip, standing on foot and holding wooden spears with iron leaf-shaped heads.
 
-BERRIES: small low bushes of twisted black almost leafless branches scattered in the snow where the ancient paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized crimson berries with frost on them.
+BERRIES: small low bushes of twisted black almost leafless branches scattered in the snow where the ancient paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized bright red berries with frost on them.
 
 POSE: Sunny huddled with his knees drawn up and his arms around them, shoulders hunched, his torn back toward the dark; Shifty crouched low on his hands and knees, one hand reaching forward over the snow, his small eyes gleaming in the firelight, fixed on the berries.
 
@@ -98,7 +98,7 @@ CAPTIVES: a long line of gaunt, weary men and women, fully clothed in ragged fad
 
 SOLDIERS: imperial soldiers: weathered grown men with short hair and short beards, some with brown wool hoods, fully clothed in ancient-style hardened brown leather cuirasses with skirts of leather strips over faded dark olive green wool tunics, plain brown leather boots, a small bronze badge on the belt, short swords at the hip, standing on foot and holding wooden spears with iron leaf-shaped heads.
 
-BERRIES: small low bushes of twisted black almost leafless branches scattered in the snow where the ancient paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized crimson berries with frost on them.
+BERRIES: small low bushes of twisted black almost leafless branches scattered in the snow where the ancient paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized bright red berries with frost on them.
 
 POSE: Sunny huddled with his knees drawn up and his arms around them, shoulders hunched, his back toward the dark; Shifty crouched low on his hands and knees, one hand reaching forward over the snow, his small eyes gleaming in the firelight, fixed on the berries.
 

@@ -4,7 +4,7 @@
 |---|---|
 | Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
-| Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube salvo la que la lista marca como silueta |
+| Imágenes de referencia | 3 imágenes: primero el fotograma final aprobado de los huesos y después las 2 de la lista de abajo, en ese orden. Ninguna lámina del atlas se sube salvo la que la lista marca como silueta, y esa ya recortada a silueta negra plana |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
 | Resolución | La más alta que dé la herramienta; no se recorta después |
 | Archivo de salida | `C14-<modelo>-t<n>.png`, por ejemplo `C14-gemini-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |

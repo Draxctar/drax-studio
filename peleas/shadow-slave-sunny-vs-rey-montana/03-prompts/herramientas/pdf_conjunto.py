@@ -31,8 +31,15 @@ def img64(path, maxw=1000):
     return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode()
 
 
-def find_ref(num):
-    pats = sorted(glob.glob(os.path.join(REPO, 'biblioteca', '*', 'shadow-slave', 'referencias', f'ref-{int(num):02d}-*.png')))
+def find_ref(tag):
+    """tag: 'REF-35' o 'REF-12 v3'. Con versión, solo vale esa versión exacta."""
+    m = re.search(r'(\d+)(?:\s*v(\d+))?', tag)
+    if not m:
+        return None
+    num, ver = int(m.group(1)), m.group(2)
+    pats = sorted(glob.glob(os.path.join(REPO, 'biblioteca', '*', 'shadow-slave', 'referencias', f'ref-{num:02d}-*.png')))
+    if ver:
+        pats = [p for p in pats if p.endswith(f'-v{ver}.png')]
     return pats[-1] if pats else None
 
 
@@ -74,12 +81,12 @@ def main():
     def sub_img(m):
         tag = m.group(1)
         if tag in seen and tag != 'inicial':
-            p = find_ref(re.sub(r'\D', '', tag))
+            p = find_ref(tag)
             return f'<img class="thumb" src="{img64(p, 400)}">' if p else ''
         seen.add(tag)
         if tag == 'inicial':
             return '<span class="ph">Se genera con el Prompt A</span>'
-        p = find_ref(re.sub(r'\D', '', tag))
+        p = find_ref(tag)
         return f'<img class="ref" src="{img64(p)}">' if p else '<span class="ph">Imagen pendiente de aprobar</span>'
 
     def sub_pose(m):

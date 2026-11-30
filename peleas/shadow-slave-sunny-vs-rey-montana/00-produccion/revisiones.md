@@ -576,4 +576,88 @@ Sí, cuatro cosas (artista-prompts y productor):
 | sonido-voz | Si se monta t3: chasquido a 2,9 s del tramo; el audio de Gemini es solo guía | `sunny-rey-BL-P5` sonido |
 | productor | Anotar en `registro.md`: «Revisión · videos Gemini del conjunto 24, 30 nov 2026: t3 sirve con retoque (2,0–5,0 s); t1 y t4, rehacer; t2, descartar (no es C24); cambios de formato del PDF». Pedir a Luis el nombre de entrega | — |
 
+## Revisión · prompts de fotograma de la llegada (30 nov 2026)
+**Fecha:** 30 nov 2026 · **Revisado:** las 26 entregas nuevas del Prompt A de artista-prompts (`llegada-pesadilla/conjuntos/Cxx-entrega.md`, v1) y sus PDF (`Cxx.pdf`, de `03-prompts/herramientas/pdf_conjunto.py`). **A fondo:** C01, C04, C08, C14, C16, C20, C23, C26, C29 y C31, contra su `Cxx-novela.md`, su tarjeta de `linea-temporal.md` y las fichas de `biblioteca/`. **Rápido (filtro y autonomía):** C02, C03, C05, C06, C11, C15, C17, C18, C19, C21, C22, C25, C27, C28, C30 y C32. C24 no entra (ya revisado). **PDF mirados como imagen (60 dpi):** C04, C16 y C29, más una hoja de contacto de los 87 recortes de pose citados.
+
+### Veredicto general: **APROBADO CON CAMBIOS**, con una condición antes de gastar créditos (punto 1)
+
+### 1. Condición previa · formato (productor y Luis)
+Las entregas ponen **Vertical 9:16** en las tomas con «9:16: V» de la tarjeta y **Horizontal 16:9** en las de «—». Pero en `pelea.md` («9:16: V = se puede recortar a vertical») esa columna no es el formato de generación: el video largo va a YouTube. Así, la llegada saldría con 17 tomas verticales y 9 horizontales en el mismo montaje, y fallaría en la revisión 3. El precedente de C24 (t3 vertical, «tramos de reserva para una versión horizontal») no lo resuelve. Además, la tarjeta de C16 pide imagen ancha 21:9 para el travelling y la entrega la genera en 9:16. **Recomendación:** todos los fotogramas en 16:9 (las verticales nativas, después de la revisión 2, como dice la decisión abierta 6). Si Luis quiere la llegada vertical, que lo decida para las 26 a la vez. Solo cambia la primera palabra del prompt y la fila «Formato».
+
+### 2. Veredicto por conjunto
+| C | Revisión | Veredicto | Nota |
+|---|---|---|---|
+| C01 | a fondo | APROBADO | Fiel (pág. 6): mañana fría, sin luz roja, vaso de papel por la ficha del vaso (REF-80, pendiente). La tarjeta dice «pose: ninguna» y la entrega añade L01-E04 (solo el gesto): aceptable |
+| C02 | rápido | APROBADO | La baliza roja solo aquí (vestíbulo), apagada en el fotograma |
+| C03 | rápido | APROBADO | |
+| C04 | a fondo | APROBADO | Fiel (pág. 8). F0 en el borde, reloj de acero, sin luz roja. PDF correcto |
+| C05 | rápido | APROBADO | |
+| C06 | rápido | APROBADO | |
+| C08 | a fondo | APROBADO | Fiel (pág. 11): luna arriba a la izquierda, pared a la derecha. El recorte L03-V03 está mal (punto 5) |
+| C11 | rápido | APROBADO | |
+| C14 | a fondo | APROBADO CON CAMBIOS | La fila de ajustes decía 2 imágenes y son 3 (corregido). L10-O64 no está recortado a silueta: no adjuntarlo hasta que lo esté |
+| C15 | rápido | APROBADO | |
+| C16 | a fondo | APROBADO CON CAMBIOS | F1a correcta (espalda entera). Quitado L02-D08 (sangre roja en el PDF). L01-P03 no muestra la mano en el pecho. REF-36 v5 lleva un trazo rojo en la espalda: vigilarlo en la revisión del fotograma. Formato, punto 1 |
+| C17 | rápido | APROBADO CON CAMBIOS | `no open wounds` quitado del negativo |
+| C18 | rápido | APROBADO | L11-P01 y L11-V01, recortes malos (punto 5) |
+| C19 | rápido | APROBADO | |
+| C20 | a fondo | APROBADO CON CAMBIOS | Ajustes y paso 1 pedían generar las runas antes de este fotograma, que no las lleva (corregido). Fiel (pág. 12), F1a, sin runas aún |
+| C21 | rápido | APROBADO | |
+| C22 | rápido | APROBADO | |
+| C23 | a fondo | APROBADO | Fiel (pág. 13): a Sunny, no a «un esclavo»; F1a entera; sin luna. 4 imágenes |
+| C25 | rápido | APROBADO CON CAMBIOS | `no visible wound, no exposed flesh` quitado del negativo |
+| C26 | a fondo | APROBADO CON CAMBIOS | `older` (filtro) cambiado; la escena ponía a Sunny «entre» los jinetes y el encuadre a la izquierda (corregido). F1b correcta. Héroe lleva la cantimplora en la mano y otra en el cinto (bloque de la ficha): vigilar que no salgan dos. La fila «Clip» sigue con «sale por el borde por el que entró en el latigazo» (pág. 14: «pasó junto a ellos»), devolución abierta al storyboard |
+| C27 | rápido | APROBADO CON CAMBIOS | `the older one first` cambiado |
+| C28 | rápido | APROBADO | L11-P08 a P10 traen trozos de figuras vecinas en el borde (menor) |
+| C29 | a fondo | APROBADO | Fiel (pág. 16): anochecer gris azulado sin luna ni hoguera, pared y roca saliente a la derecha, bayas rojo brillante. L11-P05 y L11-P06, recortes malos |
+| C30 | rápido | APROBADO CON CAMBIOS | Bayas `crimson` → `bright red` («rojo brillante», pág. 17). Su eje depende del punto 4 |
+| C31 | a fondo | APROBADO CON CAMBIOS | Sunny se sienta lejos del calor (cap. 3): `heat on his face` pasa a un calor débil. F1b, sin luna |
+| C32 | rápido | APROBADO | Depende del punto 4 |
+
+### 3. Filtro y autonomía (las 26)
+- **Filtro:** sin edades, `slave`, sangre, gore ni pies descalzos dentro de los prompts; todos los pies van envueltos en trapos o fuera de cuadro; como mucho 4 imágenes (C16, C18, C23, C26 y C30 llevan 4). Corregidos `older` (C26, C27) y las palabras de herida en negativos (C17, C25). «Shadow Slave» solo sale en el crédito, fuera de los prompts. Riesgo sin cambio: `young man`, que viene de los bloques de la ficha; la revisión del C24 lo tenía por prohibido y este encargo no. Si el filtro lo rechaza, la variante segura debería quitarlo.
+- **Autonomía:** ni rutas, ni enlaces, ni «ficha», ni «§», ni REF fuera de `[img:]`. Los PDF regenerados salen limpios (sin REF, IDs de plano, sonido ni fases). Los códigos de atlas solo aparecen como rótulo junto a su recorte, como en el C24 v2 aprobado.
+
+### 4. Decisión abierta del director de arte · lado de la pared
+**Propuesta: pared a la derecha mirando cuesta arriba en toda la llegada, también en el campamento.**
+- Novela, pág. 11: «A la derecha del camino, un acantilado vertical se alzaba como un muro […]. A la izquierda, un silencioso mar negro de la nada». El claro es el mismo camino que «se ensanchaba» (pág. 16); nada dice que gire.
+- REF aprobadas: REF-45 v5 (pared a la derecha) y `camino-empedrado` (cámara C1, la regla de pantalla y la luz de la cresta a la derecha). Lo siguen C08 a C29 y las tomas de Gemini de C24.
+- Lo que no casa: la planta de `campamento-hoguera` (el camino entra por la izquierda con la pared arriba, así que mirando hacia el extremo alto la pared queda a la izquierda) y su cámara C3, igual que REF-12 v2. Pero REF-12 v2 solo vale como planta y REF-12 v3 está por generar.
+- **Cambio:** reflejar la planta en horizontal (el camino entra por la derecha y el carro queda en el extremo izquierdo), con C3 «pared a la derecha, abismo a la izquierda». En C1, hacia la pared, el carro queda a la izquierda y el final del empedrado con las bayas a la derecha. REF-12 v2 se adjunta volteada en espejo como planta. Afecta a la tarjeta y la entrega de C30 (bayas a la izquierda) y a la tarjeta de C32. En el bloque A, los fotogramas ya aprobados (BA-P4 v1) se voltean en edición, porque no llevan texto, y REF-65 y REF-66 se reescriben de todos modos por lo de la luna.
+
+### 5. PDF y recortes de pose
+- **C04, C16 y C29:** las REF se ven completas y en orden, las pendientes salen como hueco («Imagen pendiente de aprobar»), las tablas y los prompts se leen bien. C04: los recortes casan con el texto. C16: L01-P03 no casa (no hay mano en el pecho) y L02-D08 mostraba sangre roja (quitado). C29: L11-P05 y L11-P06 salen cortados.
+- **Recortes malos (para rehacer con `recortar_atlas.py` o a mano):**
+  - L03-V03: dos dibujos (cordillera y cornisa), y la cornisa no pone la pared a la derecha;
+  - L11-E03, L11-E04 y L11-E05: dos dibujos cada uno (la fila y una cara);
+  - L11-P01: figura cortada, sin cabeza;
+  - L11-P05 y L11-P06: figura cortada, con trozos de las vecinas;
+  - L12-O13: ilegible;
+  - L10-O64: es el dibujo en color, no la silueta negra plana que pide C14.
+- **Menores:** L11-P08, P09 y P10 tienen trozos de vecinas en el borde; L10-O60, L10-O61 y L12-O58 a O68 salen pixelados, pero se leen. L02-V03 lleva sangre roja pequeña. L13-G46 es un detalle de grillete; en C31 solo sirve como ángulo.
+- **Ya modificados en el repo sin commit:** 11 recortes de C24 (L08-*, L10-O31 a O34, L12-O30 a O32, L13-G44), C24.pdf y `pdf_conjunto.py` (busca REF con versión). No es de este encargo. Lo anoto para que el productor sepa de quién son.
+
+### Correcciones hechas por el supervisor (sin commit)
+1. C26 (normal y variante): `the older, angrier mounted officer` → `the gruff, angrier veteran officer on horseback`; `between them, the slight young man` → `nearby, in front of the column, the slight young man`.
+2. C27: `the older one first` → `the veteran officer first`.
+3. C17: negativo `no open wounds, only chafed skin` → `only chafed skin at the wrists, nothing graphic`.
+4. C25: negativo `no visible wound, no exposed flesh beyond a thin dark line` → `only a thin dark line along the tear`.
+5. C30 (normal y variante): `crimson berries` → `bright red berries`.
+6. C31 (normal y variante): `heat on his face and cold behind him` → `only a faint warmth from the distant fire on his face, the cold at his back`.
+7. C16: fuera la guía de pose L02-D08.
+8. C20: la fila «Imágenes de referencia» y el paso 1 dejan claro que se adjuntan 2 y que las runas se guardan para el video.
+9. C14: la fila «Imágenes de referencia» dice 3 (los huesos y las 2 de la lista), con la silueta ya recortada.
+10. Regenerados los PDF de C14, C16, C17, C20, C25, C26, C27, C30 y C31.
+
+### Devoluciones
+| Puesto | Qué | ID |
+|---|---|---|
+| productor / Luis | Formato de los fotogramas de la llegada (punto 1) antes de generar ninguno | C01–C32 |
+| director-arte | Lado de la pared en el campamento: planta y C3 reflejadas (punto 4). Ficha `bloodbane`: `crimson` → `bright red` (sigue abierta desde la revisión de fichas) | `campamento-hoguera`, REF-12 v3, `bloodbane` |
+| storyboard | Rehacer los recortes del punto 5; L10-O64 en silueta negra plana; quitar L02-D08 de la tarjeta de C16; C16, travelling 21:9 o 9:16 según el punto 1; C26, «pasó junto a ellos». Tras el punto 4, ejes de C30 y C32 | `BS-P7`, `BL-P2`, `BL-P15`, `BL-P7`, `BL-P9` |
+| artista-prompts | Si el productor decide 16:9: cambiar el formato en las 17 entregas verticales. Si el filtro rechaza `young man`, quitarlo de la variante segura. Tras el punto 4, entrega de C30 | C01–C32 |
+| productor | Anotar en `registro.md`: «Revisión · prompts de fotograma de la llegada, 30 nov 2026: aprobados con cambios (17 aprobados, 9 con cambios); 9 correcciones del supervisor; formato pendiente de decisión; propuesta: pared a la derecha también en el campamento» | — |
+
+---
+
 Crédito: *Shadow Slave*, de Guiltythree. Cita de la traducción al español de LatamNovels, Vol 01.

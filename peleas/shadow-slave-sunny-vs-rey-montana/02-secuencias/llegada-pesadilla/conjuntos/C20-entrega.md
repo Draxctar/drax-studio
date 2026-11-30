@@ -4,7 +4,7 @@
 |---|---|
 | Formato | **Vertical 9:16**, fijado en los ajustes de la herramienta, no solo en el prompt |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
-| Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
+| Imágenes de referencia | Las 2 primeras de la lista de abajo (la hoja del protagonista y la de sus expresiones), en ese orden, como referencias de diseño. La 3, la de las runas, se guarda para el video. Ninguna lámina del atlas se sube |
 | Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
 | Resolución | La más alta que dé la herramienta; no se recorta después |
 | Archivo de salida | `C20-<modelo>-t<n>.png`, por ejemplo `C20-gemini-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
@@ -28,7 +28,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 - **L01-E02**: la cabeza alzada con la boca abierta: pierde la compostura. Es para el final del video, no para esta imagen. [pose:L01-E02]
 - **L01-E05**: el mismo gesto, más marcado. Para el final del video. [pose:L01-E05]
 ## Cómo se usa, paso a paso
-1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.
+1. La hoja de las runas (referencia 3) no hace falta para esta imagen: puede generarse después con su **Prompt previo** (al final), pero tiene que estar aprobada antes de la animática.
 2. Pega el **Prompt A** y adjunta, en este orden, solo la hoja del protagonista encadenado y la de sus expresiones (la de las runas se guarda para el video). Formato vertical 9:16.
 3. Revisa la imagen antes de darla por buena:
    - todavía no hay runas ni nada brillante en el aire;

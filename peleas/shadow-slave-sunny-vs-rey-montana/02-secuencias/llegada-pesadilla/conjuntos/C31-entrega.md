@@ -51,7 +51,7 @@ LIGHTING: warm orange firelight from below and slightly in front, the top of the
 
 PALETTE: fire (#E8742A) on the skin and in the eyes; very dark grey irises; black hair (#121218); pale skin; darkness (#07080B).
 
-ATMOSPHERE: heat on his face and cold behind him, sparks blurring past at the edge of the frame.
+ATMOSPHERE: only a faint warmth from the distant fire on his face, the cold at his back, sparks blurring past at the edge of the frame.
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, hard shadows.
 
@@ -74,7 +74,7 @@ LIGHTING: warm orange firelight from below and slightly in front, the top of the
 
 PALETTE: fire (#E8742A) on the skin and in the eyes; very dark grey irises; black hair (#121218); pale skin; darkness (#07080B).
 
-ATMOSPHERE: heat on his face and cold behind him, sparks blurring past at the edge of the frame.
+ATMOSPHERE: only a faint warmth from the distant fire on his face, the cold at his back, sparks blurring past at the edge of the frame.
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, hard shadows.
 

@@ -67,7 +67,7 @@ ATMOSPHERE: fine snow flakes drifting past, visible breath at the top edge of th
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no open wounds, only chafed skin; no hinged shackles, no pin shackles, the shackles have riveted box locks; no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
+NEGATIVE: only chafed skin at the wrists, nothing graphic; no hinged shackles, no pin shackles, the shackles have riveted box locks; no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
 ```
 ### Variante segura
 Quita el dolor y la piel irritada. El resto, igual.

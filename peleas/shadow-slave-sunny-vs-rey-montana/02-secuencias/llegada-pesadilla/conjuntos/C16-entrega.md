@@ -34,7 +34,6 @@ Los grilletes y la cadena no caben en las cuatro: los describe el prompt.
 - **L07-E01**: la mirada de lado del escurridizo. Solo el gesto; la cara es la de la referencia 3. [pose:L07-E01]
 - **L07-E04**: los ojos muy abiertos del escurridizo. [pose:L07-E04]
 - **L02-V03**: la espalda abierta del corpulento: dónde cae el rasgón. El trazo lo manda la referencia 2. [pose:L02-V03]
-- **L02-D08**: el detalle de esa espalda. Solo la posición; en el plano son manchas oscuras, no sangre roja. [pose:L02-D08]
 - **L13-G43**: el ángulo: plano medio. Solo el ángulo. [pose:L13-G43]
 ## Cómo se usa, paso a paso
 1. Si alguna imagen de la lista está pendiente, genérala antes con su **Prompt previo** (al final) y espera a que se apruebe. Sin ella no se genera este fotograma.

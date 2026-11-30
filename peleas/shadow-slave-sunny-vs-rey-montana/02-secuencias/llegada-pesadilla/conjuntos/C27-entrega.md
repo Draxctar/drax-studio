@@ -39,7 +39,7 @@ v1 (30 nov 2026).
 ```text
 vertical 9:16 cinematic anime frame, close-up at eye level, head and shoulders, 85mm lens, a slow push-in in the edit.
 
-SCENE: late afternoon during the march; the slight young man, the back of his tunic torn open, watches the two riders move away up the column and silently swears to himself that he will see them both die, the older one first.
+SCENE: late afternoon during the march; the slight young man, the back of his tunic torn open, watches the two riders move away up the column and silently swears to himself that he will see them both die, the veteran officer first.
 
 LAYOUT: his face in the center of the frame, three-quarter view turned toward frame right, where the riders went; his hunched shoulders and the ragged collar at the bottom edge; the grey sky and the dark rock wall out of focus behind.
 
