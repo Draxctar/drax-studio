@@ -21,12 +21,14 @@ Bayas lisas y brillantes, con escarcha; ramas secas como alambre [◇].
 Crece **esparcida en la nieve, a pocos pasos de donde se sientan Sunny y Shifty, donde termina el camino empedrado y empiezan las rocas afiladas** del [campamento](../../escenarios/shadow-slave/campamento-hoguera.md), y en grupos aquí y allá **a lo largo del camino** [✓ cap. 3]. **No** crece junto a la pared de roca. Sunny las recoge y exprime (cap. 8, de espaldas o en kagenashi en el flashback).
 
 ## 6. Color
-**Carmesí** `#B3122E`: el único rojo saturado del video. Es el color del veneno y no lo lleva nadie más [◇]. Ramas `#1C1416`.
+**Rojo brillante** `#B3122E`: el único rojo saturado del video; destaca «en contraste con el blanco» de la nieve [✓ Vol 01 pág. 17]. Corregido el 30 nov 2026: antes decía «carmesí». Es el color del veneno y no lo lleva nadie más [◇]. Ramas `#1C1416`.
 
 ## 7. No hacer
 Rojo en ropa o efectos de otros personajes; bayas con forma de corazón o setas.
 
 ## 8. Bloques de prompt para Higgsfield
+> **Aviso para artista-prompts (30 nov 2026, director de arte):** las bayas son de «color rojo brillante» [✓ Vol 01 pág. 17]. En los dos bloques de abajo, cambiar «crimson berries» por «bright red berries». Los bloques no se han tocado.
+
 **Hoja de objeto**
 ```
 prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized crimson berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows

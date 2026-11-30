@@ -113,7 +113,7 @@ Ficha de la toma C29 dentro de este escenario: la fila sale de las losas a las r
 - **L13-G42**: plano general. **L13-G47**: el subjetivo de Sunny, si llega a hacer falta.
 - No sirven: L03 y L12-O01 a O04 (cielo azul, sol, roca parda), ni la luz de L03, que es la del momento B, no la del anochecer.
 
-**Ojo, para el supervisor (posible choque de continuidad entre fichas):** aquí, cuesta arriba, la pared queda a la **derecha** [✓ Vol 01 pág. 11; abismo a la izquierda en la marcha, pág. 15]. En la planta de [campamento-hoguera](campamento-hoguera.md) §3, el camino entra por la izquierda con la pared arriba, y la cámara C3, «donde acaba el empedrado, mirando hacia el extremo alto», pone la pared a la **izquierda**. Las dos cosas no pueden ser verdad a la vez si el camino sigue recto. Hay que decidir si el camino gira al entrar en el claro o si se corrige la planta del campamento. Toca a REF-12 v3, que aún no se ha generado. No he cambiado la ficha del campamento.
+**Lados del claro (resuelto por el supervisor el 30 nov 2026):** la pared va a la derecha mirando cuesta arriba en toda la llegada, también en el campamento (pág. 11; el claro es el mismo camino que se ensancha, pág. 16). La planta de [campamento-hoguera](campamento-hoguera.md) §3 se ha reflejado en horizontal: en su C3, la pared queda a la derecha, como aquí.
 
 ## 6. Color
 | Uso | Hex |
