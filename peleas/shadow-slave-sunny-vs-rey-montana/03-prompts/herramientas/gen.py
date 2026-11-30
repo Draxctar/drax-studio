@@ -761,7 +761,7 @@ def render_old(sh, vigente=False):
         L.append('- **Referencias que adjuntar:** ninguna.')
     if action is None:
         L.append('- **Movimiento en edición:** ' + motion)
-        L.append('- **Formato:** vale igual en 16:9 y en 9:16 (es texto).')
+        L.append('- **Formato:** horizontal 16:9 (es texto). Los cortes verticales para TikTok y Shorts se hacen en edición.')
         return '\n'.join(L)
     groups = phase_groups(chars)
     img_chars, phase_note, idlist = [], [], []
@@ -788,7 +788,7 @@ def render_old(sh, vigente=False):
     if narr and narr != '—':
         L.append(f'- **Narración / diálogo (storyboard):** {narr}.')
     if v916:
-        L.append('- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.')
+        L.append('- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.')
     if tag == 'V' and dur < 5:
         L.append(f'- **Duración:** {dur} s en montaje. Genera el clip más corto que dé el modelo y recorta a {dur} s.')
     else:
@@ -873,7 +873,7 @@ def render_comp(sh):
     if narr and narr != '—':
         L.append(f'- **Narración / diálogo (storyboard):** {narr}.')
     if v916:
-        L.append('- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.')
+        L.append('- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.')
     if tag == 'V' and dur < 5:
         L.append(f'- **Duración:** {dur} s en montaje. Genera el clip más corto que dé el modelo y recorta a {dur} s.')
     else:

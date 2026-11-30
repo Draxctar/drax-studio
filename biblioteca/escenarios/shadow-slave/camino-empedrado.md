@@ -24,7 +24,8 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 
 ## 3. Geografía y distribución
 - Ancho: unos 3 m, lo justo para el carro [◇].
-- **Regla de dirección de pantalla [◇]:** en planos laterales la caravana avanza de **izquierda a derecha**; así la pared queda **detrás** de ellos y el abismo **delante**, hacia cámara. En planos frontales (cuesta arriba) la pared va a la derecha de cuadro y el abismo a la izquierda, como en la novela.
+- **Regla de dirección de pantalla [◇; corregida el 30 nov 2026]:** en planos laterales la cámara está en el lado del abismo y mira a la pared, así que la pared queda **detrás** de la fila y el abismo **delante**, hacia cámara. Como la pared está a la derecha de quien sube [✓ Vol 01 pág. 11], desde ahí la caravana avanza de **derecha a izquierda** de cuadro. En planos frontales (cuesta arriba) la pared va a la derecha de cuadro y el abismo a la izquierda, como en la novela. Los jinetes que bajan a contramano cruzan de izquierda a derecha.
+  - *Antes decía «de izquierda a derecha»* con la misma cámara, y era imposible: con la pared a la derecha de quien sube, una cámara del lado del abismo ve la marcha ir hacia su izquierda. Lo detectó artista-prompts al reflejar la planta del campamento. Izquierda a derecha solo sale con la cámara del lado de la pared mirando al abismo (el abismo detrás de la fila), y este escenario no tiene esa cámara.
 - Losas grandes, irregulares, gastadas; asoman entre la nieve [✓ Vol 01 pág. 11; forma ◇].
 - **Orientación [◇ recomendado]:** mirando cuesta arriba (C1), el oeste queda del lado de la pared y de la montaña (derecha), y el este del lado del abismo (izquierda). Por eso en la marcha el sol bajo queda tapado por la cresta y se pone «detrás de la montaña» [✓ Vol 01 pág. 16]. Es la misma orientación del [sueño de entrada](sueno-entrada.md).
 - **Posiciones de cámara [◇ recomendado]:**
@@ -32,7 +33,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Cámara | Qué ve | Fondo |
 |---|---|---|
 | C1 · cuesta arriba | Pared a la derecha, abismo a la izquierda, la fila que se aleja | Sueño: REF-45 v5 · Marcha: REF-77 (por generar) |
-| C2 · lateral desde el lado del abismo | La fila de izquierda a derecha, con la pared detrás | Marcha: sale del establishing; si no lo resuelve, contraplano propio |
+| C2 · lateral desde el lado del abismo | La fila de **derecha a izquierda**, con la pared detrás (corregido el 30 nov 2026) | Marcha: sale del establishing; si no lo resuelve, contraplano propio |
 | C3 · general lejano | La línea de la caravana en la ladera, diminuta | REF-47 (montaña de día gris), oscurecida en color |
 
 ## 4. Elementos fijos
@@ -157,7 +158,7 @@ an ancient snow-covered road paved with large irregular worn grey flagstones cli
 ```
 v anterior (superada): ~~`an ancient snow-covered cobblestone road climbing a black mountain at night, a sheer black rock wall on one side and a bottomless black abyss on the other with no railing and no parapet, large irregular worn flagstones, plain weathered half-fallen stone markers without carvings at the edge, a long column of shackled figures in ragged clothes linked by an iron chain climbing it beside soldiers with spears and a rider on a white horse, fierce wind blowing snow sideways, bright moonlight from the abyss side`~~ (noche con luna: la marcha es de tarde [✓ Vol 01 págs. 13 y 16]; además decía «cobblestone», y son losas grandes).
 - **Adjuntar (máx. 4):** REF-77 (cuando esté aprobada) + REF-38 (prisioneros) + REF-37 (soldados) + REF-40 (caballo blanco). El carro (REF-13) no cabe: si se ve de cerca, poner REF-13 en lugar de REF-40.
-- Cámara C2 de §3: lateral desde el lado del abismo, la fila de izquierda a derecha.
+- Cámara C2 de §3: lateral desde el lado del abismo, la fila de ~~izquierda a derecha~~ **derecha a izquierda** (corregido por el director de arte el 30 nov 2026; ver §3). **Aviso para artista-prompts:** si algún bloque o conjunto dice «from left to right» para la marcha vista de lado, pasa a «from right to left».
 
 **Fondo limpio · B · marcha (tarde encapotada)** · REF-77 · `ref-77-camino-empedrado-tarde-v1.png` · momento B v1
 ```

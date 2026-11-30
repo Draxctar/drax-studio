@@ -67,7 +67,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
 6. Si el video se rechaza por el filtro, usa la **variante segura** del Prompt B. Si aun así falla, genera el chasquido al aire y añade la sacudida de cámara en edición.
 7. En el montaje se usa el tramo del 0,5 al 3,5 s: el corte al plano siguiente cae dos fotogramas después del chasquido. El audio que genere el modelo es solo una guía: el sonido final va en pistas separadas (ver la última tabla).
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026, tras la prueba con Gemini): látigo sin borla en el mango y con la punta fina, nieve horizontal más fuerte, y sin disco de sol ni figuras en los bordes.
+v3 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato). v2 (30 nov 2026, tras la prueba con Gemini): látigo sin borla en el mango y con la punta fina, nieve horizontal más fuerte, y sin disco de sol ni figuras en los bordes.
 ```text
 horizontal 16:9 cinematic anime frame, medium shot, low-angle shot looking up at a mounted soldier from about chest height of a walking person, about four metres away, 35mm lens with slight wide-angle perspective, the rider dominating the frame and towering over the camera.
 
@@ -93,7 +93,7 @@ ATMOSPHERE: strong wind, heavy horizontal snow blowing from left to right across
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc, no glowing circle in the sky; no figure at the frame edge; nothing graphic, no wound, no injured person in frame, no impact; no other characters, no captive, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no crimson, red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
+NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc, no glowing circle in the sky; no figure at the frame edge; nothing graphic, no wound, no injured person in frame, no impact; no other characters, no captive, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no bright red, dark red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
 ```
 #### v anterior (superada)
 ```text
@@ -121,7 +121,7 @@ ATMOSPHERE: fierce cutting mountain wind, snow blowing horizontally from left to
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun; nothing graphic, no wound, no injured person in frame, no impact; no other characters, no captive, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no crimson, red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
+NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun; nothing graphic, no wound, no injured person in frame, no impact; no other characters, no captive, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no bright red, dark red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
 ```
 ### Variante segura
 ```text
@@ -149,7 +149,7 @@ ATMOSPHERE: strong wind, heavy horizontal snow blowing from left to right across
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc, no glowing circle in the sky; no figure at the frame edge; nothing graphic, no wound, no impact; no other characters, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no crimson, red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
+NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun, no sun disc, no glowing circle in the sky; no figure at the frame edge; nothing graphic, no wound, no impact; no other characters, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no bright red, dark red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
 ```
 #### v anterior (superada)
 ```text
@@ -177,10 +177,10 @@ ATMOSPHERE: fierce cutting mountain wind, snow blowing horizontally from left to
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, soft diffuse shadows.
 
-NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun; nothing graphic, no wound, no impact; no other characters, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no crimson, red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
+NEGATIVE: no moon, no stars, no night sky, no sunset colors, no blue sky, no visible sun; nothing graphic, no wound, no impact; no other characters, no white horse; no spurs, no metal on the whip, no torn cloth cape, no long hair, no helmet, no plate armor, no bright red, dark red or blue cloak; no shouting mouth; no text, no logo, no watermark, no frame border.
 ```
 ## Prompt B · Video de 6 segundos
-v2 (30 nov 2026, tras la prueba con Gemini): las reglas clave van **al principio**, en frases cortas, porque Gemini pierde las órdenes del final: caballo quieto mirando a la izquierda, cámara fija, un solo golpe, látigo siempre en la mano, nadie en los bordes, boca cerrada, sin sol y chasquido antes de 3,5 s.
+v3 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato). v2 (30 nov 2026, tras la prueba con Gemini): las reglas clave van **al principio**, en frases cortas, porque Gemini pierde las órdenes del final: caballo quieto mirando a la izquierda, cámara fija, un solo golpe, látigo siempre en la mano, nadie en los bordes, boca cerrada, sin sol y chasquido antes de 3,5 s.
 ```text
 KEY RULES FOR THE WHOLE CLIP (most important first):
 1. Start exactly from the attached first frame: same low-angle medium shot, same pose with the whip already raised, horizontal 16:9.

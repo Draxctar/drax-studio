@@ -45,7 +45,7 @@ Las runas no caben en las cuatro imágenes: van descritas en el texto del prompt
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v1 (30 nov 2026).
+v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
 ```text
 horizontal 16:9 cinematic anime frame, medium shot from the knees up, eye level, 50mm lens, static camera with a short shake later in the video.
 

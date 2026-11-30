@@ -18,12 +18,12 @@
 | Antes | El anochecer: la caravana se para en el claro y los prisioneros se dejan caer, todavía sin fuego. |
 | Después | El primer plano extremo de los ojos del protagonista con el naranja de la hoguera: reconoce el lugar. |
 | Clip | 6 s; se usan 5 s. Horizontal 16:9. En el clip: llamas y chispas; el círculo se aprieta junto al fuego y el protagonista, en el borde, encoge los hombros; el escurridizo se arrastra a cuatro patas hacia las bayas, tirando de la cadena, y se queda quieto con la mano a medio camino. |
-| Qué fija esta imagen | La hoguera bajo la roca saliente con el círculo, el protagonista en el borde al frío, y a la izquierda, donde acaban las losas, las bayas rojas y el escurridizo empezando a arrastrarse. |
+| Qué fija esta imagen | La hoguera bajo la roca saliente con el círculo, el protagonista en el borde al frío, y a la derecha, donde acaban las losas, las bayas rojas y el escurridizo empezando a arrastrarse. |
 ## Imágenes que se adjuntan (en este orden)
 Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [img:inicial]
 
 1. **Referencia 1 · El campamento sin luna, fondo limpio**: el claro bajo la roca saliente con carámbanos, la gran hoguera, la franja de nieve libre hasta la pared, el carro de lado con la trasera al abismo y las matas de bayas donde acaba el empedrado, de noche sin luna. La IA debe copiar la planta del claro y la luz de hoguera. **Pendiente de generar: se genera antes con su propio prompt** (ver «Prompt previo», al final). [img:REF-12 v3]
-2. **Referencia 2 · Las bayas, hoja de objeto**: matas bajas de ramas negras retorcidas, casi sin hojas, con racimos de bayas del tamaño de un guisante, carmesí brillante y con escarcha. La IA debe copiar la forma y el color. [img:REF-60]
+2. **Referencia 2 · Las bayas, hoja de objeto**: matas bajas de ramas negras retorcidas, casi sin hojas, con racimos de bayas del tamaño de un guisante, rojo brillante y con escarcha. La IA debe copiar la forma y el color. [img:REF-60]
 3. **Referencia 3 · El escurridizo, hoja de vistas**: el hombre flaco y encorvado de cara huesuda, nariz torcida, ojos pequeños castaño claro, pelo castaño ratón mal rapado y una cicatriz en la ceja izquierda, con túnica sin mangas pardo barro. La IA debe copiar la cara y la ropa. [img:REF-25]
 4. **Referencia 4 · El protagonista encadenado, con la espalda abierta (hoja de vistas)**: el joven flaco y pálido con la túnica gris ceniza ya abierta en diagonal por detrás. La IA debe copiar la cara, el pelo negro, la ropa y el rasgón de la espalda. [img:REF-03]
 
@@ -40,7 +40,7 @@ Los prisioneros del círculo y los soldados los describe el prompt.
 2. Pega el **Prompt A** y adjunta, en este orden, la hoja del campamento sin luna, la de las bayas, la del escurridizo y la del protagonista con la espalda abierta. Formato horizontal 16:9.
 3. Revisa la imagen antes de darla por buena:
    - es de noche sin luna: la única luz es la hoguera;
-   - las bayas son lo único rojo y están donde acaban las losas, a la izquierda;
+   - las bayas son lo único rojo y están donde acaban las losas, a la derecha; el carro, a la izquierda;
    - el escurridizo va a cuatro patas hacia ellas;
    - el protagonista está en el borde del círculo, del lado de la pared;
    - no hay tiendas ni luna.
@@ -48,13 +48,13 @@ Los prisioneros del círculo y los soldados los describe el prompt.
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v1 (30 nov 2026).
+v2 (30 nov 2026): planta del campamento reflejada (bayas a la derecha, carro a la izquierda, el protagonista a la izquierda del fuego) y formato horizontal 16:9. La v1 tenía los lados al revés.
 ```text
 horizontal 16:9 cinematic anime frame, wide shot at eye level from beside the bonfire looking toward the black rock wall, 28mm lens, static camera with a slight breathing movement in the edit.
 
 SCENE: night in the mountain camp: the soldiers have gathered the chained captives in a tight circle around a great bonfire under the overhanging rock; the weakest, like the slight young man, are left on the outer edge with their backs freezing; a few steps away, where the paved road ends and the sharp rocks begin, bright red berries grow scattered in the snow, and the scrawny shifty man's eyes gleam as he starts to crawl toward them on all fours.
 
-LAYOUT: the bonfire in the lower center, its flames cut by the bottom edge; the tight circle of captives around it, backs and shoulders lit orange; the slight young man sitting on the outer edge of the circle on the side of the rock wall, at the right of the fire, hugging his knees, half of him in the dark; on the left, where the flagstones end among sharp black rocks, low bushes with red berries in the snow at the edge of the firelight, and the shifty man down on his hands and knees moving toward them; the overhanging black rock ledge with icicles across the top; the heavy cart parked sideways on the right; two soldiers standing beyond the circle.
+LAYOUT: the bonfire in the lower center, its flames cut by the bottom edge; the tight circle of captives around it, backs and shoulders lit orange; the slight young man sitting on the outer edge of the circle on the side of the rock wall, at the left of the fire, hugging his knees, half of him in the dark; on the right, where the flagstones end among sharp black rocks, low bushes with red berries in the snow at the edge of the firelight, and the shifty man down on his hands and knees moving toward them; the overhanging black rock ledge with icicles across the top; the heavy cart parked sideways on the left; two soldiers standing beyond the circle.
 
 BACKGROUND: a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight.
 
@@ -87,7 +87,7 @@ horizontal 16:9 cinematic anime frame, wide shot at eye level from beside the bo
 
 SCENE: night in the mountain camp: the soldiers have gathered the travellers in a tight circle around a great bonfire under the overhanging rock; the weakest, like the slight young man, are left on the outer edge; a few steps away, where the paved road ends and the sharp rocks begin, bright red berries grow scattered in the snow, and the scrawny shifty man's eyes gleam as he starts to crawl toward them on all fours.
 
-LAYOUT: the bonfire in the lower center, its flames cut by the bottom edge; the tight circle of travellers around it, backs and shoulders lit orange; the slight young man sitting on the outer edge of the circle on the side of the rock wall, at the right of the fire, hugging his knees, half of him in the dark; on the left, where the flagstones end among sharp black rocks, low bushes with red berries in the snow at the edge of the firelight, and the shifty man down on his hands and knees moving toward them; the overhanging black rock ledge with icicles across the top; the heavy cart parked sideways on the right; two soldiers standing beyond the circle.
+LAYOUT: the bonfire in the lower center, its flames cut by the bottom edge; the tight circle of travellers around it, backs and shoulders lit orange; the slight young man sitting on the outer edge of the circle on the side of the rock wall, at the left of the fire, hugging his knees, half of him in the dark; on the right, where the flagstones end among sharp black rocks, low bushes with red berries in the snow at the edge of the firelight, and the shifty man down on his hands and knees moving toward them; the overhanging black rock ledge with icicles across the top; the heavy cart parked sideways on the left; two soldiers standing beyond the circle.
 
 BACKGROUND: a night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire circle, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight.
 
@@ -116,9 +116,9 @@ NEGATIVE: no moon, no moonlight, no stars; no tents; no red on anyone, the only 
 **Prompt B · Video: se escribe después de aprobar la animática.**
 ## Prompt previo · las imágenes pendientes
 ### El campamento sin luna
-Adjunta el campamento de la versión anterior **solo como planta** (roca saliente con carámbanos, hoguera, carro de lado, bayas); la luz la marca el prompt. Esa versión tiene luna: si se cuela, recórtale el cielo. Formato horizontal.
+Adjunta el campamento de la versión anterior **solo como planta** (roca saliente con carámbanos, hoguera, carro de lado, bayas) y **volteada en horizontal** (en espejo), porque la planta se ha reflejado: mirando hacia el extremo alto del claro, la pared queda a la derecha y el abismo a la izquierda. La luz la marca el prompt. Esa versión tiene luna: si se cuela, recórtale el cielo. Formato horizontal 16:9.
 ```text
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 Crédito: *Shadow Slave*, de Guiltythree. Cita de la traducción al español de LatamNovels, Vol 01.

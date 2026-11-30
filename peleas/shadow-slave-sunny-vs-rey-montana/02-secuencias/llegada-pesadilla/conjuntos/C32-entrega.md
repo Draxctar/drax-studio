@@ -40,7 +40,7 @@ Si entró el sueño, adjunta también el **fotograma final aprobado de los hueso
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v1 (30 nov 2026).
+v2 (30 nov 2026): formato horizontal 16:9 y el campamento de referencia con la planta reflejada; el prompt no nombra lados del campamento.
 ```text
 horizontal 16:9 cinematic anime frame, wide high-angle shot looking down at the snowy floor of the camp platform, 28mm lens, static camera; nearly a still image.
 
@@ -93,9 +93,9 @@ Variante segura:
 low angle at ground level on an ancient road of large irregular worn grey flagstones bared of snow on a black mountainside, pale weathered bone fragments and ribs like weathered driftwood scattered across the stones, half sunk between the flagstones, a sheer black rock wall on the right and the open edge of a black abyss on the left with no railing, flat cold grey daylight with no direct sun, still air, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 ### El campamento sin luna
-Adjunta el campamento de la versión anterior **solo como planta** (roca saliente con carámbanos, hoguera, carro de lado, bayas); la luz la marca el prompt. Esa versión tiene luna: si se cuela, recórtale el cielo. Formato horizontal.
+Adjunta el campamento de la versión anterior **solo como planta** (roca saliente con carámbanos, hoguera, carro de lado, bayas) y **volteada en horizontal** (en espejo), porque la planta se ha reflejado: mirando hacia el extremo alto del claro, la pared queda a la derecha y el abismo a la izquierda. La luz la marca el prompt. Esa versión tiene luna: si se cuela, recórtale el cielo. Formato horizontal 16:9.
 ```text
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 Crédito: *Shadow Slave*, de Guiltythree. Cita de la traducción al español de LatamNovels, Vol 01.

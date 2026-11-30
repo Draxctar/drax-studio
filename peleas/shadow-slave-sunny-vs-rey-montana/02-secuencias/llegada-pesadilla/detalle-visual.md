@@ -81,7 +81,7 @@
 
 ### El camino
 - Es un camino viejo de peregrinos que el Imperio ensanchó y convirtió en «una carretera adecuada» hacia el paso [✓ Vol 01 pág. 36]. Hay piedras gastadas entre la nieve, un acantilado a la derecha y el abismo a la izquierda [✓ Vol 01 pág. 11].
-- Losas grises gastadas `#5E6268`, unos 3 m de ancho, borde sin pretil, mojones medio caídos y la caravana de izquierda a derecha en los planos laterales [ficha: `camino-empedrado.md`].
+- Losas grises gastadas `#5E6268`, unos 3 m de ancho, borde sin pretil, mojones medio caídos y la caravana ~~de izquierda a derecha~~ **de derecha a izquierda** en los planos laterales, con la cámara del lado del abismo y la pared detrás (corregido el 30 nov 2026) [ficha: `camino-empedrado.md` §3].
 - El empedrado termina donde empiezan «las rocas afiladas» [✓ Vol 01 pág. 17].
 - Bayas rojas «agrupándose aquí y allá a lo largo del camino» [✓ Vol 01 pág. 17].
 

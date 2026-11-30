@@ -73,6 +73,8 @@ Marcas: `[✓ pág. N]` lo dice el Vol 01; `[◇]` es diseño del estudio. Todos
 
 
 
+
+
 <!-- prompt A6-1 (artista-prompts) -->
 ### A6-1 · `BA-P4` + `BA-P5` · prompt de video, 6 s (artista-prompts, prompts v17)
 
@@ -95,6 +97,8 @@ One single continuous shot, no cuts, the camera moves only as described below. T
 - **Fotograma final (si el modelo lo admite):** la pose **L3-3** (el hielo revienta delante de él y se cubre la cara con el antebrazo) sobre REF-12 v2.
 - **Imágenes por toma:** 1. `BA-P2` v2, inicio · **por generar** (con REF-70 L3-1 y REF-12 v2); 2. `BA-P2` v2, final · **por generar** (opcional); 3. REF-03 v1 · **aprobada**; 4. REF-12 v2 · **aprobada**.
 - **Antes de generar:** REF-70 y la imagen inicial (la final, si se usa).
+
+
 
 
 
@@ -149,6 +153,8 @@ One single continuous shot, static camera from the end of the paved road looking
 
 
 
+
+
 <!-- prompt A6-3 (artista-prompts) -->
 ### A6-3 · `BA-P9` · prompt de video, 6 s (artista-prompts, prompts v17) · **pendiente de sus imágenes**
 
@@ -175,6 +181,8 @@ One single continuous shot, locked-off static camera from the foot of the rock w
 - **Fotograma final (si el modelo lo admite):** el cuadro de contacto: la pose **L1-6** (el zarpazo ya abajo) y la **L2-3** (Sunny en el aire hacia la derecha, tirando de la cadena, con el corpulento en silueta delante del golpe) sobre REF-65. Es la imagen `BA-P7` v2b o v3, que Luis todavía no ha entregado. Va en color: el blanco y negro lo pone el editor.
 - **Imágenes por toma:** 1. `BA-P6` v3, inicio · **por generar**; 2. `BA-P7` v3, final · **por generar** (opcional); 3. REF-01 v5 · **aprobada**; 4. REF-03 v1 · **aprobada**. REF-36 v5 entra en lugar de la final si el modelo no admite fotograma final.
 - **Antes de generar:** REF-68, REF-69, REF-65 y la imagen inicial. Es el clip que más depende de imágenes nuevas, por eso va el último aunque sea el golpe clave.
+
+
 
 
 

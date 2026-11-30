@@ -28,14 +28,15 @@ Rojo en ropa o efectos de otros personajes; bayas con forma de corazón o setas.
 
 ## 8. Bloques de prompt para Higgsfield
 > **Aviso para artista-prompts (30 nov 2026, director de arte):** las bayas son de «color rojo brillante» [✓ Vol 01 pág. 17]. En los dos bloques de abajo, cambiar «crimson berries» por «bright red berries». Los bloques no se han tocado.
+> **Hecho (artista-prompts, 30 nov 2026):** v2 de los dos bloques con «bright red berries»; la v1 decía «crimson berries» (el resto, igual).
 
 **Hoja de objeto**
 ```
-prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized crimson berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized bright red berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 **Fragmento para planos** (las bayas en el campamento, cap. 3 [✓ cap. 3: sitio]; forma de arbusto [◇])
 ```
-small low bushes of twisted black almost leafless branches scattered in the snow where the old paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized crimson berries with frost on them
+small low bushes of twisted black almost leafless branches scattered in the snow where the old paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized bright red berries with frost on them
 ```
 Las bayas aplastadas en la mano y el jugo en la cantimplora no van aquí: son [SS-FX-04](../../efectos.md), solo en el flashback del bloque I.
 

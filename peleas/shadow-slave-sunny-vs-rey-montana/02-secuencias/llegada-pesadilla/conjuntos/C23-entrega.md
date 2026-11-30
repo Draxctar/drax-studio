@@ -47,7 +47,7 @@ El protagonista va de espaldas y la describe el prompt, con la túnica entera.
 3. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 4. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v1 (30 nov 2026).
+v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
 ```text
 horizontal 16:9 cinematic anime frame, medium shot at eye level, 50mm lens, static camera with a slight breathing movement in the edit; the rider does not dominate the frame: he is kind.
 

@@ -47,11 +47,11 @@ Versión que decidió Luis el 30 nov: **sueño corto** (3 clips, 12 s). C09, C10
 | C11 | `BS-P4` · NUEVO | Los siglos: aparecen los huesos (11) | 4 s | 0:24 | Falta REF-76 | v1 aprobado | por generar | por generar | 0 | Fotogramas `sunny-rey-BS-P4-v1.png` (inicial) y `sunny-rey-BS-P4-final.png` (final, se reutiliza en C32). Fusiona C12 y C13. **SS-FX-12** (huesos → caravana) lo hace el editor en el corte C11 → C14. |
 | C12 | — | Retirado: fusionado en C11 | — | — | — | — | — | — | — | Sueño corto. |
 | C13 | — | Retirado: fusionado en C11 | — | — | — | — | — | — | — | Sueño corto. SS-FX-12 pasa al corte C11 → C14 (editor). |
-| C14 | `BS-P7` · NUEVO | La caravana fantasma; el tiempo se para; H0b (11) | 5 s | 0:28 | Faltan REF-76 (para el fotograma) y REF-77 | v1 aprobado con cambios | por generar | por generar | 0 | Fotograma `sunny-rey-BS-P7-v2.png`. **Recortes del atlas por rehacer** (storyboard): L10-O64, que tiene que ser silueta negra plana. |
+| C14 | `BS-P7` · NUEVO | La caravana fantasma; el tiempo se para; H0b (11) | 5 s | 0:28 | Faltan REF-76 (para el fotograma) y REF-77 | v1 aprobado con cambios | por generar | por generar | 0 | Fotograma `sunny-rey-BS-P7-v2.png`. |
 | C15 | `BL-P1` · CORREGIDO | «Paso. Paso. Otro paso.» (11) | 4 s | 0:33 | Falta REF-77 | v1 aprobado | por generar | por generar | 0 |  |
 | C16 | `BL-P2` · CORREGIDO | Entre el corpulento y Shifty (11) | 6 s | 0:37 | Faltan REF-72 y REF-77 | v1 aprobado con cambios | por generar | por generar | 0 |  |
 | C17 | `BL-P10` · NUEVO | Los grilletes en las muñecas (11) | 3 s | 0:43 | Falta REF-72 | v1 aprobado con cambios | por generar | por generar | 0 |  |
-| C18 | `BL-P3` · CORREGIDO | La cadena, docenas de esclavos (11) | 6 s | 0:46 | Completas | v1 aprobado | por generar | por generar | 0 | **Recortes del atlas por rehacer** (storyboard): L11-P01, L11-V01 y L12-O13. |
+| C18 | `BL-P3` · CORREGIDO | La cadena, docenas de esclavos (11) | 6 s | 0:46 | Completas | v1 aprobado | por generar | por generar | 0 | |
 | C19 | `BL-P11` · NUEVO · OPC. | Pasan los jinetes (11) | 4 s | (+) | Falta REF-77 | v1 aprobado | por generar | por generar | 0 |  |
 | C20 | `BL-P4` | Las runas: Esclavo del Templo (12) | 6 s | 0:52 | Faltan REF-72 y REF-78 (runas) | v1 aprobado con cambios | por generar | por generar | 0 | Ficha nueva de las runas (SS-FX-03) entregada (director-arte, 30 nov). |
 | C21 | `BL-P12` · NUEVO | El tropiezo; el grito de Shifty (12) | 5 s | 0:58 | Falta REF-72 | v1 aprobado | por generar | por generar | 0 | También salen las runas (REF-78, en el texto del prompt). |
@@ -61,9 +61,9 @@ Versión que decidió Luis el 30 nov: **sueño corto** (3 clips, 12 s). C09, C10
 | C25 | `BL-P14` · NUEVO | La espalda abierta (13) | 3 s | 1:10 | Completas | v1 aprobado con cambios | por generar | por generar | 0 |  |
 | C26 | `BL-P15` · NUEVO | El regaño del veterano (13–14) | 5 s | 1:13 | Falta REF-77 | v1 aprobado con cambios | por generar | por generar | 0 |  |
 | C27 | `BL-P16` · NUEVO · OPC. | El juramento en silencio (14) | 3 s | (+) | Completas | v1 aprobado con cambios | por generar | por generar | 0 |  |
-| C28 | `BL-P17` · NUEVO · OPC. | Tiran a los débiles al abismo (15) | 4 s | (+) | Falta REF-77 | v1 aprobado | por generar | por generar | 0 | **Recortes del atlas por rehacer** (storyboard): L11-P08 a P10. |
-| C29 | `BL-P18` · NUEVO | Anochecer: «¡Alto la caravana!» (16) | 5 s | 1:18 | Faltan REF-77 y REF-79 (anochecer, después de REF-77) | v1 aprobado | por generar | por generar | 0 | Ficha nueva del camino al anochecer entregada (director-arte, 30 nov). REF-79 se genera después de REF-77. **Recortes del atlas por rehacer** (storyboard): L11-P05 y L11-P06. |
-| C30 | `BL-P7` · CORREGIDO | El campamento; fin del empedrado, las bayas y Shifty (16–17) | 5 s | 1:23 | Falta REF-12 v3 | v1 aprobado con cambios | por generar | por generar | 0 | **Recortes del atlas por rehacer** (storyboard): L11-E03 a E05. **Depende de la pared:** la planta del campamento está reflejada (pared a la derecha); esperar a que artista-prompts actualice sus bloques. |
+| C28 | `BL-P17` · NUEVO · OPC. | Tiran a los débiles al abismo (15) | 4 s | (+) | Falta REF-77 | v1 aprobado | por generar | por generar | 0 | |
+| C29 | `BL-P18` · NUEVO | Anochecer: «¡Alto la caravana!» (16) | 5 s | 1:18 | Faltan REF-77 y REF-79 (anochecer, después de REF-77) | v1 aprobado | por generar | por generar | 0 | Ficha nueva del camino al anochecer entregada (director-arte, 30 nov). REF-79 se genera después de REF-77. |
+| C30 | `BL-P7` · CORREGIDO | El campamento; fin del empedrado, las bayas y Shifty (16–17) | 5 s | 1:23 | Falta REF-12 v3 | v1 aprobado con cambios | por generar | por generar | 0 | **Depende de la pared:** la planta del campamento está reflejada (pared a la derecha); esperar a que artista-prompts actualice sus bloques. |
 | C31 | `BL-P8` | Los ojos de Sunny (17) | 2 s | 1:28 | Falta REF-12 v3 | v1 aprobado con cambios | por generar | por generar | 0 |  |
 | C32 | `BL-P9` · CORREGIDO | Reconoce el lugar de los huesos (17) | 4 s + 1 s | 1:30 | Faltan REF-76 y REF-12 v3 | v1 aprobado | por generar | por generar | 0 | Reutiliza `sunny-rey-BS-P4-final.png` (C11). Termina en 1:35. **Depende de la pared:** la planta del campamento está reflejada (pared a la derecha); esperar a que artista-prompts actualice sus bloques. |
 

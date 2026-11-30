@@ -465,8 +465,8 @@ s(109,'BI-P5',2,'F',True,['REF-04','REF-17'],
   ['SUNNY-F3'],[],'CUEVA_V',[],['FX-09'],'blue-grey',
   'Empuje rápido de 100 % a 120 % en 2 s. Corte a blanco.')
 s(110,'BI-P6',4,'F',True,['REF-52','REF-51','REF-04'],
-  'detail shot, eye level, flashback: crimson berries crushed between Sunny\'s fingers, the juice dripping into a leather water flask',
-  ['SUNNY-F3'],[],None,['BAYAS','CANT'],['SS-FX-04','FX-07'],'kagenashi flat colors, crimson is the only red of the video',
+  'detail shot, eye level, flashback: bright red berries crushed between Sunny\'s fingers, the juice dripping into a leather water flask',
+  ['SUNNY-F3'],[],None,['BAYAS','CANT'],['SS-FX-04','FX-07'],'kagenashi flat colors, the bright red of the berries is the only red of the video',
   'Fija. Entra desde blanco; goteo opcional como capa animada en edición.')
 s(111,'BI-P7',4,'F',True,['REF-51','REF-22'],
   'detail shot, eye level, flashback: the row of leather flasks, one set apart with an extra knot in its strap, and Shifty drinking, pale',

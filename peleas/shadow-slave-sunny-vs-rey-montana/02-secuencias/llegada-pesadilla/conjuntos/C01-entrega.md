@@ -41,7 +41,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 4. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 5. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v1 (30 nov 2026).
+v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
 ```text
 horizontal 16:9 cinematic anime frame, medium shot at eye level, seated figure framed from the knees up, 50mm lens, shallow depth of field, a very slow sideways drift in the edit later, so the subject sits slightly left of center with breathing room on the right.
 

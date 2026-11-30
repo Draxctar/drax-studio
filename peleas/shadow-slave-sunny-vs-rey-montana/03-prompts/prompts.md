@@ -9,13 +9,13 @@ Archivo único de prompts para Luis y para el estudio (antes había dos copias i
 3. **Después, según la etiqueta:**
    - **[VIDEO]** (68 planos): pasa a imagen a video con esa imagen como primer fotograma y pega el bloque **Imagen a video**. Si el clip mínimo del modelo es más largo que el plano, genera el más corto y el editor lo recorta.
    - **[IMAGEN FIJA + movimiento en edición]** (86 planos): no se anima en Higgsfield. La imagen va al editor con la nota de movimiento que trae el plano.
-4. **Vertical 9:16:** donde el plano lo indica, genera en 16:9 con la acción al centro para recortar, o repite el prompt cambiando `16:9` por `9:16`.
+4. **Formato:** todo en horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición; donde el plano lo indica, deja la acción al centro para recortar.
 5. **Si Higgsfield rechaza un prompt,** no lo cambies a mano: avisa al artista de prompts con el ID del plano.
 
 ---
 
 
-Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v18 (30 nov 2026; v17, 29 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v17: prefijo del supervisor (revisiones.md, «Revisión · prueba de video 1») delante de C03, de su variante segura y de A6-4. A6-4 lleva sus 4 imágenes: `BA-P6` v4, REF-01 v5, REF-02 y REF-36. A6-1, A6-2 y A6-3 llevan lo que les toca: cámara fija salvo donde el storyboard pide movimiento (empuje e inclinación en A6-1, sacudida en A6-2), el Rey con sus 5 ojos lechosos sin pupila y sus 4 brazos, sin destello de impacto y sin jinetes. Cambios de la v16: prompts de video de 6 s del bloque A según `piloto-bloque-a/clips-6s.md` (editor). A6-1 (`BA-P4` + `BA-P5`, desde `BA-P4` v1 con REF-01, REF-02 y REF-38) está listo y va arriba; A6-2, A6-3 y A6-4 quedan pendientes de sus imágenes. Cambios de la v15: máximo 4 imágenes por toma (límite de Higgsfield). Los 9 fotogramas del bloque A adjuntan solo las poses recortadas y el fondo (y, en `BA-P10`, la ficha y las expresiones de Sunny); las fichas de los personajes con pose y las hojas de grupo salen de la lista y quedan en el texto. Los 11 planos de otros bloques que pasaban de 4 se recortan: primero el fondo, luego las fichas (Sunny primero) y luego los objetos. En 5 de ellos no cabe la ficha de Scholar: hay una lámina combinada propuesta, pendiente de consulta. Cambios de la v14: `LARVA-F1` y `LARVA-F2` vuelven a copiarse tal cual de la ficha de la larva, que ya los trae seguros, en todos los prompts vigentes, en REF-71 y en las variantes; las variantes v1b y v2b que solo cambiaban el bloque de la larva quedan marcadas «Sobra desde la v14»; `BA-P1` con Sunny y el corpulento de frente o de tres cuartos a la cámara y `BA-P10` con la larva fuera de cuadro, como el `poses.md` ajustado. Cambios de la v13: método de Luis en el bloque A (entornos, personajes y poses por separado; cada fotograma junta ficha + pose recortada + fondo); hojas de poses REF-68 a REF-71 en la Parte 1, por generar, con el bloque de formato de `produccion/inventario-visual.md` y las poses de `piloto-bloque-a/poses.md`; REF-67 descartada; orden de generación del inventario v3 (REF-65, REF-66, REF-68 a REF-71 y después los 9 fotogramas); `BA-P1` a `BA-P10`, menos `BA-P4` v1 (aprobada), reescritos en composición, con las imágenes numeradas, la pose del fotograma inicial y la del final en los de video, y la versión anterior conservada debajo de cada plano. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
+Obra: *Shadow Slave*, de Guiltythree. Puesto: artista-prompts. Versión de los prompts: v19 (30 nov 2026: todo en horizontal 16:9, planta del campamento reflejada y bayas «bright red»; v18, 30 nov 2026), sobre el plano a plano del storyboard (154 planos, 524 s) y las fichas actuales. Cambios de la v17: prefijo del supervisor (revisiones.md, «Revisión · prueba de video 1») delante de C03, de su variante segura y de A6-4. A6-4 lleva sus 4 imágenes: `BA-P6` v4, REF-01 v5, REF-02 y REF-36. A6-1, A6-2 y A6-3 llevan lo que les toca: cámara fija salvo donde el storyboard pide movimiento (empuje e inclinación en A6-1, sacudida en A6-2), el Rey con sus 5 ojos lechosos sin pupila y sus 4 brazos, sin destello de impacto y sin jinetes. Cambios de la v16: prompts de video de 6 s del bloque A según `piloto-bloque-a/clips-6s.md` (editor). A6-1 (`BA-P4` + `BA-P5`, desde `BA-P4` v1 con REF-01, REF-02 y REF-38) está listo y va arriba; A6-2, A6-3 y A6-4 quedan pendientes de sus imágenes. Cambios de la v15: máximo 4 imágenes por toma (límite de Higgsfield). Los 9 fotogramas del bloque A adjuntan solo las poses recortadas y el fondo (y, en `BA-P10`, la ficha y las expresiones de Sunny); las fichas de los personajes con pose y las hojas de grupo salen de la lista y quedan en el texto. Los 11 planos de otros bloques que pasaban de 4 se recortan: primero el fondo, luego las fichas (Sunny primero) y luego los objetos. En 5 de ellos no cabe la ficha de Scholar: hay una lámina combinada propuesta, pendiente de consulta. Cambios de la v14: `LARVA-F1` y `LARVA-F2` vuelven a copiarse tal cual de la ficha de la larva, que ya los trae seguros, en todos los prompts vigentes, en REF-71 y en las variantes; las variantes v1b y v2b que solo cambiaban el bloque de la larva quedan marcadas «Sobra desde la v14»; `BA-P1` con Sunny y el corpulento de frente o de tres cuartos a la cámara y `BA-P10` con la larva fuera de cuadro, como el `poses.md` ajustado. Cambios de la v13: método de Luis en el bloque A (entornos, personajes y poses por separado; cada fotograma junta ficha + pose recortada + fondo); hojas de poses REF-68 a REF-71 en la Parte 1, por generar, con el bloque de formato de `produccion/inventario-visual.md` y las poses de `piloto-bloque-a/poses.md`; REF-67 descartada; orden de generación del inventario v3 (REF-65, REF-66, REF-68 a REF-71 y después los 9 fotogramas); `BA-P1` a `BA-P10`, menos `BA-P4` v1 (aprobada), reescritos en composición, con las imágenes numeradas, la pose del fotograma inicial y la del final en los de video, y la versión anterior conservada debajo de cada plano. Cambios de la v12: dos fondos nuevos del bloque A en la Parte 1, por generar con REF-12 v2 como referencia de imagen (REF-65, fondo C1 hacia la pared; REF-66, fondo C2 hacia el abismo) y la hoja de escala del bulto REF-67, opcional; arriba, el orden de generación (primero REF-65 y REF-66, después los planos); cada plano del bloque A adjunta el fondo de su columna Escenario (C1 = REF-65, C2 = REF-66, C3 = REF-12 v2) y lleva la luz nueva del storyboard (C1: hoguera de frente contra la roca y luna detrás de la cámara; C2: contraluz de luna desde el abismo). Cambios de la v11: revisión 2 · piloto (`BA-P1` v3, `BA-P2` v2, `BA-P3` v3, `BA-P5` v2, `BA-P6` v3 y `BA-P9` v2 por rehacer; `BA-P4` v1 y REF-12 v2 aprobadas); eje del bloque A (cámara desde la hoguera hacia la pared, Sunny a la derecha del corpulento) y el Rey al pie de la pared; Sunny de pie en `BA-P2`; campamento con la franja libre entre el círculo y la pared; `LARVA-F1` calva; `VETERANO-F1` a caballo o a pie. Cambios de la v10: el generador bloqueó por violencia algunos rehaceres del bloque A; los planos con el mismo riesgo (el zarpazo sobre el corpulento, el cuerpo tendido, la larva y su aparición) llevan su prompt vigente marcado «Posible rechazo del filtro (2026-11-29)» y debajo una variante segura (v2b o v1b), con la misma escena y el lenguaje suavizado; `BA-P3` con el sitio corregido por el storyboard (entre la caravana y la pared) y una variante v2b de un solo estado, sobre la de Luis. Cambios de la v9: verificación del bloque A contra el volumen 01 (`BA-P1` v2 con el círculo apretado y los soldados repartiendo agua, `BA-P8` v2 nuevo con el cuerpo del corpulento, `BA-P10` v2 con el Rey reconocible y la larva fuera de cuadro); bayas de Bloodbane esparcidas en la nieve en todos los bloques del campamento y en su fragmento; los dos bloques completos de `SOLDADOS-F1`; REF-12 pasa a v2, por rehacer. Cambios de la v8: revisión 2 parcial del bloque A (arriba, «Bloque A: rehacer», imágenes v2 de `BA-P1`, `BA-P3`, `BA-P6`, `BA-P7` y `BA-P10`, y `BA-P9` opcional); soldados a pie en el campamento y bloque «Con gente» del campamento, sin tiendas; los 8 planos con FX-01 en color; nombre de archivo de cada plano. Cambios de la v7: las 64 hojas aprobadas (REF-49 v6); arriba queda solo el paso siguiente. Cambios de la v6: 63 hojas aprobadas tras la tanda v5; arriba solo queda la REF-49 y el paso siguiente (imágenes de un bloque para la animática). Cambios de la v5: 52 hojas aprobadas tras la tanda v3 y, arriba, «Lo que falta generar» con las 12 por rehacer y su prompt corregido. Cambios de la v4: estado de cada hoja tras la revisión del director de arte (arriba, y en cada plano y cada hoja), los prompts corregidos de las 11 hojas por rehacer y el verde oliva del Imperio que decidió Luis (Héroe, soldados, veterano, caballo, lanza). Cambios de la v3: fichas sin «razor» ni «sharpened», fragmentos nuevos de la espada de Héroe, la espada imperial, la capa y las botas, el látigo y la espada rota en la mano de Sunny (`BR-P2`), y la hoja del cuchillo con su variante segura (el original rechazado se guarda). Cambios de la v2: bloques nuevos de escenario (montaña de día, sendero B), fases `SOMBRAS-F4` y `VETERANO-F2`, hojas de vistas nuevas (SUNNY-F0, SUNNY-F2, HEROE-F2, HEROE-F3, ERUDITO-F2, SHIFTY-F2), fragmentos de objeto nuevos, 9 duraciones nuevas y la línea de narración o diálogo de cada plano.
 
 > **Aviso para artista-prompts (director de arte, 30 nov 2026): noche sin luna en el campamento (caps. 3–8).** Luis lo decidió como en la novela [✓ Vol 01 pág. 25]. Todos los bloques de los planos del campamento (bloques A a F, BR) que dicen «moon», «moonlight», «moonlit» o «moon blue» se reescriben con la luz de `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` §3, §5 y §8: la hoguera, el resplandor de la nieve y un cielo negro cubierto, sin estrellas [◇ recomendado]; en C2, contraluz de la hoguera. **REF-12 v2 pasa a «regenerar»** (REF-12 v3); **REF-65 y REF-66, pendientes de reescritura** (filas 1 y 2 de abajo y Parte 1, grupo 6). La luna sigue en el sueño de entrada, en la creciente del cap. 10 y en las noches de los caps. 11–14 (campana, templo): esos bloques no cambian. Unos 170 bloques de este archivo nombran la luna (no todos son del campamento), por eso el aviso va aquí y no en cada uno. Los bloques no los toca el director de arte. **Estado (artista-prompts, v18, 30 nov 2026):** los bloques de escenario de las fichas ya están sin luna y `build.py` los copia; queda pendiente reescribir la luz propia de cada plano (`shots.py`), que aún nombra la luna en planos del campamento.
 
@@ -113,7 +113,7 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
   - **image 2** · fondo: REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
 - **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen · v3 · fotograma inicial**
@@ -140,7 +140,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -257,7 +257,7 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
   - **image 3** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Clip:** Fotograma inicial del clip C03 (con `BA-P7`); el final del clip es la imagen de `BA-P7` (L1-6 + L2-3).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen · v4**
@@ -281,7 +281,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `REY-G01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen** · v3 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v3b de debajo.
@@ -312,7 +312,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 - **Clip:** Fotograma final del clip C03: el cuadro de contacto. El inicio del clip es la imagen de `BA-P6` (L1-5 + L2-2).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`; efectos `FX-02` (Smear), `FX-10` (Sacudida de cámara), `FX-01` (Impact frame) **en edición, no va en el prompt**.
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen · v3**
@@ -337,7 +337,7 @@ Sunny dives sideways, the claw falls in a single frame with a smear, full color 
   - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `SUNNY-G06`, `REY-G01`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -416,7 +416,7 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
   - **image 2** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Poses (`poses.md`):** fotograma inicial **REF-71 · L4-1**; fotograma final **REF-71 · L4-5** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `CORPULENTO-F1`, `LARVA-F1`. El corpulento va sin manchas, según §17 de la ficha de la larva; `LARVA-F1`, tal cual.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen · v3 · fotograma inicial**
@@ -442,7 +442,7 @@ The fallen figure stirs in silhouette, its back arches, a crest of bone spikes r
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -478,7 +478,7 @@ The dark figure stirs and slowly grows larger in silhouette, a crest of bone spi
   - **image 4** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`.
 - **Narración / diálogo (storyboard):** N7.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen · v3**
@@ -499,7 +499,7 @@ Generate a single image, not a grid or sheet. Use the attached images: image 1 i
   - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N7.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -528,7 +528,7 @@ Close-up, eye level: Sunny not frozen, coldly studying something just out of fra
 - **La usan:** 8 planos. Es la planta del campamento que adjuntan todos ellos: genérala antes que sus planos.
 
 ```
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people
+an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people
 ```
 
 ### Aprobadas (63) · adjuntar este archivo, no volver a generar
@@ -630,7 +630,7 @@ Hojas de referencia: **70** (`REF-01` a `REF-71`; la `REF-67` está descartada y
 - **FX-01 (impact frame):** en los 8 planos que lo llevan (`BA-P7`, `BB-P4`, `BC-P4`, `BE-P11`, `BF-P6`, `BI-P12`, `BJ-P14` y `BK-P14`) la imagen y el video van **en color**; el fragmento del FX-01 no entra en el prompt. El blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **Variantes seguras (v2b, v1b):** en los planos marcados «Posible rechazo del filtro (2026-11-29)» el prompt vigente no se toca; debajo va la variante segura, que cuenta lo mismo con violencia fantástica sugerida: el golpe se intuye por el polvo de nieve, el movimiento y la reacción, las garras y los colmillos van como silueta y nunca tocan a nadie en cuadro, y la larva es «a humanoid larval creature, unsettling but not graphic». Se prueba primero el vigente; si Higgsfield lo bloquea, la variante, que se guarda con la letra `b` (`sunny-rey-BA-P7-v2b.png`).
 - **Archivos:** cada plano se entrega suelto en PNG, con su ID y su versión: `sunny-rey-BA-P1-v1.png`; las rehechas, `-v2`. Cada plano dice el nombre de su archivo.
-- **9:16:** en los planos que el storyboard marca vertical (V) se indica cómo sacar el vertical.
+- **Formato:** horizontal 16:9 en todos los planos, fotogramas y clips (decisión de Luis, 30 nov 2026). Los cortes verticales para TikTok y Shorts se hacen en edición; en los planos que el storyboard marca para recorte (V), la acción va en el tercio central.
 - **Filtro de Higgsfield:** ningún prompt lleva edades ni las palabras prohibidas (lista en la ficha de Sunny, sección 16); se dice «prisoners», nunca la otra palabra; nadie va desvestido ni con los pies al aire; las muertes y heridas fuertes van fuera de cuadro, en silueta o como tinta negra. Sunny no usa ningún poder de sombra: las sombras del cap. 14 son la bendición del dios (`SOMBRAS-*`, `SS-FX-01`, `SS-FX-07`). No se usan `HEROE-G01`, `HEROE-G02`, `SUNNY-G02` ni `FX-04`. `SS-FX-04` (las bayas) solo sale en `BI-P6`; el veneno en Héroe es `SS-FX-09`.
 - **Hojas aprobadas:** cada plano dice, hoja por hoja, si está aprobada y con qué archivo del repositorio. Adjunta ese archivo en lugar de volver a generarla. Las que traen «Nota de la ficha» se pueden sacar de la fase anterior si esa ya está aprobada: respétalo antes de gastar en una hoja nueva.
 
@@ -802,7 +802,7 @@ an empty vast ruined black marble hall, colossal columns, five circles of silver
 - **La usan:** `BL-P7`, `BL-P9`, `BA-P2`, `BC-P1`, `BD-P1`, `BD-P4`, `BD-P8`, `BE-P7` (8 planos)
 
 ```
-an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people
+an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight, no people
 ```
 
 #### REF-13 · Objeto · el carro y sus cuñas
@@ -821,7 +821,7 @@ prop design sheet, a heavy four-wheeled wooden supply cart with solid iron-rimme
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C1 de §3; la usan `BA-P1` y `BA-P3` a `BA-P8`.
 
 ```
-background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: an empty night camp on a black mountainside seen from beside a great bonfire looking straight at the mountain wall, a sheer black rock wall filling the whole background, an overhanging black rock ledge with long icicles above it, a wide strip of open trampled snow between the fire and the foot of the wall, completely clear, the end of an ancient paved road with sharp rocks and a few small red berry bushes scattered in the snow on the left, a heavy wooden cart parked sideways on the right with its front toward the wall, the edge of the bonfire flames in the lower foreground throwing warm orange light from below up onto the black rock, a moonless night, the only cold light a faint blue-grey glow reflected off the snow along the edges of the rocks, everything beyond the firelight falling into black, no moon, no moonlight, no sky, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: an empty night camp on a black mountainside seen from beside a great bonfire looking straight at the mountain wall, a sheer black rock wall filling the whole background, an overhanging black rock ledge with long icicles above it, a wide strip of open trampled snow between the fire and the foot of the wall, completely clear, the end of an ancient paved road with sharp rocks and a few small red berry bushes scattered in the snow on the right, a heavy wooden cart parked sideways on the left with its front toward the wall, the edge of the bonfire flames in the lower foreground throwing warm orange light from below up onto the black rock, a moonless night, the only cold light a faint blue-grey glow reflected off the snow along the edges of the rocks, everything beyond the firelight falling into black, no moon, no moonlight, no sky, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-66 · Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)
@@ -831,7 +831,7 @@ background plate, use the attached reference image only for the design of the bl
 - **Adjuntar REF-12 v2 como referencia de imagen:** `ref-12-campamento-hoguera-v2.png`, para mantener la roca saliente, el carro y la hoguera. El encuadre y la luz los marca el prompt, no la referencia (ficha del campamento, §9). Lámina de fondo sin gente, cámara C2 de §3; la usan `BA-P9` y `BA-P10`.
 
 ```
-background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: the reverse view of the same empty night camp, seen from the foot of the black rock wall looking out toward the abyss, the tips of icicles hanging from the rock ledge at the top of the frame, a wide strip of open trampled snow in the foreground, a great bonfire in the middle ground backlighting the scene, its flames throwing long shadows toward the camera, beyond it the snowy stone platform ending at a straight sheer edge with no railing and no parapet, a bottomless pitch-black abyss beyond the edge untouched by the firelight, merging with a pitch-black overcast sky with no moon and no stars, no clear horizon, warm orange firelight on the snow around the bonfire, a faint cold blue-grey glow reflected off the snow at the edges, no moon, no moonlight, the heavy wooden cart parked sideways at the left edge with its back toward the abyss, a few small red berry bushes scattered in the snow on the right, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
+background plate, use the attached reference image only for the design of the black rock ledge with icicles, the heavy wooden cart and the bonfire, with a new camera angle: the reverse view of the same empty night camp, seen from the foot of the black rock wall looking out toward the abyss, the tips of icicles hanging from the rock ledge at the top of the frame, a wide strip of open trampled snow in the foreground, a great bonfire in the middle ground backlighting the scene, its flames throwing long shadows toward the camera, beyond it the snowy stone platform ending at a straight sheer edge with no railing and no parapet, a bottomless pitch-black abyss beyond the edge untouched by the firelight, merging with a pitch-black overcast sky with no moon and no stars, no clear horizon, warm orange firelight on the snow around the bonfire, a faint cold blue-grey glow reflected off the snow at the edges, no moon, no moonlight, the heavy wooden cart parked sideways at the right edge with its back toward the abyss, a few small red berry bushes scattered in the snow on the left, no tents, no people, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 
@@ -1301,7 +1301,7 @@ prop design sheet, a flattened pear-shaped hardened leather water flask with vis
 - **La usan:** `BI-P6` (1 planos)
 
 ```
-prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized crimson berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+prop design sheet, a low bush of black twisted almost leafless branches growing straight out of the snow, clusters of glossy pea-sized bright red berries with frost on them, close-up of a crushed berry with dark red juice, neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
 ```
 
 #### REF-61 · Objeto · anillos de los muertos
@@ -1351,7 +1351,7 @@ character expression sheet, single character only, head and shoulders, Shifty: w
 
 ## Parte 2 · Planos, en orden de montaje
 
-Cada plano: etiqueta, hojas que adjuntar, bloques copiados, nota 9:16 si va en vertical, duración, prompt de imagen y, según la etiqueta, prompt de imagen a video o nota de movimiento para el editor.
+Cada plano: etiqueta, hojas que adjuntar, bloques copiados, nota de recorte si el storyboard lo marca, duración, prompt de imagen y, según la etiqueta, prompt de imagen a video o nota de movimiento para el editor.
 
 ### Gancho · La comisaría (cap. 1) · 5 planos · 0 [VIDEO] · 5 [IMAGEN FIJA]
 
@@ -1365,7 +1365,7 @@ Cada plano: etiqueta, hojas que adjuntar, bloques copiados, nota 9:16 si va en v
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F0`; escenario `biblioteca/escenarios/shadow-slave/mundo-real-sunny.md` «Establishing · A · parque».
 - **Narración / diálogo (storyboard):** N1.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -1404,7 +1404,7 @@ Wide high-angle shot from above: Sunny strapped by padded straps on his wrists a
   - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
 - **Bloques copiados:** fases `POLICIA-F1`; escenario `biblioteca/escenarios/shadow-slave/mundo-real-sunny.md` «Fondo limpio · C · sala blindada».
 - **Narración / diálogo (storyboard):** D1.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 8 s.
 
 **Imagen**
@@ -1423,7 +1423,7 @@ Close-up, eye level: the old police officer glancing at the steel wristwatch on 
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-44 (Mundo real · C, sala blindada): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F0`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/mundo-real-sunny.md` «Fondo limpio · C · sala blindada».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -1440,7 +1440,7 @@ Close-up, eye level: Sunny strapped into the chair, eyes closed, falling asleep,
 - **Referencias que adjuntar:** ninguna.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo).
 - **Narración / diálogo (storyboard):** H0.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -1462,7 +1462,7 @@ Pure black frame, faint ancient runes barely visible in the center of the darkne
   - REF-45 (Camino empedrado): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-45-camino-empedrado-v5.png`.
 - **Bloques copiados:** escenario `biblioteca/escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio · B · marcha (tarde encapotada)»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N2.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -1484,7 +1484,7 @@ Detail shot, high angle, static: dark ink-like droplets falling onto the snow of
 - **No se adjuntan** (máximo 4; van descritas en el texto del prompt): REF-17 (Objeto · grilletes y cadena).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `SHIFTY-F1`; escenario `biblioteca/escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio · B · marcha (tarde encapotada)»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N3.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 7 s.
 
 **Imagen**
@@ -1524,7 +1524,7 @@ Wide high-angle shot: the caravan climbing the black mountain at night, dozens o
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `biblioteca/escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio · B · marcha (tarde encapotada)».
 - **Narración / diálogo (storyboard):** N4 (final).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -1543,7 +1543,7 @@ Close-up, eye level: Sunny staring at glowing runes hanging in the air in front 
   - REF-58 (Objeto · látigo del veterano): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-58-latigo-veterano-v3.png`.
   - REF-45 (Camino empedrado): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-45-camino-empedrado-v5.png`.
 - **Bloques copiados:** fases `VETERANO-F1 · a caballo`; efectos `FX-02` (Smear); escenario `biblioteca/escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio · B · marcha (tarde encapotada)»; objetos `biblioteca/objetos/shadow-slave/latigo-veterano.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -1567,7 +1567,7 @@ The veteran raises the whip high and snaps it down out of frame in one fast moti
   - REF-59 (Objeto · cantimploras): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
 - **No se adjuntan** (máximo 4; van descritas en el texto del prompt): REF-38 (Prisioneros de la caravana · hoja de grupo).
 - **Bloques copiados:** fases `HEROE-F1`, `CABALLO-F1`, `PRISIONEROS-F1`, `VETERANO-F1 · a caballo`; escenario `biblioteca/escenarios/shadow-slave/camino-empedrado.md` «Fondo limpio · B · marcha (tarde encapotada)»; objetos `biblioteca/objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -1607,7 +1607,7 @@ Wide shot, eye level: the camp at night under the overhanging rock, a great bonf
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N5.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -1688,7 +1688,7 @@ Wide shot, eye level, static: calm before the attack, the bonfire, chained priso
   - **image 2** · fondo: REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
 - **Poses (`poses.md`):** fotograma inicial **REF-70 · L3-1**; fotograma final **REF-70 · L3-3** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen · v3 · fotograma inicial**
@@ -1715,7 +1715,7 @@ Rocks and blocks of ice rain down from the dark sky and shatter into angular cub
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-38 (Prisioneros de la caravana · hoja de grupo): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-38-esclavos-caravana-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `PRISIONEROS-F1`; efectos `FX-06` (Escombros en cubos), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -1782,7 +1782,7 @@ Wide shot, low angle, single still frame: a huge folded mound of dirty snow-cove
   - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F1` → `REY-F2`; golpes/poderes `REY-G04`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Cambio de fase dentro del plano** (REY-F1 → REY-F2): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -1855,7 +1855,7 @@ The mound unfolds and rises to full height, four arms spreading, joints cracking
   - **image 3** · fondo: REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Clip:** Fotograma inicial del clip C03 (con `BA-P7`); el final del clip es la imagen de `BA-P7` (L1-6 + L2-3).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen · v4**
@@ -1879,7 +1879,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `REY-F2`, `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `REY-G01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen** · v3 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v3b de debajo.
@@ -1910,7 +1910,7 @@ The long arm rises slowly above the camp, joints unfolding one by one, the claw 
 - **Clip:** Fotograma final del clip C03: el cuadro de contacto. El inicio del clip es la imagen de `BA-P6` (L1-5 + L2-2).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`, `REY-F2`; efectos `FX-02` (Smear), `FX-10` (Sacudida de cámara), `FX-01` (Impact frame) **en edición, no va en el prompt**.
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen · v3**
@@ -1935,7 +1935,7 @@ Sunny dives sideways, the claw falls in a single frame with a smear, full color 
   - REF-65 (Campamento de la hoguera · fondo C1, desde la hoguera hacia la pared (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `CORPULENTO-F1`; golpes/poderes `SUNNY-G06`, `REY-G01`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -2014,7 +2014,7 @@ Wide shot, eye level, static: the camp in chaos after the attack, in the foregro
   - **image 2** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Poses (`poses.md`):** fotograma inicial **REF-71 · L4-1**; fotograma final **REF-71 · L4-5** (mismas imágenes, cambiando solo la pose).
 - **Bloques copiados:** fases `CORPULENTO-F1`, `LARVA-F1`. El corpulento va sin manchas, según §17 de la ficha de la larva; `LARVA-F1`, tal cual.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen · v3 · fotograma inicial**
@@ -2040,7 +2040,7 @@ The fallen figure stirs in silhouette, its back arches, a crest of bone spikes r
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `LARVA-F1`; golpes/poderes `REY-P01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -2076,7 +2076,7 @@ The dark figure stirs and slowly grows larger in silhouette, a crest of bone spi
   - **image 4** · fondo: REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`.
 - **Narración / diálogo (storyboard):** N7.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen · v3**
@@ -2097,7 +2097,7 @@ Generate a single image, not a grid or sheet. Use the attached images: image 1 i
   - REF-66 (Campamento de la hoguera · fondo C2, contraplano hacia el abismo (bloque A)): **por generar** (prompt en la Parte 1; adjuntar REF-12 v2 (`ref-12-campamento-hoguera-v2.png`) como referencia de imagen).
 - **Bloques copiados:** fases `SUNNY-F1`, `REY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N7.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen** · v2 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v2b de debajo.
@@ -2126,7 +2126,7 @@ Close-up, eye level: Sunny not frozen, coldly studying something just out of fra
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `LARVA-F1`, `SUNNY-F1`; golpes/poderes `LARVA-G02`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2153,7 +2153,7 @@ The larva rises slowly from the snow, head hanging, joints clicking, the chain b
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; efectos `FX-03` (Líneas de velocidad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2180,7 +2180,7 @@ Sunny circles the larva fast and low, the chain whipping around its body in loop
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2208,7 +2208,7 @@ Sunny loops the short chain over the larva's head and spins to put his back agai
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; golpes/poderes `SUNNY-G01`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-12` (Cadena que se tensa); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2235,7 +2235,7 @@ Sunny bends sharply forward, the larva arches over his back, the chain snaps tau
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
 - **Bloques copiados:** fases `SUNNY-F1`, `LARVA-F1`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2285,7 +2285,7 @@ Wide shot, eye level, static: Sunny on his knees, the larva motionless in shadow
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N8.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -2306,7 +2306,7 @@ Detail shot, high angle: only Sunny's hands trembling in the iron shackles, knuc
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `REY-P01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v1b de debajo.
@@ -2338,7 +2338,7 @@ Four dark shapes stir and rise in silhouette against the fire, bone spikes and c
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F1`, `LARVA-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2363,7 +2363,7 @@ Shifty mutters a frantic prayer and stumbles back onto his backside, the larva c
 - **Referencias que adjuntar** (1 de 1 aprobadas; máximo 4 imágenes por toma):
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
 - **Bloques copiados:** fases `LARVA-F2`; golpes/poderes `LARVA-G01`; efectos `FX-02` (Smear), `FX-03` (Líneas de velocidad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen** · v1. Desde la v14 el bloque de la larva de la ficha ya es seguro: es el prompt que se usa.
@@ -2391,7 +2391,7 @@ The larva springs forward claws first toward the camera, smear and speed lines; 
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F1`, `LARVA-F2`; golpes/poderes `HEROE-G04`, `HEROE-P03`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen** · v1 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v1b de debajo.
@@ -2418,7 +2418,7 @@ Hero blurs into frame and cuts once, a smear along the blade, full color through
   - REF-15 (Larva · hoja de vistas (LARVA-F1; sirve para LARVA-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-15-larva-rey-montana-v5.png`.
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F1`, `LARVA-F2`; golpes/poderes `HEROE-G04`; efectos `FX-02` (Smear); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen** · v1 · **Posible rechazo del filtro (2026-11-29).** Se deja como está; si Higgsfield lo bloquea, usa la variante segura v1b de debajo.
@@ -2464,7 +2464,7 @@ Wide shot, slight low angle, static: Hero standing among fallen larvae lying in 
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
   - REF-03 (Sunny · hoja de vistas, fase 1 encadenado (SUNNY-F1)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-03-sunny-f1-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F1`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2488,7 +2488,7 @@ The small iron key spins through the air and Sunny's hand snaps shut around it; 
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F1` → `SUNNY-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos», `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
 - **Cambio de fase dentro del plano** (SUNNY-F1 → SUNNY-F2): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
@@ -2511,7 +2511,7 @@ His shaking fingers miss the keyhole twice, then the key turns and the shackle s
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
   - REF-53 (Objeto · llave de los grilletes): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-53-llave-grilletes-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`, `SHIFTY-F2`, `ERUDITO-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -2557,7 +2557,7 @@ Arrows and spear points glance off the monster's fur as it sweeps through the so
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `REY-F2`; golpes/poderes `REY-G05`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2579,7 +2579,7 @@ The huge head lowers toward the camera, drool stretching in strings, the mouth o
   - REF-37 (Soldados imperiales · hoja de grupo): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-37-soldados-imperiales-v1.png`.
   - REF-57 (Objeto · lanza imperial): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-57-lanza-imperial-v1.png`.
 - **Bloques copiados:** fases `REY-F2`, `SOLDADOS-F1 · el lancero`; golpes/poderes `REY-G06`; efectos `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/lanza-imperial.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2621,7 +2621,7 @@ Wide shot, eye level, static: the platform with fallen figures in shadow, the mo
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2`; golpes/poderes `HEROE-G11`; efectos `FX-02` (Smear); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2643,7 +2643,7 @@ Hero runs in and slashes at the monster, a smear along the blade; the camera tra
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
 - **Bloques copiados:** fases `REY-F2`, `HEROE-F2`; golpes/poderes `REY-P02`, `HEROE-G11`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2665,7 +2665,7 @@ The blade skids along the matted fur and slides off without a scratch, no sparks
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N9 (inicio).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -2688,7 +2688,7 @@ Extreme close-up of Sunny's eyes, eye level: searching for another way out. Char
 
 **Imagen**
 ```
-Wide point-of-view shot, eye level: the heavy cart parked sideways at the high end of the platform, the main chain tied to it, its rear toward the abyss, two wedges under the rear wheels. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Light and color: firelight behind the cart. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Wide point-of-view shot, eye level: the heavy cart parked sideways at the high end of the platform, the main chain tied to it, its rear toward the abyss, two wedges under the rear wheels. Set: an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Light and color: firelight behind the cart. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Paneo lento de izquierda a derecha sobre una imagen ancha en 4 s (punto de vista de Sunny).
@@ -2704,7 +2704,7 @@ Wide point-of-view shot, eye level: the heavy cart parked sideways at the high e
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `SUNNY-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
 - **Narración / diálogo (storyboard):** N9 (final).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -2726,7 +2726,7 @@ Medium shot and reverse shot, eye level: Hero meeting Sunny's eyes across the fi
   - REF-26 (Shifty · hoja de vistas, fase 2 liberado (SHIFTY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-26-shifty-f2-v3.png`.
   - REF-23 (Erudito (Scholar) · hoja de vistas, fase 2 liberado (ERUDITO-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-23-erudito-f2-v3.png`.
 - **Bloques copiados:** fases `SHIFTY-F2`, `ERUDITO-F2`; golpes/poderes `SHIFTY-G01`, `ERUDITO-G01`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -2769,7 +2769,7 @@ Both men strain against the cart, it creaks and barely moves; static camera. Kee
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/llave-grilletes.md` «Fragmento para planos», `biblioteca/objetos/shadow-slave/grilletes-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -2791,7 +2791,7 @@ Sunny's hands turn the key in a shackle on a motionless wrist in shadow and the 
   - REF-17 (Objeto · grilletes y cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-17-grilletes-cadena-v1.png`.
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -2813,7 +2813,7 @@ He snaps the two shackles shut around the links of the broken chain end, forming
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2`; golpes/poderes `HEROE-G05`; efectos `FX-02` (Smear), `FX-03` (Líneas de velocidad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2855,7 +2855,7 @@ A sweeping arm knocks Hero through the air, he twists and lands on his feet in a
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
   - REF-12 (Campamento de la hoguera): **por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar ref-12-campamento-hoguera-v2.png solo como planta (no como luz); ver la ficha).
 - **Bloques copiados:** fases `HEROE-F2`; golpes/poderes `HEROE-G06`; efectos `FX-11` (Estela de brasas); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente» + `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Tizón»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2876,7 +2876,7 @@ Hero yanks the burning brand from the fire and hurls it, shouting, the brand spi
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `REY-F2`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -2898,7 +2898,7 @@ The head snaps toward the sound before the body moves, the five milky eyes stay 
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G07`; efectos `FX-03` (Líneas de velocidad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -2941,7 +2941,7 @@ The noose sails through the air in a long arc, the monster steps back at the las
   - REF-18 (Objeto · lazo de cadena): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-18-lazo-cadena-v1.png`.
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `SUNNY-G07`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-12` (Cadena que se tensa); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente»; objetos `biblioteca/objetos/shadow-slave/lazo-cadena.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
@@ -2987,12 +2987,12 @@ The monster scrapes at the chain with its long claws and cannot grip it, the car
 - **Referencias que adjuntar** (1 de 1 aprobadas; máximo 4 imágenes por toma):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Detail shot, eye level: the iron-rimmed cart wheels creaking and turning very slowly in the snow. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the iron-rimmed cart wheels creaking and turning very slowly in the snow. Set: an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Light and color: firelight. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -3008,7 +3008,7 @@ The heavy wheels creak and turn a few centimeters at a time, snow packing under 
   - REF-08 (Héroe · hoja de vistas, fase 2 sucio y rayado (HEROE-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-08-heroe-f2-v3.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `HEROE-G07`; efectos `FX-03` (Líneas de velocidad), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -3028,12 +3028,12 @@ Hero charges and slams into the leg, snow bursts, the monster staggers; speed li
 - **Referencias que adjuntar** (1 de 1 aprobadas; máximo 4 imágenes por toma):
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `biblioteca/objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
 ```
-Detail shot, eye level: the rear wheels rolling off the edge, the cart left teetering over the abyss. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Objects: the heavy wooden cart tipping backward over the edge of a black abyss, its rear wheels hanging in the void. Light and color: black of the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the rear wheels rolling off the edge, the cart left teetering over the abyss. Set: an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Objects: the heavy wooden cart tipping backward over the edge of a black abyss, its rear wheels hanging in the void. Light and color: black of the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -3071,7 +3071,7 @@ The cart lurches and both men lose their footing and fall into the snow beside i
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G08`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Con gente».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -3089,12 +3089,12 @@ Close-up, low angle: Sunny alone pressing his shoulder against the wood of the c
   - REF-13 (Objeto · el carro y sus cuñas): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-13-carro-cunas-v1.png`.
 - **Bloques copiados:** golpes/poderes `SUNNY-G08`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio»; objetos `biblioteca/objetos/shadow-slave/carro-cunas.md` «Fragmento · balanceado».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
 ```
-Detail shot, eye level: the rear wheel turning over the edge, the cart giving way. Action: close-up of Sunny pressing his shoulder against the wooden side of a heavy cart teetering on a cliff edge, teeth clenched, the rear wheel turning over empty darkness, no feet in frame. Set: an empty night camp in a clearing on a black mountainside, an overhanging black rock ledge with icicles, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the high end with its back to a bottomless black abyss, small red berry bushes scattered in the snow where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Objects: the heavy wooden cart tipping backward over the edge of a black abyss, its rear wheels hanging in the void. Light and color: full color, firelight on the wheel against the black of the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level: the rear wheel turning over the edge, the cart giving way. Action: close-up of Sunny pressing his shoulder against the wooden side of a heavy cart teetering on a cliff edge, teeth clenched, the rear wheel turning over empty darkness, no feet in frame. Set: an empty night camp in a clearing on a black mountainside, seen from where the paved road ends looking along the platform toward its high end, the sheer black rock wall and an overhanging black rock ledge with icicles on the right, a bottomless black abyss on the left, a great bonfire in the center, a wide strip of open trampled snow between the fire and the rock wall, a heavy wooden cart parked sideways at the far high end with its back to the abyss, small red berry bushes scattered in the snow in the foreground where the paved road ends and the sharp rocks begin, a few steps from the fire, the rock wall bare of plants, no tents, a moonless night under a pitch-black overcast sky with no stars, warm firelight as the only light, a faint cold blue-grey glow reflected off the snow, no moon, no moonlight. Objects: the heavy wooden cart tipping backward over the edge of a black abyss, its rear wheels hanging in the void. Light and color: full color, firelight on the wheel against the black of the abyss. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Imagen a video** (solo movimiento y cámara)
@@ -3130,7 +3130,7 @@ The cart tumbles into the dark void, the chain whipping after it, splinters brea
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `REY-F2 + lazo y quemadura (desde el lazo, cap. 6)`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -3194,7 +3194,7 @@ Wide shot, eye level, static: the four survivors at the edge, framed from the kn
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** N10.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -3239,7 +3239,7 @@ Wide shot, eye level, static: the platform after the attack, still shapes out of
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-56 (Objeto · espada rota del veterano): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-56-espada-rota-v5.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G09`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `biblioteca/objetos/shadow-slave/espada-rota.md` «Variante · en la mano de Sunny».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -3258,7 +3258,7 @@ Close-up, eye level: Sunny holding the broken sword fragment, deciding. Characte
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-56 (Objeto · espada rota del veterano): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-56-espada-rota-v5.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-G09`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `biblioteca/objetos/shadow-slave/espada-rota.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -3276,7 +3276,7 @@ Close-up, eye level: only Sunny's cold empty face, the act out of frame, the bla
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre».
 - **Narración / diálogo (storyboard):** H6.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -3295,7 +3295,7 @@ Medium shot, eye level: glowing runes hanging in the air in front of Sunny. Char
   - REF-04 (Sunny · hoja de vistas, fase 2 sin grilletes (SUNNY-F2)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-04-sunny-f2-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F2`; golpes/poderes `SUNNY-P06`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `biblioteca/objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N11 (inicio).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -3319,7 +3319,7 @@ Silver motes gather in the open palm and form the small bell, it rests a moment 
 - **Bloques copiados:** fases `SUNNY-F2` → `SUNNY-F3`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `biblioteca/objetos/shadow-slave/capa-piel-botas.md` «Fragmento para planos (Sunny, caps. 8–13)».
 - **Cambio de fase dentro del plano** (SUNNY-F2 → SUNNY-F3): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
 - **Narración / diálogo (storyboard):** N11 (final).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
@@ -3340,7 +3340,7 @@ Sunny swings the heavy fur cloak over his shoulders, it settles too big around h
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-59 (Objeto · cantimploras): **aprobada** → `biblioteca/objetos/shadow-slave/referencias/ref-59-cantimploras-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3 + espada corta (caps. 8–9)`; escenario `biblioteca/escenarios/shadow-slave/campamento-hoguera.md` «Fondo limpio · tras la masacre»; objetos `biblioteca/objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -3406,7 +3406,7 @@ Wide shot, high angle: at dawn the four climbing on foot up an icy unstable slop
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-47 (Montaña negra · de día (caps. 8–9)): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-47-montana-negra-dia-v3.png`.
 - **Bloques copiados:** fases `SUNNY-F3 + espada corta (caps. 8–9)`; escenario `biblioteca/escenarios/shadow-slave/montana-negra.md` «Fondo limpio · de día · caps. 8–9»; objetos `biblioteca/objetos/shadow-slave/espada-corta-imperial.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -3448,7 +3448,7 @@ Wide shot, eye level, static: night in the rock shelter, a small fire, Shifty as
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-P01`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -3503,7 +3503,7 @@ Wide shot, high angle, static: the monster hunched among the dark shapes on the 
   - REF-32 (Refugio de roca): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-32-refugio-roca-v1.png`.
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `biblioteca/escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -3525,7 +3525,7 @@ His fingers brush the stone, it tips and drops away down the slope; static camer
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-33 (Refugio de roca · vista abajo (la plataforma)): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-33-refugio-roca-vista-abajo-v5.png`.
 - **Bloques copiados:** fases `REY-F3`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · vista abajo (visión de Sunny)».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -3564,7 +3564,7 @@ Wide shot, high angle, static: the monster returning to its meal as if it had se
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-G03`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/refugio-roca.md` «Fondo limpio · refugio».
 - **Narración / diálogo (storyboard):** N12.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 7 s.
 
 **Imagen**
@@ -3603,7 +3603,7 @@ Wide shot, high angle: around midday the four climbing the steep icy slope, Shif
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
   - REF-34 (Ladera del derrumbe): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-34-ladera-derrumbe-v1.png`.
 - **Bloques copiados:** fases `SHIFTY-F3`; golpes/poderes `SHIFTY-G02`; escenario `biblioteca/escenarios/shadow-slave/ladera-derrumbe.md` «Fondo limpio».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -3685,7 +3685,7 @@ Wide shot, low angle: in the afternoon the three finding the pilgrims' path, Sch
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · A».
 - **Narración / diálogo (storyboard):** N14 (inicio).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -3754,7 +3754,7 @@ Medium shot, eye level: Scholar speaking softly with a courteous half smile, ges
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F2`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D11.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -3774,7 +3774,7 @@ Close-up, low angle: Hero listening perfectly still, then telling Scholar he kno
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `ERUDITO-F3`; golpes/poderes `HEROE-P03`; efectos `FX-03` (Líneas de velocidad), `FX-05` (Destello en la hoja); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
@@ -3797,7 +3797,7 @@ Hero vanishes from one spot and is beside Scholar in a blur, a glint running alo
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
 - **Bloques copiados:** fases `HEROE-F2`, `ERUDITO-F3`; golpes/poderes `HEROE-G08`; efectos `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
@@ -3819,7 +3819,7 @@ The flat of the blade swings down and out of the bottom of the frame; camera sha
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-29 (Sendero de los peregrinos · momento B (atardecer, cap. 12)): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-29-sendero-peregrinos-b-v5.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -3856,7 +3856,7 @@ Wide shot, high angle, static: small figures in the snow, Hero dragging Scholar 
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · B».
 - **Narración / diálogo (storyboard):** N15.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -3916,7 +3916,7 @@ Wide shot, eye level, static: inside in total darkness, the two sitting facing e
   - REF-21 (Héroe · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-21-heroe-expresiones-v1.png`.
 - **Bloques copiados:** fases `HEROE-F2`; escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión».
 - **Narración / diálogo (storyboard):** D12.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 7 s.
 
 **Imagen**
@@ -3936,7 +3936,7 @@ Close-up, low angle: Hero confessing he means to kill him while he sleeps, a sac
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; golpes/poderes `SUNNY-P03`; escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **Narración / diálogo (storyboard):** N16.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -3954,7 +3954,7 @@ Close-up, eye level: Sunny watching him in the dark, no edge of light on him, li
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -3974,12 +3974,12 @@ Extreme close-up of Sunny's eyes, eye level: the card he has kept hidden. Charac
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; efectos `SS-FX-04` (Bloodbane: las bayas), `FX-07` (Kagenashi); objetos `biblioteca/objetos/shadow-slave/bloodbane.md` «Fragmento para planos», `biblioteca/objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N17 (inicio).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
 ```
-Detail shot, eye level, flashback: crimson berries crushed between Sunny's fingers, the juice dripping into a leather water flask. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Objects: small low bushes of twisted black almost leafless branches scattered in the snow where the old paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized crimson berries with frost on them; flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Effects: small red berries crushed between fingers, dark red juice dripping into a leather canteen; flat colors with no shadows, kagenashi style. Light and color: kagenashi flat colors, crimson is the only red of the video. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
+Detail shot, eye level, flashback: bright red berries crushed between Sunny's fingers, the juice dripping into a leather water flask. Characters: Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic and trousers under a heavy grey-brown fur cloak too big for him, tied at the throat, with dried dark rust-brown stains on the collar, sturdy dark leather officer's boots too big for him, wrists wrapped in dirty cloth strips. Objects: small low bushes of twisted black almost leafless branches scattered in the snow where the old paved road ends and the sharp rocks begin, a few steps from the edge of the fire circle, more clusters here and there along the road, glossy pea-sized bright red berries with frost on them; flattened pear-shaped hardened brown leather water flasks with visible stitching and wooden stoppers on cords. Effects: small red berries crushed between fingers, dark red juice dripping into a leather canteen; flat colors with no shadows, kagenashi style. Light and color: kagenashi flat colors, the bright red of the berries is the only red of the video. dark cinematic anime, action manhwa style, clean linework, hard shadows, 16:9
 ```
 
 **Movimiento en edición:** Fija. Entra desde blanco; goteo opcional como capa animada en edición.
@@ -3993,7 +3993,7 @@ Detail shot, eye level, flashback: crimson berries crushed between Sunny's finge
   - REF-27 (Shifty · hoja de vistas, fase 3): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-27-shifty-f3-v5.png`.
 - **Bloques copiados:** fases `SHIFTY-F3`; efectos `FX-07` (Kagenashi); objetos `biblioteca/objetos/shadow-slave/cantimploras.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** N17.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 6 s.
 
 **Imagen**
@@ -4014,7 +4014,7 @@ Detail shot, eye level, flashback: the row of leather flasks, one set apart with
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F3`; escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D2.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -4032,7 +4032,7 @@ Medium shot, low angle: Hero rising to his feet, sword still sheathed, saying he
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-P01`; efectos `SS-FX-09` (Efecto del veneno); escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -4055,7 +4055,7 @@ Hero suddenly doubles over with his face turned away from camera, his shoulders 
   - REF-50 (Cueva sin fuego · sin visión (negro de Héroe)): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-50-cueva-sin-fuego-negro-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-P01`; escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · sin visión».
 - **Narración / diálogo (storyboard):** N18.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -4073,7 +4073,7 @@ Medium shot, low angle: Hero straightening up again, cold-eyed, surviving. Chara
   - REF-05 (Sunny · hoja de vistas, fase 3 capa y botas (SUNNY-F3)): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-05-sunny-f3-v1.png`.
   - REF-31 (Cueva sin fuego · visión de Sunny): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-31-cueva-sin-fuego-vision-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F3`; escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4097,7 +4097,7 @@ Sunny twists and lunges toward the faint crack of the entrance; the camera follo
 - **Bloques copiados:** fases `SUNNY-F3` → `SUNNY-F4`; golpes/poderes `HEROE-G09`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/cueva-sin-fuego.md` «Fondo limpio · visión de Sunny».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
 - **Cambio de fase dentro del plano** (SUNNY-F3 → SUNNY-F4): la imagen usa la primera fase. Si el modelo de video admite fotograma final, genera otra imagen con el mismo prompt cambiando el bloque por el de la última fase y úsala como final.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
@@ -4177,7 +4177,7 @@ Wide shot, eye level, static: Sunny stopping on the path, out of breath. Charact
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F3`; golpes/poderes `HEROE-G03`; efectos `FX-05` (Destello en la hoja); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D3.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
@@ -4199,7 +4199,7 @@ Hero draws the short sword in one smooth pull, a glint runs along the blade, he 
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** N20.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 6 s.
 
 **Imagen**
@@ -4217,7 +4217,7 @@ Close-up, eye level: Sunny not answering, just breathing, exhausted. Characters:
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -4235,7 +4235,7 @@ Extreme close-up of Sunny's eyes, eye level: calculating, just before the Memory
   - REF-19 (Objeto · Campana de Plata): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-19-campana-plata-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P06`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4258,7 +4258,7 @@ Silver motes gather in the open palm and form the small bell; static camera. Kee
   - REF-09 (Héroe · hoja de vistas, fase 3 envenenado (HEROE-F3)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-09-heroe-f3-v3.png`.
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
 - **Bloques copiados:** fases `SUNNY-F4`, `HEROE-F3`; golpes/poderes `SUNNY-G05`; efectos `FX-08` (Anillo de sonido); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4297,7 +4297,7 @@ Extreme wide shot, eye level: the sound carrying away across the mountain, kilom
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
 - **Bloques copiados:** fases `HEROE-F3`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D4, D5.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -4316,7 +4316,7 @@ Medium shot, eye level: Hero annoyed, demanding where he hid it and shouting at 
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `SS-FX-08` (Recuerdo que aparece); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/campana-plata.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D6.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4338,7 +4338,7 @@ The bell dissolves into faint silver motes that drift away from the open palm; s
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G04`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** D7.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -4358,7 +4358,7 @@ Close-up, low angle, static: Sunny silent, holding his breath, lips sealed, noth
   - REF-30 (Sendero de los peregrinos · momento C (luna)): **aprobada** → `biblioteca/escenarios/shadow-slave/referencias/ref-30-sendero-peregrinos-c-v5.png`.
 - **Bloques copiados:** fases `HEROE-F3`; escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **Narración / diálogo (storyboard):** D8.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -4376,7 +4376,7 @@ Medium shot, eye level: Hero growing furious, demanding why he will not speak, d
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P01`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -4396,7 +4396,7 @@ Extreme close-up of Sunny's eyes, eye level: looking past Hero into the darkness
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
 - **Bloques copiados:** fases `HEROE-F3`, `REY-F3`; golpes/poderes `REY-G02`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C».
 - **Narración / diálogo (storyboard):** D9.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s.
 
 **Imagen**
@@ -4416,7 +4416,7 @@ Medium shot, low angle: Hero starting to say "What..."; behind him in the darkne
   - REF-54 (Objeto · espada corta de Héroe): **aprobada** con nota → `biblioteca/objetos/shadow-slave/referencias/ref-54-espada-corta-heroe-v3.png`.
 - **Bloques copiados:** fases `HEROE-F3`, `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `REY-G08`, `HEROE-G10`, `HEROE-P03`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `FX-02` (Smear); escenario `biblioteca/escenarios/shadow-slave/sendero-peregrinos.md` «Fondo limpio · C»; objetos `biblioteca/objetos/shadow-slave/espada-corta-heroe.md` «Fragmento para planos».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 1 s en montaje. Genera el clip más corto que dé el modelo y recorta a 1 s.
 
 **Imagen**
@@ -4477,7 +4477,7 @@ Extreme wide shot, low angle: the summit, Sunny small and hunched at the foot of
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · exterior».
 - **Narración / diálogo (storyboard):** N21.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -4496,7 +4496,7 @@ Medium shot framed from the waist up, high angle: Sunny climbing the staircase a
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-P04`; efectos `SS-FX-05` (Guardián invisible); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · exterior».
 - **Narración / diálogo (storyboard):** N21 (final).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s en montaje. Genera el clip más corto que dé el modelo y recorta a 4 s.
 
 **Imagen**
@@ -4535,7 +4535,7 @@ Wide shot, eye level, static: inside the great hall, Sunny small at the entrance
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G11`; escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -4554,7 +4554,7 @@ Medium shot, high angle: Sunny lying down on the altar, a single dry block of bl
   - REF-20 (Sunny · hoja de expresiones): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-20-sunny-expresiones-v1.png`.
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s.
 
 **Imagen**
@@ -4573,7 +4573,7 @@ Close-up, overhead: Sunny lying on his back, eyes half open, frost on his eyelas
   - REF-02 (Rey de la Montaña · hoja de detalle de cabeza): **aprobada** → `biblioteca/personajes/shadow-slave/referencias/ref-02-rey-de-la-montana-cabeza-v1.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `REY-G03`; efectos `SS-FX-02` (Ojos del Rey en la oscuridad); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -4612,7 +4612,7 @@ The monster lumbers forward through the circles of moonlight, leaning on its lon
 - **Referencias que adjuntar** (1 de 1 aprobadas; máximo 4 imágenes por toma):
   - REF-51 (Templo · detalle del altar): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-51-templo-cima-altar-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; golpes/poderes `SUNNY-G11`; efectos `SS-FX-06` (El altar absorbe); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -4634,7 +4634,7 @@ A few dark droplets land on the marble and sink into the stone until the surface
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `SS-FX-03` (Mensaje del Hechizo); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Detalle · altar».
 - **Narración / diálogo (storyboard):** H2.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -4654,7 +4654,7 @@ Medium shot, high angle: glowing runes hanging above the altar and Sunny. Charac
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; efectos `FX-09` (Ojos antes del poder); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **Narración / diálogo (storyboard):** N22.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 6 s.
 
 **Imagen**
@@ -4672,7 +4672,7 @@ Extreme close-up of Sunny's eyes, eye level: the shadows of the hall starting to
   - REF-16 (Sombras del dios · hoja de forma (SOMBRAS-F1 a F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-16-sombras-del-dios-v1.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `SOMBRAS-F2`; golpes/poderes `SOMBRAS-P01`; efectos `SS-FX-01` (Sombras vivas); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 3 s en montaje. Genera el clip más corto que dé el modelo y recorta a 3 s.
 
 **Imagen**
@@ -4694,7 +4694,7 @@ The black shadows around the circles thicken and rise from the floor, their edge
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
   - REF-11 (Templo de la cima · interior): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-11-templo-cima-interior-v1.png`.
 - **Bloques copiados:** fases `SOMBRAS-F3`, `REY-F3 + espada en la muñeca (cap. 14)`; golpes/poderes `SOMBRAS-G01`; efectos `SS-FX-07` (Tentáculos de sombra), `SS-FX-01` (Sombras vivas); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4716,7 +4716,7 @@ Black ink tentacles with violet edges lash up from the floor and coil around the
   - REF-01 (Rey de la Montaña · hoja de vistas, fase 2 (REY-F2)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-01-rey-de-la-montana-f2-v5.png`.
 - **Bloques copiados:** fases `SOMBRAS-F3`, `REY-F4`; golpes/poderes `SOMBRAS-G02`; efectos `FX-01` (Impact frame) **en edición, no va en el prompt**, `SS-FX-07` (Tentáculos de sombra), `FX-10` (Sacudida de cámara); escenario `biblioteca/escenarios/shadow-slave/templo-cima.md` «Fondo limpio · interior».
 - **FX-01:** la imagen y el video van **en color**. El impact frame en blanco y negro lo pone el editor sobre el cuadro de contacto.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 2 s en montaje. Genera el clip más corto que dé el modelo y recorta a 2 s.
 
 **Imagen**
@@ -4778,7 +4778,7 @@ Extreme wide shot, eye level: the endless void, Sunny small in silhouette at the
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `biblioteca/escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N24.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 5 s.
 
 **Imagen**
@@ -4796,7 +4796,7 @@ Medium shot, eye level: Sunny's silhouette among the silver threads, no moving s
   - REF-48 (Vacío de la evaluación): **aprobada** con nota → `biblioteca/escenarios/shadow-slave/referencias/ref-48-vacio-evaluacion-v1.png`.
 - **Bloques copiados:** efectos `SS-FX-03` (Mensaje del Hechizo); escenario `biblioteca/escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** H4.
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 7 s.
 
 **Imagen**
@@ -4815,7 +4815,7 @@ Detail shot, eye level: glowing runes filling the frame in the void. Set: an end
   - REF-14 (Sunny · hoja de vistas, fase 4 herido (SUNNY-F4)): **aprobada** con nota → `biblioteca/personajes/shadow-slave/referencias/ref-14-sunny-f4-v1.png`.
 - **Bloques copiados:** fases `SUNNY-F4`; escenario `biblioteca/escenarios/shadow-slave/vacio-evaluacion.md` «Fondo limpio».
 - **Narración / diálogo (storyboard):** N25 (inicio).
-- **9:16:** el storyboard lo marca vertical. Genera en 16:9 con la acción en el tercio central para poder recortar; para un vertical nativo, usa el mismo prompt cambiando `16:9` por `9:16` al final.
+- **Formato:** horizontal 16:9. El storyboard marca este plano para recorte: deja la acción en el tercio central. Los cortes verticales para TikTok y Shorts se hacen en edición.
 - **Duración:** 4 s.
 
 **Imagen**
@@ -4847,5 +4847,5 @@ Wide shot, eye level, static: the silver threads of the void. Set: an endless bl
 - **Ficha:** plano v1 (storyboard) · prompts v12 (artista-prompts) · imagen **v1** · revisor supervisor-calidad · estado pendiente.
 - **Referencias que adjuntar:** ninguna.
 - **Movimiento en edición:** No se genera en Higgsfield: tarjeta de crédito en negro hecha en edición («Shadow Slave», de Guiltythree).
-- **Formato:** vale igual en 16:9 y en 9:16 (es texto).
+- **Formato:** horizontal 16:9 (es texto). Los cortes verticales para TikTok y Shorts se hacen en edición.
 
