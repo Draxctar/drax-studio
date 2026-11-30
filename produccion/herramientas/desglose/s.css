@@ -1,0 +1,42 @@
+@page{size:A4;margin:15mm 14mm}
+body{font-family:"DejaVu Sans",sans-serif;font-size:9.6pt;color:#1a1a1a;line-height:1.35;background:#fff}
+.cover .k{color:#B4501A;letter-spacing:2px;font-size:9pt;margin:0}
+.big{font-size:30pt;margin:2px 0;border:none}
+.sub{font-size:13pt;color:#444;margin:0 0 4px}.meta{color:#666;border-bottom:3px solid #E8742A;padding-bottom:8px}
+h1{font-size:15pt;color:#B4501A;border-bottom:2px solid #E8742A;padding-bottom:3px;margin:0 0 8px}
+h2{font-size:11.5pt;margin:14px 0 6px;color:#222;page-break-after:avoid}
+h3{font-size:10pt;margin:12px 0 5px;color:#7a4a1a;page-break-after:avoid}
+section.scene{page-break-before:always}
+.note{color:#555;font-size:8.6pt;margin:2px 0 6px}
+.script{font-family:"FreeMono","Courier New",monospace;font-size:10.5pt;border-left:3px solid #ddd;padding-left:12px}
+.sh{font-weight:bold;margin:14px 0 6px}.act{margin:4px 0 8px}
+.tag{color:#888;font-size:8.5pt;margin:10px 0 0;font-family:"DejaVu Sans"}.tag.new,.newc{color:#C0392B;font-weight:bold}
+.tag.regen,.regc{color:#9A5B00;font-weight:bold}
+/* El Hechizo: plata fría #CFDAE8 (biblioteca SS-FX-03), legible sobre blanco: fondo plata claro, texto oscuro */
+.scr{border:1px solid #8FA3BD;border-left:5px solid #CFDAE8;background:#EEF2F7;color:#1E2733;padding:6px 9px;margin:6px 0 8px;font-family:"DejaVu Serif",serif;font-size:9.2pt;page-break-inside:avoid}
+.scr b{font-family:"DejaVu Sans";font-size:8pt;color:#4A5A70;letter-spacing:.5px}
+.tr{text-align:right;margin:6px 0 10px}
+.dl{margin:4px 0 9px 22%;width:58%;padding:3px 8px;border-radius:3px;page-break-inside:avoid}
+.dl p{margin:0}.ch{margin-left:28%!important;font-weight:bold}.par{margin-left:16%!important;color:#555}
+.kd{background:#ffffff;border:1px solid #ddd}.kfc{background:#f1f1f1;border:1px solid #ccc}
+.kp{background:#fff3e6;border:1px solid #f0b37a}.kp .tx{font-style:italic}
+.kh{background:#EEF2F7;border:1px solid #8FA3BD;border-left:5px solid #CFDAE8;color:#1E2733}.kn{background:#eee;border:1px solid #aaa}.kn .tx{font-style:italic}
+.sw{padding:1px 6px;border-radius:3px;font-size:8.5pt}.scrs{background:#EEF2F7;border:1px solid #8FA3BD;border-left:5px solid #CFDAE8}
+table{border-collapse:collapse;width:100%;font-size:8.6pt}th{background:#222;color:#fff;text-align:left;padding:4px}
+td{border:1px solid #ccc;padding:4px;vertical-align:top}
+tr{page-break-inside:avoid}
+.bd{page-break-inside:auto}.bd .lab,.snd .lab{width:22%;font-weight:bold;background:#f6f3ef}
+.hv{background:#2c3e50}.ho{background:#7a4a1a}
+.miss{color:#B03A2E;font-weight:bold}.reg{color:#9A5B00;font-weight:bold}.tot td{font-weight:bold;background:#f6f3ef}
+.vz{font-size:7.6pt}.warn td{background:#fdecea}.ab td{background:#fbf6e9}
+.actt{font-size:7.6pt}table.actt td{padding:3px}table.actt td:first-child{font-weight:bold}
+table.actt th{font-size:7.8pt}
+.snd{font-size:8pt}.cod{white-space:normal;font-weight:bold;width:17%}
+.dec{font-size:8.2pt}.dec td:first-child{width:3%}.dec td:nth-child(2){width:18%}
+.sum{font-size:8.2pt}
+.quiere{font-size:8.6pt;margin:4px 0 6px}
+.enh{font-weight:bold;margin:8px 0 2px;font-size:8.6pt}.enl{margin:0 0 6px 16px;padding:0;font-size:8.2pt}
+.en{font-family:"DejaVu Sans Mono",monospace;font-size:7.6pt;color:#333;background:#f4f4f4;padding:0 2px}
+.ok{color:#1E7B34;font-weight:bold}.dz{color:#B07A00;font-weight:bold}
+.hx{white-space:nowrap}.hx i{display:inline-block;width:8px;height:8px;border:1px solid #888;margin-right:2px;vertical-align:baseline}
+.idx{font-size:8.4pt;margin:6px 0;color:#333}

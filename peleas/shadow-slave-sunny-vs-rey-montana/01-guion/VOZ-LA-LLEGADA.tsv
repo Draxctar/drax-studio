@@ -1,0 +1,90 @@
+n	escena	toma	quien	tipo	texto	capitulo	comprobacion	en_cuadro	tratamiento
+1	1	C01	SUNNY	Diálogo	¡Ah, qué amargo!	1	literal	sí: boca en cuadro	limpia, sin efectos
+2	1	C01	SUNNY	Diálogo	Debería haber comprado un trozo de carne de verdad. ¿Quién iba a decir que el café auténtico es tan asqueroso?	1	literal	sí: boca en cuadro	limpia, sin efectos
+3	1	C01	SUNNY	Diálogo	Bueno, al menos me mantendrá despierto.	1	literal	sí: boca en cuadro	limpia, sin efectos
+4	1	C01	SUNNY	Diálogo	Tsk. Qué estafa.	1	literal	sí: boca en cuadro	limpia, sin efectos
+5	1	C01	SUNNY	Diálogo	Supongo que eso es lo que tres comidas completas al día hacen por uno.	1	literal	sí: boca en cuadro	limpia, sin efectos
+6	1	C02	POLICÍA	Diálogo	¿Estás perdido, muchacho?	1	literal	sí: boca en cuadro	limpia, sin efectos
+7	1	C02	POLICÍA	Diálogo	¡Oye! ¡Te estoy hablando!	1	literal	sí: boca en cuadro	limpia, sin efectos
+8	1	C02	SUNNY	Diálogo	Ah, no.	1	literal	sí: boca en cuadro	limpia, sin efectos
+9	1	C02	SUNNY	Diálogo	Como lo exige la Tercera Directiva Especial, estoy aquí para entregarme como portador del Hechizo de la Pesadilla.	1	literal	sí: boca en cuadro	limpia, sin efectos
+10	1	C02	POLICÍA	Diálogo	¿Estás seguro de que estás infectado? ¿Cuándo empezaste a mostrar síntomas?	1	literal	sí: boca en cuadro	limpia, sin efectos
+11	1	C02	SUNNY	Diálogo	¿Hace una semana?	1	literal	sí: boca en cuadro	limpia, sin efectos
+12	1	C02	POLICÍA	Diálogo	Mierda.	1	literal	sí: boca en cuadro	limpia, sin efectos
+13	1	C02	POLICÍA	Diálogo	¡Atención! ¡Código Negro en el vestíbulo! ¡Repito! ¡CÓDIGO NEGRO!	1	literal	sí: boca en cuadro	limpia, sin efectos
+14	1	C03	SUNNY	Diálogo	(bostezo, sin texto)	1	sin texto: sonido de voz grabado, no es una frase	sí: boca en cuadro	limpia, sin efectos
+15	1	C04	OFICIAL VIEJO	Diálogo	¿Cómo te llamas, chico?	1	literal	sí: boca en cuadro	limpia, sin efectos
+16	1	C04	SUNNY	Diálogo	Sunless.	1	literal	sí: boca en cuadro	limpia, sin efectos
+17	1	C04	OFICIAL VIEJO	Diálogo	¿Sunless? Es un nombre extraño.	1	literal	sí: boca en cuadro	limpia, sin efectos
+18	1	C04	SUNNY	Diálogo	¿Qué tiene de extraño? Al menos tengo un nombre. Allá en las afueras, ni siquiera todos tienen uno.	1	literal	sí: boca en cuadro	limpia, sin efectos
+19	1	C04	SUNNY	Diálogo	Es porque nací durante un eclipse solar. Mi madre tenía alma poética, ¿sabes?	1	literal	sí: boca en cuadro	limpia, sin efectos
+20	1	C04	OFICIAL VIEJO	Diálogo	¿Quieres que contacte a tu familia?	1	literal	sí: boca en cuadro	limpia, sin efectos
+21	1	C04	SUNNY	Diálogo	No hay nadie. No te molestes.	1	literal	sí: boca en cuadro	limpia, sin efectos
+22	1	C04	OFICIAL VIEJO	Diálogo	Bien, Sunless. ¿Cuánto tiempo puedes mantenerte despierto?	1	literal	sí: boca en cuadro	limpia, sin efectos
+23	1	C04	SUNNY	Diálogo	Ah… no mucho.	1	literal	sí: boca en cuadro	limpia, sin efectos
+24	1	C04	OFICIAL VIEJO	Diálogo	Entonces no tenemos tiempo para el procedimiento completo. Intenta resistir todo lo que puedas y escúchame con mucha atención. ¿De acuerdo?	1	literal	sí: boca en cuadro	limpia, sin efectos
+25	1	C04	OFICIAL VIEJO	Diálogo	¿Cuánto sabes sobre el Hechizo de la Pesadilla?	1	literal	sí: boca en cuadro	limpia, sin efectos
+26	1	C04	SUNNY	Diálogo	¿Tanto como cualquiera, supongo? ¿Quién no sabe sobre el Hechizo?	1	literal	sí: boca en cuadro	limpia, sin efectos
+27	1	C04	OFICIAL VIEJO	Diálogo	No las tonterías que ves en los dramas y escuchas en las transmisiones de propaganda. Me refiero a cuánto sabes realmente.	1	literal	sí: boca en cuadro	limpia, sin efectos
+28	1	C04	SUNNY	Diálogo	¿No es que entro en el Reino de los Sueños, mato unos cuantos monstruos para completar la Primera Pesadilla, recibo poderes mágicos y me convierto en un Despertado?	1	literal	sí: boca en cuadro	limpia, sin efectos
+29	1	C04	OFICIAL VIEJO	Diálogo	Las Pesadillas son pruebas creadas por el Hechizo. Una vez dentro, te encontrarás con monstruos, seguro, pero también te encontrarás con personas. Recuerda: no son reales. Son solo ilusiones conjuradas para ponerte a prueba.	1	literal	sí: boca en cuadro	limpia, sin efectos
+30	1	C04	SUNNY	Diálogo	¿Cómo lo sabes?	1	literal	sí: boca en cuadro	limpia, sin efectos
+31	1	C04	SUNNY	Diálogo	Quiero decir, nadie entiende qué es el Hechizo ni cómo funciona, ¿verdad? Entonces, ¿cómo sabes que no son reales?	1	literal	sí: boca en cuadro	limpia, sin efectos
+32	1	C04	OFICIAL VIEJO	Diálogo	Puede que tengas que matarlos, chico. Así que hazte un favor y considéralos ilusiones.	1	literal	sí: boca en cuadro	limpia, sin efectos
+33	1	C04	SUNNY	Diálogo	Ah.	1	literal	sí: boca en cuadro	limpia, sin efectos
+34	1	C04	OFICIAL VIEJO	Diálogo	Muchas cosas sobre la Primera Pesadilla dependen de la suerte. Después de todo, el Hechizo crea pruebas, no ejecuciones. Estás un poco en desventaja debido a… bueno… tus circunstancias. Pero los chicos de las afueras son resistentes. No te rindas todavía.	1	abreviado. Original: «Muchas cosas sobre la Primera Pesadilla dependen de la suerte. Generalmente, no debería ser abrumadoramente difícil. La situación en la que te encuentras, las herramientas que tienes a tu disposición y las criaturas que debes derrotar deberían estar dentro del rango de tus habilidades, al menos. Después de todo, el Hechizo crea pruebas, no ejecuciones. Estás un poco en desventaja debido a… bueno… tus circunstancias. Pero los chicos de las afueras son resistentes. No te rindas todavía.»	sí: boca en cuadro	limpia, sin efectos
+35	1	C04	SUNNY	Diálogo	Ajá.	1	literal	sí: boca en cuadro	limpia, sin efectos
+36	1	C05	OFICIAL VIEJO	Diálogo	Recuerda: lo primero que debes hacer una vez dentro de la Pesadilla es revisar tus Atributos y tu Aspecto. Si obtienes un Aspecto orientado al combate, algo como Espadachín o Arquero, las cosas serán más fáciles.	1	literal	sí: boca en cuadro	SND-07 · se duerme, paso 1 (limpia)
+37	1	C05	OFICIAL VIEJO	Diálogo	Si tienes mala suerte y tu Aspecto no tiene nada que ver con el combate, no desesperes. Realmente no hay Aspectos inútiles. Bueno, casi.	1	abreviado. Original: «Si tienes mala suerte y tu Aspecto no tiene nada que ver con el combate, no desesperes. La hechicería y los Aspectos de utilidad son útiles a su manera, solo tendrás que ser inteligente al respecto. Realmente no hay Aspectos inútiles. Bueno, casi. Así que haz todo lo que esté a tu alcance para sobrevivir.»	sí: boca en cuadro	SND-07 · se duerme, paso 2 (6 kHz, -3 dB)
+38	1	C05	OFICIAL VIEJO	Diálogo	Si sobrevives, estarás a medio camino de convertirte en un Despertado. Pero si mueres, abrirás una puerta para que una Criatura de la Pesadilla aparezca en el mundo real. Lo que significa que mis colegas y yo tendremos que lidiar con ella. Así que… por favor, no mueras, Sunless.	1	literal	sí: boca en cuadro	SND-07 · se duerme, paso 3 (3 kHz, -6 dB)
+39	1	C05	OFICIAL VIEJO	Diálogo	O, al menos, intenta no morir de inmediato. El Despertado más cercano no podrá llegar aquí hasta dentro de unas horas, así que realmente apreciaríamos que no nos hicieras pelear contra esa cosa nosotros mismos…	1	literal	sí: boca en cuadro	SND-07 · se duerme, paso 4 (1,5 kHz, -10 dB)
+40	1	C06	SUNNY	Diálogo	¿Qué?	1	literal · quién y tipo: la novela lo pone con raya (hablado) y justo después lo llama «ese último pensamiento»; se deja como diálogo, pendiente de que investigador-obra lo confirme	sí: boca en cuadro	limpia, sin efectos
+41	1	C07	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	1	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, prop.; decisión de Luis): sin sala, ancha, cola de brillo
+42	2	C14	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	2	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, prop.; decisión de Luis): sin sala, ancha, cola de brillo
+43	3	C15	SUNNY	Pensamiento (V.O.)	¿Qué… qué demonios es esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+44	3	C17	SUNNY	Pensamiento (V.O.)	¡¿En qué tipo de situación estoy?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+45	3	C20	SUNNY	Pensamiento (V.O.)	A ver… ¿cómo hago esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+46	3	C20b	SUNNY	Pensamiento (V.O.)	¡¿Qué?! ¡¿Qué demonios?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+47	3	C20b	SUNNY	Pensamiento (V.O.)	¡Una mierda que no hay Aspectos inútiles!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+48	4	C21	ESCURRIDIZO	Diálogo	¡Hijo de puta! ¡Mira por dónde andas!	2	literal	sí: boca en cuadro	limpia, sin efectos
+49	4	C21b	ESCURRIDIZO	Diálogo	¡Pequeña mierda! ¡Te voy a matar!	2	literal	sí: boca en cuadro	limpia, sin efectos
+50	4	C22	CORPULENTO	Diálogo	¿Para qué molestarse? El debilucho estará muerto al amanecer de todas formas. La montaña lo matará.	2	literal	sí: boca en cuadro	limpia, sin efectos
+51	4	C22	CORPULENTO	Diálogo	También nos matará a ti y a mí. Solo un poco más tarde. Realmente no sé qué piensan los Imperiales, obligándonos a pasar este frío.	2	literal	sí: boca en cuadro	limpia, sin efectos
+52	4	C22	ESCURRIDIZO	Diálogo	¡Habla por ti mismo, idiota! ¡Yo pienso sobrevivir!	2	literal	sí: boca en cuadro	limpia, sin efectos
+53	4	C22	SUNNY	Pensamiento (V.O.)	Qué par encantador.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+54	4	C22	ERUDITO	Fuera de cuadro (F.C.)	Este paso de montaña suele ser mucho más cálido en esta época del año. Tuvimos muy mala suerte. Además, te aconsejaría que no lastimes a este chico.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+55	4	C22	ESCURRIDIZO	Diálogo	¿Por qué?	2	literal · quién: la novela no lo dice; ◇ Escurridizo, a quien iba el consejo	sí: boca en cuadro	limpia, sin efectos
+56	4	C22	ERUDITO	Fuera de cuadro (F.C.)	¿No has visto las marcas en su piel? No es como nosotros, que caímos en la esclavitud por deudas, crímenes o desgracia. Él nació esclavo. Un esclavo del templo, para ser precisos. Hace no mucho, los Imperiales destruyeron el último templo del Dios de las Sombras. Sospecho que así es como el chico terminó aquí.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+57	4	C22b	CORPULENTO	Diálogo	¿Y qué? ¿Por qué deberíamos temer a un dios semiolvidado y débil? Ni siquiera pudo salvar sus propios templos.	2	literal	sí: boca en cuadro	limpia, sin efectos
+58	4	C22b	ERUDITO	Fuera de cuadro (F.C.)	El Imperio está protegido por el poderoso Dios de la Guerra. Por supuesto que no temen quemar unos cuantos templos. Pero nosotros aquí no estamos protegidos por nada ni por nadie. ¿De verdad quieres arriesgarte a enfurecer a un dios?	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+59	4	C22b	CORPULENTO	Diálogo	(gruñido, sin texto)	2	sin texto: sonido de voz grabado, no es una frase	sí: boca en cuadro	limpia, sin efectos
+60	4	C23	SOLDADO JOVEN	Diálogo	¿Qué está pasando aquí?	2	literal	sí: boca en cuadro	limpia, sin efectos
+61	4	C23	ERUDITO	Fuera de cuadro (F.C.)	No es nada, señor. Solo estamos todos cansados y con frío. Especialmente nuestro joven amigo de allí. Este viaje es realmente demasiado duro para alguien tan joven.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+62	4	C23	SUNNY	Pensamiento (V.O.)	¿Qué miras? ¡No eres mucho mayor que yo!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+63	4	C23	SOLDADO JOVEN	Diálogo	Resiste un poco más, niño. Pararemos para pasar la noche pronto. Por ahora, toma, bebe un poco de agua.	2	literal	sí: boca en cuadro	limpia, sin efectos
+64	4	C23	SUNNY	Pensamiento (V.O.)	¿Niño? ¿¡Niño!?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+65	5	C26	VETERANO	Diálogo	¿Qué crees que estás haciendo?	2	literal	sí: boca en cuadro	limpia, sin efectos
+66	5	C26	SOLDADO JOVEN	Diálogo	Solo le estaba dando un poco de agua a este niño.	2	literal	sí: boca en cuadro	limpia, sin efectos
+67	5	C26	VETERANO	Diálogo	¡Recibirá agua con el resto cuando acampemos!	2	literal	sí: boca en cuadro	limpia, sin efectos
+68	5	C26	SOLDADO JOVEN	Diálogo	Pero…	2	literal	sí: boca en cuadro	limpia, sin efectos
+69	5	C26	VETERANO	Diálogo	¡Cierra la boca! Estos esclavos no son tus amigos. ¿Entendido? Ni siquiera son personas. Trátalos como personas y empezarán a imaginarse cosas.	2	literal	sí: boca en cuadro	limpia, sin efectos
+70	5	C26	VETERANO	Diálogo	No vuelvas a hacer que te atrape haciéndote amigo de esclavos, novato. O la próxima vez será tu espalda la que pruebe mi látigo.	2	literal	sí: boca en cuadro	limpia, sin efectos
+71	5	C27	SUNNY	Pensamiento (V.O.)	No sé cómo, pero veré cómo mueres primero.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+72	5	C26b	SUNNY	Pensamiento (V.O.)	Y a ti, segundo.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+73	6	N1	SUNNY	Pensamiento (V.O.)	Verdaderamente, ser elegido por el Hechizo tiene sus beneficios.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+74	6	C28	SUNNY	Pensamiento (V.O.)	Pobres tipos. Descansen en paz, almas lastimeras.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+75	6	N2	SUNNY	Pensamiento (V.O.)	Hmmm… Interesante.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+76	6	N2	SUNNY	Pensamiento (V.O.)	¡Supongo que así es como logré recibir uno de los Aspectos inútiles súper raros — y una variante extraña, además!	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+77	6	N3	SUNNY	Pensamiento (V.O.)	Finalmente algo bueno. Me pregunto si…	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+78	6	N3	SOLDADO JEFE	Fuera de cuadro (F.C.)	¡Alto la caravana! ¡Preparen el campamento!	3	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+79	7	N4	SUNNY	Pensamiento (V.O.)	Qué bicho raro.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+80	7	N8	CORPULENTO	Diálogo	¡Malditos Imperiales!	3	literal	sí: boca en cuadro	limpia, sin efectos
+81	7	N5	ESCURRIDIZO	Diálogo	¡Por todos los dioses, incluso en las mazmorras me daban mejor comida!	3	literal	sí: boca en cuadro	limpia, sin efectos
+82	7	N5	ESCURRIDIZO	Diálogo	¡Y la mayoría de nosotros, hombres inocentes en la mazmorra, estábamos allí esperando visitar la horca también!	3	literal	sí: boca en cuadro	limpia, sin efectos
+83	7	C30	ERUDITO	Fuera de cuadro (F.C.)	Te aconsejaría que no comieras esas, amigo.	3	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
+84	7	N6	ESCURRIDIZO	Diálogo	¡Otra vez tú y tus consejos! ¡¿Qué?! ¡¿Por qué?!	3	literal	sí: boca en cuadro	limpia, sin efectos
+85	7	N6	ERUDITO	Diálogo	Estas bayas se llaman Veneno de Sangre. Crecen en lugares donde se derramó sangre humana. Por eso siempre hay muchas a lo largo de las rutas de comercio de esclavos.	3	literal	sí: boca en cuadro	limpia, sin efectos
+86	7	N6	ESCURRIDIZO	Diálogo	¿Y qué?	3	literal	sí: boca en cuadro	limpia, sin efectos
+87	7	N6	ERUDITO	Diálogo	El Veneno de Sangre es venenoso. Unas pocas bayas podrían ser suficientes para matar a un hombre adulto.	3	literal	sí: boca en cuadro	limpia, sin efectos
+88	7	N6	ESCURRIDIZO	Diálogo	¡Maldición!	3	literal	sí: boca en cuadro	limpia, sin efectos
+89	7	C32	NARRADOR	Narrador (V.O.)	Era el lugar de su sueño. Los huesos esperaban bajo la nieve.	3	NO ESTÁ EN LA NOVELA: frase de adaptación · adaptación pendiente de Luis (ver Decisiones). Idea de la novela: lo reconoce como el lugar donde los huesos estaban enterrados bajo la nieve, y lo que los mató iba a suceder pronto	nadie: solo imagen	seca, sin tratamiento
