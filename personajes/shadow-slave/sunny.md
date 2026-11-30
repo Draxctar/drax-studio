@@ -471,7 +471,7 @@ Sunny: slight, lean young man, short and narrow-shouldered, thin neck and bony w
 
 **Vestuario fase 0 · mundo real** · `SUNNY-F0` v2 (artista-prompts, 30 nov 2026: pieza por pieza según §5 y REF-42 v3; la taza sale del vestuario y pasa a «Objetos · fase 0», porque REF-42 tiene las manos vacías)
 ```
-fully clothed in a faded cheap grey-brown pullover hoodie with wash stains and slight pilling, the hood down on his back, two light grey drawstrings with metal tips of uneven length, a front kangaroo pocket, dropped shoulders, wide stretched ribbed cuffs covering half his hands and a frayed ribbed hem, the neckline showing his collarbones, loose straight worn black cloth trousers faded at the knees with patch back pockets, falling over his shoes, low-top grey canvas sneakers with dirty white rubber toe caps and light laces, the sole coming loose at the toe, no logos
+fully clothed in a faded cheap grey-brown pullover hoodie with wash stains and slight pilling, the hood down on his back, two light grey drawstrings with metal tips of uneven length, a front kangaroo pocket, dropped shoulders, loose stretched ribbed cuffs gathered at the wrists and a frayed ribbed hem, the neckline showing his collarbones, loose straight worn black cloth trousers faded at the knees with patch back pockets, falling over his shoes, low-top grey canvas sneakers with dirty white rubber toe caps and light laces, the sole coming loose at the toe, no logos
 ```
 v anterior (superada): ~~`fully clothed in a faded cheap grey hoodie with stretched cuffs, worn black cloth trousers, cheap grey canvas sneakers with a sole coming loose, holding a paper cup of coffee`~~ (la taza iba dentro del vestuario y se pegaba también en el vestíbulo y el sótano).
 
@@ -488,6 +488,10 @@ black rigid hinged handcuffs on his wrists, hands in front of him
 ```
 strapped into a bulky reclined chair with black padded straps and metal buckles across his wrists, ankles and chest, no handcuffs, unable to move
 ```
+- **Variantes seguras** (tras la revisión; si Higgsfield rechaza las ataduras):
+  - Esposas: `his wrists held together in front of him by a black rigid cuff, calm and sleepy`
+  - Correas: `lying back in a padded reclined medical bed with black safety belts fastened over his wrists, ankles and chest, relaxed and drowsy, like a hospital patient`
+  - Gesto en la silla: `lying perfectly still on a reclined medical bed, only his eyes moving`
 
 **Estado · fase 0** · `SUNNY-F0` v2 (se añade en todos los planos de F0; la nariz roja solo en el parque)
 ```
@@ -502,12 +506,13 @@ Solo en el parque: `, the tip of his nose slightly reddened by the morning cold`
 - `scratching the back of his neck, avoiding eye contact`
 - `lying perfectly still, strapped in, only his eyes moving`
 
-**Vestuario fase 1 · encadenado**
+**Vestuario fase 1 · encadenado** · `SUNNY-F1b` v2 (artista-prompts, 30 nov 2026, tras la revisión: pantalón hasta el tobillo como en REF-03; repite el bloque F1a palabra por palabra y solo cambia la espalda)
 ```
-fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
+fully clothed in a ragged ash-grey tunic of coarse undyed open-weave wool reaching mid-thigh, with a frayed jagged hem, loose threads and fuzz along the edges, short sleeves torn above the elbows at different lengths, a V-neck with a short tear at the center, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark stains along the tear, no belt, loose ragged dark grey trousers to the ankles with rips at the knees and the hem falling in tatters over the foot wrappings, feet wrapped in torn dirty brown cloth rags tied crosswise with cord, heavy iron shackles on both wrists joined by a short thin iron chain, a long iron chain running from the shackles
 ```
+v anterior (superada): ~~`fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles`~~ (con «mid-calf», el pantalón se acortaba después del latigazo).
 
-**Vestuario fase 1a · encadenado, antes del latigazo** · `SUNNY-F1a` v1 (artista-prompts, 30 nov 2026). Es el bloque de fase 1 con tres cambios: espalda entera, pantalón hasta el tobillo como en REF-03 y lana basta (§5). El bloque de fase 1 de arriba es `SUNNY-F1b` y no se toca.
+**Vestuario fase 1a · encadenado, antes del latigazo** · `SUNNY-F1a` v1 (artista-prompts, 30 nov 2026). Es el mismo bloque que F1b v2, salvo la espalda, que va entera (§5).
 ```
 fully clothed in a ragged ash-grey tunic of coarse undyed open-weave wool reaching mid-thigh, with a frayed jagged hem, loose threads and fuzz along the edges, short sleeves torn above the elbows at different lengths, a V-neck with a short tear at the center, the back of the tunic whole and intact with no tear and no stains, no belt, loose ragged dark grey trousers to the ankles with rips at the knees and the hem falling in tatters over the foot wrappings, feet wrapped in torn dirty brown cloth rags tied crosswise with cord, heavy iron shackles on both wrists joined by a short thin iron chain, a long iron chain running from the shackles
 ```
@@ -517,10 +522,11 @@ fully clothed in a ragged ash-grey tunic of coarse undyed open-weave wool reachi
 shivering, cracked lips, reddened nose and ears from the cold, hunched shoulders, fine frost in his black hair, visible breath, chafed red skin at the edge of the iron shackles
 ```
 
-**Vestuario fase 2 · sin grilletes**
+**Vestuario fase 2 · sin grilletes** · `SUNNY-F2` v2 (artista-prompts, 30 nov 2026, tras la revisión: pantalón hasta el tobillo como en REF-04; es F1b v2 sin grilletes, con las muñecas vendadas y hollín)
 ```
-fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, both wrists wrapped in dirty cloth strips, soot on his hands and knees
+fully clothed in a ragged ash-grey tunic of coarse undyed open-weave wool reaching mid-thigh, with a frayed jagged hem, loose threads and fuzz along the edges, short sleeves torn above the elbows at different lengths, a V-neck with a short tear at the center, the back of the tunic torn diagonally from the right shoulder to the left side of the waist with dark stains along the tear, no belt, loose ragged dark grey trousers to the ankles with rips at the knees and the hem falling in tatters over the foot wrappings, feet wrapped in torn dirty brown cloth rags tied crosswise with cord, both wrists wrapped in dirty cloth strips, soot on his hands and knees
 ```
+v anterior (superada): ~~`fully clothed in a ragged ash-grey tunic reaching mid-thigh with a frayed hem and sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains along the tear, loose ragged dark grey trousers to mid-calf, feet wrapped in torn dirty brown cloth rags tied with cord, both wrists wrapped in dirty cloth strips, soot on his hands and knees`~~
 
 **Vestuario fase 3 · capa y botas**
 ```
@@ -546,15 +552,18 @@ three faint pale thin symbol-like marks in a short row on the back of his neck, 
 
 **Descripción completa · fase 0** · `SUNNY-F0` v2 (artista-prompts, 30 nov 2026: añade capucha bajada, cordones, puños, rodillas gastadas y puntera de goma de REF-42 v3)
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey-brown hoodie with the hood down, light grey drawstrings and stretched ribbed cuffs covering half his hands, loose worn black cloth trousers faded at the knees, low-top grey canvas sneakers with dirty white rubber toe caps and a sole coming loose
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey-brown hoodie with the hood down, light grey drawstrings and loose ribbed cuffs gathered at the wrists, loose worn black cloth trousers faded at the knees, low-top grey canvas sneakers with dirty white rubber toe caps and a sole coming loose
 ```
+Corrección tras la revisión (30 nov 2026): puños en la muñeca, como en REF-42 v3. Texto anterior de la v2 (superado): «stretched ribbed cuffs covering half his hands»; lo mismo en el bloque de vestuario F0 («wide stretched ribbed cuffs covering half his hands»).
+
 v anterior (superada): ~~`Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a faded cheap grey hoodie, worn black cloth trousers and cheap grey canvas sneakers`~~
 - **Adjuntar en los planos de F0 (máx. 4):** REF-42 v3 + el fondo de la zona (REF-43 parque, REF-75 vestíbulo o REF-44 sala) + la pose. En el sótano, si salen policías: REF-74 en lugar de la pose.
 
-**Descripción completa · fase 1** (la que se pega en los planos)
+**Descripción completa · fase 1** (la que se pega en los planos) · `SUNNY-F1b` v2 (tras la revisión: igual que la de F1a, salvo la espalda)
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles
 ```
+v anterior (superada): ~~`Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, heavy iron shackles on both wrists joined by a short iron chain, a long iron chain running from the shackles`~~
 
 **Descripción completa · fase 1a** (la que se pega en los planos de la marcha **antes** del latigazo) · `SUNNY-F1a` v1
 ```
@@ -563,10 +572,11 @@ Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circ
 - **Adjuntar en los planos (máx. 4):** REF-72 (cuando esté aprobada) + REF-17 (grilletes) + REF-77 (fondo de tarde) + la pose. Mientras REF-72 no esté aprobada, REF-03 solo vale si no se ve la espalda (§18).
 - Desde el latigazo (pág. 13) se pasa a la «Descripción completa · fase 1» de arriba (`SUNNY-F1b`).
 
-**Descripción completa · fase 2**
+**Descripción completa · fase 2** · `SUNNY-F2` v2 (tras la revisión: pantalón hasta el tobillo y lana basta, como F1b v2)
 ```
-Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees
+Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey coarse wool tunic with sleeves torn above the elbows, the back of the tunic torn diagonally with dark stains, loose ragged dark grey trousers to the ankles, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees
 ```
+v anterior (superada): ~~`Sunny: slight, lean young man, short and narrow-shouldered, pale skin, dark circles under his eyes, gaunt narrow face, very dark grey wary eyes, messy black hair to his eyebrows, fully clothed in a ragged ash-grey tunic with sleeves torn above the elbows, the back torn diagonally with dark stains, loose ragged dark grey trousers, feet wrapped in dirty brown cloth rags, wrists wrapped in dirty cloth strips, soot on his hands and knees`~~
 
 **Descripción completa · fase 3**
 ```

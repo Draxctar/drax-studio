@@ -36,8 +36,8 @@ Orden exacto del texto:
 | C2 · camino, cuesta arriba, **fija** | Pared a la derecha, abismo a la izquierda, luna arriba a la izquierda. Aquí pasan SS-FX-10, SS-FX-11, SS-FX-12 y SS-FX-13 sin mover la cámara, para que se lea como tiempo y no como cambio de lugar | REF-45 v5 |
 | C3 · a ras de las losas | Los huesos al descubierto, de cerca pero sin detalle de cráneos de frente | REF-76 (por generar) |
 
-- **Orientación [◇ recomendado]:** en C2, el oeste es el lado del abismo (izquierda) y el este, el de la pared (derecha). Así el sol del tiempo al revés sale por la izquierda sobre el abismo y se pone tras la pared, y todo cruza el cuadro de izquierda a derecha.
-- **La caravana fantasma** baja de derecha a izquierda (cuesta abajo y de espaldas), al revés de la dirección de pantalla de la marcha, que sube de izquierda a derecha en los planos laterales [◇, regla de [camino-empedrado](camino-empedrado.md)].
+- **Orientación [◇ recomendado; corregida el 30 nov tras la revisión]:** en C2, el **oeste es el lado de la pared y de la montaña (derecha)** y el **este, el del abismo (izquierda)**. Así casa con la marcha, donde el sol se pone «detrás de la montaña» [✓ Vol 01 pág. 16], y con el mismo encuadre de [camino-empedrado](camino-empedrado.md) (C1, cuesta arriba). En el tiempo al revés, el sol sale por la derecha, por encima de la cresta, cruza el cielo y se pone por la izquierda, sobre el abismo [✓ sale por el oeste y se pone por el este, Vol 01 pág. 11]. La luna se hunde por la izquierda, sobre el abismo, donde está en REF-45 v5. Todo cruza el cuadro **de derecha a izquierda**.
+- **La caravana fantasma, en C2 (cuesta arriba, cámara fija):** aparece en el fondo del camino, arriba, y **baja hacia cámara**, de primer término hacia el espectador, caminando hacia atrás: se le ven las espaldas y nunca la cara [✓ hacia atrás, montaña abajo, Vol 01 pág. 11; encuadre ◇ recomendado]. La pared queda a la derecha y el abismo a la izquierda. Solo en un plano lateral (desde el lado del abismo) bajaría de derecha a izquierda, al revés que la marcha, que sube de izquierda a derecha [◇, regla de [camino-empedrado](camino-empedrado.md)]. En el sueño no se usa plano lateral.
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
@@ -47,7 +47,7 @@ Orden exacto del texto:
 | Camino | Losas grises gastadas que asoman entre la nieve, sin pretil, mojones lisos medio caídos | Piedras gastadas [✓ Vol 01 pág. 11]; forma [◇, REF-45 v5] |
 | Nieve | Cubre casi todo el camino al principio; se retira en SS-FX-11 | [✓ Vol 01 pág. 11] |
 | Huesos | Costillas, cráneos y huesos largos grises, viejos, limpios, medio hundidos entre las losas; nunca amontonados en pilas | Huesos esparcidos [✓ Vol 01 pág. 11]; aspecto [◇, [campamento-hoguera](campamento-hoguera.md) «Huesos bajo la nieve»; ◇ recomendado: limpios y sin carne] |
-| Caravana fantasma | Fila de siluetas planas y oscuras unidas por la línea de la cadena, sin caras, que bajan de espaldas | Caravana hacia atrás [✓ Vol 01 pág. 11]; siluetas [◇ recomendado] |
+| Caravana fantasma | Fila de siluetas planas y oscuras unidas por la línea de la cadena, sin caras, que bajan de espaldas hacia cámara en C2 | Caravana hacia atrás [✓ Vol 01 pág. 11]; siluetas [◇ recomendado] |
 | Sunny | **No está en cuadro.** Es quien sueña: el sueño se ve desde fuera, sin su cuerpo | [◇ recomendado]: el texto no lo pone dentro hasta «Paso. Paso.» |
 
 ## 5. Luz y clima por momento
@@ -55,7 +55,7 @@ Orden exacto del texto:
 |---|---|---|
 | 1 · Negro | Negro total; solo la voz [✓ Vol 01 págs. 9–10] | — |
 | 2–3 · Montaña y camino | **Luna radiante**, luz «fantasmal y pálida» [✓ Vol 01 pág. 11]: plata fría desde el lado del abismo, pared en semisombra, sombras duras y azuladas sobre la nieve | Viento fuerte que grita contra la montaña [✓ Vol 01 pág. 11]; nieve que vuela de lado |
-| 4 · Tiempo al revés | Ciclos de día y noche cada vez más rápidos: la luna se hunde, sol pálido blanquecino (sin calor) cruza de izquierda a derecha, vuelve la noche; al final, parpadeo gris [◇ recomendado] | Los copos suben del suelo a las nubes [✓ Vol 01 pág. 11]; las nubes corren hacia atrás |
+| 4 · Tiempo al revés | Ciclos de día y noche cada vez más rápidos: la luna se hunde, sol pálido blanquecino (sin calor) sale por la derecha, sobre la cresta, y cruza hasta la izquierda, sobre el abismo, vuelve la noche; al final, parpadeo gris [◇ recomendado] | Los copos suben del suelo a las nubes [✓ Vol 01 pág. 11]; las nubes corren hacia atrás |
 | 5 · Los siglos | Parpadeo rápido que se queda en un gris de día, frío y sin sol directo, para que los huesos se lean [◇ recomendado] | La nieve se retira [✓ Vol 01 pág. 11] |
 | 6 · Caravana hacia atrás | El mismo gris; las siluetas, sin color | Sin nieve en el aire [◇ recomendado] |
 | 7 · El tiempo se detiene | Al parar, la luz pasa a la de la marcha: **tarde avanzada, cielo encapotado gris acero, sol bajo tapado por la cresta, luz difusa sin sombras duras** [◇ recomendado; marcha de día ✓ Vol 01 págs. 13 y 16] | Viento cortante [✓ Vol 01 pág. 11] |
@@ -100,22 +100,30 @@ Estilo común (va al final de cada prompt): `dark cinematic anime, action manhwa
 
 ### Fondos
 
-**Establishing · C1 · la montaña bajo la luna** · reutiliza REF-46 v1 (el bloque de [montaña negra](montana-negra.md), «Establishing · sueño de entrada», con el texto de la pág. 11)
+**Establishing · C1 · la montaña bajo la luna** · v2 · reutiliza REF-46 v1. Copia sin cambios de [montaña negra](montana-negra.md), «Establishing · sueño de entrada y caps. 13–14 (luna llena)»: el texto canónico vive allí; si cambia, se cambia allí y se vuelve a copiar.
 ```
-a lone jagged black mountain, steep and solitary, towering far above the lower peaks of a snowy mountain range and cutting the night sky with its sharp edges, a sharp crooked main peak curving to the right like a horn with three smaller teeth along the right ridge, black basalt streaked with ice and snow, a radiant full moon high in the sky bathing the slopes in pale ghostly silver light, snow blowing from the crests in a fierce wind, no people
+a lone jagged black mountain towering far above a snowy mountain range at night, a sharp crooked main peak with three smaller teeth along the right ridge, black basalt streaked with ice and snow, bright moonlight outlining the ridge, snow blowing from the crests in a fierce wind
 ```
+v anterior (superada): ~~`a lone jagged black mountain, steep and solitary, towering far above the lower peaks of a snowy mountain range and cutting the night sky with its sharp edges, a sharp crooked main peak curving to the right like a horn with three smaller teeth along the right ridge, black basalt streaked with ice and snow, a radiant full moon high in the sky bathing the slopes in pale ghostly silver light, snow blowing from the crests in a fierce wind, no people`~~ (era un segundo texto distinto del de montaña negra).
 - **Adjuntar:** REF-46 v1 (como primer fotograma o como referencia). Nada más.
 
 **Fondo limpio · C2 · el camino bajo la luna** · reutiliza REF-45 v5 (texto de [camino-empedrado](camino-empedrado.md), «Fondo limpio · A · sueño de entrada», tal cual)
 ```
 an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
 ```
-- **Adjuntar:** REF-45 v5. Es el primer fotograma de los momentos 3 y 4.
+- **Adjuntar:** REF-45 v5. Es el primer fotograma de los momentos 3 y 4. **Solo momentos 2–4** (con luna).
 
-**Fondo limpio · C3 · huesos en el camino** · REF-76 · `ref-76-sueno-entrada-huesos-v1.png` · v1
+**Fondo limpio · C2 · día gris (momentos 5–7, sin noche ni luna)** · v1 (nuevo tras la revisión; mismo encuadre que REF-45 v5, sin luna)
 ```
-low angle at ground level on an ancient road of large irregular worn grey flagstones bared of snow on a black mountainside, ancient clean weathered grey bones scattered across the stones, ribs and long bones and a few skulls turned away from the camera, half sunk between the flagstones, never piled up, a sheer black rock wall on the right and the open edge of a black abyss on the left with no railing, flat cold grey daylight with no direct sun, still air, no snow falling, no people
+an empty ancient road paved with large irregular worn grey flagstones, climbing a black mountainside, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, flat cold grey daylight with no direct sun, still air, no moon, no stars, no people
 ```
+- **Adjuntar:** el último fotograma del momento anterior + REF-47 v3 (luz de día gris). No adjuntar REF-45 v5 entera: trae la luna; si hace falta para el encuadre, recortada sin el cielo.
+
+**Fondo limpio · C3 · huesos en el camino** · REF-76 · `ref-76-sueno-entrada-huesos-v1.png` · v2 (tras la revisión: sin cráneos, §3 y §8)
+```
+low angle at ground level on an ancient road of large irregular worn grey flagstones bared of snow on a black mountainside, ancient clean weathered grey bones scattered across the stones, ribs and long bones, half sunk between the flagstones, never piled up, a sheer black rock wall on the right and the open edge of a black abyss on the left with no railing, flat cold grey daylight with no direct sun, still air, no snow falling, no people
+```
+v anterior (superada): ~~`… ancient clean weathered grey bones scattered across the stones, ribs and long bones and a few skulls turned away from the camera, half sunk between the flagstones …`~~ (el resto, igual).
 - **Adjuntar (máx. 4):** REF-45 v5 (losas y geografía) + REF-47 v3 (luz de día gris).
 - **Riesgo de filtro:** medio (huesos humanos). **Variante segura:**
 ```
@@ -139,31 +147,33 @@ Todos los momentos 3 a 7 van en **C2, cámara fija** (`locked-off camera, no cam
 ```
 - **Primer fotograma:** REF-45 v5.
 
-**Momento 4 · el tiempo al revés** · C2 · SS-FX-10 · v1 · unos 6 s [◇ recomendado]
+**Momento 4 · el tiempo al revés** · C2 · SS-FX-10 · v2 · unos 6 s [◇ recomendado] (tras la revisión: el sol sale a la derecha, sobre la cresta, y se pone a la izquierda, sobre el abismo, §3)
 ```
-[fondo limpio C2], locked-off camera, no camera movement, time running backwards in a locked-off shot, the moon sinking below the horizon, a pale sun rising on the left and crossing the sky to set on the right, snowflakes rising from the ground back up into the clouds, clouds racing backwards, each day and night cycle faster than the last until the light flickers, cold silver and blue-grey tones, 6 seconds
+[fondo limpio C2], locked-off camera, no camera movement, time running backwards in a locked-off shot, the moon sinking below the horizon on the left over the abyss, a pale sun rising on the right above the ridge and crossing the sky from right to left to set on the left over the abyss, snowflakes rising from the ground back up into the clouds, clouds racing backwards, each day and night cycle faster than the last until the light flickers, cold silver and blue-grey tones, 6 seconds
 ```
+v anterior (superada): ~~`… the moon sinking below the horizon, a pale sun rising on the left and crossing the sky to set on the right, …`~~ (el resto, igual).
 - **Primer fotograma:** el último del momento 3 (o REF-45 v5).
 
-**Momento 5 · los siglos** · C2 · SS-FX-11 · v1 · unos 4 s [◇ recomendado]
+**Momento 5 · los siglos** · C2 · SS-FX-11 · v2 · unos 4 s [◇ recomendado] (tras la revisión: base «C2 · día gris»; antes pegaba `[fondo limpio C2]`, con noche y luna)
 ```
-[fondo limpio C2], locked-off camera, no camera movement, centuries passing in an instant in a locked-off shot, the snow draining off the ancient road like a receding tide toward the abyss, worn flagstones emerging with ancient clean weathered grey bones scattered on them, flat cold grey daylight, 4 seconds
+[fondo limpio C2 · día gris], snow covering the flagstones at first, locked-off camera, no camera movement, centuries passing in an instant in a locked-off shot, the snow draining off the ancient road like a receding tide toward the abyss, worn flagstones emerging with ancient clean weathered grey bones scattered on them, flat cold grey daylight, 4 seconds
 ```
 - **Primer fotograma:** el último del momento 4. **Adjuntar además:** REF-76 (cómo son los huesos).
 - **Inserto opcional en C3** (unos 1,5 s, a ras de las losas): `[fondo limpio C3], locked-off camera, a faint drift of snow dust across the bones, 1.5 seconds`, con REF-76 de primer fotograma.
 
-**Momento 6 · huesos que se vuelven caravana** · C2 · SS-FX-12 · v1 · unos 5 s [◇ recomendado]
+**Momento 6 · huesos que se vuelven caravana** · C2 · SS-FX-12 · v2 · unos 5 s [◇ recomendado] (tras la revisión: base «C2 · día gris» y la fila baja hacia cámara, de espaldas, §3)
 ```
-[fondo limpio C2] in flat cold grey daylight, locked-off camera, no camera movement, each cluster of ancient bones crumbling into a puff of snow dust and a flat dark featureless silhouette rising in its place, a line of silhouettes linked by a thin chain walking backwards downhill from right to left, no faces, no color, 5 seconds
+[fondo limpio C2 · día gris], ancient bones scattered on the flagstones, locked-off camera, no camera movement, each cluster of ancient bones crumbling into a puff of snow dust and a flat dark featureless silhouette rising in its place, a line of silhouettes linked by a thin chain walking backwards downhill toward camera, backs to camera, no faces, no color, 5 seconds
 ```
+v anterior (superada): ~~`[fondo limpio C2] in flat cold grey daylight, … a line of silhouettes linked by a thin chain walking backwards downhill from right to left, no faces, no color, 5 seconds`~~
 - **Primer fotograma:** el último del momento 5.
 
-**Momento 7 · el tiempo se detiene** · C2 · SS-FX-13 + SS-FX-03 · v1 · unos 4 s [◇ recomendado]
+**Momento 7 · el tiempo se detiene** · C2 · SS-FX-13 + SS-FX-03 · v2 · unos 4 s [◇ recomendado] (tras la revisión: base «C2 · día gris»; antes `[fondo limpio C2] in flat cold grey daylight`, con noche y luna dentro)
 ```
-[fondo limpio C2] in flat cold grey daylight, locked-off camera, no camera movement, time slowing down and stopping, the column freezing mid-step, snowflakes hanging motionless in the air, then time resuming its normal forward flow as the figures regain color under an overcast late-afternoon sky, glowing ancient runes hanging in the air, faint silver light, an unknown alphabet, no moon, 4 seconds
+[fondo limpio C2 · día gris], locked-off camera, no camera movement, time slowing down and stopping, the column freezing mid-step, snowflakes hanging motionless in the air, then time resuming its normal forward flow as the figures regain color under an overcast late-afternoon sky, glowing ancient runes hanging in the air, faint silver light, an unknown alphabet, no moon, 4 seconds
 ```
 - **Primer fotograma:** el último del momento 6. **Último fotograma** (para enlazar con la marcha): REF-77 (camino de tarde encapotada). Desde aquí ya no hay luna (§5).
-- Al pegar, sustituir `[establishing C1]`, `[fondo limpio C2]` y `[fondo limpio C3]` por los bloques de arriba, tal cual.
+- Al pegar, sustituir `[establishing C1]`, `[fondo limpio C2]` (momentos 3–4), `[fondo limpio C2 · día gris]` (momentos 5–7) y `[fondo limpio C3]` por los bloques de arriba, tal cual.
 
 **Riesgo de filtro:** los momentos 5 y 6 dicen «bones». Si se rechazan, usar la variante segura de SS-FX-11 y SS-FX-12 de [`biblioteca/efectos.md`](../../biblioteca/efectos.md) (fragmentos de hueso «like weathered driftwood»).
 

@@ -19,12 +19,13 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 - Por él sube la caravana: prisioneros encadenados, jinetes, Héroe a caballo, el veterano, el carromato [✓ Vol 01 págs. 11, 13 y 16].
 - Por el abismo de la izquierda tiran a los que ya no pueden andar [✓ Vol 01 pág. 15].
 - **Hora:** de tarde. «Pararemos para pasar la noche pronto» [✓ Vol 01 pág. 13]; el sol se esconde detrás de la montaña y el cielo empieza a oscurecerse justo antes de acampar [✓ Vol 01 pág. 16]. Hace un frío anormal: el paso suele estar «mucho más cálido» en esa época [✓ Vol 01 pág. 13].
-- El empedrado se acaba donde empiezan «las rocas afiladas»; a lo largo del camino hay **bayas rojas** «agrupándose aquí y allá» [✓ Vol 01 pág. 17] (ver [bloodbane](../../objetos/shadow-slave/bloodbane.md)).
+- El empedrado se acaba donde empiezan «las rocas afiladas»; a lo largo del camino hay **bayas de color «rojo brillante»**, «agrupándose aquí y allá», que a Sunny le parecen bonitas «en contraste con el blanco» [✓ Vol 01 pág. 17] (ver [bloodbane](../../objetos/shadow-slave/bloodbane.md)).
 
 ## 3. Geografía y distribución
 - Ancho: unos 3 m, lo justo para el carro [◇].
 - **Regla de dirección de pantalla [◇]:** en planos laterales la caravana avanza de **izquierda a derecha**; así la pared queda **detrás** de ellos y el abismo **delante**, hacia cámara. En planos frontales (cuesta arriba) la pared va a la derecha de cuadro y el abismo a la izquierda, como en la novela.
 - Losas grandes, irregulares, gastadas; asoman entre la nieve [✓ Vol 01 pág. 11; forma ◇].
+- **Orientación [◇ recomendado]:** mirando cuesta arriba (C1), el oeste queda del lado de la pared y de la montaña (derecha), y el este del lado del abismo (izquierda). Por eso en la marcha el sol bajo queda tapado por la cresta y se pone «detrás de la montaña» [✓ Vol 01 pág. 16]. Es la misma orientación del [sueño de entrada](sueno-entrada.md).
 - **Posiciones de cámara [◇ recomendado]:**
 
 | Cámara | Qué ve | Fondo |
@@ -40,7 +41,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Pared de roca | Basalto negro con hielo, vertical «como un muro» | [✓ Vol 01 pág. 11]; roca negra [✓ Vol 01 pág. 18] |
 | Abismo | Negro total, sin fondo visible, borde sin pretil | [✓ Vol 01 pág. 11] |
 | Mojones de piedra | Cada tanto, lisos, viejos y medio caídos, en el borde del abismo | [◇] (insinúan que fue camino de peregrinos [✓ Vol 01 pág. 36]) |
-| Bayas rojas | Matas bajas de bayas rojas pegadas a la pared, a tramos, sobre todo cerca del final del empedrado | [✓ Vol 01 pág. 17]; dónde [◇ recomendado] |
+| Bayas rojo brillante | Matas bajas de bayas pequeñas, rojo brillante, que destacan sobre la nieve blanca, a tramos al pie de la pared y sobre todo cerca del final del empedrado | Rojo brillante, contraste con el blanco [✓ Vol 01 pág. 17]; dónde [◇ recomendado] |
 | Nieve pisada | Franja central pisoteada y gris por la fila; nieve limpia en los bordes | [◇ recomendado] |
 | Final del empedrado | Las losas se acaban y empiezan rocas afiladas, ya cerca del campamento | [✓ Vol 01 pág. 17] |
 
@@ -62,7 +63,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Nieve de tarde, luz difusa | `#C3C9CF` [◇ recomendado; el mismo de [sendero-peregrinos](sendero-peregrinos.md)] |
 | Nieve pisada | `#8E949A` [◇ recomendado] |
 | Anochecer del cap. 3 | `#3E4756` [◇ recomendado] |
-| Bayas (son el Bloodbane) | `#B3122E`, el carmesí de [bloodbane](../../objetos/shadow-slave/bloodbane.md) [◇]; en la marcha, pequeñas y apagadas por la luz difusa |
+| Bayas (son el Bloodbane) | `#B3122E`, el carmesí de [bloodbane](../../objetos/shadow-slave/bloodbane.md) [◇]. Pequeñas pero **rojo brillante**, saturadas contra la nieve blanca aun con la luz difusa: es lo único vivo del encuadre [✓ Vol 01 pág. 17]. Corregido el 30 nov tras la revisión: antes decía «apagadas» |
 
 ## 7. Sonido ambiente
 IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
@@ -107,10 +108,13 @@ at dusk, the sun gone behind the mountain, the overcast sky darkening to a deep 
 ```
 En el bloque, sustituye desde `overcast steel-grey sky` hasta `the rock wall darker`.
 
-**Detalle · bayas y fin del empedrado** · momentos B y C v1 (solo en los planos cercanos al campamento, §4)
+**Aviso del director de arte (30 nov 2026, tras la revisión), para artista-prompts:** en el bloque de abajo, «small dull red berries» choca con la novela («rojo brillante», en contraste con el blanco, Vol 01 pág. 17). Cambiarlo a bayas pequeñas rojo brillante, que destacan sobre la nieve blanca. **Hecho (artista-prompts, 30 nov 2026).**
+
+**Detalle · bayas y fin del empedrado** · momentos B y C v2 (artista-prompts, tras la revisión y el aviso de arriba; solo en los planos cercanos al campamento, §4)
 ```
-low clumps of small dull red berries clinging to the base of the rock wall here and there, the flagstones ending ahead where sharp jagged rocks begin
+low clumps of small bright red berries standing out against white snow, clinging to the base of the rock wall here and there, the flagstones ending ahead where sharp jagged rocks begin
 ```
+v anterior (superada): ~~`low clumps of small dull red berries clinging to the base of the rock wall here and there, the flagstones ending ahead where sharp jagged rocks begin`~~ («dull» contradice el «rojo brillante» de Vol 01 pág. 17).
 
 **Fondo limpio · A · sueño de entrada (noche con luna)** · REF-45 v5 (aprobado; mismo texto, solo cambia el título)
 ```

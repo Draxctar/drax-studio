@@ -18,8 +18,8 @@ Cada fotograma final sale de tres referencias: **ficha del personaje + pose reco
 
 ## Ejes que las hojas tienen que respetar
 
-- **C1** (REF-65): cámara junto a la hoguera, mirando a la pared. El Rey cae al fondo, contra la roca. Sunny siempre **a la derecha** del corpulento (BA-QA-02). Luz de la hoguera de frente y desde abajo; luna detrás de cámara [◇].
-- **C2** (REF-66): contraplano, desde el pie de la pared hacia la hoguera y el abismo. Izquierda y derecha se invierten: Sunny queda **a la izquierda** del cuerpo del corpulento. Contraluz de luna [◇].
+- **C1** (REF-65): cámara junto a la hoguera, mirando a la pared. El Rey cae al fondo, contra la roca. Sunny siempre **a la derecha** del corpulento (BA-QA-02). Luz de la hoguera de frente y desde abajo; sin luna [✓ Vol 01 pág. 25], el frío solo del resplandor de la nieve [◇ recomendado].
+- **C2** (REF-66): contraplano, desde el pie de la pared hacia la hoguera y el abismo. Izquierda y derecha se invierten: Sunny queda **a la izquierda** del cuerpo del corpulento. Contraluz de la hoguera, con el abismo y el cielo negros detrás; sin luna [✓ Vol 01 pág. 25; resto ◇ recomendado].
 - **C3** (REF-12 v2): desde el final del empedrado, a lo largo de la plataforma.
 - Dirección del golpe en C1: el zarpazo baja en diagonal de arriba a la izquierda hacia abajo a la derecha, contra el corpulento; Sunny salta hacia la derecha y hacia cámara, así el corpulento queda entre él y el monstruo [✓ pág. 18 el salto lateral; ◇ la diagonal y el lado].
 
@@ -79,7 +79,7 @@ No hay poses aprobadas en ninguna ficha de `personajes/shadow-slave/`; solo hay 
 ## L4 · El cadáver se vuelve larva
 
 - **Personaje y ficha:** el corpulento CORPULENTO-F1 (REF-36 v5) en las poses 1–2; la larva LARVA-F1 (REF-15 v5) en las poses 3–5. Es una sola acción de un solo cuerpo, así que va en una sola hoja.
-- **Ángulo de la hoja:** C2, picado, plano medio, siempre a contraluz de la luna. Siluetas y tinta negra.
+- **Ángulo de la hoja:** C2, picado, plano medio, siempre a contraluz de la hoguera (noche sin luna [✓ Vol 01 pág. 25]). Siluetas y tinta negra.
 - **Movimiento en el eje:** el cuerpo está a la derecha del encuadre (Sunny queda a la izquierda, fuera de la hoja); se eleva en vertical, despacio.
 
 | Pose | Lo que dice el cuerpo | Marca |

@@ -31,7 +31,7 @@ Caras curtidas y sucias, pelo descuidado, barbas de días; ojos bajos. Rasgos va
 |---|---|---|---|
 | Cuerpo | Silueta | Figura oscura y plana `#1C1F26`, sin cara, sin color y sin detalle de ropa; se lee la forma de la túnica y la cabeza gacha | Caravana hacia atrás [✓ Vol 01 pág. 11]; silueta [◇ recomendado] |
 | Cadena | Línea | Una sola línea oscura que une las siluetas a la altura de las muñecas | Estruendo de cadenas [✓ Vol 01 pág. 11]; forma [◇ recomendado] |
-| Movimiento | De espaldas, cuesta abajo | Caminan hacia atrás, al revés de la marcha | [✓ Vol 01 pág. 11] |
+| Movimiento | De espaldas, cuesta abajo | Caminan hacia atrás, al revés de la marcha; en el plano cuesta arriba del sueño (C2) bajan hacia cámara, enseñando las espaldas | [✓ Vol 01 pág. 11]; encuadre [◇ recomendado] |
 | Al detenerse el tiempo | Recuperan el color | Pasan a `PRISIONEROS-F1` y empiezan a subir | [◇ recomendado], SS-FX-13 |
 
 ### Fase 1 · Encadenados (cap. 2–4) · `PRISIONEROS-F1`

@@ -24,7 +24,7 @@
 
 | Ficha | ID | Estado de referencia | Qué cambió hoy |
 |---|---|---|---|
-| [Sueño de entrada](../../../escenarios/shadow-slave/sueno-entrada.md) | C1 montaña · C2 camino · C3 huesos | C1 y C2 **reutilizar** (REF-46 y REF-45 v5) · C3 **generar** (REF-76) solo si el guion mete el sueño | **Ficha nueva**: orden exacto del texto (pág. 11), cámara fija para el tiempo al revés, orientación (oeste = abismo), luz por momento, Sunny fuera de cuadro |
+| [Sueño de entrada](../../../escenarios/shadow-slave/sueno-entrada.md) | C1 montaña · C2 camino · C3 huesos | C1 y C2 **reutilizar** (REF-46 y REF-45 v5) · C3 **generar** (REF-76) solo si el guion mete el sueño | **Ficha nueva**: orden exacto del texto (pág. 11), cámara fija para el tiempo al revés, orientación (oeste = pared, corregida tras la revisión para casar con la marcha, pág. 16), caravana fantasma bajando hacia cámara, luz por momento, Sunny fuera de cuadro |
 | [Biblioteca de efectos](../../../biblioteca/efectos.md) | SS-FX-10 · SS-FX-11 · SS-FX-12 · SS-FX-13 | **Generar** (sin clip) | **Efectos nuevos**: tiempo al revés, siglos en un instante, huesos que se vuelven caravana, el tiempo se detiene. Color: plata fría y gris azulado, sin violeta. Fragmento de prompt escrito (artista-prompts, 30 nov); sonido, pendiente |
 | [Prisioneros de la caravana](../../../personajes/shadow-slave/esclavos-caravana.md) | `PRISIONEROS-F0` | Es un efecto (SS-FX-12), no lleva lámina | Fase nueva: la caravana fantasma, siluetas planas `#1C1F26` que bajan de espaldas |
 | [Montaña negra](../../../escenarios/shadow-slave/montana-negra.md) | Momento «sueño de entrada» | **Aprobada** (REF-46, luna llena: aquí sí vale) | Ver «Después de entrar» |
@@ -101,7 +101,7 @@
 2. **storyboard:** asignar `SUNNY-F1a` a los planos de la marcha anteriores al latigazo (BL-P2 enseña la túnica rasgada antes de tiempo); quitar la luz roja del sótano en B0-P2 y hacer que la puerta se abra; ordenar cantimplora → latigazo (BL-P5 y BL-P6). Ya estaba en `investigacion.md`.
 3. **guionista:** decidir si el sueño de entrada (págs. 9–11) entra en el video. Sin esa decisión, REF-76 y SS-FX-10 a 13 no se generan.
 4. **sonido-voz:** sonido de SS-FX-10 a 13; revisar si SS-SND-23 (alarma) sigue bajo D1 en el sótano, ahora sin luz roja; SS-SND-30 dice que la puerta «se cierra» y en la novela se abre.
-5. **director de arte (siguiente tanda):** la noche del ataque es sin luna (Vol 01 pág. 25), pero `campamento-hoguera.md` usa contraluz de luna. Queda por revisar con su REF-12.
+5. ~~**director de arte (siguiente tanda):** la noche del ataque es sin luna (Vol 01 pág. 25), pero `campamento-hoguera.md` usa contraluz de luna.~~ **Hecho (30 nov 2026):** `campamento-hoguera.md` y el bloque A pasan a noche sin luna; REF-12 v2 a «regenerar»; REF-65 y REF-66, pendientes de reescritura por artista-prompts.
 6. **investigador-obra:** el webcomic oficial sigue sin consultar como guía de diseño.
 
 Crédito: *Shadow Slave*, de Guiltythree. Citas de la traducción al español de LatamNovels, Vol 01 y Vol 02.

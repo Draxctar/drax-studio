@@ -7,7 +7,7 @@ Un escenario por ficha, separado de las peleas, para que la geografía, la luz y
 
 Marcas: las mismas de [`personajes/README.md`](../personajes/README.md): `[✓ Vol X pág. Y]`, `[✓ cap. N]`, `[◇]` y `[◇ recomendado]`. La §9 (bloques de prompt) la escribe **artista-prompts**; en una ficha nueva queda «Pendiente: artista-prompts».
 
-**Regla de luz en exteriores de Shadow Slave:** la luna viene siempre del lado del abismo o del cielo abierto; la pared de roca queda en semisombra. **De día con cielo encapotado** (la marcha del cap. 2), la claridad difusa entra por el mismo lado y no hay sombras duras [◇ recomendado]. **Ojo con la luna:** en la llegada solo hay luna en el sueño de entrada [✓ Vol 01 pág. 11]; la marcha es de tarde [✓ Vol 01 págs. 13 y 16] y la noche del ataque es «sin luna» [✓ Vol 01 pág. 25].
+**Regla de luz en exteriores de Shadow Slave:** la luna viene siempre del lado del abismo o del cielo abierto; la pared de roca queda en semisombra. **De día con cielo encapotado** (la marcha del cap. 2), la claridad difusa entra por el mismo lado y no hay sombras duras [◇ recomendado]. **Ojo con la luna:** en la llegada solo hay luna en el sueño de entrada [✓ Vol 01 pág. 11]; la marcha es de tarde [✓ Vol 01 págs. 13 y 16] y la noche del ataque es «sin luna» [✓ Vol 01 pág. 25]. En el campamento (caps. 3–8) la luz sale de la hoguera, del resplandor de la nieve y de un cielo negro cubierto, sin estrellas [◇ recomendado; decisión de Luis, 30 nov 2026].
 
 ## Shadow Slave (Primera Pesadilla)
 | Ficha | Caps. | Momentos | Estado |

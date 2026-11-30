@@ -21,7 +21,7 @@ Créditos: **Sí** = lámina nueva generada en Higgsfield · **No** = ya existe 
 | # | Lámina | Por qué en este orden | Referencias de imagen que se adjuntan |
 |---|---|---|---|
 | 1 | **REF-65** · fondo C1, hacia la pared | Lo usan 7 de los 10 planos (P1, P3–P8). Fija la luz (la hoguera de frente contra la roca) y la escala del suelo libre, que son las que tienen que respetar las poses de L1 y L2 | REF-12 v2 |
-| 2 | **REF-66** · fondo C2, contraplano | Lo usan P9 y P10. Fija el contraluz de luna de L4 | REF-12 v2 |
+| 2 | **REF-66** · fondo C2, contraplano | Lo usan P9 y P10. Fija el contraluz de L4, que es **de la hoguera**: la noche es sin luna [✓ Vol 01 pág. 25]. **Pendiente de reescritura** (30 nov 2026); REF-65 también | REF-12 v3 (la v2 pasa a «regenerar» por la luna) |
 | 3 | **REF-68** · L1, el Rey (6 poses) | La acción principal del bloque. Va antes que L2 porque P6–P8 ponen a Sunny a escala contra el Rey | REF-01 v5, REF-02 |
 | 4 | **REF-69** · L2, Sunny encadenado al corpulento (5 poses) | P1, P6, P7 y P8 | REF-03, REF-36, REF-17 |
 | 5 | **REF-70** · L3, Sunny bajo la lluvia de rocas (4 poses) | Solo P2 | REF-03, REF-17 |
@@ -58,7 +58,7 @@ Formato común: el de «Hoja de poses» en la norma. En resumen: fondo gris neut
 | Pose de P4 (la cara del Rey) y de P10 (la cara de Sunny) | REF-02 + L1-2; REF-20 + REF-03 | — | No |
 
 **L4: cómo se lee sin ser gráfica** (en la línea de la variante segura v2b de P9; el detalle está en la ficha de la larva):
-- Todo va a contraluz de luna, como silueta: cambian el contorno y el tamaño, nunca el interior.
+- Todo va a contraluz de la hoguera (noche sin luna [✓ Vol 01 pág. 25]), como silueta: cambian el contorno y el tamaño, nunca el interior.
 - La cabeza calva, la túnica gris y los grilletes con la cadena no cambian en ninguna pose, y por ellos se reconoce al corpulento.
 - Las púas y las garras «crecen», nunca «revientan». La boca (L4-4) va de perfil, con los colmillos solo insinuados en el borde.
 - No hay líquidos, manchas ni heridas.
@@ -77,9 +77,9 @@ Formato común: el de «Hoja de poses» en la norma. En resumen: fondo gris neut
 | Lo que pide la norma | Lo que ya existe | Lo que falta | ¿Créditos? |
 |---|---|---|---|
 | Planta o croquis con las cámaras | §3 de [`campamento-hoguera.md`](../../../escenarios/shadow-slave/campamento-hoguera.md): distribución, cámaras C1, C2 y C3, y una tabla de qué se ve, la luz, la lámina y los planos de cada una | — (**no hace falta un croquis aparte**) | No |
-| Fondo C3, a lo largo de la plataforma (P2) | **REF-12 v2**, aprobada con nota (la v1 está sustituida) | — | No |
-| **Fondo C1, hacia la pared** (P1, P3–P8) | Prompt en §9 del campamento, «Fondo C1», con REF-12 v2 como referencia de imagen. La luz: la hoguera de frente contra la roca negra; la luna, detrás de la cámara, solo deja un filo frío [◇] | **REF-65**, por generar. Es la primera de la cola | Sí |
-| **Fondo C2, contraplano hacia el abismo** (P9, P10) | Prompt en §9 del campamento, «Fondo C2», con REF-12 v2 como referencia de imagen. La luz: contraluz de luna desde el abismo [◇] | **REF-66**, por generar | Sí |
+| Fondo C3, a lo largo de la plataforma (P2) | **REF-12 v2**, pasa a **regenerar** (30 nov 2026: tiene luna y la noche es sin luna [✓ Vol 01 pág. 25]); se genera la v3 con el «Fondo limpio» corregido de `campamento-hoguera.md` §9 | REF-12 v3 | Sí |
+| **Fondo C1, hacia la pared** (P1, P3–P8) | Prompt en §9 del campamento, «Fondo C1», con REF-12 v2 como referencia de imagen. La luz: la hoguera de frente contra la roca negra; sin luna [✓ Vol 01 pág. 25], el único frío es el resplandor de la nieve [◇ recomendado] | **REF-65**, pendiente de reescritura (30 nov 2026): no generar hasta que artista-prompts corrija el bloque y se apruebe REF-12 v3. Sigue siendo la primera de la cola | Sí |
+| **Fondo C2, contraplano hacia el abismo** (P9, P10) | Prompt en §9 del campamento, «Fondo C2», con REF-12 v2 como referencia de imagen. La luz: contraluz de la hoguera, con el abismo y el cielo negro cubierto detrás, sin luna ni estrellas [✓ sin luna, Vol 01 pág. 25; resto ◇ recomendado] | **REF-66**, pendiente de reescritura (30 nov 2026) | Sí |
 | Más fondos, variantes y fotos | REF-49 v6 (tras la masacre, caps. 7–8) | **No hace falta (regla de Luis)** en el bloque A | No |
 
 ## 5. Objetos

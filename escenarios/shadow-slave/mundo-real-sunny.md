@@ -140,6 +140,10 @@ the round steel vault door swinging slowly open, its central wheel turned, a gre
 locked-off overhead shot of a figure strapped into a reclined chair under one harsh overhead light, the light slowly closing in from the edges of the frame toward the chair, the walls and the officers sinking into darkness until only the chair remains lit, then complete black, no red light, 4 seconds
 ```
 - **Adjuntar:** el fotograma aprobado del plano anterior como primer fotograma; REF-44 + REF-42 v3.
+- **Variante segura** (tras la revisión; si Higgsfield rechaza «strapped»):
+```
+locked-off overhead shot of a figure lying still on a padded reclined medical bed under one harsh overhead light, drifting off to sleep, the light slowly closing in from the edges of the frame toward the bed, the walls and the officers sinking into darkness until only the bed remains lit, then complete black, no red light, 4 seconds
+```
 
 **Fondo limpio · A · parque** (sin personajes) · REF-43 (aprobado, sin cambios)
 ```
