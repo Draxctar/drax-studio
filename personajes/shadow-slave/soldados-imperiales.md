@@ -1,21 +1,23 @@
 # Soldados imperiales (genérico, incluye al lancero)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–6. Escolta de la caravana.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
-| Hoja de grupo (3 variantes, incluido el lancero) | **Generar.** Prioridad baja. |
+| Hoja de grupo (3 variantes, a caballo) | **Aprobada con nota** (REF-37 v1, 2026-11-29). Ver §18. |
+| En la llegada (cap. 2) | Variante «a caballo». Luz de la marcha: tarde encapotada, difusa, sin sombras duras (ver [camino-empedrado](../../escenarios/shadow-slave/camino-empedrado.md), §5) [◇ recomendado] |
 
 ## 2. En la obra
 - Los soldados son "imperiales"; el Imperio está protegido por el **Dios de la Guerra** y acaba de destruir el último templo del Dios de la Sombra [✓ cap. 2].
 - Equipo conocido por Héroe y el veterano: coraza de cuero sencilla, lanza, espada corta, cantimplora; látigo el oficial [✓ cap. 2, 8]. Usan lanzas y espadas [✓ datos PDF §6]. Sus flechas y espadas no atraviesan el pelaje del Rey [✓ cap. 4, 6].
 - El Rey aplasta con una mano corta la cabeza de un **lancero** y lo tira al abismo [✓ cap. 6].
 - Son **jinetes armados con armaduras de estilo antiguo**; al morir llevan armadura de cuero y una cantimplora cada uno [✓ cap. 2, 8]. Cuidan a los caballos al acampar [✓ cap. 3].
+- **En la llegada:** «de vez en cuando, jinetes armados con armaduras de estilo antiguo pasaban, lanzando miradas amenazantes a los esclavos» [✓ Vol 01 pág. 11]. La armadura es de cuero [✓ Vol 01 pág. 33]. Un «soldado jefe» da la orden: «¡Alto la caravana! ¡Preparen el campamento!»; encienden la hoguera, aunque antes atienden a sus caballos [✓ Vol 01 pág. 16]. A Sunny le parece un «drama histórico» [✓ Vol 01 pág. 13].
+- **Cómo pasan [◇ recomendado]:** al paso, por el lado del abismo de la fila (el único sitio libre, porque la pared está al otro lado), de uno en uno, mirando a los prisioneros desde arriba.
 - Cuántos son: no se dice. Sunny junta "media docena" de cantimploras, lo que sugiere **6 o 7** muertos sin contar a Héroe [deducción, datos finales §6]: el estudio usa **7** más Héroe y el veterano [◇].
 
 ## 3. Cuerpo y proporciones
@@ -56,6 +58,10 @@ Comparten el color propio de Héroe: **verde oliva imperial** [◇ decisión de 
 | Túnica | `#423F35` (oliva apagado, medido en REF-35 y REF-37) |
 | Coraza | `#6E4A2E` |
 | Bronce | `#8C6A3A` |
+| Capucha de lana | `#4A3B2E` [◇ recomendado] |
+| Botas | `#5A4030` [◇ recomendado] |
+| Caballos pardos | `#4A3324` [◇ recomendado] |
+| Manta del caballo | `#3D3628` [◇, la oliva de la manta del caballo de Héroe] |
 
 ## 9. Expresiones
 | Expresión | Cuándo |
@@ -109,6 +115,8 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Sin voces individ
 ## 16. No hacer
 - Armadura de metal, cascos, capas rojas.
 - Muertes dentro de cuadro (el lancero, en silueta).
+- Jinetes cabalgando entre la fila y la pared, o al galope: pasan al paso por el lado del abismo [◇ recomendado].
+- Caballo blanco en un soldado: el blanco es solo de Héroe [✓ Vol 01 pág. 13].
 
 ## 17. Bloques de prompt para Higgsfield
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
@@ -141,7 +149,7 @@ character lineup sheet, three different imperial soldiers side by side, [variant
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (imperiales, equipo de Héroe), 4 (flechas), 6 (lancero), 8 (oficial); datos del PDF §6.
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (imperiales, equipo de Héroe), 4 (flechas), 6 (lancero), 8 (oficial); datos del PDF §6. Vol 01 (LatamNovels), págs. 11 (jinetes con armaduras de estilo antiguo), 13 (drama histórico), 16 (soldado jefe, caballos, hoguera), 33 (armadura de cuero).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

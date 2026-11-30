@@ -1,17 +1,19 @@
 # El soldado veterano (el del látigo)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 y 8. Oficial imperial de la caravana.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia aprobada | Ninguna. |
-| Hoja de vistas fase 1 | **Generar.** Prioridad media (su capa y sus botas pasan a Sunny: tienen que ser las mismas). |
+| Hoja de vistas `VETERANO-F1`, a caballo | **Aprobada** (REF-35 v1, 2026-11-29). Es la de la llegada. |
 
 ## 2. En la obra
+- **En la llegada, tal cual:** el látigo «crujió en el aire» justo cuando Sunny iba a tomar la cantimplora de Héroe. «Otro soldado, este más viejo y más enojado, detuvo su caballo unos pasos atrás. El látigo que abrió la parte trasera de la túnica de Sunny e hizo brotar sangre le pertenecía». Sin mirar a los esclavos, regaña a Héroe de cerca: «Estos esclavos no son tus amigos… Ni siquiera son personas». Después hace restallar el látigo en el aire y pasa junto a ellos [✓ Vol 01 págs. 13–14].
+- Su capa de piel y sus botas de oficial son «un nivel superior» a las de los soldados [✓ Vol 01 pág. 34].
+- **Cómo da el latigazo [◇ recomendado]:** desde el caballo, parado unos pasos detrás de Sunny; un solo golpe de arriba abajo que deja el rasgón del hombro derecho a la cintura izquierda de `SUNNY-F1b`. En cuadro, el gesto y la reacción; el golpe, fuera.
 - Soldado veterano, **mayor**, siempre **furioso**, y **oficial** de la caravana [✓ cap. 2, 8; datos finales §6]. Va **a caballo** con su **látigo**, con el que le abre a Sunny la espalda de la túnica [✓ cap. 2]. Desprecia a los esclavos ("no son personas") y regaña a Héroe por darle agua a uno [✓ cap. 2].
 - Lleva una **capa de piel** y **botas de cuero** de mejor calidad que las de los demás, por ser oficial [✓ cap. 8]. Lleva **armadura de cuero** y una espada, que aparece **rota** a su lado en el cap. 8; Sunny la usa para degollarlo y la tira [✓ cap. 8; datos finales §6–7].
 - Tras el ataque queda moribundo; Sunny lo remata (su primer humano), recibe la Campana de Plata y se queda con su capa y sus botas [✓ cap. 8].
@@ -121,6 +123,8 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - Que la capa o las botas sean distintas de las que luego lleva Sunny: son las mismas piezas [✓ cap. 8].
 - Su muerte dentro de cuadro.
 - El latigazo con herida visible: se ve el gesto y la reacción de Sunny.
+- Regañar a Héroe «de lejos»: para el caballo unos pasos detrás y le habla de cerca [✓ Vol 01 págs. 13–14].
+- Latigazo sobre otro esclavo o «hacia la caravana»: cae sobre Sunny [✓ Vol 01 pág. 13].
 
 ## 17. Bloques de prompt para Higgsfield
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
@@ -161,7 +165,7 @@ character turnaround sheet, single character only, [descripción completa fase 1
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (látigo), 8 (oficial, capa, botas, muerte, campana); datos del PDF §6 (su espada).
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 13–14 (el latigazo y el regaño) y 34 (capa y botas de oficial). Caps. 2 (látigo), 8 (oficial, capa, botas, muerte, campana); datos del PDF §6 (su espada).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

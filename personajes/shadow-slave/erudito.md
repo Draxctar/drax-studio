@@ -1,19 +1,23 @@
 # Erudito (Scholar)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 a 12. Prisionero noble, frío y calculador.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
+Al 30 nov 2026 (detalle en la sección 18).
 | Qué | Estado |
 |---|---|
 | Referencia v1 grupal (29 nov 2026) | **Superada.** Hombre mayor de pelo y barba grises, más bajo que Héroe: la novela dice alto, unos cuarenta años, delgado y guapo. |
-| Hoja de vistas fase 1 (encadenado) | **Regenerar.** Prioridad media. |
-| Hoja de vistas fase 3 (capa y arma) | **Generar.** Prioridad media. |
-| Hoja de expresiones | **Generar.** Prioridad baja. |
+| `ERUDITO-F1` · encadenado (la de la llegada) | **Aprobada** (REF-22 v1). |
+| `ERUDITO-F2` · liberado | **Aprobada** (REF-23 v3). |
+| `ERUDITO-F3` · capa y arma | **Aprobada** (REF-24 v5). |
+| Hoja de expresiones | **Aprobada** (REF-63 v1). |
 
 ## 2. En la obra
+- **En la llegada, tal cual:** entra en la conversación «desde algún lugar más atrás» en la cadena, con una voz «suave e inteligente» [✓ Vol 01 pág. 12]; es él quien dice que Sunny tiene «marcas en su piel» y que nació esclavo del templo [✓ Vol 01 pág. 13]. Su aspecto se describe al acampar: alto, de unos cuarenta años, delgado, «extrañamente apuesto», con aire de erudito [✓ Vol 01 pág. 17].
+- **Dónde va [◇ recomendado]:** dos o tres puestos por detrás de Shifty, de modo que en los planos de Sunny asoma por encima del hombro de Shifty, más alto que él.
 - **Alto, unos cuarenta años, delgado**, "extrañamente guapo", aire digno de académico; voz suave e inteligente [✓ cap. 2–3].
 - Es un noble: Héroe lo llama "Su Gracia" e insinúa crímenes repugnantes [✓ cap. 12]; cuáles, no se dice.
 - Sabe mucho: el Bloodbane, que el paso suele ser más cálido, el antiguo sendero de los peregrinos [✓ cap. 3, 9]. Siempre "te aconsejaría…" [✓ cap. 3, 5].
@@ -140,6 +144,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - Hombre mayor, pelo y barba grises, bajo o encorvado: tiene unos cuarenta, es alto y guapo [✓ cap. 2].
 - Llamarlo "duque": la novela solo dice que es noble ("Su Gracia") [✓ cap. 12].
 - Capa antes del cap. 9 [✓ cap. 9].
+- En la llegada, justo detrás de Sunny: ese sitio es de Shifty; Scholar va «más atrás» [✓ Vol 01 págs. 11–12].
 - Usar el arma en una pelea: no la usa nunca [✓ datos PDF §6].
 - Mostrar sus piernas rotas o su muerte: fuera de cuadro, solo sonido.
 - En prompts: edad, "slave", "prisoner in chains" como etiqueta; describir la ropa y los grilletes.
@@ -204,7 +209,7 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–3 (aspecto, voz), 5 ("te aconsejaría"), 6–7 (carro), 9 (capa, arma, sendero), 11 (cebo), 12 ("Su Gracia", muerte), 13 (veneno). Datos del PDF §6 (armas sin especificar).
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 12 (voz, «más atrás»), 13 (las marcas de Sunny) y 17 (aspecto). Caps. 2–3 (aspecto, voz), 5 ("te aconsejaría"), 6–7 (carro), 9 (capa, arma, sendero), 11 (cebo), 12 ("Su Gracia", muerte), 13 (veneno). Datos del PDF §6 (armas sin especificar).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

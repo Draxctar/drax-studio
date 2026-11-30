@@ -1,18 +1,18 @@
 # El caballo blanco de Héroe
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–3. Criatura de fondo.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis · `[◇ pendiente de PDF]` provisional.
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
-| Hoja de vistas | **Generar** solo si el storyboard lo pone en un plano cercano. Prioridad baja. |
+| Hoja de vistas `CABALLO-F1` | **Aprobada** (REF-40 v1, 2026-11-29). |
 
 ## 2. En la obra
-- Héroe monta un **caballo blanco** [✓ cap. 2]. Los soldados cuidan a los caballos al acampar [✓ cap. 3]. **No se vuelve a mencionar** después; los supervivientes suben a pie [✓ datos finales §3]. El estudio lo muestra en la subida (cap. 2) y atado junto al campamento (cap. 3); desde el ataque (cap. 4), nunca más [◇].
+- Héroe monta «un hermoso caballo blanco» [✓ Vol 01 pág. 13; cap. 2]. Es el único caballo blanco de la caravana [◇].
+- En la marcha, de tarde encapotada, el blanco se ve gris perla frío, no blanco puro; vaho por los ollares y escarcha en la crin [◇ recomendado]. Los soldados cuidan a los caballos al acampar [✓ cap. 3]. **No se vuelve a mencionar** después; los supervivientes suben a pie [✓ datos finales §3]. El estudio lo muestra en la subida (cap. 2) y atado junto al campamento (cap. 3); desde el ataque (cap. 4), nunca más [◇].
 
 ## 3. Cuerpo y proporciones
 Caballo de guerra mediano, unos 1,60 m a la cruz [◇]; con Héroe montado, la cabeza de Héroe queda a unos 2,5 m: la misma altura aproximada que el bulto del Rey plegado ("del tamaño de un jinete a caballo", cap. 4) [◇].
@@ -38,6 +38,8 @@ La lanza de Héroe, apoyada en la silla. Ver [lanza-imperial](../../objetos/shad
 | Uso | Hex |
 |---|---|
 | Pelaje blanco (en luna) | `#E9ECEF` |
+| Pelaje blanco en la marcha (tarde encapotada) | `#D3D8DC` [◇ recomendado] |
+| Ojos y cascos | `#1E1A18` [◇ recomendado] |
 | Cuero | `#6E4A2E` |
 | Manta | `#3D3628` [◇ decisión de Luis 2026-11-29] |
 
@@ -92,7 +94,7 @@ creature turnaround sheet, single animal only, [descripción completa], front vi
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 2.
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 2. Vol 01 (LatamNovels), pág. 13 («un hermoso caballo blanco») y pág. 16 (atienden a los caballos al acampar).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

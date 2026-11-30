@@ -1,40 +1,56 @@
 # El policía viejo (mundo real)
 
 Obra: *Shadow Slave*, de Guiltythree. Cap. 1. Aparece en el gancho del video (diálogo D1).
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis en [`detalle-visual.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/detalle-visual.md).
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
-| Hoja de vistas | **Generar** si el gancho del cap. 1 queda en el montaje. Prioridad media-baja. |
+| Hoja de vistas `POLICIA-F1` | **Aprobada** (REF-39 v1, 2026-11-29). El uniforme sale casi negro: en edición, subirlo hacia el azul noche `#1E2A3A`. No lleva pistola a la vista (ver §7) |
 
 ## 2. En la obra
-- Un **policía viejo de pelo gris**, cara curtida y ojos severos; mira su **reloj de pulsera** [✓ cap. 1].
-- Le explica a Sunny las reglas y le pide que no muera, o al menos no enseguida: si muere, se abre una puerta para una Criatura de Pesadilla, y el Despertado más cercano tardaría horas [✓ cap. 1].
-- En la sala hay otros **policías con rifles automáticos** junto a las paredes [✓ cap. 1] (van en la ficha del escenario).
+- La puerta blindada se abre y entra **un policía de cabello gris**, de **rostro curtido y ojos severos**; «parecía alguien que había visto muchas cosas terribles en su vida». Revisa las ataduras y mira rápido su **reloj de pulsera** [✓ Vol 01 pág. 8].
+- Le pregunta el nombre («¿Cómo te llamas, chico?») y alza una ceja al oír «Sunless» [✓ Vol 01 pág. 8]. Le explica que la gente de la Pesadilla no es real y que lo primero es revisar sus Atributos y su Aspecto [✓ Vol 01 pág. 9].
+- Le pide que no muera, o al menos no enseguida: si muere, se abre una puerta para una Criatura de Pesadilla, y el Despertado más cercano tardaría horas [✓ Vol 01 pág. 9]. Su voz se aleja mientras la sala se oscurece [✓ Vol 01 pág. 9].
+- En la sala hay otros **policías con rifles automáticos** junto a las paredes [✓ Vol 01 pág. 7]: ficha aparte, [policías de la sala blindada](policias-sala-blindada.md).
 
 ## 3. Cuerpo y proporciones
-Unos 1,78 m, 7,5 cabezas; algo encorvado por la edad, hombros todavía anchos [◇]. Sunny, atado a la silla, queda por debajo de su cintura [◇].
+Unos 1,78 m, 7,5 cabezas; algo encorvado por la edad, hombros todavía anchos [◇]. Sunny, atado a la silla, queda por debajo de su cintura [◇]. Es el más alto y el mayor de los policías de la escena; el [oficial del vestíbulo](oficial-vestibulo.md) es más bajo y más blando [◇ recomendado].
 
 ## 4. Cabeza y cara
-Cara curtida con arrugas hondas, ojos severos gris acero bajo cejas espesas [✓ curtida, severos; color ◇]. Pelo gris corto [✓ gris; corte ◇]. Afeitado [◇].
+- **Cara:** curtida, con arrugas hondas en la frente y junto a la boca, pómulos marcados, mandíbula recta [✓ Vol 01 pág. 8 curtida; detalle ◇, REF-39].
+- **Ojos:** severos [✓ Vol 01 pág. 8], gris acero, bajo cejas espesas y canosas [◇, REF-39].
+- **Pelo:** gris [✓ Vol 01 pág. 8], corto, peinado hacia atrás y algo de punta, más claro en las sienes [◇, REF-39].
+- **Afeitado** [◇]. Sin cicatrices [◇].
 
 ## 5. Vestuario por fase
 ### Fase 1 · Sala blindada (cap. 1) · `POLICIA-F1`
+Manda REF-39 v1. Todos los policías de la comisaría visten el mismo azul noche [◇; apoyo: el uniforme oficial de Jet es «azul oscuro» ✓ Vol 01 pág. 64].
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Uniforme | Uniforme de policía del futuro | Chaqueta táctica azul noche con placas finas en hombros y pecho, sin insignias legibles | Policía [✓ cap. 1]; diseño [◇] |
-| Pantalón y botas | Tácticos | Negro | [◇] |
-| Reloj | Reloj de pulsera | Analógico, correa de acero, muñeca izquierda | Reloj [✓ cap. 1]; diseño [◇] |
+| Chaqueta | Chaqueta táctica del futuro | Azul noche, corta a la cadera, cuello alto y recto, cremallera central abierta hasta el pecho; placas finas y lisas de polímero en hombros, codos y dos en el pecho; bolsillos de cremallera en diagonal; trabillas de ajuste en los costados. **Sin insignias ni texto legibles** | Policía [✓ Vol 01 pág. 8]; diseño [◇, REF-39] |
+| Espalda de la chaqueta | Placa | Una placa ancha entre los omóplatos, sin texto | [◇, REF-39] |
+| Debajo | Jersey | Negro, de cuello alto, liso | [◇, REF-39] |
+| Cinturón | Táctico | Negro, hebilla rectangular de metal oscuro | [◇, REF-39] |
+| Pantalón | Táctico | Negro, recto, con bolsillos de carga en los muslos | [◇, REF-39] |
+| Botas | Tácticas | Negras, de caña media, cordones, suela gruesa | [◇, REF-39] |
+| Reloj | Reloj de pulsera | Analógico, esfera clara, correa de eslabones de acero, en la **muñeca izquierda** | Reloj de pulsera [✓ Vol 01 pág. 8]; diseño [◇, REF-39] |
+| Anillo | Alianza | Gastada, en la mano izquierda | [◇] |
 
 ## 6. Detalles pequeños
-Ojeras de turno largo; anillo de boda gastado [◇].
+| Detalle | Dónde | Origen |
+|---|---|---|
+| Ojeras de turno largo | Bajo los ojos | [◇] |
+| Alianza gastada | Anular izquierdo | [◇] |
+| Uniforme limpio y bien cerrado | Todo él | [◇ recomendado]: contrasta con el oficial desaliñado del vestíbulo |
 
 ## 7. Objetos y armas que lleva
-Reloj de pulsera (en esta ficha). Pistola enfundada al costado [◇].
+| Objeto | Detalle | Origen |
+|---|---|---|
+| Reloj de pulsera | En esta ficha (§5) | [✓ Vol 01 pág. 8] |
+| Arma | Ninguna a la vista: REF-39 no lleva funda. Los rifles son de los [policías de la sala](policias-sala-blindada.md) | [◇ recomendado]: es el que habla, no el que vigila; la ficha decía «pistola enfundada» y la referencia aprobada no la tiene |
 
 ## 8. Color
 El mundo real usa **azul noche y acero** con luz fluorescente fría [◇], para que el paso a la montaña (noche, nieve, fuego) se note.
@@ -42,16 +58,21 @@ El mundo real usa **azul noche y acero** con luz fluorescente fría [◇], para 
 |---|---|
 | Uniforme | `#1E2A3A` |
 | Placas | `#4A5560` |
+| Jersey, pantalón, botas | `#15171B` [◇, REF-39] |
 | Pelo | `#A9A9A6` |
+| Ojos | `#6F7A82` [◇] |
+| Piel | `#C9AE98` [◇] |
+| Reloj | `#B9BEC2` [◇] |
 
 ## 9. Expresiones
 | Expresión | Cuándo |
 |---|---|
-| Severo cansado | Al mirar el reloj. |
-| Compasión seca | "No mueras. Al menos, no enseguida." |
+| Severo cansado | Al revisar las ataduras y mirar el reloj [✓ Vol 01 pág. 8]. |
+| Ceja alzada | Al oír «Sunless» [✓ Vol 01 pág. 8]. |
+| Compasión seca | «Por favor, no mueras» [✓ Vol 01 pág. 9]. |
 
 ## 10. Silueta y lenguaje corporal
-De pie junto a la silla, quieto, mirando el reloj antes que a Sunny [◇].
+De pie junto a la silla, recto, la mano izquierda alzada mirando el reloj antes que a Sunny [◇, REF-39]. Entra por la puerta de bóveda que se abre [✓ Vol 01 pág. 8]. Se inclina un poco hacia Sunny al hablarle [◇ recomendado].
 
 ## 11. Estilo de pelea
 Solo en el gancho del cap. 1. No pelea ni tiene poderes en el video.
@@ -79,8 +100,13 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 | SS-SND-30 | La puerta de bóveda | [✓ cap. 1] | sunny-rey-B0-P2 |
 
 ## 16. No hacer
-- Insignias, escudos o nombres de policías reales.
+- Insignias, escudos o nombres de policías reales; texto legible en el uniforme.
 - Que parezca un villano: es duro pero no cruel.
+- Casco, chaleco antibalas o rifle: eso es de los [policías de la sala](policias-sala-blindada.md).
+- Uniforme negro puro o de otro color: es azul noche, como todos los policías [◇].
+- La puerta de bóveda cerrándose en su entrada: se abre para que entre [✓ Vol 01 pág. 8].
+- Reloj en la muñeca derecha o reloj digital [◇, REF-39].
+- En prompts: edad («old», «elderly» se cambian por rasgos: pelo gris, arrugas).
 
 ## 17. Bloques de prompt para Higgsfield
 **Cuerpo y cara**
@@ -104,7 +130,7 @@ character turnaround sheet, single character only, [descripción completa], fron
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1.
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 7 (los otros policías), 8 (entrada, pelo gris, cara curtida, reloj), 9 (consejos y «no mueras»), 64 (uniforme oficial azul oscuro, de apoyo).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

@@ -1,17 +1,18 @@
 # El esclavo corpulento
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–4. Prisionero que va delante de Sunny en la cadena; de su cuerpo nace la primera larva.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | **Reutiliza la figura de la derecha de la v1 grupal** (hombre calvo y musculoso, antes "Shifty") para cuerpo y cara [◇]. Vestuario a corregir: sin cinturón ancho, muñequeras ni botas; con grilletes de hierro y trapos. |
-| Hoja de vistas | **Regenerar** con el vestuario corregido. Prioridad media. |
+| Hoja de vistas `CORPULENTO-F1` | **Aprobada** (REF-36 v5, 2026-11-29), con la espalda rasgada y ensangrentada. Vale para toda la llegada: él ya llega con la espalda así [✓ Vol 01 pág. 11] |
 
 ## 2. En la obra
+- **En la llegada, tal cual:** «Delante de él, un hombre de hombros anchos y espalda ensangrentada caminaba con paso medido» [✓ Vol 01 pág. 11]. Cuando Sunny tropieza, dice de él: «El debilucho estará muerto al amanecer de todas formas. La montaña lo matará», y añade que a ellos también, «solo un poco más tarde» [✓ Vol 01 pág. 12].
+- **A diferencia de Sunny**, su espalda ya está rasgada desde el primer plano de la marcha: no hay variante «antes del latigazo» para él [✓ Vol 01 pág. 11].
 - Es **corpulento** y va **delante de Sunny** en la cadena [✓ cap. 4].
 - El Rey lo parte de un zarpazo cuando Sunny salta de lado y lo usa de escudo [✓ cap. 4]. Su cadáver se transforma en la primera larva [✓ cap. 4]. Ver [larva-rey-montana](larva-rey-montana.md).
 - **Ancho de hombros**, con la **espalda ensangrentada**, camina con paso medido delante de Sunny; es pesimista: dice que la montaña los matará a todos [✓ cap. 2; datos finales §6]. Su cara y su edad no se describen [◇].
@@ -49,6 +50,9 @@ Cicatrices en los brazos y una en la frente [◇, de la v1].
 |---|---|---|
 | Túnica y pantalón | Gris oscuro | `#3F3F45` |
 | Piel | Curtida | `#C8A486` |
+| Manchas de la espalda | Óxido oscuro | `#3E1F1C` [◇, el mismo de Sunny] |
+| Trapos de los pies | Pardo sucio | `#7D7468` [◇, el mismo de Sunny] |
+| Escarcha en cejas (marcha) | Blanco frío | `#D5DCE2` [◇ recomendado] |
 
 ## 9. Expresiones
 | Expresión | Cuándo |
@@ -89,6 +93,8 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). No tiene línea d
 - Confundirlo con Shifty: Shifty es flaco y va **detrás** de Sunny; el corpulento va **delante** [✓ cap. 2, 4].
 - Cinturón ancho, muñequeras de cuero, botas (eran de la v1).
 - Su muerte dentro de cuadro.
+- Espalda entera en la marcha: la lleva ensangrentada desde el principio [✓ Vol 01 pág. 11].
+- Paso nervioso o encorvado: camina con paso medido [✓ Vol 01 pág. 11].
 
 ## 17. Bloques de prompt para Higgsfield
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
@@ -114,7 +120,7 @@ character turnaround sheet, single character only, [descripción completa fase 1
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 4.
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 4. Vol 01 (LatamNovels), págs. 11 (hombros anchos, espalda ensangrentada, paso medido) y 12 («la montaña lo matará»).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

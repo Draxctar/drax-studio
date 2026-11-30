@@ -1,48 +1,64 @@
 # Mundo real: el banco y la comisaría
 
-Obra: *Shadow Slave*, de Guiltythree. Cap. 1. Escenario del gancho del video (Esqueleto, punto 0).
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Obra: *Shadow Slave*, de Guiltythree. Cap. 1 (Vol 01 de LatamNovels, págs. 6–9). Escenario del gancho del video (Esqueleto, punto 0). Se mantiene en una sola ficha con tres zonas (A, B y C) porque es un único lugar, la comisaría y su acera, que se recorre en orden en una sola escena; así no se rompen los enlaces que ya lo citan.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis en [`detalle-visual.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/detalle-visual.md).
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | **A · parque aprobado** (REF-43, 2026-11-29): [`ref-43-mundo-real-sunny-parque-v1.png`](referencias/ref-43-mundo-real-sunny-parque-v1.png). **C · sala blindada aprobada con nota** (REF-44, 2026-11-29): [`ref-44-mundo-real-sunny-sala-blindada-v1.png`](referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png); el gris tira a lavanda: en edición, llevarlo al acero `#4A5560`. B · vestíbulo: sin referencia. |
+| A · parque | **Aprobado** (REF-43, 2026-11-29): [`ref-43-mundo-real-sunny-parque-v1.png`](referencias/ref-43-mundo-real-sunny-parque-v1.png). Cuadra con la ficha: banco verde oxidado, contenedor verde oxidado a su lado, árbol sin hojas, hojas secas en el suelo, la comisaría fortificada enfrente y torres de cristal detrás. El cielo sale azul claro con nubes, más limpio que el gris claro de §5: vale tal cual |
+| B · vestíbulo | **Sin referencia.** Generar el fondo limpio (REF-75 propuesta) solo si el storyboard le da un plano (en la v1 no tiene) |
+| C · sala blindada | **Aprobada con nota** (REF-44, 2026-11-29): [`ref-44-mundo-real-sunny-sala-blindada-v1.png`](referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png). Notas: el gris tira a lavanda (llevarlo al acero `#4A5560` en edición); la colchoneta de la silla sale gris claro y la ficha la pide **negra de vinilo agrietado** [◇ recomendado]: bajarla a negro en edición o, si un plano la ve de cerca, regenerar; falta la silla de plástico blanca [◇ recomendado], que se puede añadir en el plano o dejar fuera de cuadro. Puerta, volante, pernos, correas, cables y luz cenital cuadran; no hay luz roja, como pide ahora §5 |
 | Establishing shots (3 zonas) | **Generar** si el gancho queda en el montaje. Prioridad media. |
 
 ## 2. En la obra
-- Por la mañana, en una ciudad del futuro, zona rica. Sunny está en un **banco oxidado de un parque pequeño, frente a una comisaría**, con un café de verdad. Los ricos que van a trabajar lo miran raro; todos le parecen altísimos [✓ cap. 1].
-- Dentro de la comisaría: **placas de blindaje en las paredes y nidos de torretas mal escondidos en el techo** [✓ cap. 1].
-- En el sótano: sala de **paredes blindadas** con **puerta de bóveda**; una **silla voluminosa, mezcla de cama de hospital y aparato de tortura**, donde lo atan; **policías con rifles automáticos** junto a las paredes [✓ cap. 1].
-- Sunny se duerme y todo se vuelve negro; la voz del Hechizo anuncia la Primera Prueba [✓ cap. 1].
+- **Época:** un futuro sin año ni nombre de ciudad. El Hechizo apareció «hace unas décadas», cuando el mundo salía de desastres naturales y guerras por recursos [✓ Vol 01 pág. 7]. La policía actúa según la «Tercera Directiva Especial» [✓ Vol 01 pág. 6].
+- **A · parque:** por la mañana, en la zona rica de la ciudad, Sunny está sentado en un **banco oxidado frente a la comisaría**, junto a un **pequeño parque**, con una taza de café auténtico. Los ricos pasan deprisa camino del trabajo y lo miran raro; a Sunny todos le parecen muy altos. Tira la taza a un **contenedor de basura**, falla, la recoge, la echa y **cruza la calle** [✓ Vol 01 pág. 6]. Fuera de los barrios filtrados el aire es «áspero» por el micropolvo [✓ Vol 01 pág. 15].
+- **B · vestíbulo:** **placas de blindaje reforzado** en las paredes y **nidos de torretas mal escondidos** en el techo. Lo atiende un oficial cansado, desaliñado y malhumorado ([oficial del vestíbulo](../../personajes/shadow-slave/oficial-vestibulo.md)), que al oír «¿Hace una semana?» se pone pálido, **pulsa un botón de su terminal** y grita «¡Código Negro en el vestíbulo!» [✓ Vol 01 págs. 6–7].
+- **C · sala blindada:** en el **sótano**, con **gruesos muros blindados** y una **puerta de cámara acorazada imponente**. Varios policías lo **esposan** y lo sujetan a una **silla voluminosa**, «una extraña mezcla entre una cama de hospital y un dispositivo de tortura». Otros oficiales esperan junto a las paredes con **rifles automáticos** y expresiones severas ([policías de la sala blindada](../../personajes/shadow-slave/policias-sala-blindada.md)) [✓ Vol 01 pág. 7]. Después la **puerta blindada se abre** y entra el [policía viejo](../../personajes/shadow-slave/policia-viejo.md) [✓ Vol 01 pág. 8]. Al despertar, meses después en la novela, la llama «cama médica reforzada»; el techo es blindado y al lado hay una «silla de plástico barata» [✓ Vol 01 pág. 63].
+- **Fundido:** la voz del policía se aleja, la habitación blindada «se volvía más oscura» y todo se vuelve negro [✓ Vol 01 pág. 9]. Sobre el negro, la voz del Hechizo [✓ Vol 01 págs. 9–10]; sigue en [sueno-entrada](sueno-entrada.md).
 
 ## 3. Geografía y distribución
-| Zona | Distribución |
-|---|---|
-| A · Parque | Parque pequeño de cemento y un árbol enfermo; el banco oxidado mira a la fachada de la comisaría al otro lado de una calle; torres de cristal detrás [✓ banco, parque, comisaría; resto ◇] |
-| B · Vestíbulo | Mostrador con un policía; paredes forradas de placas de blindaje; en el techo, trampillas mal disimuladas de torretas [✓ cap. 1; disposición ◇] |
-| C · Sala blindada | Sótano cuadrado y bajo; la silla en el centro bajo una luz cenital; puerta de bóveda redonda al fondo; policías con rifles en las paredes laterales [✓ cap. 1; disposición ◇] |
+| Zona | Distribución | Cámaras [◇ recomendado] |
+|---|---|---|
+| A · Parque | Parque pequeño de cemento y un árbol enfermo sin hojas; el banco oxidado, con el contenedor a su izquierda, mira a la fachada de la comisaría al otro lado de una calle; barreras de hormigón con franjas amarillas delante de la entrada; torres de cristal detrás [✓ banco, parque, comisaría, contenedor, calle; resto ◇, REF-43] | C1 · tres cuartos desde detrás del banco hacia la comisaría (REF-43) · C2 · contraplano: Sunny sentado, la acera y los oficinistas que pasan (por generar si hace falta) |
+| B · Vestíbulo | Entrada por puertas blindadas; mostrador de acero gris frente a la puerta, con la terminal y el botón de alarma; detrás, el oficial; paredes forradas de placas de blindaje; en el techo, trampillas mal disimuladas de torretas; un banco atornillado a la pared lateral; suelo de baldosa gris rayada [✓ placas, torretas, terminal y botón; resto ◇ recomendado] | C1 · desde la puerta hacia el mostrador · C2 · contraplano del oficial desde el lado de Sunny |
+| C · Sala blindada | Sótano cuadrado y bajo, de techo blindado; la silla en el centro bajo una luz cenital; la puerta de bóveda redonda en la pared del fondo, a la derecha de cuadro en C1 (como en REF-44); la silla de plástico blanca junto a la silla grande; policías con rifles en las paredes laterales, en penumbra [✓ sótano, muros, puerta, techo, silla de plástico; disposición ◇, REF-44] | C1 · tres cuartos de la silla con la puerta al fondo (REF-44) · C2 · cenital sobre Sunny atado (para el fundido) · C3 · desde la silla hacia la puerta que se abre |
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
 |---|---|---|
-| Banco oxidado | Metal verde desconchado, óxido naranja en las patas | [✓ oxidado; color ◇] |
-| Papelera | Junto al banco: Sunny falla al tirar el vaso y lo recoge | [✓ cap. 1] |
-| Silla | Voluminosa: respaldo reclinable de camilla, correas acolchadas en muñecas, tobillos y pecho, brazos con cables y monitores | [✓ mezcla de cama y aparato de tortura; detalle ◇] |
-| Puerta de bóveda | Redonda, de acero, con volante de cierre | [✓ puerta de bóveda; forma ◇] |
-| Placas de blindaje | Paneles rectangulares de acero mate atornillados | [✓; forma ◇] |
-| Torretas | Trampillas en el techo con cañones asomando | [✓ "nidos mal escondidos"] |
+| Banco oxidado | Metal verde desconchado, listones, óxido naranja en patas y brazos | [✓ Vol 01 pág. 6 oxidado; color ◇, REF-43] |
+| Contenedor de basura | Verde oxidado, rectangular, a la izquierda del banco: Sunny falla al tirar la taza y la recoge | [✓ Vol 01 pág. 6; forma ◇, REF-43] |
+| Árbol enfermo | Tronco oscuro sin hojas, hojas secas en el suelo | [◇, REF-43] |
+| Gente | Oficinistas altos con abrigos limpios de tonos neutros (gris, camel, azul marino), que pasan deprisa sin pararse | Ricos camino del trabajo, muy altos [✓ Vol 01 pág. 6]; ropa [◇ recomendado] |
+| Fachada de la comisaría | Bloque de hormigón gris fortificado, cámaras en las esquinas, alambre de espino, barreras de hormigón | [◇, REF-43] |
+| Placas de blindaje | Paneles rectangulares de acero mate atornillados, del suelo al techo | [✓ Vol 01 pág. 6; forma ◇] |
+| Torretas | Trampillas en el techo con cañones asomando, «mal escondidas» | [✓ Vol 01 pág. 6] |
+| Mostrador | Acero gris, alto, con una terminal de pantalla y un botón de alarma grande y rojo a la derecha del oficial | Terminal y botón [✓ Vol 01 pág. 7]; forma y color [◇ recomendado] |
+| Banco del vestíbulo | Banco de acero atornillado a la pared | [◇ recomendado] |
+| Suelo del vestíbulo | Baldosa gris rayada, gastada en el paso de la puerta al mostrador | [◇ recomendado] |
+| Taza de café del oficial | Taza de plástico con café sintético, junto a la terminal | [◇ recomendado]: contrasta con el café auténtico de Sunny [✓ Vol 01 pág. 6] |
+| Silla («cama médica reforzada») | Respaldo reclinable de camilla, reposacabezas, brazos acolchados; correas negras con hebilla metálica en muñecas, tobillos y pecho; cables gruesos que salen de la base; armazón de acero gris mate sobre un pedestal; colchoneta negra de vinilo agrietado | Mezcla de cama de hospital y dispositivo de tortura [✓ Vol 01 pág. 7]; «cama médica reforzada» [✓ Vol 01 pág. 63]; diseño [◇]; colores [◇ recomendado] |
+| Silla de plástico | Blanca, barata, de una pieza, junto a la silla grande | [✓ Vol 01 pág. 63, al despertar]; color y que ya esté antes [◇ recomendado] |
+| Puerta de bóveda | Redonda, de acero, unos 2,2 m de diámetro, con volante de cierre en el centro, pernos radiales y dos bisagras enormes; el acero gris oscuro, gastado y más brillante alrededor del volante | Puerta de cámara acorazada imponente [✓ Vol 01 pág. 7]; se abre para que entre el policía [✓ Vol 01 pág. 8]; forma [◇, REF-44]; medida y desgaste [◇ recomendado] |
+| Panel de control | Caja de acero en la pared, con pantalla pequeña y botones, junto a la puerta | [◇, REF-44] |
+| Techo y suelo de la sala | Techo blindado con vigas; suelo de acero con rejillas de ventilación | Techo blindado [✓ Vol 01 pág. 63]; rejillas [◇, REF-44] |
 
-Personajes: [Sunny fase 0](../../personajes/shadow-slave/sunny.md), [policía viejo](../../personajes/shadow-slave/policia-viejo.md); policías con rifles: descritos aquí en los prompts.
+Personajes: [Sunny fase 0](../../personajes/shadow-slave/sunny.md) (`SUNNY-F0`), [oficial del vestíbulo](../../personajes/shadow-slave/oficial-vestibulo.md) (`OFICIAL-F1`), [policías de la sala blindada](../../personajes/shadow-slave/policias-sala-blindada.md) (`POLICIAS-F1`), [policía viejo](../../personajes/shadow-slave/policia-viejo.md) (`POLICIA-F1`).
 
 ## 5. Luz y clima por momento
 | Momento | Luz | Clima |
 |---|---|---|
-| A · Parque, mañana | Sol de mañana frío y bajo, filtrado entre torres; sombras largas de la gente rica sobre Sunny [◇] | Despejado, gris claro [◇] |
-| B · Vestíbulo | Fluorescente blanca y plana [◇] | — |
-| C · Sala blindada | Una luz cenital dura sobre la silla, paredes en penumbra; luz roja de alarma girando ("Código Negro") [✓ alarma; luz ◇] | — |
-| Fundido | Corte a negro total con la voz del Hechizo [✓ cap. 1] | — |
+| A · Parque, mañana | Sol de mañana frío y bajo, filtrado entre torres; sombras largas de la gente rica sobre Sunny [◇]. Hora de entrar a trabajar [✓ Vol 01 pág. 6] | Despejado [◇]; frío seco de otoño, aliento apenas visible; neblina ligera de micropolvo, casi invisible en la zona rica [◇ recomendado; micropolvo ✓ Vol 01 pág. 15] |
+| B · Vestíbulo | Fluorescente blanca y plana, sin sombras [◇]. Al pulsar el botón, una baliza roja en el techo empieza a girar: es la única luz roja de toda la escena [◇ recomendado; Código Negro en el vestíbulo ✓ Vol 01 pág. 7] | — |
+| C · Sala blindada | Una luz cenital dura sobre la silla, paredes y policías en penumbra [◇]. **Sin luz roja de alarma** [◇ recomendado]: el texto no la pone en el sótano; el Código Negro se grita arriba [✓ Vol 01 pág. 7] | — |
+| C · Se duerme | La luz cenital se apaga desde los bordes hacia la silla, hasta que solo queda Sunny y después nada [◇ recomendado]; la sala «se volvía más oscura» [✓ Vol 01 pág. 9] | — |
+| Fundido | Negro total con la voz del Hechizo [✓ Vol 01 págs. 9–10] | — |
+
+**Corrección del 30 nov 2026:** la ficha ponía en la sala «luz roja de alarma girando ("Código Negro")» con una ✓. La alarma es del vestíbulo; en el sótano no hay luz roja. Afecta a sunny-rey-B0-P2 (storyboard) y al bloque «Establishing · C» de §9 (artista-prompts).
 
 ## 6. Color
 El mundo real es **frío y metálico** (azul noche, acero, blanco fluorescente) [◇], el polo opuesto a la montaña (negro, nieve, fuego).
@@ -51,8 +67,19 @@ El mundo real es **frío y metálico** (azul noche, acero, blanco fluorescente) 
 | Acero y blindaje | `#4A5560` |
 | Azul noche (uniformes) | `#1E2A3A` |
 | Fluorescente | `#E8F0F2` |
-| Alarma | `#C4332E` |
+| Alarma (solo la baliza del vestíbulo) | `#C4332E` |
 | Óxido del banco | `#B5652E` |
+| Verde desconchado del banco y el contenedor | `#4F6B57` [◇, medido en REF-43] |
+| Cemento del parque | `#8C8C8E` [◇] |
+| Sol frío de mañana | `#F1EEE4` [◇ recomendado] |
+| Abrigos de los oficinistas | `#8A8580` (gris), `#A88B68` (camel), `#2C3445` (azul marino) [◇ recomendado] |
+| Mostrador y terminal | `#6B737B` [◇ recomendado] |
+| Baldosa del vestíbulo | `#7C8086` [◇ recomendado] |
+| Armazón de la silla | `#5A6068` [◇ recomendado] |
+| Colchoneta y correas | `#1F1F22` [◇ recomendado] |
+| Hebillas | `#A9B0B6` [◇ recomendado] |
+| Silla de plástico | `#E6E4DF` [◇ recomendado] |
+| Penumbra de la sala | `#14181E` [◇ recomendado] |
 
 ## 7. Sonido ambiente
 IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el único tramo sin viento de montaña.
@@ -65,12 +92,18 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Es el único tram
 | Fundido | Silencio total; sobre el negro solo la voz del Hechizo (SS-SND-22 A, H0) [✓ cap. 1] | — | sunny-rey-B0-P5 |
 
 ## 8. No hacer
-- Logos, insignias o rótulos de policías o ciudades reales; texto legible.
-- Que la silla parezca una silla eléctrica real o un objeto de tortura explícito: es tecnológica y médica.
-- Color cálido en este escenario: el fuego es de la montaña.
+- Logos, insignias o rótulos de policías o ciudades reales; texto legible (tampoco en la taza de café ni en la terminal).
+- Que la silla parezca una silla eléctrica real o un objeto de tortura explícito: es tecnológica y médica («cama médica reforzada» [✓ Vol 01 pág. 63]).
+- Luz roja de alarma en la sala blindada: la alarma es del vestíbulo [✓ Vol 01 pág. 7; ◇ recomendado].
+- Puerta de bóveda cerrándose cuando entra el policía viejo: se abre [✓ Vol 01 pág. 8].
+- Color cálido en este escenario: el fuego es de la montaña. La única excepción es la baliza roja del vestíbulo.
+- Gente pobre, sucia o bajita en el parque: es la zona rica y todos le parecen altos [✓ Vol 01 pág. 6].
+- Smog espeso o ciudad en ruinas: el aire de la zona rica está filtrado; el micropolvo apenas se ve [✓ Vol 01 pág. 15; ◇ recomendado].
 - En prompts: "prisoner", edad.
 
 ## 9. Bloques de prompt para Higgsfield
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** el «Establishing · C» termina con «a red alarm light sweeping the room», que ya no vale (ver §5). Faltan la colchoneta negra de vinilo, la silla de plástico blanca y el mostrador del vestíbulo con su terminal y su botón (§4). Pendiente: artista-prompts. Los bloques no se han tocado.
+
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
 **Establishing · A · parque**
@@ -99,11 +132,12 @@ an empty underground armored room with steel-plated walls, a round vault door, a
 ```
 
 ## 10. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1.
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (cama médica reforzada, techo blindado, silla de plástico).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |
 |---|---|---|---|
 | v1 | Establishing A y C | — | Pendiente |
 | v1 | Fondo limpio A · parque (REF-43): `referencias/ref-43-mundo-real-sunny-parque-v1.png` | 2026-11-29 | Aprobada |
-| v1 | Fondo limpio C · sala blindada (REF-44): `referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png` | 2026-11-29 | Aprobada con nota (quitar el lavanda en edición) |
+| v1 | Fondo limpio C · sala blindada (REF-44): `referencias/ref-44-mundo-real-sunny-sala-blindada-v1.png` | 2026-11-29 | Aprobada con nota (quitar el lavanda en edición). **Nota nueva, 30 nov:** colchoneta gris claro; la ficha la pide negra de vinilo [◇ recomendado]: bajarla en edición o regenerar si se ve de cerca. Sin silla de plástico |
+| v1 · por generar | Fondo limpio B · vestíbulo (REF-75): `referencias/ref-75-mundo-real-sunny-vestibulo-v1.png` | — | **Generar** solo si el storyboard le da plano (ver §3 y §4) |

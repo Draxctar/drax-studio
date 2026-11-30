@@ -1,37 +1,55 @@
 # El camino empedrado nevado
 
-Obra: *Shadow Slave*, de Guiltythree. Cap. 2. La caravana sube de noche.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Obra: *Shadow Slave*, de Guiltythree. Cap. 2 y principio del cap. 3 (Vol 01 de LatamNovels, págs. 11–17). La caravana sube **de tarde**; de noche y con luna solo se ve en el sueño de entrada.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis en [`detalle-visual.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/detalle-visual.md).
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
-| Establishing con la caravana | **Generar.** Prioridad media. |
+| Fondo limpio de noche, con luna (REF-45 v5) | **Aprobado, vigente** solo para el **sueño de entrada** ([sueno-entrada](sueno-entrada.md), C2) [✓ Vol 01 pág. 11] |
+| Fondo limpio de la marcha, de tarde encapotada | **Generar** (REF-77 propuesta). Prioridad alta: lo usan los planos de la Llegada (BL-P1 a BL-P6) |
+| Establishing con la caravana | **Generar.** Prioridad media. Va de tarde (ver §5) |
+| Corrección del 30 nov 2026 | La ficha decía «Noche de luna brillante [✓ cap. 2]» para la subida. Esa luna es la del sueño. La marcha es de tarde: Héroe dice que pararán «pronto» para pasar la noche [✓ Vol 01 pág. 13] y el sol se esconde tras la montaña después, ya en el cap. 3 [✓ Vol 01 pág. 16] |
 
 ## 2. En la obra
-- Camino **antiguo, empedrado**, cubierto de nieve. **Pared de roca a la derecha** y **abismo negro sin fondo a la izquierda** (mirando cuesta arriba). Viento muy fuerte. Noche de luna brillante [✓ cap. 2].
-- Por él sube la caravana: prisioneros encadenados, soldados, Héroe a caballo, el carro [✓ cap. 2–3].
+- Un **viejo camino** cuyos restos «se aferraban obstinadamente a las rocas»; **piedras gastadas** por el clima asoman entre la nieve. **Acantilado vertical a la derecha**, «como un muro», y **«un silencioso mar negro de la nada»** a la izquierda (mirando cuesta arriba). Vientos fuertes que chocan contra la montaña, «gritando con ira impotente» [✓ Vol 01 pág. 11].
+- Era un camino de peregrinos que el Imperio ensanchó y convirtió en «una carretera adecuada» hacia el paso [✓ Vol 01 pág. 36]. Es el tramo bajo del [sendero de los peregrinos](sendero-peregrinos.md).
+- Por él sube la caravana: prisioneros encadenados, jinetes, Héroe a caballo, el veterano, el carromato [✓ Vol 01 págs. 11, 13 y 16].
+- Por el abismo de la izquierda tiran a los que ya no pueden andar [✓ Vol 01 pág. 15].
+- **Hora:** de tarde. «Pararemos para pasar la noche pronto» [✓ Vol 01 pág. 13]; el sol se esconde detrás de la montaña y el cielo empieza a oscurecerse justo antes de acampar [✓ Vol 01 pág. 16]. Hace un frío anormal: el paso suele estar «mucho más cálido» en esa época [✓ Vol 01 pág. 13].
+- El empedrado se acaba donde empiezan «las rocas afiladas»; a lo largo del camino hay **bayas rojas** «agrupándose aquí y allá» [✓ Vol 01 pág. 17] (ver [bloodbane](../../objetos/shadow-slave/bloodbane.md)).
 
 ## 3. Geografía y distribución
 - Ancho: unos 3 m, lo justo para el carro [◇].
 - **Regla de dirección de pantalla [◇]:** en planos laterales la caravana avanza de **izquierda a derecha**; así la pared queda **detrás** de ellos y el abismo **delante**, hacia cámara. En planos frontales (cuesta arriba) la pared va a la derecha de cuadro y el abismo a la izquierda, como en la novela.
-- Losas grandes, irregulares, gastadas; asoman entre la nieve [✓ empedrado; forma ◇].
+- Losas grandes, irregulares, gastadas; asoman entre la nieve [✓ Vol 01 pág. 11; forma ◇].
+- **Posiciones de cámara [◇ recomendado]:**
+
+| Cámara | Qué ve | Fondo |
+|---|---|---|
+| C1 · cuesta arriba | Pared a la derecha, abismo a la izquierda, la fila que se aleja | Sueño: REF-45 v5 · Marcha: REF-77 (por generar) |
+| C2 · lateral desde el lado del abismo | La fila de izquierda a derecha, con la pared detrás | Marcha: sale del establishing; si no lo resuelve, contraplano propio |
+| C3 · general lejano | La línea de la caravana en la ladera, diminuta | REF-47 (montaña de día gris), oscurecida en color |
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
 |---|---|---|
-| Losas antiguas | Grises, gastadas, alguna rota | [✓ antiguo, empedrado] |
-| Pared de roca | Basalto negro con hielo | [✓ cap. 2] |
-| Abismo | Negro total, sin fondo visible, borde sin pretil | [✓ cap. 2] |
-| Mojones de piedra | Cada tanto, viejos y medio caídos, en el borde del abismo | [◇] (insinúan que fue camino de peregrinos) |
+| Losas antiguas | Grises, gastadas, alguna rota | Piedras gastadas [✓ Vol 01 pág. 11]; forma [◇] |
+| Pared de roca | Basalto negro con hielo, vertical «como un muro» | [✓ Vol 01 pág. 11]; roca negra [✓ Vol 01 pág. 18] |
+| Abismo | Negro total, sin fondo visible, borde sin pretil | [✓ Vol 01 pág. 11] |
+| Mojones de piedra | Cada tanto, lisos, viejos y medio caídos, en el borde del abismo | [◇] (insinúan que fue camino de peregrinos [✓ Vol 01 pág. 36]) |
+| Bayas rojas | Matas bajas de bayas rojas pegadas a la pared, a tramos, sobre todo cerca del final del empedrado | [✓ Vol 01 pág. 17]; dónde [◇ recomendado] |
+| Nieve pisada | Franja central pisoteada y gris por la fila; nieve limpia en los bordes | [◇ recomendado] |
+| Final del empedrado | Las losas se acaban y empiezan rocas afiladas, ya cerca del campamento | [✓ Vol 01 pág. 17] |
 
 ## 5. Luz y clima por momento
 | Momento | Luz | Clima |
 |---|---|---|
-| Cap. 2 · subida | **Luna desde el lado del abismo** (es el cielo abierto): ilumina las caras de cara al abismo y deja la pared en semisombra. Regla fija para todo el video en exteriores [◇] | Viento muy fuerte, nieve horizontal, aliento visible |
+| A · Sueño de entrada (noche) | **Luna radiante**, luz «fantasmal y pálida» [✓ Vol 01 pág. 11], desde el lado del abismo; pared en semisombra. Detalle en [sueno-entrada](sueno-entrada.md) | Viento fuerte, nieve que vuela de lado [✓ Vol 01 pág. 11] |
+| B · Marcha (cap. 2, tarde avanzada) | **Cielo encapotado gris acero, sol bajo tapado por la cresta.** Luz fría y difusa, sin sombras duras, que entra por el lado abierto del abismo; la pared queda más oscura. Sin luna ni estrellas [◇ recomendado; de día ✓ Vol 01 págs. 13 y 16] | Viento fuerte y cortante [✓ Vol 01 pág. 11], frío anormal [✓ Vol 01 pág. 13], nieve horizontal, aliento visible [◇] |
+| C · Fin de la marcha (cap. 3, anochecer) | La luz se apaga: el sol se esconde tras la montaña y el cielo se oscurece [✓ Vol 01 pág. 16]; gris azulado cada vez más oscuro, sin puesta de sol de colores [◇ recomendado] | Igual |
 
 ## 6. Color
 | Uso | Hex |
@@ -39,7 +57,12 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 | Losas | `#5E6268` |
 | Pared | `#1A1C22` |
 | Abismo | `#05070C` |
-| Nieve bajo luna | `#B9C6D6` |
+| Nieve bajo luna (solo el sueño) | `#B9C6D6` |
+| Cielo encapotado de tarde (marcha) | `#7A828C` [◇ recomendado] |
+| Nieve de tarde, luz difusa | `#C3C9CF` [◇ recomendado; el mismo de [sendero-peregrinos](sendero-peregrinos.md)] |
+| Nieve pisada | `#8E949A` [◇ recomendado] |
+| Anochecer del cap. 3 | `#3E4756` [◇ recomendado] |
+| Bayas (son el Bloodbane) | `#B3122E`, el carmesí de [bloodbane](../../objetos/shadow-slave/bloodbane.md) [◇]; en la marcha, pequeñas y apagadas por la luz difusa |
 
 ## 7. Sonido ambiente
 IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
@@ -51,11 +74,16 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
 Las runas del Aspecto (sunny-rey-BL-P4) no tienen voz: el viento baja 6 dB mientras se leen [◇].
 
 ## 8. No hacer
-- Pared y abismo cambiados de lado [✓ cap. 2].
-- Huesos al borde del camino: la visión de huesos es bajo la nieve del campamento [✓ cap. 2–3].
+- Pared y abismo cambiados de lado [✓ Vol 01 pág. 11].
+- **Luna, estrellas, cielo nocturno o sombras duras de luna en la marcha:** la marcha es de tarde [✓ Vol 01 págs. 13 y 16]. La luna solo sale en el sueño de entrada.
+- Sol a la vista, cielo azul o luz cálida de atardecer en la marcha: está encapotado y frío [◇ recomendado].
+- Huesos en la marcha: solo salen en el sueño de entrada, en el tramo que luego será el campamento [✓ Vol 01 págs. 11 y 17]. Ver [sueno-entrada](sueno-entrada.md).
 - Barandillas, árboles, antorchas a lo largo del camino [◇].
+- Empedrado hasta el campamento: se acaba antes, donde empiezan las rocas afiladas [✓ Vol 01 pág. 17].
 
 ## 9. Bloques de prompt para Higgsfield
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** los dos bloques de abajo dicen «at night» y «bright moonlight». Así valen solo para el **sueño de entrada**. La marcha (momento B de §5) necesita su establishing y su fondo limpio de tarde encapotada (REF-77): pendiente: artista-prompts. Los bloques no se han tocado.
+
 Estilo común: `dark cinematic anime, action manhwa style, clean linework, hard shadows`
 
 **Establishing**
@@ -69,7 +97,7 @@ an empty ancient road paved with large irregular worn grey flagstones half cover
 ```
 
 ## 10. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 2.
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (sueño y marcha), 13 (pararán «pronto» para pasar la noche; frío anormal), 15 (el abismo), 16 (anochecer y campamento), 17 (fin del empedrado, bayas), 36 (carretera del Imperio sobre el camino de peregrinos).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |
@@ -78,3 +106,5 @@ an empty ancient road paved with large irregular worn grey flagstones half cover
 | v1 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: pretil de piedra a todo lo largo del borde (el borde va sin pretil [✓ cap. 2]); pared y abismo cambiados de lado; adoquines pequeños en vez de losas grandes; mojones con símbolos tallados. El bloque de §9 ya está corregido |
 | v3 | Fondo limpio (REF-45) | 2026-11-29 | **Rehacer**: es la misma imagen que la v1 (no se regeneró). Generar con el bloque corregido de §9 |
 | v5 | Fondo limpio (REF-45): [`ref-45-camino-empedrado-v5.png`](referencias/ref-45-camino-empedrado-v5.png) | 2026-11-29 | **Aprobada, vigente**: losas grandes irregulares, borde abierto sin pretil [✓ cap. 2], pared a la derecha y abismo a la izquierda mirando cuesta arriba, mojones lisos medio caídos, luna del lado del abismo, nieve con viento [◇] |
+| v5 | Uso de REF-45 v5 | 2026-11-30 | **Solo para el sueño de entrada** (noche con luna [✓ Vol 01 pág. 11]). No vale para la marcha, que es de tarde [✓ Vol 01 págs. 13 y 16] |
+| v1 · por generar | Fondo limpio de la marcha, tarde encapotada (REF-77): `ref-77-camino-empedrado-tarde-v1.png` | — | **Generar.** Mismo encuadre y geografía que REF-45 v5 (cuesta arriba, pared a la derecha, losas grandes, sin pretil, mojones lisos), con la luz del momento B de §5 |

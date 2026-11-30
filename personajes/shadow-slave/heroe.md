@@ -1,22 +1,26 @@
 # Héroe (Auro of the Nine)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 a 14 (su nombre se revela en el cap. 15). Aliado que se vuelve verdugo.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` provisional.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis · `[◇ pendiente de PDF]` provisional.
 
 ---
 
 ## 1. Estado
+Al 30 nov 2026 (detalle de versiones en la sección 18).
 | Qué | Estado |
 |---|---|
 | Referencia v1 grupal (29 nov 2026) | **Superada.** Capa roja, hombreras, brazales, grebas de acero y espada larga contradicen la novela. Solo vale como guía del tono de cara y pelo. |
-| Hoja de vistas fase 1 (impecable) | **Regenerar.** Prioridad alta. |
-| Fase 2 (sucio y rayado) y fase 3 (envenenado) | Se derivan de la hoja de la fase 1 con su bloque de vestuario. Generar hoja de la fase 2 si los planos de cerca lo necesitan. |
-| Hoja de expresiones | **Generar.** |
+| `HEROE-F1` · impecable (la de la llegada) | **Aprobada** (REF-07 v1). |
+| `HEROE-F2` · sucio y rayado | **Aprobada** (REF-08 v3). |
+| `HEROE-F3` · envenenado | **Aprobada con nota** (REF-09 v3). |
+| Hoja de expresiones | **Aprobada** (REF-21 v1). |
 | Caballo blanco | Ficha aparte: [caballo-blanco-heroe](caballo-blanco-heroe.md). Solo caps. 2–3. |
 
 ## 2. En la obra
 - Soldado imperial joven, "no mucho mayor" que Sunny [✓ cap. 2]. **Muy guapo**, aire digno y noble, como el protagonista de un drama histórico [✓ cap. 2]; rasgos perfectos [✓ cap. 12].
 - Monta un caballo blanco; coraza de cuero sencilla, lanza, espada corta, cantimplora al cinto [✓ cap. 2]; cuchillo afilado [✓ cap. 8].
+- **En la llegada, tal cual:** «un joven soldado montado en un hermoso caballo blanco. Vestido con una simple coraza de cuero, armado con una lanza y una espada corta, parecía digno y noble»; «realmente guapo», como el protagonista de un drama histórico [✓ Vol 01 pág. 13]. Toma una cantimplora **de su cinturón** y se la ofrece a Sunny: «Resiste un poco más, niño. Pararemos para pasar la noche pronto» [✓ Vol 01 pág. 13]. El veterano lo regaña y él guarda la cantimplora [✓ Vol 01 págs. 13–14]. La armadura es de cuero [✓ Vol 01 pág. 23].
+- **Cómo ofrece el agua [◇ recomendado]:** se inclina desde la silla hacia Sunny, que camina a su lado por el lado del abismo; la lanza, vertical en la mano derecha o apoyada en el estribo; la cantimplora, en la izquierda.
 - Tras el primer ataque, ni una mancha en la armadura [✓ cap. 5]. Tras la pelea con el Rey, la armadura sucia y rayada, él ileso [✓ cap. 7].
 - Rápido, ágil, fluido, "guerrero nato"; decapita una larva de un golpe [✓ cap. 5]. Distrae al Rey: esquiva, rueda, le lanza un tizón; su espada resbala en el pelaje [✓ cap. 6–7]. Velocidad "casi inhumana" [✓ cap. 12].
 - Afila la espada con una piedra junto al fuego [✓ cap. 8]; la noche del cap. 12 es la primera que no la cuida [✓ cap. 12].
@@ -326,6 +330,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - Heridas en Héroe tras la pelea del carro: está ileso [✓ cap. 7].
 - Chispas cuando su espada toca el pelaje del Rey: resbala [✓ cap. 6–7].
 - Caballo o lanza desde el ataque (cap. 4): va a pie y pelea solo con la espada [✓ datos finales §3].
+- En la llegada: ofrecerle la cantimplora a otro esclavo, o dar el agua después del latigazo. Se la ofrece a Sunny y el látigo cae cuando Sunny va a tomarla [✓ Vol 01 pág. 13].
 - Espada desenvainada en el golpe de la cueva: no se dice con qué golpea; desenvaina **después**, en el sendero, al pedirle a Sunny sus últimas palabras [✓ cap. 13; datos finales §4].
 - La captura por el Rey y su muerte dentro de cuadro: fuera de cuadro o silueta.
 - En prompts: edad, "teen", sangre, vómito.
@@ -395,7 +400,7 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (aspecto, equipo, caballo), 5 (larvas, llave, armadura limpia), 6–7 (distracción, tizón, armadura rayada), 8 (afila la espada, cuchillo), 12 (velocidad, Scholar, rasgos perfectos), 13 (Núcleo de Alma, veneno, golpe), 14 (muerte), 15 (Auro of the Nine).
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 13–14 (la llegada: caballo, coraza, lanza, espada, cantimplora) y 23 (armadura de cuero). Caps. 2 (aspecto, equipo, caballo), 5 (larvas, llave, armadura limpia), 6–7 (distracción, tizón, armadura rayada), 8 (afila la espada, cuchillo), 12 (velocidad, Scholar, rasgos perfectos), 13 (Núcleo de Alma, veneno, golpe), 14 (muerte), 15 (Auro of the Nine).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

@@ -8,7 +8,7 @@ Un objeto por ficha, para que su forma, su desgaste y quién lo lleva no cambien
 ## Shadow Slave (Primera Pesadilla)
 | Ficha | Caps. | Lo lleva | Prioridad |
 |---|---|---|---|
-| [Grilletes de hierro y cadena](shadow-slave/grilletes-cadena.md) | 2–6 | Sunny (hasta el 5), prisioneros | Alta |
+| [Grilletes de hierro y cadena](shadow-slave/grilletes-cadena.md) | 1–2 (sueño), 2–6 | Sunny (hasta el 5), prisioneros, caravana fantasma (línea) | Alta |
 | [Lazo de cadena](shadow-slave/lazo-cadena.md) | 6–7 | Sunny → al cuello del Rey | Alta |
 | [Carro pesado y cuñas](shadow-slave/carro-cunas.md) | 3, 6–7 | Caravana | Alta |
 | [Campana de Plata](shadow-slave/campana-plata.md) | 8, 13–14 | Sunny (se invoca) | Alta |
@@ -23,6 +23,12 @@ Un objeto por ficha, para que su forma, su desgaste y quién lo lleva no cambien
 | [Cuchillo y piedra de Héroe](shadow-slave/cuchillo-heroe.md) | 8 | Héroe | Baja |
 | [Trozo de espada rota](shadow-slave/espada-rota.md) | 8 | Sunny | Baja |
 | [Anillos de los muertos](shadow-slave/anillos-muertos.md) | 8–10 | Shifty | Baja |
+
+**Mundo real (cap. 1), sin ficha propia:** la taza de café de Sunny va en [`sunny.md`](../personajes/shadow-slave/sunny.md) (`SUNNY-F0`); las esposas y los rifles, en [`policias-sala-blindada.md`](../personajes/shadow-slave/policias-sala-blindada.md); el reloj, en [`policia-viejo.md`](../personajes/shadow-slave/policia-viejo.md); la silla, la puerta de bóveda y el mostrador con su terminal, en [`mundo-real-sunny.md`](../escenarios/shadow-slave/mundo-real-sunny.md). Solo piden ficha si un plano los ve de cerca.
+
+Marcas: las mismas de [`personajes/README.md`](../personajes/README.md). La §8 (bloques de prompt) la escribe **artista-prompts**.
+
+Índice de la llegada a la Pesadilla: [`fichas.md`](../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/fichas.md).
 
 El tizón está en [campamento-hoguera](../escenarios/shadow-slave/campamento-hoguera.md#tizón) y el altar en [templo-cima](../escenarios/shadow-slave/templo-cima.md).
 **Sin ficha:** Puppeteer's Shroud. Sunny lo recibe con el Rey ya muerto y no se describe hasta el cap. 24 (fuera del video); no aparece en ningún plano.

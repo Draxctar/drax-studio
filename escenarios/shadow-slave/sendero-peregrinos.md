@@ -2,7 +2,9 @@
 
 Obra: *Shadow Slave*, de Guiltythree. Caps. 11–14. Lo encuentran en el cap. 11; por él Héroe arrastra a Scholar (cap. 12), está la cueva (caps. 12–13) y suena la campana (caps. 13–14). El slug `sendero-luna` del inventario es el momento C de esta ficha.
 Antes del sendero: [refugio-roca](refugio-roca.md) (noche del cap. 10) y [ladera-derrumbe](ladera-derrumbe.md) (escalada y caída de Shifty, cap. 10).
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
+
+**Corrección del 30 nov 2026 (hora):** el tramo bajo de este sendero es el [camino empedrado](camino-empedrado.md) de la marcha: el Imperio ensanchó el viejo camino de peregrinos y lo convirtió en «una carretera adecuada» hacia el paso [✓ Vol 01 pág. 36]. Por ese tramo la caravana sube **de tarde avanzada, con cielo encapotado**, no de noche [✓ Vol 01 págs. 13 y 16; cielo ◇ recomendado]. La única luna de la llegada es la del sueño de entrada [✓ Vol 01 pág. 11]. Los momentos de esta ficha (A, B y C) no cambian: A y B son de tarde y solo C es de noche con luna [✓ cap. 11–13].
 
 ---
 
@@ -25,7 +27,7 @@ Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
 - Serpentea en curvas largas "como la cola de un dragón dormido" [✓]; nieve a tramos [✓].
 - A un lado, la pared de la montaña; al otro, la caída hacia la [ladera del derrumbe](ladera-derrumbe.md), que se ve desde el borde donde lo alcanzan [✓ cap. 11; lados ◇].
 - Las rocas altas que tapan la grieta de la cueva están junto al sendero [✓ cap. 12].
-- Regla de exteriores: **la luna desde el lado abierto** (la caída) [◇].
+- Regla de exteriores: **la luna desde el lado abierto** (la caída) [◇]. De día (momentos A y B), la claridad difusa del cielo encapotado también entra por el lado abierto y la pared queda más oscura [◇ recomendado].
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
@@ -64,6 +66,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md).
 - Shifty cayendo desde el sendero: cae antes, escalando la ladera [✓ cap. 10–11].
 - Mostrar cómo desaparece el cuerpo de Shifty [✓ datos finales §1].
 - Fuego o luz cálida en el momento C.
+- Luna o estrellas en los momentos A y B, o en el tramo empedrado de la marcha del cap. 2: son de tarde [✓ cap. 11–12; Vol 01 págs. 13 y 16].
 - Caballo de Héroe [✓ datos finales §3].
 - Mostrar la captura de Héroe dentro de cuadro: silueta o fuera de cuadro.
 

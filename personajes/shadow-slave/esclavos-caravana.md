@@ -1,17 +1,19 @@
 # Prisioneros de la caravana (genérico)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2–6. Los demás esclavos encadenados (fondo y víctimas).
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
 | Qué | Estado |
 |---|---|
-| Referencia | Ninguna. |
-| Hoja de grupo (5 variantes) | **Generar.** Prioridad baja (fondo). |
+| Hoja de grupo `PRISIONEROS-F1` (5 variantes) | **Aprobada** (REF-38 v1, 2026-11-29). |
+| Caravana fantasma del sueño (`PRISIONEROS-F0`) | Sin lámina: es el efecto SS-FX-12 (siluetas planas) [◇ recomendado]. Ver §5 |
 
 ## 2. En la obra
+- **En la llegada, tal cual:** «una larga cadena que serpenteaba por el camino, con docenas y docenas de personas de ojos hundidos — esclavos como él — encadenados a ella en pequeños intervalos» [✓ Vol 01 pág. 11]. A los que ya no pueden andar los sueltan de la cadena y los tiran al abismo «sin ceremonia» [✓ Vol 01 pág. 15]. Al acampar caen al suelo, «temblando y exhaustos» [✓ Vol 01 pág. 16].
+- **En el sueño de entrada:** primero son huesos esparcidos por el camino; luego una caravana que baja la montaña hacia atrás entre el estruendo de cadenas [✓ Vol 01 pág. 11].
 - Esclavos de una caravana que sube la montaña, unidos por una cadena larga [✓ cap. 2]. En el campamento se sientan en círculo alrededor de la hoguera; los más débiles quedan por fuera [✓ cap. 3].
 - Varios mueren en el ataque; de algunos cadáveres salen larvas [✓ cap. 4–5]. El Rey parte a uno de un mordisco [✓ cap. 6].
 - Son **"docenas y docenas"** en una cadena larga [✓ cap. 2; datos finales §6]; cómo son, no se dice. El estudio usa **unos 50** en la fila; en el campamento, todos mueren menos los cuatro [✓ cap. 7–8].
@@ -23,6 +25,14 @@ Variados: alturas de 1,60 a 1,80 m, todos delgados y encogidos por el frío [◇
 Caras curtidas y sucias, pelo descuidado, barbas de días; ojos bajos. Rasgos variados [◇]. Nunca un primer plano: son fondo.
 
 ## 5. Vestuario por fase
+
+### Fase 0 · Caravana fantasma (solo el sueño de entrada) · `PRISIONEROS-F0`
+| Pieza | Qué es | Detalle | Origen |
+|---|---|---|---|
+| Cuerpo | Silueta | Figura oscura y plana `#1C1F26`, sin cara, sin color y sin detalle de ropa; se lee la forma de la túnica y la cabeza gacha | Caravana hacia atrás [✓ Vol 01 pág. 11]; silueta [◇ recomendado] |
+| Cadena | Línea | Una sola línea oscura que une las siluetas a la altura de las muñecas | Estruendo de cadenas [✓ Vol 01 pág. 11]; forma [◇ recomendado] |
+| Movimiento | De espaldas, cuesta abajo | Caminan hacia atrás, al revés de la marcha | [✓ Vol 01 pág. 11] |
+| Al detenerse el tiempo | Recuperan el color | Pasan a `PRISIONEROS-F1` y empiezan a subir | [◇ recomendado], SS-FX-13 |
 
 ### Fase 1 · Encadenados (cap. 2–4) · `PRISIONEROS-F1`
 | Pieza | Qué es | Detalle | Origen |
@@ -37,7 +47,7 @@ Caras curtidas y sucias, pelo descuidado, barbas de días; ojos bajos. Rasgos va
 Siempre fuera de cuadro, desenfocados o tapados por la nieve [◇].
 
 ## 6. Detalles pequeños
-Escarcha en el pelo y las barbas; muñecas envueltas en tela bajo los grilletes [◇].
+Escarcha en el pelo y las barbas; muñecas envueltas en tela bajo los grilletes [◇]. Ojos hundidos [✓ Vol 01 pág. 11]. Algunas espaldas con rasgones y manchas oscuras, como la del corpulento, para que el látigo se lea como costumbre [◇ recomendado].
 
 ## 7. Objetos y armas que lleva
 [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md).
@@ -49,6 +59,8 @@ Gama apagada para que los principales destaquen [◇]:
 | Gris | `#4C4C50` |
 | Pardo | `#5E5145` |
 | Gris verdoso apagado | `#55594F` |
+| Mantas raídas | `#6A5F52` [◇ recomendado] |
+| Silueta de la caravana fantasma | `#1C1F26` [◇ recomendado] |
 
 ## 9. Expresiones
 | Expresión | Cuándo |
@@ -90,7 +102,8 @@ Después de la masacre no se oye a ninguno [✓ cap. 7–8].
 
 ## 16. No hacer
 - Colores vivos o ropa entera.
-- Muertes o cadáveres en primer plano.
+- Muertes o cadáveres en primer plano; el abismo con cuerpos cayendo dentro de cuadro (los arrojan fuera de cuadro) [✓ Vol 01 pág. 15; tratamiento ◇].
+- Caravana fantasma con caras o color antes de que el tiempo se detenga [◇ recomendado].
 - En prompts: "slaves", "prisoners in chains" como etiqueta: describir la ropa y los grilletes.
 
 ## 17. Bloques de prompt para Higgsfield
@@ -107,7 +120,7 @@ character lineup sheet, five different background figures side by side, [descrip
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–6; datos del PDF §3.
+**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2–6; datos del PDF §3. Vol 01 (LatamNovels), págs. 11 (docenas y docenas, ojos hundidos; el sueño), 15 (los tiran al abismo) y 16 (exhaustos al acampar).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 

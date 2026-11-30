@@ -1,64 +1,88 @@
 # Sunny (Sunless)
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 1 a 15. Protagonista.
-Ficha técnica del director de arte. Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio · `[◇ pendiente de PDF]` el video lo necesita y las notas no lo dicen (provisional, se cambia si el texto dice otra cosa).
+Ficha técnica del director de arte. Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis en [`detalle-visual.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/llegada-pesadilla/detalle-visual.md) · `[◇ pendiente de PDF]` provisional.
 
 ---
 
 ## 1. Estado
+Al 30 nov 2026 (el detalle de versiones está en la sección 18).
 | Qué | Estado |
 |---|---|
-| Referencia v1 grupal (29 nov 2026) | **Superada.** Sirven la cara, el pelo y la complexión; el vestuario no (grillete de cuero en una sola muñeca, sin cadena larga). |
-| Hoja de vistas fase 1 (encadenado) | **Regenerar.** Prioridad alta. |
-| Hoja de vistas fase 3 (capa y botas) | **Generar.** Prioridad alta. |
-| Hoja de vistas fase 4 (herido, templo) | **Generar.** |
-| Fase 0 (mundo real, cap. 1) | **Generar** solo si el guion usa el gancho del cap. 1. |
-| Fase 2 (sin grilletes) | Sin hoja propia: es la fase 1 sin grilletes ni cadena (confirmado con el PDF). |
-| Hoja de expresiones | **Generar.** |
+| Referencia v1 grupal (29 nov 2026) | **Superada.** Sirven la cara, el pelo y la complexión; el vestuario no. |
+| `SUNNY-F0` · mundo real | **Aprobada** (REF-42 v3). Manos vacías: la taza de café no está en la hoja (ver §5). |
+| `SUNNY-F1a` · encadenado, **antes** del latigazo | **Generar** (REF-72 propuesta). Prioridad alta: es la de los planos de la Llegada anteriores al látigo. Se saca de REF-03 cambiando solo la espalda: túnica entera, sin rasgón ni manchas. |
+| `SUNNY-F1b` · encadenado, **después** del latigazo (antes `SUNNY-F1`) | **Aprobada** (REF-03 v1): ya trae el rasgón diagonal de la espalda. |
+| `SUNNY-F2` · sin grilletes | **Aprobada** (REF-04 v3). |
+| `SUNNY-F3` · capa y botas | **Aprobada** (REF-05 v1). |
+| `SUNNY-F4` · herido | **Aprobada con nota** (REF-14 v1, espejada). |
+| Hoja de expresiones | **Aprobada** (REF-20 v1). |
 
 ## 2. En la obra
 - Joven, frágil, piel pálida, ojeras; muy delgado y bajo, aparenta menos edad de la que tiene [✓ cap. 1–2]. Tiene casi 17 años: morirá antes de cumplirlos, según el texto [✓ cap. 3]. Pelo negro [✓ cap. 14].
 - Despierta en una caravana de esclavos que sube una montaña negra [✓ cap. 2]. Aspecto: Esclavo del Templo, "inútil" [✓ cap. 2]. Atributos: [Fated], [Mark of Divinity], [Child of Shadows] [✓ cap. 3]. Ve en la oscuridad como de día [✓ cap. 3, 10, 12].
 - No sabe pelear; tiene la cabeza fría de la calle y usa lo que tiene a mano, sobre todo la cadena [✓ cap. 4]. Mentiroso, desconfiado y calculador: envenena las cantimploras "por si acaso" [✓ cap. 8, 13].
 - Antes de la pesadilla: por la mañana se toma un café de verdad en un banco oxidado frente a una comisaría, ojeroso, flaco, pálido y con ropa barata; se entrega y lo atan a una silla blindada en el sótano [✓ cap. 1].
+  - Detalle del texto: «de aspecto frágil, piel pálida y ojeras oscuras»; «demacrado por su ropa barata y la falta de sueño, enfermizamente delgado y pálido» [✓ Vol 01 pág. 6]. El café le ha costado casi todos sus ahorros; es una **taza** de café auténtico, que le parece amargo [✓ Vol 01 pág. 6]. Se abofetea para no dormirse y se rasca la nuca al hablar con el oficial [✓ Vol 01 pág. 6]. Bosteza mientras lo esposan; atado, no se puede mover [✓ Vol 01 págs. 7–8].
+- En la caravana, al empezar: «Paso. Paso. Otro paso.» Le duelen los **pies, que sangran**; tirita; la **túnica deshilachada** casi no lo protege del viento; los **grilletes de hierro** le maltratan las muñecas y el metal helado le da una punzada en la piel irritada [✓ Vol 01 pág. 11]. Ve las runas de su estado, pierde la compostura, **tropieza y tira de la cadena** [✓ Vol 01 pág. 12]. Héroe le ofrece agua y, cuando va a tomar la cantimplora, el látigo del veterano le **abre la parte trasera de la túnica** y le hace sangrar [✓ Vol 01 pág. 13]. Ese latigazo separa `SUNNY-F1a` de `SUNNY-F1b`.
 - Cambios de aspecto: encadenado y con la espalda abierta por un latigazo [✓ cap. 2]; se abre los grilletes con la llave de Héroe y **no los vuelve a llevar**; las muñecas le quedan ensangrentadas [✓ cap. 5–6]; toma la capa de piel y las botas del veterano [✓ cap. 8]; costillas rotas por el golpe de Héroe [✓ cap. 13–14]; llega al templo malherido y con hipotermia [✓ cap. 14].
 - Recompensas al final: Puppeteer's Shroud, Nombre Verdadero "Lost from Light", Aspecto Shadow Slave de rango Divino [✓ cap. 15]. Ningún poder de sombra propio dentro del video: despiertan en el cap. 16 [✓ notas §1].
 
 ## 3. Cuerpo y proporciones
-- **Altura:** unos 1,60 m [◇], **6,5 cabezas** [◇]. Es el más bajo de los humanos principales [✓ cap. 1–2: "bajo"].
+- **Altura:** unos 1,60 m [◇], **6,5 cabezas** [◇]. Es el más bajo de los humanos principales: «cuerpo delgado y baja estatura, ambos causados por la desnutrición»; a menudo lo toman por alguien más joven [✓ Vol 01 pág. 13]. El mismo cuerpo en el mundo real y en la Pesadilla [◇].
 - **Comparado:** le llega a Héroe por la barbilla; al Erudito, por el hombro; a Shifty, por la nariz [◇]. El Rey de la Montaña mide 2,5 veces su altura: Sunny le llega por debajo de la cadera [✓ cap. 4: unos 4 m].
 - **Complexión:** muy delgado, hombros estrechos, cuello fino, muñecas y tobillos huesudos, manos de dedos largos [✓ cap. 1–2: "muy delgado"; detalle ◇]. Nada de músculo marcado.
 - **Postura por defecto:** encogido, hombros adelantados, peso bajo, listo para apartarse [◇].
 
 ## 4. Cabeza y cara
-- **Cara:** fina y huesuda, pómulos marcados, mandíbula estrecha, barbilla pequeña [◇]. Piel pálida [✓ cap. 1–2]. **Ojeras** marcadas, gris oscuro sin tinte violeta (el violeta es solo de la bendición) [✓ cap. 1–2; color ◇].
-- **Ojos:** gris muy oscuro, casi negros, párpado algo caído, mirada desconfiada que mide [◇: la novela no dice el color en estos capítulos].
-- **Pelo:** negro [✓ cap. 14], despeinado, mechones hasta las cejas y la nuca, sin flequillo recto ni raya [◇, como la v1].
+- **Cara:** juvenil [✓ Vol 02 pág. 616], fina y huesuda, pómulos marcados, mandíbula estrecha, barbilla pequeña [◇].
+- **Piel:** muy pálida: «piel pálida» [✓ Vol 01 pág. 6]; cuando conoce a Jet, es la primera vez que ve a alguien «tan pálido como él» [✓ Vol 01 pág. 64]. Sin rubor ni tono sano [◇].
+- **Ojeras:** oscuras [✓ Vol 01 pág. 6], gris oscuro sin tinte violeta (el violeta es solo de la bendición) [color ◇].
+- **Ojos:** «ojos oscuros» [✓ Vol 02 págs. 52 y 616]. Gris muy oscuro, casi negros, párpado algo caído, mirada desconfiada que mide [◇, encaja con el texto]. No brillan nunca, ni cuando ve en la oscuridad [◇].
+- **Pelo:** negro [✓ Vol 01 pág. 54], «cabello oscuro» [✓ Vol 01 pág. 67]. Despeinado, mechones hasta las cejas y la nuca, sin flequillo recto ni raya [◇, como la v1 y REF-42]. **No le tapa los ojos** en la Primera Pesadilla: meses después lo lleva «más largo, cayendo sobre sus ojos» [✓ Vol 02 pág. 123], así que al principio era más corto [◇ deducción]. Mismo largo en `SUNNY-F0` y en todas las fases de la Pesadilla.
 - **Sin cicatrices en la cara** al empezar [◇].
-- **Marcas de esclavo de templo:** Scholar dice que tiene "marcas en la piel" de esclavo de templo de nacimiento [✓ cap. 2]. La novela no dice cómo son ni dónde están, y cuando Sunny se mira al espejo tras despertar no se habla de ellas [✓ cap. 18]. **Diseño discreto [◇]:** una hilera corta de tres símbolos pálidos y finos, como cicatrices antiguas, en la **nuca**, justo bajo el pelo. Solo se ven en un primer plano de espaldas cuando la historia lo pide; en el resto de planos el pelo y la túnica las tapan.
+- **Marcas de esclavo de templo:** Scholar dice que tiene "marcas en la piel" de esclavo de templo de nacimiento [✓ cap. 2; Vol 01 pág. 13]. La novela no dice cómo son ni dónde están, y cuando Sunny se mira al espejo tras despertar no se habla de ellas [✓ cap. 18]. **Diseño discreto [◇]:** una hilera corta de tres símbolos pálidos y finos, como cicatrices antiguas, en la **nuca**, justo bajo el pelo. Solo se ven en un primer plano de espaldas cuando la historia lo pide; en el resto de planos el pelo y la túnica las tapan.
 
 ## 5. Vestuario por fase
 Una fase por cada cambio de ropa o de estado físico. Cada fase tiene su descripción para prompts en la sección 17.
 
 ### Fase 0 · Mundo real (cap. 1) · `SUNNY-F0`
-Solo para el gancho del cap. 1, si el guion lo usa. Escenario: [mundo real](../../escenarios/shadow-slave/mundo-real-sunny.md).
+Gancho del cap. 1 (Vol 01 págs. 6–9). Escenario: [mundo real](../../escenarios/shadow-slave/mundo-real-sunny.md). Manda REF-42 v3: lo que sigue la describe pieza por pieza.
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Sudadera | Ropa barata | Sudadera gris desteñida con capucha, puños dados de sí | Ropa barata [✓ cap. 1]; prenda [◇] |
-| Pantalón | Ropa barata | Pantalón de tela negro, gastado en las rodillas | [◇] |
-| Calzado | Zapatillas baratas | Zapatillas de lona gris, suela despegada en la punta | [◇] |
-| Vaso | Café de verdad | Vaso de papel de cafetería cara, el único objeto "rico" que lleva | [✓ cap. 1]; diseño [◇] |
-| En el sótano | Atado a la silla | Correas en muñecas y pecho sobre la misma ropa | [✓ cap. 1] |
+| Sudadera | Ropa barata | Sudadera con capucha gris desteñida, tirando a pardo, con manchas de lavado; capucha bajada a la espalda; dos cordones claros con puntera metálica, de largos distintos; bolsillo canguro delante; hombros caídos | «Ropa barata» [✓ Vol 01 pág. 6]; prenda [◇, REF-42] |
+| Puños y bajo | Canalé dado de sí | Puños anchos y flojos que le tapan media mano; bajo de canalé deshilachado | [◇, REF-42] |
+| Material | Algodón barato | Felpa fina, sin brillo, con bolitas | [◇ recomendado]: ropa de las afueras, la más barata |
+| Debajo | Nada a la vista | El cuello de la sudadera deja ver la clavícula | [◇, REF-42] |
+| Pantalón | Ropa barata | Pantalón de tela negro, recto y ancho, que cae sobre las zapatillas; gastado y desteñido en las rodillas, con manchas; bolsillos traseros de parche | [◇, REF-42]; material: lona de algodón barata [◇ recomendado] |
+| Calzado | Zapatillas baratas | Zapatillas de lona gris de caña baja, puntera de goma blanca sucia, cordones claros; la suela despegada en la punta | [◇, REF-42] |
+| Calcetines | No se ven | Tapados por el pantalón | [◇] |
+| Taza de café | Café auténtico | Vaso de papel blanco con tapa de plástico marrón, **sin logotipo legible**; lo lleva con las dos manos para calentarse | Taza de café «vegetal» auténtico, casi todos sus ahorros [✓ Vol 01 pág. 6]; diseño [◇ recomendado]. **Solo en el parque**: la tira al contenedor antes de cruzar [✓ Vol 01 pág. 6]. No está en REF-42 (manos vacías): se añade en el plano |
+| En el vestíbulo | Manos vacías | Se rasca la nuca al hablar | [✓ Vol 01 pág. 6] |
+| En el sótano · esposas | Esposas de policía | Lo esposan al bajar: esposas negras de bisagra rígida, manos delante. Se las quitan al sujetarlo a la silla y quedan solo las correas [◇ recomendado: una sola atadura se lee mejor] | Lo esposan [✓ Vol 01 pág. 7]. Ver [policías de la sala blindada](policias-sala-blindada.md) |
+| En el sótano · correas | Atado a la silla | Correas negras con hebilla en muñecas, tobillos y pecho, sobre la misma ropa; no se puede mover | Atado [✓ Vol 01 págs. 7–8]; correas [◇, [mundo-real-sunny](../../escenarios/shadow-slave/mundo-real-sunny.md)] |
+| Estado | Sueño y frío | Ojeras muy marcadas, párpados pesados, bostezos; nariz algo enrojecida por el frío de la mañana en el parque | Falta de sueño, bosteza [✓ Vol 01 págs. 6–7]; nariz [◇ recomendado] |
 
-### Fase 1 · Encadenado (cap. 2–4) · `SUNNY-F1`
+### Fase 1 · Encadenado (cap. 2–4) · `SUNNY-F1a` y `SUNNY-F1b`
+Dos variantes de la misma fase. Solo cambia la espalda de la túnica. **`SUNNY-F1` sin letra = `SUNNY-F1b`** (es la de REF-03 y la que citan los golpes y los planos del ataque).
+
+| Variante | Desde | Hasta | Espalda | Referencia |
+|---|---|---|---|---|
+| `SUNNY-F1a` · antes del latigazo | «Paso. Paso. Otro paso.» [✓ Vol 01 pág. 11] | El latigazo, cuando va a tomar la cantimplora de Héroe [✓ Vol 01 pág. 13] | **Túnica entera**, sin rasgón ni manchas | REF-72 (por generar) |
+| `SUNNY-F1b` · después del latigazo | El latigazo [✓ Vol 01 pág. 13] | Se quita los grilletes [✓ cap. 5] | Rasgón diagonal del hombro derecho a la cintura izquierda, con manchas oscuras | REF-03 v1 (aprobada) |
+
 | Pieza | Qué es | Detalle | Origen |
 |---|---|---|---|
-| Túnica | Túnica raída que casi no abriga | Gris ceniza, hasta medio muslo, bajo deshilachado, mangas rotas a distintas alturas por encima del codo | Túnica raída [✓ cap. 2]; color, largo y mangas [◇] |
-| Espalda de la túnica | Rasgón del latigazo | Rasgón diagonal del hombro derecho a la cintura izquierda, bordes con manchas oscuras | Latigazo [✓ cap. 2]; trazado [◇] |
-| Pantalón | Pantalón ancho raído | Gris oscuro, a media pantorrilla, rotos en las rodillas | [◇] (en prompts siempre vestido) |
-| Pies | Trapos sucios atados | Tiras de tela parda enrolladas y atadas con cordel, rotas en la punta | Descalzo o casi, pies sangrando [✓ cap. 2]; trapos [◇] (el filtro no acepta pies descalzos) |
-| Grilletes | Dos grilletes de hierro unidos por una cadena corta | En **las dos muñecas**; ver [grilletes y cadena](../../objetos/shadow-slave/grilletes-cadena.md) | [✓ cap. 2, 4] |
-| Cadena larga | Cadena de la caravana | Sale de su anilla hacia el esclavo de delante (el corpulento) y el de detrás (Shifty) | [✓ cap. 2, 4] |
+| Túnica | Túnica raída que casi no abriga | Gris ceniza, hasta la cadera o medio muslo, bajo deshilachado en picos, mangas cortas rotas a distintas alturas por encima del codo; cuello en pico con un desgarrón corto en el centro | «Deshilachada» [✓ Vol 01 pág. 11], «tosca» [✓ Vol 01 pág. 54], casi inútil contra el viento [✓ Vol 01 pág. 11]; color, largo y mangas [◇, REF-03] |
+| Material de la túnica | Lana basta | Lana sin teñir, áspera, de tejido abierto y poroso; pelusa e hilos sueltos en los bordes | [◇ recomendado]: «tosca» y casi inútil contra el viento piden un tejido grueso pero poroso |
+| Espalda de la túnica | `SUNNY-F1a`: entera · `SUNNY-F1b`: rasgón del latigazo | F1b: rasgón diagonal del hombro derecho a la cintura izquierda, bordes con manchas oscuras | El látigo «abrió la parte trasera de la túnica» [✓ Vol 01 pág. 13]; trazado [◇] |
+| Cintura | Sin cinturón | La túnica cuelga suelta | [◇, REF-03] |
+| Pantalón | Pantalón ancho raído | Gris oscuro, ancho, rotos y jirones en rodillas y bajo; en REF-03 llega al tobillo y cae en jirones sobre los trapos (manda la referencia) | [◇, REF-03] (en prompts siempre vestido) |
+| Pies | Trapos sucios atados | Tiras de tela parda enrolladas en cruz y atadas con cordel, rotas en la punta | «Pies sangrantes» [✓ Vol 01 pág. 11]; el texto no dice si va descalzo; más adelante se queda con las botas «cálidas y resistentes» del veterano [✓ Vol 01 pág. 34], lo que hace pensar que antes no tenía calzado de verdad; trapos [◇] (el filtro no acepta pies descalzos) |
+| Grilletes | Dos grilletes de hierro unidos por una cadena corta | En **las dos muñecas**, bandas anchas de hierro; cadena corta «más delgada» [✓ Vol 01 pág. 20]; ver [grilletes y cadena](../../objetos/shadow-slave/grilletes-cadena.md) | Grilletes de hierro [✓ Vol 01 pág. 11]; [✓ cap. 2, 4] |
+| Cadena larga | Cadena de la caravana | Sale de su anilla hacia el esclavo de delante (el corpulento) y el de detrás (Shifty), a poca distancia | «Pequeños intervalos» [✓ Vol 01 pág. 11]; [✓ cap. 2, 4] |
+| Estado (frío) | Frío y hambre | Tirita; labios agrietados, nariz y orejas enrojecidas por el frío, hombros encogidos; escarcha fina en el pelo | Frío, tiritera, sed y hambre [✓ Vol 01 págs. 11, 13 y 16]; signos [◇ recomendado] |
+| Muñecas | Piel irritada bajo el hierro | Rozaduras rojas al borde de los grilletes, nunca herida abierta | [✓ Vol 01 pág. 11]; tratamiento [◇] |
 
 ### Fase 2 · Sin grilletes (cap. 5–7) · `SUNNY-F2`
 Igual que la fase 1, salvo:
@@ -93,7 +117,9 @@ Dentro de la fase 4, la hipotermia y el desgaste **suben**: en el sendero (campa
 |---|---|---|---|
 | Ojeras | Bajo los dos ojos | Todas | [✓ cap. 1–2] |
 | Muñecas en carne viva | Las dos muñecas, bajo los grilletes o las tiras de tela | 1–4 | [✓ cap. 2]; en prompts: tela o rozaduras rojas, nunca herida abierta |
-| Espalda abierta por el látigo | Diagonal, hombro derecho a cintura izquierda | 1–4 (se ve solo en planos de espalda) | [✓ cap. 2]; trazado [◇] |
+| Espalda abierta por el látigo | Diagonal, hombro derecho a cintura izquierda | Desde `SUNNY-F1b` hasta la 4 (se ve solo en planos de espalda). **Nunca en `SUNNY-F1a`** | [✓ Vol 01 pág. 13]; trazado [◇] |
+| Signos de frío | Labios agrietados, nariz y orejas rojas, escarcha fina en el pelo | 1–3 | [◇ recomendado]; frío [✓ Vol 01 págs. 11 y 13] |
+| Nariz enrojecida | Punta de la nariz | 0 (parque) | [◇ recomendado] |
 | Pies dañados | Bajo los trapos | 1–2 | [✓ cap. 2]; siempre tapados |
 | Hollín y ceniza | Manos, rodillas, mejilla izquierda | 2–4 | [◇] |
 | Mancha en la capa | Cuello y pecho de la capa | 3–4 | [✓ cap. 12] |
@@ -105,6 +131,8 @@ Dentro de la fase 4, la hipotermia y el desgaste **suben**: en el sendero (campa
 ## 7. Objetos y armas que lleva
 | Objeto | Cuándo | Ficha |
 |---|---|---|
+| Taza de café auténtico | Cap. 1, solo en el parque [✓ Vol 01 pág. 6] | En esta ficha (§5, `SUNNY-F0`) |
+| Esposas de policía | Cap. 1, al bajar al sótano [✓ Vol 01 pág. 7] | [policias-sala-blindada](policias-sala-blindada.md) |
 | Grilletes de hierro y cadena larga | Cap. 2–5 (se los quita en el cap. 5) | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
 | Llave de los grilletes | Cap. 5–6 (abre sus grilletes y los del cadáver) | [llave-grilletes](../../objetos/shadow-slave/llave-grilletes.md) |
 | Lazo de cadena | Cap. 6 | [lazo-cadena](../../objetos/shadow-slave/lazo-cadena.md) |
@@ -131,6 +159,17 @@ Color propio de Sunny en el video: **negro tinta y hierro frío** [◇]. No llev
 | Capa de piel | Pardo grisáceo | `#6B5B4B` |
 | Botas | Cuero oscuro | `#3B2A20` |
 | Manchas secas | Óxido oscuro | `#3E1F1C` |
+| F0 · sudadera | Gris pardo desteñido | `#5A524C` [◇, medido en REF-42] |
+| F0 · cordones de la capucha | Gris claro | `#C9C6C0` [◇, REF-42] |
+| F0 · pantalón | Negro pardo gastado | `#26221F` [◇, REF-42] |
+| F0 · zapatillas | Lona gris | `#7A7570` [◇, REF-42] |
+| F0 · puntera y suela | Goma blanca sucia | `#D8D2C6` [◇, REF-42] |
+| F0 · taza de café | Papel blanco y tapa marrón | `#F2F0EA` / `#5A3A26` [◇ recomendado] |
+| Piel bajo fluorescente (F0) | Pálido verdoso | `#DCDAD2` [◇ recomendado] |
+| Piel en la marcha (F1, tarde encapotada) | Pálido gris | `#D9D4CF` [◇ recomendado] |
+| Rojez de frío (nariz, orejas) | Rosa apagado | `#C98C86` [◇ recomendado] |
+
+Por fases: en el mundo real lo rodean el azul noche y el acero (`#1E2A3A`, `#4A5560`); su gris pardo de pobre es lo único sin uniforme en la sala. En la Pesadilla su gris ceniza se apoya en el negro tinta del pelo y el hierro frío de la cadena [◇].
 
 ## 9. Expresiones
 | Expresión | Cuándo |
@@ -145,7 +184,8 @@ Color propio de Sunny en el video: **negro tinta y hierro frío** [◇]. No llev
 | Agotamiento | Ojos medio cerrados, hundidos y apagados, boca entreabierta: en el altar [✓ cap. 14 ojos hundidos y apagados]. |
 
 ## 10. Silueta y lenguaje corporal
-- **Fase 0:** capucha, manos en los bolsillos, hombros hundidos; se siente diminuto entre gente que le parece altísima [✓ cap. 1].
+- **Fase 0:** capucha bajada, manos en los bolsillos o alrededor de la taza, hombros hundidos; se siente diminuto entre gente que le parece altísima [✓ Vol 01 pág. 6]. Medio dormido, cabeza que cae y se endereza de golpe [✓ Vol 01 pág. 6]. En la silla, inmóvil, solo los ojos se mueven [✓ Vol 01 pág. 8; ◇].
+- **Fase 1a (la marcha):** paso corto al ritmo de la fila, hombros encogidos contra el viento, la cabeza que gira arriba y abajo del camino [✓ Vol 01 pág. 11]; al tropezar, la cadena tira de los de delante y detrás [✓ Vol 01 pág. 12].
 - **Silueta reconocible:** figura pequeña y estrecha; en la fase 1, la línea de la cadena saliendo de las muñecas; desde la fase 3, el triángulo grande de la capa que le queda ancha, con las botas pesadas debajo [◇].
 - Se mueve poco y rápido: pasos cortos, nada de poses abiertas. Se pega al suelo o a la pared. Nunca pose heroica [◇].
 - Las manos siempre hacen algo: agarran la cadena, se esconden bajo la capa, aprietan el pecho en la fase 4 [◇].
@@ -378,12 +418,12 @@ Copiados de [`biblioteca/efectos.md`](../../biblioteca/efectos.md). Si un fragme
 | FX-09 | Ojos antes del poder | `extreme close-up of the eyes, fast push-in` | SUNNY-G03 |
 | FX-10 | Sacudida de cámara | `camera shake in the direction of the hit` | SUNNY-G06 |
 | FX-12 | Cadena que se tensa | `a heavy iron chain snapping taut, links vibrating, frost shaking off them` | SUNNY-G01, G07, G08 |
-| SS-FX-03 | Mensaje del Hechizo | `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet` | SUNNY-G01, G09 |
+| SS-FX-03 | Mensaje del Hechizo | `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet` | SUNNY-G01, G09; y en la Llegada, las runas de su estado y su Aspecto, que solo ve él (sunny-rey-BL-P4) [✓ Vol 01 pág. 12] |
 | SS-FX-05 | Guardián invisible | `the air rippling like heat haze around an invisible shapeless presence, snow swirling around it, then drifting away` | SUNNY-P04 |
 | SS-FX-06 | El altar absorbe | `dark droplets on a black marble altar sinking into the stone and vanishing, the surface left spotless` | SUNNY-G11 |
 | SS-FX-08 | Recuerdo que aparece | `a small silver bell appearing out of thin air in an open palm, faint motes of silver light, then fading away` | SUNNY-G05, P06 |
 
-**Nunca en Sunny:** SS-FX-01 y SS-FX-07 (sombras del dios), FX-04 (chispas).
+**Nunca en Sunny:** SS-FX-01 y SS-FX-07 (sombras del dios), FX-04 (chispas). Los efectos del sueño de entrada (SS-FX-10 a SS-FX-13) tampoco lo tocan: Sunny no está en cuadro en el sueño [◇ recomendado; ver [sueno-entrada](../../escenarios/shadow-slave/sueno-entrada.md)].
 
 ## 15. Sonidos propios
 IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio es **la cadena** mientras va encadenado y, después, **el silencio**. Sunny no tiene ninguna línea de voz en el video (el Esqueleto no le da ninguna): solo respira [◇].
@@ -413,6 +453,12 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - Ojos que brillan en la oscuridad: ve en la oscuridad, pero sus ojos no cambian [◇].
 - Ropa limpia o entera, armadura, más alto o más fuerte que Héroe.
 - Marcas de esclavo grandes, de color, en la cara o en los brazos: son discretas y van en la nuca [◇].
+- **Rasgón o manchas en la espalda de la túnica antes del latigazo** (`SUNNY-F1a`): la túnica está entera hasta que el látigo la abre [✓ Vol 01 pág. 13].
+- Pelo largo que le tape los ojos: eso es meses después [✓ Vol 02 pág. 123].
+- Taza de café con marca o logotipo legible; la taza fuera del parque [✓ Vol 01 pág. 6].
+- Esposas y correas a la vez en la silla [◇ recomendado].
+- Ropa de `SUNNY-F0` distinta de REF-42: capucha puesta, otro color, ropa nueva o de marca.
+- Piel con color sano o mejillas rosadas: es muy pálido [✓ Vol 01 págs. 6 y 64].
 - En prompts: edad, "boy", "teen", "child", "slave", "malnourished", pies descalzos, sangre o heridas explícitas.
 
 ## 17. Bloques de prompt para Higgsfield
@@ -519,6 +565,7 @@ Al pegar, sustituir `[descripción completa fase N]` y `[cuerpo y cara]` por el 
 
 ## 18. Referencias
 **Novela:** *Shadow Slave*, de Guiltythree. Caps. 1 (mundo real), 2–4 (aspecto, cadena, larva), 5 (llave), 6–7 (lazo y carro), 8 (capa, botas, campana, veneno), 9 (deja la espada), 12 (capa manchada, Child of Shadows), 13–14 (costillas, campana, templo), 15 (evaluación). Fuente: `peleas/shadow-slave-sunny-vs-rey-montana/fuentes/`.
+Páginas del PDF de LatamNovels usadas en la llegada: Vol 01 págs. 6–9 (mundo real), 11–13 (marcha, túnica, grilletes, latigazo), 16 (hambre), 20 y 22–23 (cadena corta, cierre, llave), 34 (botas), 54 y 67 (pelo), 64 (palidez); Vol 02 págs. 52 y 616 (ojos, cara juvenil), 123 (pelo más largo después).
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño. Se mira para no contradecir al diseño oficial, **sin copiar viñetas ni encuadres**.
 
@@ -532,5 +579,7 @@ Al pegar, sustituir `[descripción completa fase N]` y `[cuerpo y cara]` por el 
 | v3 | Hoja de vistas fase 0 (REF-42): [`ref-42-sunny-f0-v3.png`](referencias/ref-42-sunny-f0-v3.png) | 2026-11-29 | **Aprobada, vigente**: sudadera gris gastada, pantalón negro y zapatillas de lona grises, manos vacías, sin marcas [◇] |
 | v3 | Hoja de vistas fase 2 (REF-04): [`ref-04-sunny-f2-v3.png`](referencias/ref-04-sunny-f2-v3.png) | 2026-11-29 | **Aprobada, vigente**: sin grilletes, muñecas vendadas, pies en trapos (nunca descalzo), desgarro de la espalda en la vista trasera [✓ cap. 2, 5] |
 | v3 | REF-03, REF-05, REF-14 y REF-20 de la tanda v3 | 2026-11-29 | Iguales a las v1 (no se regeneraron): **siguen vigentes las v1** |
+| v1 · por generar | Hoja de vistas `SUNNY-F1a`, antes del latigazo (REF-72): `ref-72-sunny-f1a-v1.png` | 2026-11-30 | **Por generar.** Igual que REF-03 en todo (cara, pelo, túnica, mangas, pantalón, trapos, grilletes, cadena), salvo la vista de espaldas: túnica entera, sin rasgón ni manchas [✓ Vol 01 pág. 13]. Bloque de prompt: pendiente: artista-prompts |
+| v1 | Uso de REF-03 | 2026-11-30 | Vale solo para `SUNNY-F1b` (después del latigazo). En planos anteriores al látigo, solo si no se ve la espalda |
 | v1 · por generar | Hoja de poses del bloque A, L2 «encadenado al corpulento» (REF-69) | 2026-11-29 | **Por generar.** 5 poses (L2-1 a L2-5) de [`poses.md`](../../peleas/shadow-slave-sunny-vs-rey-montana/piloto-bloque-a/poses.md), con la cámara C1, el formato de «Hoja de poses» de [`produccion/inventario-visual.md`](../../produccion/inventario-visual.md) y `SUNNY-F1` (REF-03 y REF-17). Va con el corpulento (REF-36) como figura en sombra: en cada pose, los dos forman una sola unidad. Sunny siempre a la derecha del corpulento. **Pies:** en la hoja, con trapos, como en REF-03 (nunca descalzo); el fotograma los saca de cuadro. Archivo: `ref-69-sunny-poses-ba-cadena-v1.png` |
 | v1 · por generar | Hoja de poses del bloque A, L3 «bajo la lluvia de rocas» (REF-70) | 2026-11-29 | **Por generar.** 4 poses (L3-1 a L3-4), con la cámara C3 y en contrapicado, con el mismo formato y `SUNNY-F1` (REF-03 y REF-17). La lluvia de rocas no va en la hoja (es fondo y FX-06): solo el cuerpo y la cadena, que sale por un lado. Archivo: `ref-70-sunny-poses-ba-rocas-v1.png` |

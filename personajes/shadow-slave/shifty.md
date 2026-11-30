@@ -1,19 +1,22 @@
 # Shifty
 
 Obra: *Shadow Slave*, de Guiltythree. Primera Pesadilla, caps. 2 a 10. Prisionero cobarde y ladrón.
-Marcas: `[✓ cap. N]` lo dice la novela · `[◇]` diseño del estudio.
+Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels) · `[✓ cap. N]` lo dice la novela (marca antigua) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco, validada por Luis.
 
 ---
 
 ## 1. Estado
+Al 30 nov 2026 (detalle en la sección 18).
 | Qué | Estado |
 |---|---|
 | Referencia v1 grupal (29 nov 2026) | **Superada para Shifty.** El bruto calvo y musculoso no cuadra con un cobarde de ojos rápidos. Ese diseño pasa al [esclavo corpulento](esclavo-corpulento.md). |
-| Hoja de vistas fase 1 (encadenado) | **Generar.** Prioridad media. |
-| Hoja de vistas fase 3 (débil, con anillos) | **Generar.** Prioridad media. |
-| Hoja de expresiones | **Generar.** Prioridad baja. |
+| `SHIFTY-F1` · encadenado (la de la llegada) | **Aprobada** (REF-25 v1). |
+| `SHIFTY-F2` · liberado | **Aprobada** (REF-26 v3). |
+| `SHIFTY-F3` · débil, con anillos | **Aprobada** (REF-27 v5). |
+| Hoja de expresiones | **Aprobada** (REF-64 v1). |
 
 ## 2. En la obra
+- **En la llegada, tal cual:** «Detrás de él, un tipo de aspecto escurridizo, con ojos rápidos y desesperados, maldecía en voz baja en un idioma que Sunny no conocía, pero que de alguna manera entendía» [✓ Vol 01 pág. 11]. Cuando Sunny tropieza y tira de la cadena, le grita: «¡Hijo de puta! ¡Mira por dónde andas!» [✓ Vol 01 pág. 12]. Con el latigazo, Sunny vuelve a tirar de la cadena y Shifty maldice otra vez [✓ Vol 01 pág. 13].
 - **Ojos rápidos y desesperados**; maldice todo el tiempo en un idioma que Sunny no conoce pero entiende; va justo detrás de Sunny en la cadena [✓ cap. 2].
 - Esperaba la horca en un calabozo [✓ cap. 3]. Amenaza con matar a Sunny y quiere abandonarlo por "maldito" [✓ cap. 2, 9].
 - Cobarde: reza y se cae de culo ante la larva, baila de alegría cuando lo liberan [✓ cap. 5], vomita al ver al Rey [✓ cap. 6]. Quita las cuñas y empuja el carro con Scholar; cae cuando se balancea [✓ cap. 6–7].
@@ -156,6 +159,7 @@ IDs de [`biblioteca/sonidos.md`](../../biblioteca/sonidos.md). Su sonido propio 
 - Capa o abrigo de los muertos: eligió los anillos [✓ cap. 8].
 - Usar el arma en combate: no la usa nunca [✓ datos PDF §6].
 - Su caída y su muerte con detalle: se ve la caída de lejos y se corta antes del golpe contra la roca.
+- En la llegada, delante de Sunny: va **detrás** de él en la cadena [✓ Vol 01 pág. 11].
 - En prompts: "slave", "convict", vómito.
 
 ## 17. Bloques de prompt para Higgsfield
@@ -218,7 +222,7 @@ character expression sheet, single character only, head and shoulders, [cuerpo y
 ```
 
 ## 18. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Caps. 2 (ojos, maldiciones), 3 (calabozo), 5 (cobardía), 6–7 (carro), 8 (anillos), 9 (arma, "maldito"), 10 (muerte), 13 (veneno). Datos del PDF §6.
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (aspecto escurridizo, ojos, maldiciones), 12 («¡Mira por dónde andas!») y 13. Caps. 2 (ojos, maldiciones), 3 (calabozo), 5 (cobardía), 6–7 (carro), 8 (anillos), 9 (arma, "maldito"), 10 (muerte), 13 (veneno). Datos del PDF §6.
 
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño (sobre todo para el cuerpo de Shifty, que la novela no describe), sin copiar viñetas.
 
