@@ -48,7 +48,7 @@ HECH_OYE=[
 
 # Reparto: (personaje, líneas, escenas, perfil, voz asignada)
 CAST=[
-('SUNNY','d + p (ver totales)','1–7','16 años, frágil, con sueño. Hacia fuera: seco, plano, corto. Por dentro: rápido y sarcástico. Que suene a 16 y no a 25.','Jorge Godoy (chileno; acento pendiente de Luis)'),
+('SUNNY','d + p (ver totales)','1–7','16 años, frágil, con sueño. Hacia fuera: seco, plano, corto. Por dentro: rápido y sarcástico. Que suene a 16 y no a 25.','Jorge Godoy (chileno muy suave, sin modismos; aprobado por Luis el 30-nov-2026, decisión 3)'),
 ('POLICÍA del vestíbulo','d','1','35–50, cansado y malhumorado que pasa a alarmado; se acelera en «Mierda» y en el grito.','Ricardo'),
 ('OFICIAL VIEJO','d','1','55–65, grave, ronco, severo pero humano; lento y deliberado. Que no se parezca al Veterano ni al Narrador.','Crispectiva'),
 ('HECHIZO','h','1, 2','Sin edad, neutra, ni claramente de hombre ni de mujer; lenta y uniforme. Comprobar de oído que Picaiola Pro es neutra.','Picaiola Pro'),
@@ -59,7 +59,7 @@ CAST=[
 ('VETERANO','d','5','45–55. Dura, alta y cortante, en staccato; nunca duda. «¡Cierra la boca!» pisa el «Pero…». `gruff commanding male voice in his fifties, harsh, loud and clipped, contemptuous`','por asignar'),
 ('SOLDADO JEFE','fc','6','40–50. Voz de mando que se proyecta desde lejos. Una sola línea.','por asignar (puede ser Ricardo; nunca la del Veterano)'),
 ('NARRADOR','n','7','Hombre, barítono grave, español neutro, 2,5 palabras/s, seco y sobrio. Es la voz de todo el video.','por asignar'),
-('Walla (fila, soldados)','—','3–7','Murmullo, toses, gemidos, órdenes sin palabras claras. Sin subtítulo; pista de ambiente SS-SND-42 (prop.).','—'),
+('Walla (fila, soldados)','—','3–7','Murmullo, toses, gemidos, órdenes sin palabras claras. Sin subtítulo; pista de ambiente SS-SND-42.','—'),
 ]
 
 # Fotogramas: (código, estado, una línea)
@@ -102,7 +102,7 @@ FRAMES_NEW=[
 ('N1','Sí','Primer plano de Sunny, ojos cerrados, barbilla alzada, aspirando hondo; nube de aliento; media sonrisa; escarcha en el pelo.'),
 ('N2','Sí','Por encima del hombro de Sunny (con el rasgón): tres grupos de runas plata y la fila desenfocada delante, que no mira. Luz más baja que en C20.'),
 ('N3','Sí','Una imagen en dos grados: el subjetivo de la fila, primero casi negro y azulado (el sol tras la cresta, derecha) y después nítido con luz gris de día plana. Sin brillo en los ojos, ni verde ni violeta.'),
-('N4','Sí','Héroe a pie junto a los caballos, de perfil, mirando la cumbre oscura; expresión «Pensativo» (pendiente de Luis); la primera luz de la hoguera por un lado.'),
+('N4','Sí','Héroe a pie junto a los caballos, de perfil, mirando la cumbre oscura; expresión «Pensativo» (aprobada 30-nov-2026, decisión 12); la primera luz de la hoguera por un lado.'),
 ('N5','Sí','Detalle de las manos encadenadas de Sunny con un pan oscuro duro como una piedra y moho gris verdoso; una cantimplora de cuero que se retira; el fuego lejos.'),
 ('N6','Sí','Primer plano del Erudito, primera vez que se le ve la cara: alto, unos 40, delgado, extrañamente apuesto, ojos gris pálido, canas peinadas atrás, barba corta, túnica gris pizarra con cordón, grilletes, sin capa; sonrisa de disculpa.'),
 ('N7','Sí','Estilo C31: la cara de Sunny se alza hacia el cielo negro sin luna, la hoguera desde abajo, borde frío, ojos muy abiertos sin brillo; caen copos y polvo de hielo.'),

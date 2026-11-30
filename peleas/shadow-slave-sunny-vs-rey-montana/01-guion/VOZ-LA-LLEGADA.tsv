@@ -39,19 +39,19 @@ n	escena	toma	quien	tipo	texto	capitulo	comprobacion	en_cuadro	tratamiento
 38	1	C05	OFICIAL VIEJO	Diálogo	Si sobrevives, estarás a medio camino de convertirte en un Despertado. Pero si mueres, abrirás una puerta para que una Criatura de la Pesadilla aparezca en el mundo real. Lo que significa que mis colegas y yo tendremos que lidiar con ella. Así que… por favor, no mueras, Sunless.	1	literal	sí: boca en cuadro	SND-07 · se duerme, paso 3 (3 kHz, -6 dB)
 39	1	C05	OFICIAL VIEJO	Diálogo	O, al menos, intenta no morir de inmediato. El Despertado más cercano no podrá llegar aquí hasta dentro de unas horas, así que realmente apreciaríamos que no nos hicieras pelear contra esa cosa nosotros mismos…	1	literal	sí: boca en cuadro	SND-07 · se duerme, paso 4 (1,5 kHz, -10 dB)
 40	1	C06	SUNNY	Diálogo	¿Qué?	1	literal · quién y tipo: la novela lo pone con raya (hablado) y justo después lo llama «ese último pensamiento»; se deja como diálogo, pendiente de que investigador-obra lo confirme	sí: boca en cuadro	limpia, sin efectos
-41	1	C07	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	1	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, prop.; decisión de Luis): sin sala, ancha, cola de brillo
-42	2	C14	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	2	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, prop.; decisión de Luis): sin sala, ancha, cola de brillo
-43	3	C15	SUNNY	Pensamiento (V.O.)	¿Qué… qué demonios es esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-44	3	C17	SUNNY	Pensamiento (V.O.)	¡¿En qué tipo de situación estoy?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-45	3	C20	SUNNY	Pensamiento (V.O.)	A ver… ¿cómo hago esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-46	3	C20b	SUNNY	Pensamiento (V.O.)	¡¿Qué?! ¡¿Qué demonios?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-47	3	C20b	SUNNY	Pensamiento (V.O.)	¡Una mierda que no hay Aspectos inútiles!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+41	1	C07	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	1	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, aprobada 30-nov-2026, decisión 7): sin sala, ancha, cola de brillo
+42	2	C14	HECHIZO	Hechizo (V.O.)	[Aspirante. Bienvenido al Hechizo de la Pesadilla. Prepárate para tu Primera Prueba…]	2	literal	nadie: negro o siluetas quietas	SS-SND-22 A (receta nueva, aprobada 30-nov-2026, decisión 7): sin sala, ancha, cola de brillo
+43	3	C15	SUNNY	Pensamiento (V.O.)	¿Qué… qué demonios es esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+44	3	C17	SUNNY	Pensamiento (V.O.)	¡¿En qué tipo de situación estoy?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+45	3	C20	SUNNY	Pensamiento (V.O.)	A ver… ¿cómo hago esto?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+46	3	C20b	SUNNY	Pensamiento (V.O.)	¡¿Qué?! ¡¿Qué demonios?!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+47	3	C20b	SUNNY	Pensamiento (V.O.)	¡Una mierda que no hay Aspectos inútiles!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 48	4	C21	ESCURRIDIZO	Diálogo	¡Hijo de puta! ¡Mira por dónde andas!	2	literal	sí: boca en cuadro	limpia, sin efectos
 49	4	C21b	ESCURRIDIZO	Diálogo	¡Pequeña mierda! ¡Te voy a matar!	2	literal	sí: boca en cuadro	limpia, sin efectos
 50	4	C22	CORPULENTO	Diálogo	¿Para qué molestarse? El debilucho estará muerto al amanecer de todas formas. La montaña lo matará.	2	literal	sí: boca en cuadro	limpia, sin efectos
 51	4	C22	CORPULENTO	Diálogo	También nos matará a ti y a mí. Solo un poco más tarde. Realmente no sé qué piensan los Imperiales, obligándonos a pasar este frío.	2	literal	sí: boca en cuadro	limpia, sin efectos
 52	4	C22	ESCURRIDIZO	Diálogo	¡Habla por ti mismo, idiota! ¡Yo pienso sobrevivir!	2	literal	sí: boca en cuadro	limpia, sin efectos
-53	4	C22	SUNNY	Pensamiento (V.O.)	Qué par encantador.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+53	4	C22	SUNNY	Pensamiento (V.O.)	Qué par encantador.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 54	4	C22	ERUDITO	Fuera de cuadro (F.C.)	Este paso de montaña suele ser mucho más cálido en esta época del año. Tuvimos muy mala suerte. Además, te aconsejaría que no lastimes a este chico.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
 55	4	C22	ESCURRIDIZO	Diálogo	¿Por qué?	2	literal · quién: la novela no lo dice; ◇ Escurridizo, a quien iba el consejo	sí: boca en cuadro	limpia, sin efectos
 56	4	C22	ERUDITO	Fuera de cuadro (F.C.)	¿No has visto las marcas en su piel? No es como nosotros, que caímos en la esclavitud por deudas, crímenes o desgracia. Él nació esclavo. Un esclavo del templo, para ser precisos. Hace no mucho, los Imperiales destruyeron el último templo del Dios de las Sombras. Sospecho que así es como el chico terminó aquí.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
@@ -60,24 +60,24 @@ n	escena	toma	quien	tipo	texto	capitulo	comprobacion	en_cuadro	tratamiento
 59	4	C22b	CORPULENTO	Diálogo	(gruñido, sin texto)	2	sin texto: sonido de voz grabado, no es una frase	sí: boca en cuadro	limpia, sin efectos
 60	4	C23	SOLDADO JOVEN	Diálogo	¿Qué está pasando aquí?	2	literal	sí: boca en cuadro	limpia, sin efectos
 61	4	C23	ERUDITO	Fuera de cuadro (F.C.)	No es nada, señor. Solo estamos todos cansados y con frío. Especialmente nuestro joven amigo de allí. Este viaje es realmente demasiado duro para alguien tan joven.	2	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
-62	4	C23	SUNNY	Pensamiento (V.O.)	¿Qué miras? ¡No eres mucho mayor que yo!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+62	4	C23	SUNNY	Pensamiento (V.O.)	¿Qué miras? ¡No eres mucho mayor que yo!	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 63	4	C23	SOLDADO JOVEN	Diálogo	Resiste un poco más, niño. Pararemos para pasar la noche pronto. Por ahora, toma, bebe un poco de agua.	2	literal	sí: boca en cuadro	limpia, sin efectos
-64	4	C23	SUNNY	Pensamiento (V.O.)	¿Niño? ¿¡Niño!?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+64	4	C23	SUNNY	Pensamiento (V.O.)	¿Niño? ¿¡Niño!?	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 65	5	C26	VETERANO	Diálogo	¿Qué crees que estás haciendo?	2	literal	sí: boca en cuadro	limpia, sin efectos
 66	5	C26	SOLDADO JOVEN	Diálogo	Solo le estaba dando un poco de agua a este niño.	2	literal	sí: boca en cuadro	limpia, sin efectos
 67	5	C26	VETERANO	Diálogo	¡Recibirá agua con el resto cuando acampemos!	2	literal	sí: boca en cuadro	limpia, sin efectos
 68	5	C26	SOLDADO JOVEN	Diálogo	Pero…	2	literal	sí: boca en cuadro	limpia, sin efectos
 69	5	C26	VETERANO	Diálogo	¡Cierra la boca! Estos esclavos no son tus amigos. ¿Entendido? Ni siquiera son personas. Trátalos como personas y empezarán a imaginarse cosas.	2	literal	sí: boca en cuadro	limpia, sin efectos
 70	5	C26	VETERANO	Diálogo	No vuelvas a hacer que te atrape haciéndote amigo de esclavos, novato. O la próxima vez será tu espalda la que pruebe mi látigo.	2	literal	sí: boca en cuadro	limpia, sin efectos
-71	5	C27	SUNNY	Pensamiento (V.O.)	No sé cómo, pero veré cómo mueres primero.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-72	5	C26b	SUNNY	Pensamiento (V.O.)	Y a ti, segundo.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-73	6	N1	SUNNY	Pensamiento (V.O.)	Verdaderamente, ser elegido por el Hechizo tiene sus beneficios.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-74	6	C28	SUNNY	Pensamiento (V.O.)	Pobres tipos. Descansen en paz, almas lastimeras.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-75	6	N2	SUNNY	Pensamiento (V.O.)	Hmmm… Interesante.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-76	6	N2	SUNNY	Pensamiento (V.O.)	¡Supongo que así es como logré recibir uno de los Aspectos inútiles súper raros — y una variante extraña, además!	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
-77	6	N3	SUNNY	Pensamiento (V.O.)	Finalmente algo bueno. Me pregunto si…	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+71	5	C27	SUNNY	Pensamiento (V.O.)	No sé cómo, pero veré cómo mueres primero.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+72	5	C26b	SUNNY	Pensamiento (V.O.)	Y a ti, segundo.	2	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+73	6	N1	SUNNY	Pensamiento (V.O.)	Verdaderamente, ser elegido por el Hechizo tiene sus beneficios.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+74	6	C28	SUNNY	Pensamiento (V.O.)	Pobres tipos. Descansen en paz, almas lastimeras.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+75	6	N2	SUNNY	Pensamiento (V.O.)	Hmmm… Interesante.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+76	6	N2	SUNNY	Pensamiento (V.O.)	¡Supongo que así es como logré recibir uno de los Aspectos inútiles súper raros — y una variante extraña, además!	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
+77	6	N3	SUNNY	Pensamiento (V.O.)	Finalmente algo bueno. Me pregunto si…	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 78	6	N3	SOLDADO JEFE	Fuera de cuadro (F.C.)	¡Alto la caravana! ¡Preparen el campamento!	3	literal	no: se ve al que escucha	limpia; distancia con volumen y viento, sin reverberación
-79	7	N4	SUNNY	Pensamiento (V.O.)	Qué bicho raro.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana
+79	7	N4	SUNNY	Pensamiento (V.O.)	Qué bicho raro.	3	literal	Sunny en cuadro con la boca cerrada	SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana
 80	7	N8	CORPULENTO	Diálogo	¡Malditos Imperiales!	3	literal	sí: boca en cuadro	limpia, sin efectos
 81	7	N5	ESCURRIDIZO	Diálogo	¡Por todos los dioses, incluso en las mazmorras me daban mejor comida!	3	literal	sí: boca en cuadro	limpia, sin efectos
 82	7	N5	ESCURRIDIZO	Diálogo	¡Y la mayoría de nosotros, hombres inocentes en la mazmorra, estábamos allí esperando visitar la horca también!	3	literal	sí: boca en cuadro	limpia, sin efectos

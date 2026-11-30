@@ -1,6 +1,6 @@
 ---
 title: "Norma del estudio: formato del guion y de la voz"
-subtitle: "Drax Studio · versión 2 · 30 de noviembre de 2026 (conflictos con la biblioteca resueltos tras la revisión de La llegada v2)"
+subtitle: "Drax Studio · versión 3 · 30 de noviembre de 2026 (Luis aprueba las recetas de voz del Hechizo y del pensamiento, el subtítulo plata y los códigos de sonido nuevos: decisiones 7, 8 y 16 del guion v2 de La llegada)"
 ---
 
 # Para qué sirve esta norma
@@ -50,17 +50,17 @@ Reglas de la acción:
 |---|---|---|---|---|
 | **Diálogo** | `SUNNY` + diálogo | Voz limpia, sin efectos (excepción: un tratamiento de distancia anotado en el guion de voz, como la voz del oficial que se aleja en C05; nunca reverberación) | El personaje en cuadro, con la boca moviéndose | Nombre en color + texto normal |
 | **Fuera de cuadro** | `POLICÍA (F.C.)` | Voz limpia; si está lejos, la distancia se da con volumen y ambiente, **nunca con eco** (el eco es del pensamiento) | El que habla no está en el plano; se ve al que escucha | Igual que el diálogo |
-| **Pensamiento de Sunny** | `SUNNY (V.O.)` + acotación `(pensando)` | **SS-SND-38 (prop., pendiente de Luis, decisión 7):** la misma voz de Sunny, seca, mono y cercana, -3 dB y un paso bajo suave; como mucho una sala muy corta (menos de 0,4 s, al 10 %). El ambiente sigue y baja 4 dB | Sunny en cuadro **con la boca cerrada**; normalmente un plano cerrado de la cara o los ojos | *Cursiva*, nombre "SUNNY (piensa)" |
-| **El Hechizo** | `HECHIZO (V.O.)` | **SS-SND-22 A (receta nueva, prop., pendiente de Luis, decisión 7):** otra voz, neutra y uniforme; **sin eco de sala**, centrada y algo ancha, con una capa de brillo y una cola brillante de 1,5 a 2 s (la misma capa que las runas, SS-SND-39, prop.). Alrededor, silencio | Negro, siluetas quietas o runas de plata; nadie mueve la boca | Plata fría `#CFDAE8`, serif fina, con corchetes como en la novela, sin caja y sin cursiva (pendiente de confirmar por Luis). Nunca azul ni cian: el «Sistema» azul está prohibido |
+| **Pensamiento de Sunny** | `SUNNY (V.O.)` + acotación `(pensando)` | **SS-SND-38 (aprobada por Luis el 30-nov-2026, decisiones 7 y 16):** la misma voz de Sunny, seca, mono y cercana, -3 dB y un paso bajo suave; como mucho una sala muy corta (menos de 0,4 s, al 10 %). El ambiente sigue y baja 4 dB | Sunny en cuadro **con la boca cerrada**; normalmente un plano cerrado de la cara o los ojos | *Cursiva*, nombre "SUNNY (piensa)" |
+| **El Hechizo** | `HECHIZO (V.O.)` | **SS-SND-22 A (receta nueva, aprobada por Luis el 30-nov-2026, decisiones 7 y 16):** otra voz, neutra y uniforme; **sin eco de sala**, centrada y algo ancha, con una capa de brillo y una cola brillante de 1,5 a 2 s (la misma capa que las runas, SS-SND-39). Alrededor, silencio | Negro, siluetas quietas o runas de plata; nadie mueve la boca | Plata fría `#CFDAE8` (halo `#8FA3BD`), serif fina, con corchetes como en la novela, sin caja y sin cursiva (aprobado por Luis el 30-nov-2026, decisión 8). Nunca azul ni cian: el «Sistema» azul está prohibido |
 | **Narrador** | `NARRADOR (V.O.)` | Voz limpia, fuera de la escena | Solo imagen | *Cursiva*, color gris |
 | **Ruido de gente** | En la acción: `murmullos de los esclavos` (también una maldición sin palabras claras, como la de Shifty en C16); nunca como línea de diálogo | Fondo, sin palabras claras | — | No lleva subtítulo |
 
-**Regla de sonido (propuesta, pendiente de Luis, decisión 7):** un efecto de sala solo puede llevarlo uno de los dos, el Hechizo o el pensamiento. En la propuesta no lo lleva ninguno: el Hechizo se distingue por su brillo y el pensamiento por ser seco y cercano. Hasta que Luis decida, las recetas SS-SND-22 A, SS-SND-38 y SS-SND-39 no están aprobadas.
+**Regla de sonido (aprobada por Luis el 30-nov-2026, decisión 7):** un efecto de sala solo puede llevarlo uno de los dos, el Hechizo o el pensamiento. Con las recetas aprobadas no lo lleva ninguno: el Hechizo se distingue por su brillo y el pensamiento por ser seco y cercano. Las recetas SS-SND-22 A, SS-SND-38 y SS-SND-39 están aprobadas y viven en `biblioteca/sonidos.md` (decisión 16).
 
 Criterios de adaptación (los mismos que siguen las adaptaciones de novela a anime):
 
 - Los pensamientos de Sunny se dejan **solo cuando definen al personaje o preparan algo** (por ejemplo, "¡Una mierda que no hay Aspectos inútiles!" en C20, que responde al consejo del policía en C05). Lo demás se cuenta con la imagen.
-- El narrador solo se usa cuando no hay otra manera de contar algo. En *La llegada*, solo en C32 (frase de adaptación, pendiente de Luis).
+- El narrador solo se usa cuando no hay otra manera de contar algo. En *La llegada*, solo en C32 (frase de adaptación, aprobada por Luis el 30-nov-2026, decisión 5).
 - El texto en pantalla del Hechizo se copia **literal** de la novela, con su formato. Si el montaje necesita abreviarlo, se decide a propósito y se anota; las runas siguen siendo las de la ficha completa.
 - Se conserva todo el diálogo hablado de la novela que el espectador necesita para entender la escena o conocer al personaje. Si se corta o se abrevia una frase, se anota en el guion de voz.
 

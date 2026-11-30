@@ -11,7 +11,7 @@ ABREV=data.ABREV
 KIND={'d':'Diálogo','fc':'Fuera de cuadro (F.C.)','p':'Pensamiento (V.O.)','h':'Hechizo (V.O.)','n':'Narrador (V.O.)'}
 EXT={'fc':' (F.C.)','p':' (V.O.)','h':' (V.O.)','n':' (V.O.)'}
 ENCUADRE={'d':'sí: boca en cuadro','fc':'no: se ve al que escucha','p':'Sunny en cuadro con la boca cerrada','h':'nadie: negro o siluetas quietas','n':'nadie: solo imagen'}
-TRAT={'d':'limpia, sin efectos','fc':'limpia; distancia con volumen y viento, sin reverberación','p':'SS-SND-38 (prop.; decisión de Luis): misma voz, seca y cercana','h':'SS-SND-22 A (receta nueva, prop.; decisión de Luis): sin sala, ancha, cola de brillo','n':'seca, sin tratamiento'}
+TRAT={'d':'limpia, sin efectos','fc':'limpia; distancia con volumen y viento, sin reverberación','p':'SS-SND-38 (aprobada 30-nov-2026, decisión 7): misma voz, seca y cercana','h':'SS-SND-22 A (receta nueva, aprobada 30-nov-2026, decisión 7): sin sala, ancha, cola de brillo','n':'seca, sin tratamiento'}
 CH=lambda n: 1 if n==1 else (2 if n<=5 else 3)
 e=html.escape
 def frases(t): return [x for x in re.split(r'(?<=[.!?…])\s+',t) if x]
@@ -114,14 +114,14 @@ cover+='''<p class="idx"><b>Índice:</b> '''+IDX+'''</p><h2>Cómo leer este docu
 <li><b>Guion:</b> formato profesional. Párrafo a todo el ancho = <b>lo que se ve</b>. Nombre centrado y texto en columna = <b>lo que se dice</b>.</li>
 <li><b>Colores de las voces:</b> <span class="sw kd">diálogo</span> <span class="sw kfc">fuera de cuadro</span> <span class="sw kp">pensamiento de Sunny</span> <span class="sw kh">Hechizo (plata)</span> <span class="sw kn">narrador</span> · <span class="sw scrs">EN PANTALLA: runas (plata)</span></li>
 <li><b>[C08]</b> = fotograma que ya existe · <b class="regc">[C21 · REGENERAR]</b> = existe pero hay que rehacerlo · <b class="newc">[N3 · FALTA]</b> = fotograma que hay que generar.</li>
-<li><span class="ok">✓</span> = lo dice la novela · <span class="dz">◇</span> = decisión de diseño que no contradice la novela · [ficha] = biblioteca del estudio · «prop.» = código de sonido propuesto, pendiente de aprobar.</li>
+<li><span class="ok">✓</span> = lo dice la novela · <span class="dz">◇</span> = decisión de diseño que no contradice la novela · [ficha] = biblioteca del estudio · los códigos de sonido nuevos y sus variantes (antes «prop.») los aprobó Luis el 30-nov-2026 (decisión 16).</li>
 <li><b>Cada escena:</b> guion → actuación (tabla de storyboard y líneas en inglés para el prompt de vídeo) → desglose (lo que se ve / lo que se oye) → sonidos con código.</li>
 <li><b>Anexo:</b> el guion de voz completo con las 5 comprobaciones de la norma. Cada línea marcada «literal» se ha comprobado por script contra el texto de la novela.</li></ul>
 <h2>Resumen de escenas</h2><table class="sum"><tr><th>Esc.</th><th>Título</th><th>Fotogramas</th><th>Regenerar</th><th>Faltan</th><th>Diál.</th><th>Pens.</th><th>Hech./Narr.</th><th>Dura</th></tr>'''+''.join(f'<tr><td>{a}</td><td>{e(b)}</td><td>{e(c)}</td><td class="reg">{e(r)}</td><td class="miss">{e(dn)}</td><td>{f}</td><td>{g}</td><td>{hn}</td><td>{fmt(h)}</td></tr>' for a,b,c,r,dn,f,g,hn,h in summary)+f'<tr class="tot"><td></td><td>Total</td><td></td><td></td><td></td><td>{sum(x[5] for x in summary)}</td><td>{sum(x[6] for x in summary)}</td><td>{sum(x[7] for x in summary)}</td><td>{fmt(tot)}</td></tr></table></section>'
 
 hech='<section class="scene"><h1>El Hechizo: cómo se ve y cómo suena</h1><p class="note">Fuentes: director-arte §2 (SS-FX-03, REF-78) y sonido-voz §2 (SS-SND-22 A, SS-SND-38, SS-SND-39). Sustituye al «azul claro» y al «eco» de la norma anterior.</p><h2>Cómo se ve</h2><table class="bd">'+''.join(f'<tr><td class="lab">{e(a)}</td><td>{fx(b)}</td></tr>' for a,b in HECH_VE)+'</table>'
-hech+='<h2>Cómo suena: el Hechizo frente a los pensamientos de Sunny</h2><table class="snd"><tr><th></th><th>Hechizo · SS-SND-22 A, receta nueva (prop.) (C07, C14)</th><th>Pensamiento · SS-SND-38 (prop.) (todas las líneas V.O. de Sunny)</th></tr>'+''.join(f'<tr><td class="lab">{e(a)}</td><td>{fx(b)}</td><td>{fx(c)}</td></tr>' for a,b,c in HECH_OYE)+'</table>'
-hech+='<p class="note">Runas: SS-SND-39 (prop.) con la misma capa de brillo del Hechizo y sin voz: A · aparecen (C20, N2), un toque suave por grupo; B · se disipan (C21). En C07 no suena aunque haya runas al 20 %.</p></section>'
+hech+='<h2>Cómo suena: el Hechizo frente a los pensamientos de Sunny</h2><table class="snd"><tr><th></th><th>Hechizo · SS-SND-22 A, receta nueva (aprobada) (C07, C14)</th><th>Pensamiento · SS-SND-38 (aprobada) (todas las líneas V.O. de Sunny)</th></tr>'+''.join(f'<tr><td class="lab">{e(a)}</td><td>{fx(b)}</td><td>{fx(c)}</td></tr>' for a,b,c in HECH_OYE)+'</table>'
+hech+='<p class="note">Runas: SS-SND-39 con la misma capa de brillo del Hechizo y sin voz: A · aparecen (C20, N2), un toque suave por grupo; B · se disipan (C21). En C07 no suena aunque haya runas al 20 %.</p></section>'
 
 cast='<section class="scene"><h1>Reparto de voces</h1><table class="snd"><tr><th>Personaje</th><th>Líneas</th><th>Escenas</th><th>Perfil de voz</th><th>Voz asignada</th></tr>'
 for p,_,sc_,perf,voz in CAST:
