@@ -429,16 +429,29 @@ REHACER = {}  # REF-NN -> qué adjuntar al regenerarla (la última versión de l
 def _ver(png):
     m = re.search(r'-v(\d+)\.png$', png)
     return int(m.group(1)) if m else 0
-_last = {}
+_all = {}
 for png in sorted(glob.glob(os.path.join(R, 'biblioteca', '*', 'shadow-slave', 'referencias', 'ref-*.png'))):
     rid = 'REF-' + os.path.basename(png).split('-')[1]
-    if rid not in _last or _ver(png) > _ver(_last[rid]):
-        _last[rid] = png
-for rid, png in sorted(_last.items()):
+    _all.setdefault(rid, []).append(png)
+_last = {}
+SIN_FILA = []  # v19: PNG copiados a referencias/ que aún no tienen fila en la tabla de su ficha (los anota director-arte)
+for rid, pngs in sorted(_all.items()):
+    if rid not in REFD:  # v19: REF nuevas de la llegada que el bloque A no usa
+        continue
+    ficha = REFD[rid][3].split(' ')[0]
+    _txt = open(os.path.join(R, ficha)).read().split('\n')
+    for png in sorted(pngs, key=_ver, reverse=True):
+        row = [l for l in _txt if os.path.basename(png) in l and l.startswith('|')]
+        if row:
+            _last[rid] = (png, row)
+            break
+        SIN_FILA.append(os.path.basename(png))
+    assert rid in _last, (rid, ficha)
+if SIN_FILA:
+    print('aviso: sin fila en su ficha (se usa la versión anterior con fila):', ', '.join(SIN_FILA))
+for rid, (png, row) in sorted(_last.items()):
     rel = os.path.relpath(png, R)
     ficha = REFD[rid][3].split(' ')[0]
-    row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
-    assert row, (rid, ficha)
     st = row[-1]
     if '**Regenerar**' in st or '**Rehacer**' in st:
         REHACER[rid] = os.path.basename(png) + ' solo como planta (no como luz); ver la ficha'

@@ -6,9 +6,9 @@
 | Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
-| Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
+| Motor del fotograma | GPT Image 2.6 en Higgsfield, modo Unlimited · calidad Medium · 2K · 16:9 |
 | Resolución | La más alta que dé la herramienta; no se recorta después |
-| Archivo de salida | `C04-<modelo>-t<n>.png`, por ejemplo `C04-gemini-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
+| Archivo de salida | `C04-<modelo>-t<n>.png`, por ejemplo `C04-gpt-image-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
 | Después | La imagen pasa la revisión del fotograma antes de que se escriba el video. No generes video con ella todavía |
 
 ## Resumen
@@ -42,7 +42,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 3. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 4. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): la silla pequeña es de polímero gris acero claro de una pieza, sin la puerta de bóveda en el fondo y con el negativo de puerta y sillas. Con este prompt Luis aprobó el fotograma inicial (30 nov 2026). v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
 ```text
 horizontal 16:9 cinematic anime frame, medium shot at eye level of a man kneeling beside a reclined chair, 50mm lens, a slow push-in will follow in the edit.
 
@@ -56,7 +56,7 @@ SECOND FIGURE (only a hand in frame): a slender pale wrist and hand at the right
 
 POSE: kneeling on his right knee, back straight, both hands on the strap at the young man's wrist, pulling the buckle tight with a short firm tug, his left wrist turned so the steel watch catches the light, his head bent toward the strap, a deep frown, his weathered face half in shadow.
 
-BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the steel-plated wall and part of the reclined chair are in frame, out of focus behind him.
+BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the steel-plated wall and part of the reclined chair are in frame, out of focus behind him.
 
 LIGHTING: the harsh overhead light from above and slightly behind the chair, cutting across the officer so that half of his face is in shadow, a cold highlight on his grey hair and on the steel watch, the wall in dim shadow; no red light.
 
@@ -66,7 +66,7 @@ ATMOSPHERE: quiet, methodical, the hum of the armored room.
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, hard shadows.
 
-NEGATIVE: no tactical vest, no rifle, no long coat, no sidearm, no POLICE lettering, no insignia; no leather watch strap, the strap is steel links; no red light; no face of the strapped man in frame; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
+NEGATIVE: no tactical vest, no rifle, no long coat, no sidearm, no POLICE lettering, no insignia; no leather watch strap, the strap is steel links; no red light; no face of the strapped man in frame; no vault door in frame, no extra chairs, no plastic chair; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
 ```
 ### Variante segura
 Cambia «restraint chair» por silla médica y la correa ya no «sujeta» la muñeca. El resto, igual.
@@ -83,7 +83,7 @@ SECOND FIGURE (only a hand in frame): a slender pale wrist and hand at the right
 
 POSE: kneeling on his right knee, back straight, both hands on the strap at the young man's wrist, pulling the buckle tight with a short firm tug, his left wrist turned so the steel watch catches the light, his head bent toward the strap, a deep frown, his weathered face half in shadow.
 
-BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined reclined medical chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the steel-plated wall and part of the reclined chair are in frame, out of focus behind him.
+BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a bulky reclined medical chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the steel-plated wall and part of the reclined chair are in frame, out of focus behind him.
 
 LIGHTING: the harsh overhead light from above and slightly behind the chair, cutting across the officer so that half of his face is in shadow, a cold highlight on his grey hair and on the steel watch, the wall in dim shadow; no red light.
 
@@ -93,7 +93,7 @@ ATMOSPHERE: quiet, methodical, the hum of the armored room.
 
 STYLE: dark cinematic anime, action manhwa style, clean linework, hard shadows.
 
-NEGATIVE: no tactical vest, no rifle, no long coat, no sidearm, no POLICE lettering, no insignia; no leather watch strap, the strap is steel links; no red light; no face of the strapped man in frame; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
+NEGATIVE: no tactical vest, no rifle, no long coat, no sidearm, no POLICE lettering, no insignia; no leather watch strap, the strap is steel links; no red light; no face of the strapped man in frame; no vault door in frame, no extra chairs, no plastic chair; no text, no logo, no watermark, no frame border, a single image, not a grid, not a sheet, not a comic page.
 ```
 **Prompt B · Video: se escribe después de aprobar la animática.**
 

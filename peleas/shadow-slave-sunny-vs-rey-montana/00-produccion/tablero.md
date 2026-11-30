@@ -36,10 +36,10 @@ Versión que decidió Luis el 30 nov: **sueño corto** (3 clips, 12 s). C09, C10
 |---|---|---|---|---|---|---|---|---|---|---|
 | C01 | `B0-P1` | El banco y el café (6) | 3 s | 0:00 | Completas (REF-80 aprobada) | v1 aprobado | por generar | por generar | 0 | Ficha nueva del vaso de café entregada (director-arte, 30 nov). |
 | C02 | `B0-P6` · NUEVO · OPC. | Se entrega; «Código Negro» (6–7) | 3 s | (+) | Completas (REF-73 v2 y REF-75 aprobadas) | v1 aprobado | por generar | por generar | 0 | Botón de alarma a la derecha del cuadro (a la izquierda del oficial, como en REF-75); entrega corregida por artista-prompts. |
-| C03 | `B0-P2` · CORREGIDO | La puerta se abre y entra el policía viejo (7–8) | 4 s | 0:03 | Falta REF-74 (fondo) | v1 aprobado | por generar | por generar | 0 |  |
-| C04 | `B0-P3` (1/2) | Revisa las correas y mira el reloj (8) | 4 s | 0:07 | Completas | v1 aprobado | por generar | por generar | 0 |  |
+| C03 | `B0-P2` · CORREGIDO | La puerta se abre y entra el policía viejo (7–8) | 4 s | 0:03 | Falta REF-74 (fondo) | v1 aprobado | por generar | por generar | 0 | Entrega corregida por la silla nueva (polímero gris acero claro). |
+| C04 | `B0-P3` (1/2) | Revisa las correas y mira el reloj (8) | 4 s | 0:07 | Completas | v1 aprobado | **aprobado (Luis)** | por generar | 0 | Fotograma inicial aprobado por Luis; lo generó con GPT Image 2.6 en el hilo de Higgsfield. Falta el PNG en el repo y el visto bueno R2a del supervisor. Entrega corregida por la silla nueva. |
 | C05 | `B0-P3` (2/2) | «No mueras» (9) | 4 s | 0:11 | Completas | v1 aprobado | por generar | por generar | 0 |  |
-| C06 | `B0-P4` | Se duerme; la sala se oscurece (9) | 3 s | 0:15 | Completas | v1 aprobado | por generar | por generar | 0 |  |
+| C06 | `B0-P4` | Se duerme; la sala se oscurece (9) | 3 s | 0:15 | Completas | v1 aprobado | por generar | por generar | 0 | Entrega corregida por la silla nueva (polímero gris acero claro). |
 | C07 | `B0-P5` | Negro; la voz del Hechizo, H0 (9–10) | 3 s | 0:18 | Lo hace el editor | — | — | lo hace el editor | 0 |  |
 | C08 | `BS-P1` · NUEVO | La montaña y el camino bajo la luna (11) | 3 s | 0:21 | Completas | v1 aprobado | por generar | por generar | 0 | Fotograma `sunny-rey-BS-P1-v2.png`. Fusiona C09 y C10. **SS-FX-10** (el tiempo al revés) lo hace el editor en el corte C08 → C11. |
 | C09 | — | Retirado: fusionado en C08 | — | — | — | — | — | — | — | Sueño corto (decisión de Luis, 30 nov). |

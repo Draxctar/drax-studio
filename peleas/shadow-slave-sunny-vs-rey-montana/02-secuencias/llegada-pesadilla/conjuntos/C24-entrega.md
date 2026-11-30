@@ -4,10 +4,11 @@
 |---|---|
 | Formato | **Horizontal 16:9**, fijado en los ajustes de la herramienta, no solo en el prompt |
 | Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
+| Motor del fotograma | GPT Image 2.6 en Higgsfield, modo Unlimited · calidad Medium · 2K · 16:9 |
 | Duración | **6 s**. Si la herramienta no deja elegir 6 s, genera la duración más corta que dé y quédate con el tramo útil (ver la línea de tiempo) |
 | Primer fotograma | **Obligatorio:** sube la Imagen 1 (fotograma inicial) en la casilla de *primer fotograma* o *imagen inicial*, no como simple referencia. Sin ella el clip no arranca con el látigo alzado ni en contrapicado |
 | Referencias | Las imágenes 2, 3 y 4, en ese orden, si la herramienta admite referencias además del primer fotograma |
-| Modelo | **Kling 3.0 Omni** (o Seedance 2.0 Mini de segunda opción) |
+| Modelo de video | **Kling 3.0 Omni** (o Seedance 2.0 Mini de segunda opción) |
 | Si usas Gemini | Sube **solo la Imagen 1** como primer fotograma si no admite más imágenes; pon 16:9 en los ajustes; pega el Prompt B entero (las reglas clave ya van al principio); si genera más de 6 s, todo lo que va después del segundo 4 suele traer giros y repeticiones, y no se usa |
 | Archivo de salida | `C24-<modelo>-t<n>.mp4`, por ejemplo `C24-gemini-t5.mp4`. Junto al archivo, una línea: «Prompt B normal» o «Prompt B variante segura» |
 
@@ -29,7 +30,7 @@ seg.   0.0    0.5    1.0    1.5    2.0    2.5    3.0    3.4 3.5    4.0    5.0   
 | Antes | Un joven soldado amable, montado en un caballo blanco, le tiende su cantimplora al protagonista; se ven las manos encadenadas del protagonista a punto de tocarla. El clip anterior termina con un corte seco, sin pausa, y este empieza en mitad del gesto del veterano. Misma luz de tarde encapotada y misma nieve que cruza de lado. |
 | Después | El protagonista, visto de espaldas, se encoge de dolor: la parte trasera de su túnica gris queda abierta en diagonal, del hombro derecho a la cintura izquierda, y la cantimplora se aleja. Está fuera de cuadro a la izquierda en este clip, así que el látigo sale de cuadro por el borde izquierdo. El eco del chasquido sigue sonando sobre el principio de ese plano. |
 | Clip | 6 s, horizontal 16:9; se usa del 0,5 al 3,5 s (versión de entrega v2) |
-| Modelo recomendado | **Kling 3.0 Omni**. Acepta un fotograma inicial y varias imágenes de referencia en la misma toma, así que la capa, el látigo y el caballo salen iguales a las imágenes que se adjuntan, y suele aguantar bien un gesto rápido de brazo con tela y pelo al viento. Segunda opción: **Seedance 2.0 Mini**, si Kling deforma el látigo; es más barata para repetir. Es una recomendación provisional hasta comparar los modelos con este mismo prompt. |
+| Modelo de video recomendado | **Kling 3.0 Omni**. Acepta un fotograma inicial y varias imágenes de referencia en la misma toma, así que la capa, el látigo y el caballo salen iguales a las imágenes que se adjuntan, y suele aguantar bien un gesto rápido de brazo con tela y pelo al viento. Segunda opción: **Seedance 2.0 Mini**, si Kling deforma el látigo; es más barata para repetir. Es una recomendación provisional hasta comparar los modelos con este mismo prompt. |
 ## Imágenes que se adjuntan (en este orden)
 1. **Imagen 1 · Fotograma inicial**: la imagen fija del plano: el veterano a caballo, visto desde abajo, con el látigo alzado sobre la cabeza y el cielo gris detrás. Fija el encuadre, la pose, la luz y el color de todo el clip; el video arranca exactamente de ella. Se genera antes con el Prompt A. [img:inicial]
 2. **Imagen 2 · El veterano a caballo, hoja de vistas**: el soldado en cuatro vistas sobre su caballo. La IA debe copiar de ella la cara ancha con barba y pelo gris cortos, la capa de piel pardo grisácea de pelo largo, la coraza de cuero con la placa pequeña de bronce verdoso en el pecho, la túnica verde oliva apagado, las botas de cuero oscuro y el caballo pardo oscuro con la estrella blanca en la frente, crines negras y manta verde oliva con flecos. [img:REF-35]

@@ -6,9 +6,9 @@
 | Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 2 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
-| Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
+| Motor del fotograma | GPT Image 2.6 en Higgsfield, modo Unlimited · calidad Medium · 2K · 16:9 |
 | Resolución | La más alta que dé la herramienta; no se recorta después |
-| Archivo de salida | `C25-<modelo>-t<n>.png`, por ejemplo `C25-gemini-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
+| Archivo de salida | `C25-<modelo>-t<n>.png`, por ejemplo `C25-gpt-image-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
 | Después | La imagen pasa la revisión del fotograma antes de que se escriba el video. No generes video con ella todavía |
 
 ## Resumen

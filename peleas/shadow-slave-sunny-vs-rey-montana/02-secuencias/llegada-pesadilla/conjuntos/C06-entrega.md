@@ -6,9 +6,9 @@
 | Nota de formato | Formato: horizontal 16:9. Los cortes verticales para TikTok y Shorts se hacen en edición. |
 | Qué se genera | **Una sola imagen fija**: el fotograma inicial del plano. No es un video ni una hoja de varias viñetas |
 | Imágenes de referencia | Las 3 de la lista de abajo, en ese orden, como referencias de diseño. Ninguna lámina del atlas se sube |
-| Modelo | El mismo generador de imágenes con referencias para todos los fotogramas de la escena, para que no cambie el estilo. Si usas Gemini, sube las imágenes en el mismo orden y pon el formato en los ajustes |
+| Motor del fotograma | GPT Image 2.6 en Higgsfield, modo Unlimited · calidad Medium · 2K · 16:9 |
 | Resolución | La más alta que dé la herramienta; no se recorta después |
-| Archivo de salida | `C06-<modelo>-t<n>.png`, por ejemplo `C06-gemini-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
+| Archivo de salida | `C06-<modelo>-t<n>.png`, por ejemplo `C06-gpt-image-t1.png`. Junto al archivo, una línea: «Prompt A normal» o «Prompt A variante segura» |
 | Después | La imagen pasa la revisión del fotograma antes de que se escriba el video. No generes video con ella todavía |
 
 ## Resumen
@@ -38,7 +38,7 @@ Lo que sale del Prompt A es la **imagen 1 del clip** (el fotograma inicial). [im
 3. Si la imagen se rechaza por el filtro, usa la **variante segura** del Prompt A.
 4. Guarda la buena con su nombre y pásala a revisión del fotograma. El video se escribe después de aprobar la animática.
 ## Prompt A · Imagen del fotograma inicial
-v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
+v3 (30 nov 2026): la silla pequeña es de polímero gris acero claro de una pieza. v2 (30 nov 2026): formato horizontal 16:9 (cambia solo el formato; el resto, igual que la v1).
 ```text
 horizontal 16:9 cinematic anime frame, close-up at eye level, a locked-off camera, 85mm lens.
 
@@ -50,7 +50,7 @@ CHARACTER (Sunny, real world): Sunny: slight, lean young man, short and narrow-s
 
 POSE: head resting back, tilting slightly to one side, heavy eyelids half closed, the very dark grey eyes still just visible under them, struggling to stay awake, lips slightly parted, very pale skin, the black hair falling across his brow.
 
-BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the headrest, the strap and the dark steel wall are in frame, out of focus.
+BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the headrest, the strap and the dark steel wall are in frame, out of focus.
 
 LIGHTING: the harsh overhead light from straight above on his face, the edges of the frame already darker than the center, a natural vignette closing in, cold tones; no red light.
 
@@ -75,7 +75,7 @@ CHARACTER (Sunny, real world): Sunny: slight, lean young man, short and narrow-s
 
 POSE: head resting back, tilting slightly to one side, heavy eyelids half closed, the very dark grey eyes still just visible under them, struggling to stay awake, lips slightly parted, very pale skin, the black hair falling across his brow.
 
-BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the headrest, the strap and the dark steel wall are in frame, out of focus.
+BACKGROUND: an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light; only the headrest, the strap and the dark steel wall are in frame, out of focus.
 
 LIGHTING: the harsh overhead light from straight above on his face, the edges of the frame already darker than the center, a natural vignette closing in, cold tones; no red light.
 

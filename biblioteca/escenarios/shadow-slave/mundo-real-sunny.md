@@ -25,7 +25,9 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 |---|---|---|
 | A · Parque | Parque pequeño de cemento y un árbol enfermo sin hojas; el banco oxidado, con el contenedor a su izquierda, mira a la fachada de la comisaría al otro lado de una calle; barreras de hormigón con franjas amarillas delante de la entrada; torres de cristal detrás [✓ banco, parque, comisaría, contenedor, calle; resto ◇, REF-43] | C1 · tres cuartos desde detrás del banco hacia la comisaría (REF-43) · C2 · contraplano: Sunny sentado, la acera y los oficinistas que pasan (por generar si hace falta) |
 | B · Vestíbulo | Entrada por puertas blindadas; mostrador de acero gris frente a la puerta, con la terminal y el botón de alarma (el botón en el extremo derecho del mostrador, a la **derecha de cuadro** en C1 y C2; la terminal y el vaso a su izquierda, como en REF-75); detrás, el oficial; paredes forradas de placas de blindaje; en el techo, trampillas mal disimuladas de torretas; un banco atornillado a la pared lateral; suelo de baldosa gris rayada [✓ placas, torretas, terminal y botón; resto ◇ recomendado] | C1 · desde la puerta hacia el mostrador · C2 · contraplano del oficial desde el lado de Sunny |
-| C · Sala blindada | Sótano cuadrado y bajo, de techo blindado; la silla en el centro bajo una luz cenital; la puerta de bóveda redonda en la pared del fondo, a la derecha de cuadro en C1 (como en REF-44); la silla de plástico blanca junto a la silla grande; policías con rifles en las paredes laterales, en penumbra [✓ sótano, muros, puerta, techo, silla de plástico; disposición ◇, REF-44] | C1 · tres cuartos de la silla con la puerta al fondo (REF-44) · C2 · cenital sobre Sunny atado (para el fundido) · C3 · desde la silla hacia la puerta que se abre |
+| C · Sala blindada | Sótano cuadrado y bajo, de techo blindado; la silla en el centro bajo una luz cenital; la puerta de bóveda redonda en la pared del fondo, a la derecha de cuadro en C1 (como en REF-44); la silla de polímero gris acero claro (la «silla de plástico barata» de la novela) junto a la silla grande; policías con rifles en las paredes laterales, en penumbra [✓ sótano, muros, puerta, techo, silla de plástico; disposición ◇, REF-44] | C1 · tres cuartos de la silla con la puerta al fondo (REF-44) · C2 · cenital sobre Sunny atado (para el fundido) · C3 · desde la silla hacia la puerta que se abre |
+
+**C04 (policía viejo revisando las ataduras y mirando el reloj):** la puerta de bóveda **no sale en el encuadre**. Es un plano cerrado junto a la silla, y el fondo es pared blindada en penumbra. En el NEGATIVE de C04 van `no vault door in frame, no extra chairs, no plastic chair` [◇ recomendado; decisión del 30 nov 2026].
 
 ## 4. Elementos fijos
 | Elemento | Detalle | Origen |
@@ -42,7 +44,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Suelo del vestíbulo | Baldosa gris rayada, gastada en el paso de la puerta al mostrador | [◇ recomendado] |
 | Taza de café del oficial | Taza de plástico con café sintético, junto a la terminal | [◇ recomendado]: contrasta con el café auténtico de Sunny [✓ Vol 01 pág. 6] |
 | Silla («cama médica reforzada») | Respaldo reclinable de camilla, reposacabezas, brazos acolchados; correas negras con hebilla metálica en muñecas, tobillos y pecho; cables gruesos que salen de la base; armazón de acero gris mate sobre un pedestal; colchoneta negra de vinilo agrietado | Mezcla de cama de hospital y dispositivo de tortura [✓ Vol 01 pág. 7]; «cama médica reforzada» [✓ Vol 01 pág. 64]; diseño [◇]; colores [◇ recomendado] |
-| Silla de plástico | Blanca, barata, de una pieza, junto a la silla grande | [✓ Vol 01 pág. 64, al despertar]; color y que ya esté antes [◇ recomendado] |
+| Silla de polímero (la «silla de plástico barata») | **Una sola pieza moldeada de polímero mate gris acero claro**: asiento, respaldo y base forman una carcasa continua de cantos redondeados, **sin patas sueltas** (la base es un zócalo cerrado que apoya entero en el suelo). Sin acolchado, sin brazos, sin tornillos a la vista; algún roce mate en el asiento, porque es barata y se usa. Junto a la silla grande, del lado contrario a la puerta | [✓ Vol 01 pág. 64, al despertar: «de plástico», «barata»; el polímero es plástico]; forma, color y que ya esté antes [◇ recomendado; rediseño pedido por Luis el 30 nov 2026: la silla blanca no era futurista] |
 | Puerta de bóveda | Redonda, de acero, unos 2,2 m de diámetro, con volante de cierre en el centro, pernos radiales y dos bisagras enormes; el acero gris oscuro, gastado y más brillante alrededor del volante | Puerta de cámara acorazada imponente [✓ Vol 01 pág. 7]; se abre para que entre el policía [✓ Vol 01 pág. 8]; forma [◇, REF-44]; medida y desgaste [◇ recomendado] |
 | Panel de control | Caja de acero en la pared, con pantalla pequeña y botones, junto a la puerta | [◇, REF-44] |
 | Techo y suelo de la sala | Techo blindado con vigas; suelo de acero con rejillas de ventilación | Techo blindado [✓ Vol 01 pág. 63]; rejillas [◇, REF-44] |
@@ -80,7 +82,7 @@ El mundo real es **frío y metálico** (azul noche, acero, blanco fluorescente) 
 | Armazón de la silla | `#5A6068` [◇ recomendado] |
 | Colchoneta y correas | `#1F1F22` [◇ recomendado] |
 | Hebillas | `#A9B0B6` [◇ recomendado] |
-| Silla de plástico | `#E6E4DF` [◇ recomendado] |
+| Silla de polímero | `#B9BEC3`, mate [◇ recomendado; antes `#E6E4DF` blanco, superado]. No confundir con las hebillas `#A9B0B6`, que son metal y brillan |
 | Penumbra de la sala | `#14181E` [◇ recomendado] |
 
 ## 7. Sonido ambiente
@@ -101,7 +103,8 @@ IDs de [`biblioteca/sonidos.md`](../../sonidos.md). Es el único tramo sin vient
 - Color cálido en este escenario: el fuego es de la montaña. La única excepción es la baliza roja del vestíbulo.
 - Gente pobre, sucia o bajita en el parque: es la zona rica y todos le parecen altos [✓ Vol 01 pág. 6].
 - Smog espeso o ciudad en ruinas: el aire de la zona rica está filtrado; el micropolvo apenas se ve [✓ Vol 01 pág. 15; ◇ recomendado].
-- En prompts: "prisoner", edad.
+- Silla de plástico blanca, de jardín o de oficina, con cuatro patas o patas de tubo: la de la sala es de polímero gris acero claro, de una pieza y sin patas sueltas (§4).
+- En prompts: "prisoner", edad; tampoco `plastic chair` ni `white chair`, que el motor dibuja como silla de jardín.
 
 ## 9. Bloques de prompt para Higgsfield
 **Aviso del director de arte (30 nov 2026), para artista-prompts:** el «Establishing · C» termina con «a red alarm light sweeping the room», que ya no vale (ver §5). Faltan la colchoneta negra de vinilo, la silla de plástico blanca y el mostrador del vestíbulo con su terminal y su botón (§4). **Resuelto por artista-prompts el 30 nov 2026:** bloques corregidos abajo, con la versión anterior tachada debajo de cada uno.
@@ -124,9 +127,12 @@ a police station lobby in a futuristic city, walls lined with matte steel armor 
 the red beacon on the ceiling starting to rotate, sweeping red light across the steel armor plates, the fluorescent light still on
 ```
 
+**Aviso del director de arte (30 nov 2026), para artista-prompts:** la silla pequeña se rediseña (§4, §6, §8). En «Establishing · C» y «Fondo limpio · C», cambiar `a cheap white plastic chair beside it` por `a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs`. Lo mismo en los BACKGROUND de C03, C04 y C06 y en `prompts.md` (bloques de la sala, líneas ~1160, 1393, 1412). En C04, además, quitar `a round steel vault door with a central wheel and radial bolts` del BACKGROUND: la puerta no sale en su encuadre (§3).
+> **Hecho (artista-prompts, 30 nov 2026):** v3 de «Establishing · C» y «Fondo limpio · C» con la silla de polímero de una pieza; cambiados también los BACKGROUND de C03, C04 y C06 (en C04, sin la puerta) y prompts.md, que copia estos bloques. v anterior (superada, v2): ~~`… a cheap white plastic chair beside it …`~~ (el resto, igual).
+
 **Establishing · C · sala blindada** · zona C v2 (artista-prompts, 30 nov 2026: sin luz roja, que es del vestíbulo; colchoneta negra, silla de plástico, techo blindado y puerta de §4)
 ```
-an underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts on the back wall, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device, black cracked vinyl padding, black padded straps with metal buckles and thick cables coming out of the base, a cheap white plastic chair beside it, one harsh overhead light on the chair, armed police officers with rifles held low standing along the walls in shadow, cold steel-blue tones, no red light
+an underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts on the back wall, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device, black cracked vinyl padding, black padded straps with metal buckles and thick cables coming out of the base, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, one harsh overhead light on the chair, armed police officers with rifles held low standing along the walls in shadow, cold steel-blue tones, no red light
 ```
 v anterior (superada): ~~`an underground armored room with steel-plated walls and a round vault door, a bulky reclined chair in the center that looks like a mix of a hospital bed and a restraint device with padded straps and cables, one harsh overhead light, armed police officers with rifles standing along the walls in shadow, a red alarm light sweeping the room`~~ (la luz roja no va en el sótano: §5).
 - **Adjuntar (máx. 4):** REF-44 + REF-74 (policías) + REF-42 v3 si Sunny está en la silla.
@@ -161,13 +167,13 @@ v anterior (superada): ~~`an empty police station lobby with walls lined with ma
 
 **Fondo limpio · C · sala blindada** (sin personajes) · zona C v2 (para regenerar REF-44 solo si un plano ve la silla de cerca; REF-44 sigue aprobada con nota)
 ```
-an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap white plastic chair beside it, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light, no people
+an empty underground armored room with steel-plated walls and an armored ceiling with beams, a round steel vault door with a central wheel and radial bolts, a bulky reclined restraint chair like a hospital bed with black cracked vinyl padding, black straps with metal buckles and thick cables, a cheap one-piece molded chair of matte light steel-grey polymer beside it, seat, back and closed base formed as one continuous rounded shell, no separate legs, under one harsh overhead light, the walls in dim shadow, cold steel-blue tones, no red light, no people
 ```
 v anterior (superada): ~~`an empty underground armored room with steel-plated walls, a round vault door, a bulky reclined restraint chair like a hospital bed with straps and cables under one harsh overhead light, no people`~~
 - **Adjuntar:** REF-44 (encuadre C1, puerta a la derecha).
 
 ## 10. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (techo blindado), 64 (cama médica reforzada, silla de plástico), 65 (despierta tres días después).
+**Novela:** *Shadow Slave*, de Guiltythree. Cap. 1; datos del PDF §1. Vol 01 (LatamNovels), págs. 6 (parque, contenedor, vestíbulo), 7 (terminal, Código Negro, sótano, silla, rifles), 8 (la puerta se abre), 9 (la sala se oscurece), 15 (micropolvo), 63 (techo blindado), 64 (cama médica reforzada, silla de plástico; rediseñada en polímero gris, §4), 65 (despierta tres días después).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |
