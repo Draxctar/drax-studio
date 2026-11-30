@@ -19,4 +19,6 @@ Cada puesto del estudio es un agente en `.claude/agents/`. Orden de trabajo:
 
 Revisiones obligatorias (las hace supervisor-calidad, las registra productor): 1) guion y continuidad, después de director-accion; 2) animática, después de director-arte; 3) plano terminado en secuencia, después de sonido-voz. Detalles, ficha por plano y registro en `produccion/flujo.md`.
 
+Reutilizar antes de crear: los personajes, con sus golpes y poderes, viven en `personajes/<obra>/` y los efectos en `biblioteca/efectos.md`, cada uno con ID y prompt. Los planos citan esos IDs y copian sus bloques tal cual; solo se genera lo que no tenga referencia aprobada. Ver `personajes/README.md`.
+
 Cada pelea vive en `peleas/<obra>-<pelea>/` y usa la plantilla de la guía de oficio: https://claude.ai/artifact/SLS3MUhuMk4s6fLcZuJuAd
