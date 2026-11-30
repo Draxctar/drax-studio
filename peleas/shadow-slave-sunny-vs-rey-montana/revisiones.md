@@ -404,3 +404,176 @@ Estas partes dependen de otros archivos y no se entienden solas:
 | sonido-voz | IDs de sonido, con su descripción, en la versión para el PDF (punto 6) | `sunny-rey-BL-P5` sonido |
 | director-arte | `hard shadows` del estilo común frente a `no hard cast shadows` en la luz encapotada | estilo común |
 | productor | Anotar en `registro.md`: «Revisión · conjunto de ejemplo C24, 30 nov 2026: aprobado con cambios; 5 correcciones del supervisor; devoluciones a storyboard, artista-prompts, sonido-voz y director-arte» | — |
+
+---
+
+## Revisión · videos Gemini del conjunto 24 (30 nov 2026)
+**Fecha:** 30 nov 2026 · **Plano:** `sunny-rey-BL-P5` (C24, el latigazo) · **Revisión:** 3, plano terminado (toma de IA antes de edición) · **Responsable de las tomas:** Luis (motor de IA, Gemini) · **Revisor:** supervisor-calidad.
+**Material:** cuatro videos que Luis entregó con «Entrego estos 3» y luego uno más. Se nombran por orden de entrega:
+
+| Toma | Archivo | Formato | Duración | Audio |
+|---|---|---|---|---|
+| `C24-gemini-t1` | `4a3af301…mp4` | 1280×720 (16:9) | 10 s | sí |
+| `C24-gemini-t2` | `79e8ed61…mp4` | 1280×720 (16:9) | 10 s | sí |
+| `C24-gemini-t3` | `c4d4f2a1…mp4` | 720×1280 (9:16) | 10 s | sí |
+| `C24-gemini-t4` | `95278903…mp4` | 720×1280 (9:16) | 10 s | sí |
+
+**Contra:** `C24-entrega.md` (lo que va en el PDF), `C24.md` (prompts v1 con las correcciones del supervisor), la tarjeta C24 de `linea-temporal.md` (3 s montados, vertical), las fichas del veterano (REF-35), del látigo (REF-58) y de la capa y las botas (REF-06), la luz de la marcha en el camino («tarde encapotada») y la novela, Vol 01, pág. 13.
+**Método:** los 20 fotogramas de cada toma, uno a uno (fNN ≈ 0,5·NN − 0,25 s). Además, tiras a 24 fps alrededor de cada chasquido y la curva de volumen del audio en tramos de 0,1 s. El audio no lo he escuchado: la curva sirve para fechar el chasquido y ver si hay un fondo continuo, pero no basta para confirmar que no hay voces.
+
+### Veredicto global
+- t3 **SIRVE CON RETOQUE EN EDICIÓN**. Es la mejor.
+- t1 y t4 **REHACER**: tienen tramos de reserva, pero no sirven para la versión vertical.
+- t2 **REHACER**: no es este conjunto ni ningún otro de la llegada.
+- Ninguna toma arranca desde el fotograma inicial (Imagen 1): ninguna empieza con el látigo alzado ni en contrapicado medio. Lo más probable es que la imagen no se subiera como primer fotograma.
+
+### t1 · `4a3af301` · horizontal
+- **Conjunto:** C24, el latigazo (veterano a caballo, látigo, camino nevado con pared negra a la derecha).
+- **Bien:**
+  - Diseño muy fiel a REF-35 y REF-06: pelo y barba grises cortos, ceño, capa de piel pardo grisácea entera, coraza de cuero, túnica oliva, botas con cordones, caballo pardo oscuro con estrella blanca, crines negras y manta oliva con flecos. Sin espuelas.
+  - Luz gris encapotada y fría, sin sol ni luna, y pared en sombra a la derecha.
+  - El golpe va de arriba a la derecha hacia abajo a la izquierda. El destello y la nieve saltan en el borde izquierdo y no se ve a nadie.
+  - Es el mejor tiempo de las cuatro: el destello cae a 3,42 s y el pico de audio, a 3,5 s. Boca cerrada.
+- **Falla:**
+  - **Formato:** 16:9 y 10 s. Se pidió 9:16 y 6 s. Al recortarla a vertical (405 px de ancho) no caben el jinete y el látigo alzado.
+  - **Encuadre:** de 0 a 1,5 s la cámara se aleja, y queda un plano general a la altura del jinete, no el contrapicado medio fijo.
+  - **Movimiento:** el caballo camina en vez de estar frenado. El látigo no está en la mano al principio: aparece hacia 1,6 s.
+  - **Artefactos:**
+    - de 3,5 a 5,5 s el caballo gira de golpe hacia cámara y luego hacia la derecha, y en f13 vuelve a mirar a la izquierda;
+    - el látigo desaparece (f13–f14) y vuelve como un palo colgando (f15);
+    - de 8,0 a 10,0 s repite el gesto y da un segundo chasquido hacia 9,8 s;
+    - el látigo tiene un fleco en el extremo del mango, y la punta no se adelgaza (REF-58 lleva la punta deshilachada en el extremo del látigo).
+  - **Atmósfera:** nieve escasa, sin viento horizontal, y la capa casi no ondea.
+  - **Novela:** bien en lo esencial. Tras el chasquido mira a cámara, no al otro jinete, pero eso queda fuera del tramo.
+- **Veredicto:** **REHACER** para la vertical. Tramo de reserva, solo para una versión horizontal: **1,8–3,5 s** (subida y chasquido, antes de que el caballo gire).
+
+### t2 · `79e8ed61` · horizontal
+- **Conjunto:** ninguno. Es un héroe genérico de anime (cinta en la frente, ojos azules, abrigo azul y granate con hombrera metálica) en una pradera al atardecer, con pétalos, líneas de velocidad y un puñetazo de energía azul y roja contra el suelo, que explota. No es Shadow Slave ni sale en `linea-temporal.md`.
+- **Bien:** nada aprovechable para esta pelea.
+- **Falla:**
+  - todo el diseño;
+  - la hora: atardecer cálido con estrellas, cuando se pidió tarde encapotada;
+  - la paleta saturada;
+  - los efectos de poder, que no existen en la obra en este momento;
+  - el formato: 16:9 y 10 s.
+  - Audio: un fondo fuerte y continuo desde 1,2 s, que parece música (no la hay en el tramo de C24, que solo lleva el chasquido).
+- **Veredicto:** **REHACER / DESCARTAR**. Sin tramo útil. Hay que preguntar a Luis qué prompt o archivo usó: o se coló otro trabajo o Gemini ignoró el prompt por completo.
+
+### t3 · `c4d4f2a1` · vertical
+- **Conjunto:** C24.
+- **Bien:**
+  - Es la única en 9:16 con el caballo estable toda la toma: siempre mira a la izquierda, sin giros ni cambios de forma.
+  - Diseño tan fiel como t1 a REF-35 y REF-06, con luz encapotada y pared a la derecha.
+  - Boca cerrada y ceño duro.
+  - Saca el látigo del costado (2,8–3,3 s), lo alza y lo baja de derecha a izquierda; el destello cae en el borde izquierdo.
+  - Chasquido visual y de audio juntos, hacia **4,9 s**.
+  - Después recoge el látigo en lazos junto a la silla (7,5–10 s), como pide el tramo final del prompt.
+- **Falla:**
+  - **Fidelidad:** desde 1,0 s hay una figura oscura con capa cortada en el borde inferior izquierdo. Rompe «nadie más en cuadro» y acerca el golpe a algo visible. Va contra la tarjeta (el golpe, fuera de cuadro).
+  - **Tiempos:** el chasquido cae a 4,9 s en vez de 3,4 s. No pasa nada si el corte se mueve.
+  - **Encuadre:** plano general fijo a la altura del jinete, no el contrapicado medio.
+  - **Artefactos:**
+    - en la bajada (4,8–5,3 s) el látigo cruza por delante del morro del caballo;
+    - de 5,5 a 7,0 s el látigo pasa por encima de la cabeza del caballo, y su punta queda suelta en el suelo;
+    - el mismo fleco en el extremo del mango que en t1.
+  - **Atmósfera:** nieve floja, sin viento horizontal.
+  - **Formato:** 10 s en vez de 6, sin consecuencias.
+- **Veredicto:** **SIRVE CON RETOQUE EN EDICIÓN**.
+- **Tramo:** **2,0–5,0 s** (3 s, como la tarjeta). El chasquido queda a 2,9 s del inicio del tramo y el corte, dos fotogramas después del chasquido (hacia 5,0 s).
+- **Retoque para el editor:**
+  1. Reencuadrar con un empuje de un 12–15 % hacia la derecha y arriba para quitar la figura del borde izquierdo. Así el impacto queda fuera de cuadro, que es lo que se busca.
+  2. Comprobar los fotogramas de 4,8 a 5,0 s: si se ve el látigo cruzando el morro, cortar en el destello.
+  3. Añadir la sacudida de cámara en el chasquido.
+  4. El audio del modelo es solo guía: el sonido final lo pone sonido-voz con el chasquido a 2,9 s del tramo.
+
+### t4 · `95278903` · vertical
+- **Conjunto:** C24.
+- **Bien:**
+  - 9:16 y diseño fiel.
+  - Se ve la espada corta en la cadera izquierda (f09–f12); en las otras tomas no aparece.
+  - Arranca en contrapicado cercano (f01), lo más cerca del Prompt A de las cuatro.
+  - Alza el látigo con decisión de 1,8 a 3,3 s.
+  - El chasquido cae en la nieve abajo a la izquierda, sin nadie en cuadro, y el caballo echa vaho.
+- **Falla:**
+  - **Encuadre:** la cámara se aleja de 0 a 1 s.
+  - **Gesto:** dientes apretados y boca abierta de 1,0 a 3,5 s. El prompt pide boca cerrada y sin grito.
+  - **Luz:** un disco pálido de sol o luna detrás de la cabeza (f02–f05 y f15–f16). Va contra «no visible sun, no moon».
+  - **Artefactos:**
+    - entre 3,3 y 3,6 s, en plena bajada, el caballo gira de golpe hacia cámara;
+    - de 4,3 a 6,0 s mira a la derecha y en f13 vuelve a la izquierda;
+    - de 6,0 a 8,0 s el látigo cuelga de la brida, separado de la mano;
+    - el látigo aparece y desaparece de la mano (f16–f19);
+    - el fleco, otra vez en el extremo del mango.
+  - **Tiempos:** el chasquido cae a 4,0 s (pico de audio a −0,7 dBFS, casi saturado), después del giro del caballo.
+- **Veredicto:** **REHACER**. Tramo de reserva: **1,8–3,3 s** (solo la subida, sin chasquido). No pega con t3, porque el encuadre es distinto.
+
+### Comparación
+| | t1 | t2 | t3 | t4 |
+|---|---|---|---|---|
+| Conjunto | C24 | ninguno | C24 | C24 |
+| Formato | 16:9 · 10 s ✗ | 16:9 · 10 s ✗ | 9:16 · 10 s | 9:16 · 10 s |
+| Diseño (REF-35/58/06) | bien; fleco en el mango | ✗ | bien; fleco en el mango | bien; fleco en el mango |
+| Luz | bien | ✗ atardecer | bien | disco de sol ✗ |
+| Encuadre | se aleja, plano general | — | general fijo | se aleja |
+| Caballo | gira tras el golpe ✗ | — | estable | gira en la bajada ✗ |
+| Chasquido | 3,42 s (ideal) | — | 4,9 s | 4,0 s |
+| Nadie en cuadro | sí | — | figura en el borde ✗ | sí |
+| Veredicto | REHACER (reserva 1,8–3,5) | DESCARTAR | **CON RETOQUE (2,0–5,0)** | REHACER (reserva 1,8–3,3) |
+
+**La mejor es t3.** t1 tiene mejor golpe y tiempo, pero es horizontal y el caballo gira justo después.
+
+### Cambios al prompt para la siguiente toma (artista-prompts, `C24-prompts` → v2 para Gemini)
+1. **Subir la Imagen 1 como fotograma inicial en Gemini**, no solo como referencia. Es la causa de que ninguna toma arranque con el látigo alzado ni en contrapicado.
+2. **Formato en los ajustes de la herramienta** (9:16). Si Gemini no deja elegir 6 s, generar lo que dé y quedarse con el tramo indicado.
+3. Añadir al principio, en frases cortas:
+   - `The horse stands still and keeps facing frame left for the whole clip; it never turns toward the camera.`
+   - `Static camera, no zoom, no dolly, no reframing.`
+   - `One single whip strike only; after it he does not raise the whip again.`
+   - `The whip never leaves his right hand.`
+   - `Nobody and nothing at the frame edges.`
+   - `Mouth closed.`
+4. Látigo: `the wooden handle ends at his fist with no tassel; the braided lash tapers to a thin frayed tip at the far end`.
+5. Atmósfera: subir `strong wind`, `heavy horizontal snow` y `fur cloak streaming`. Ninguna toma tiene la nieve horizontal.
+6. Negativo: añadir `no sun disc, no glowing circle in the sky, no figure at the frame edge, no second strike, no music`.
+7. Mantener los tramos por segundo: t1 clavó el 3,4 s. Si el modelo genera más de 6 s, el resto suele traer artefactos, así que el tramo útil debe quedar antes de 4 s.
+
+### Lecciones para los otros 31 conjuntos
+- **Lo que Gemini hace bien:**
+  - copiar el diseño de las hojas de personaje: cara, pelo, capa, coraza, colores y marcas del caballo, iguales en las tres tomas buenas;
+  - la luz gris encapotada y la paleta fría;
+  - la geografía del escenario (pared a la derecha, losas nevadas);
+  - la dirección del golpe;
+  - el chasquido sincronizado con la imagen;
+  - el golpe fuera de cuadro cuando no hay nadie a quien golpear.
+- **Lo que hace mal:**
+  - la cámara: añade movimiento, aleja y cambia a plano general;
+  - no arranca desde la pose pedida si no recibe el fotograma inicial;
+  - la orientación de los animales y de los cuerpos tras una acción rápida (giros de golpe);
+  - los objetos finos (el látigo aparece, desaparece, se separa de la mano o atraviesa al caballo);
+  - repite la acción si le sobra tiempo;
+  - mete figuras en los bordes y elementos prohibidos (disco de sol, boca abierta);
+  - no respeta el formato si no se fija en los ajustes.
+- **Reglas que propongo:**
+  1. fotograma inicial siempre;
+  2. una sola acción por clip, con el momento clave antes de 4 s;
+  3. orientación de los cuerpos y la cámara fija escritas como frase propia, no solo en el negativo;
+  4. el tramo útil se decide en edición, no se pide al modelo;
+  5. revisar con esta misma tabla.
+
+### ¿Cambia el formato del PDF de entrega?
+Sí, cuatro cosas (artista-prompts y productor):
+1. **Caja de «Ajustes de la herramienta» arriba de la primera página:** 9:16, duración, la Imagen 1 como *fotograma inicial*, y las referencias que admita la herramienta. Hoy esos datos están en el paso 4, y las tomas muestran que no se aplicaron.
+2. **Una línea para Gemini:** el PDF recomienda Kling y Seedance, pero Luis usó Gemini. Qué imagen subir si solo admite una (la Imagen 1) y qué hacer con la duración.
+3. **Nombre de entrega obligatorio:** `C24-<modelo>-t<n>.mp4`, más una línea con el prompt usado (normal o variante segura). Con «Entrego estos 3» hubo que adivinar el conjunto, y t2 sigue sin identificar.
+4. **Marca del tramo útil y del chasquido** en el paso 7, en una línea de tiempo dibujada, para que Luis pueda descartar él mismo una toma que gira o repite.
+
+### Devoluciones
+| Puesto | Qué | ID |
+|---|---|---|
+| Luis (motor de IA) | t2: decir qué es y con qué prompt salió. Siguiente toma de C24 con la Imagen 1 como fotograma inicial y 9:16 en los ajustes. t1 y t4: rehacer | `sunny-rey-BL-P5` |
+| artista-prompts | Prompt B v2 para Gemini con los cambios 3 a 6. Caja de ajustes y línea de Gemini en el PDF | `C24-prompts` |
+| editor | t3: tramo 2,0–5,0 s, reencuadre del 12–15 % para quitar la figura del borde izquierdo, corte en el destello y sacudida añadida | `sunny-rey-BL-P5` |
+| sonido-voz | Si se monta t3: chasquido a 2,9 s del tramo; el audio de Gemini es solo guía | `sunny-rey-BL-P5` sonido |
+| productor | Anotar en `registro.md`: «Revisión · videos Gemini del conjunto 24, 30 nov 2026: t3 sirve con retoque (2,0–5,0 s); t1 y t4, rehacer; t2, descartar (no es C24); cambios de formato del PDF». Pedir a Luis el nombre de entrega | — |
+
+Crédito: *Shadow Slave*, de Guiltythree. Cita de la traducción al español de LatamNovels, Vol 01.
