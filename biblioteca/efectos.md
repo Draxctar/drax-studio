@@ -23,7 +23,7 @@ Efectos visuales compartidos por todas las peleas. Cada uno tiene un ID, un frag
 |---|---|---|---|---|---|---|
 | SS-FX-01 | Sombras vivas | Poder de sombra (Sunny tras despertar, Dios de las Sombras) | `living shadows like black ink with violet edges` | SS-SND-21 | sunny-rey-BK-P12, sunny-rey-BK-P13 | pendiente |
 | SS-FX-02 | Ojos del Rey en la oscuridad | Presencia del Rey de la Montaña | `five milky pupil-less eyes glowing pale in the darkness` | SS-SND-31 (salvo sunny-rey-BJ-P13: SS-SND-29, el Rey no suena) | sunny-rey-BA-P4, sunny-rey-BE-P8, sunny-rey-BF-P8, sunny-rey-BG-P6, sunny-rey-BJ-P13, sunny-rey-BK-P7 | pendiente |
-| SS-FX-03 | Mensaje del Hechizo | Cuando el Hechizo habla o muestra el estado (muertes, recompensas) [✓ cap. 2, 4, 14; datos §7] | `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet` | SS-SND-22 (en sunny-rey-BL-P4 solo hay runas, sin voz) | sunny-rey-B0-P5, sunny-rey-BL-P4, sunny-rey-BB-P6, sunny-rey-BR-P4, sunny-rey-BK-P10, sunny-rey-BK-P15, sunny-rey-BZ-P3 | pendiente |
+| SS-FX-03 | Mensaje del Hechizo | Cuando el Hechizo habla o muestra el estado (muertes, recompensas) [✓ cap. 2, 4, 14; datos §7]. **Diseño fijo de las runas:** [hoja de SS-FX-03](#hoja-de-efecto--ss-fx-03--las-runas-del-hechizo), al final de este archivo (REF-78 por generar). Plata fría, sin marco ni panel: nunca un «Sistema» azul | `glowing ancient runes hanging in the air, faint silver light, an unknown alphabet` | SS-SND-22 (en sunny-rey-BL-P4 solo hay runas, sin voz) | sunny-rey-B0-P5, sunny-rey-BL-P4, sunny-rey-BB-P6, sunny-rey-BR-P4, sunny-rey-BK-P10, sunny-rey-BK-P15, sunny-rey-BZ-P3 | pendiente |
 | SS-FX-04 | Bloodbane: las bayas | Solo el flashback de la siembra del veneno (bloque I); en la siembra del Respiro no se usa [✓ cap. 3, 8, 13] | `small red berries crushed between fingers, dark red juice dripping into a leather canteen` | SND-07 | sunny-rey-BI-P6 | pendiente |
 | SS-FX-05 | Guardián invisible | Los guardianes sin forma del templo [✓ cap. 14; ◇ cómo se ve] | `the air rippling like heat haze around an invisible shapeless presence, snow swirling around it, then drifting away` | SS-SND-27 | sunny-rey-BK-P3 | pendiente |
 | SS-FX-06 | El altar absorbe | La sangre que el altar de mármol negro absorbe [✓ cap. 14] | `dark droplets on a black marble altar sinking into the stone and vanishing, the surface left spotless` | SS-SND-20 y después silencio de sala SS-SND-35 | sunny-rey-BK-P9 | pendiente |
@@ -42,3 +42,105 @@ Efectos visuales compartidos por todas las peleas. Cada uno tiene un ID, un frag
 - SS-FX-12 v1: ~~`… a line of silhouettes linked by a thin chain walking backwards downhill, no faces, no color`~~ (faltaba que bajan hacia cámara, de espaldas).
 
 **Fragmentos de SS-FX-10 a SS-FX-13** (artista-prompts, 30 nov 2026): van en inglés, se pegan detrás del fondo del plano (REF-45 v5 o REF-46; REF-76 para los huesos) y antes del estilo común. Ninguno lleva personas con cara, sangre ni carne: hueso limpio y siluetas planas. Variante segura de SS-FX-11 y SS-FX-12 si Higgsfield rechaza los huesos: cambiar `ancient clean weathered grey bones` y `each cluster of ancient bones` por `pale weathered bone fragments like weathered driftwood` y `each cluster of pale bone fragments`. Bloques de video por momento, con cámara y duración: [sueno-entrada](escenarios/shadow-slave/sueno-entrada.md), §9.
+
+---
+
+## Hoja de efecto · SS-FX-03 · Las runas del Hechizo
+
+*Shadow Slave*, de **Guiltythree**. Diseño fijo de las runas que Sunny convoca para leer su estado. Va aquí, junto a su fila, porque es un efecto de la biblioteca y no un objeto. Sigue el formato de ficha de objeto ([`objetos/README.md`](objetos/README.md)), adaptado a un efecto. El fragmento de prompt de la tabla no cambia.
+
+- **Ficha:** `hoja-ss-fx-03` · v1 · responsable **director-arte** · revisor **supervisor-calidad** (revisión 2, animática, junto con `fichas-llegada`) · estado **pendiente**.
+- **Marcas:** `[✓ Vol 01 pág. N]` lo dice la novela (página del PDF de LatamNovels) · `[◇]` diseño del estudio · `[◇ recomendado]` propuesta nueva para un hueco.
+- **Fecha:** 30 nov 2026.
+
+### 1. Estado
+| Qué | Estado |
+|---|---|
+| Hoja de efecto (REF-78) | **Generar.** Prioridad alta: sin ella, el motor pinta el «Sistema» azul de videojuego (L12-O77 a O82, L13-G29 a G36, descartados en [`atlas-revision.md`](../peleas/shadow-slave-sunny-vs-rey-montana/02-secuencias/llegada-pesadilla/atlas-revision.md)) |
+| Clip | Pendiente, como toda la biblioteca de efectos |
+| Tomas de la llegada | C20 (`BL-P4`, aparecen y las lee), C21 (`BL-P12`, las disipa), C07 (`B0-P5`, sobre negro al 20 %, opcional, no se genera) |
+
+### 2. En la obra
+- Sunny se concentra en palabras como «estado», «yo mismo» e «información» y **«runas brillantes aparecieron en el aire frente a él»**. Es un **«alfabeto antiguo»** que no conoce, pero cuyo significado entiende [✓ Vol 01 pág. 12].
+- Busca entre ellas: **«encontró la runa que describía su Aspecto»** [✓ Vol 01 pág. 12]. Más adelante habla de «las líneas que describían su aspecto» [✓ Vol 01 pág. 58] y del «grupo de runas» de sus Recuerdos [✓ Vol 01 págs. 123 y 171]. Las runas van en **líneas** y en **grupos**, no sueltas.
+- Lo que leen en la pág. 12: Nombre: Sunless · Nombre Verdadero: — · Rango: Aspirante · Núcleo del Alma: Latente · Recuerdos: — · Ecos: — · Atributos: [Destinado], [Marca de la Divinidad], [Hijo de las Sombras] · **Aspecto: [Esclavo del Templo]** · Descripción: «[Esclavo es un miserable inútil sin habilidades o capacidades que merezcan mencionarse. Un esclavo del templo es exactamente igual, solo que mucho más raro]» [✓ Vol 01 pág. 12]. Son nueve grupos.
+- **«Solo eran visibles para él»**. Las **disipa** a toda prisa cuando tropieza [✓ Vol 01 pág. 12] y las vuelve a **convocar** en la marcha para leer los Atributos [✓ Vol 01 pág. 15].
+- Brillan poco: «seguían allí, brillando ligeramente, como burlándose de él» [✓ Vol 01 pág. 63].
+- Es una lengua escrita de verdad: el «idioma rúnico» tiene treinta palabras para «muerte» [✓ Vol 01 pág. 95]. Por eso los glifos tienen que parecer **una sola escritura coherente**, no adornos sueltos.
+- Sunny no las mira con los ojos: «accedía a esa información con su mente», porque es una función del Hechizo [✓ Vol 01 pág. 309]. Por eso solo las ve él.
+- **Nunca se habla de un «Sistema».** El dueño es el Hechizo [✓ Vol 01 pág. 11]. La mención de los «webtoons» es un recuerdo de Sunny (pág. 12), no una pista de diseño.
+
+### 3. Forma, tamaño y disposición, pieza por pieza
+| Pieza | Detalle | Origen |
+|---|---|---|
+| Glifo | Trazo fino de grosor casi constante, con remates cortos en ángulo, como una inscripción **grabada en piedra** y no escrita a pluma. Mezcla rectas y curvas abiertas. Cada glifo cabe en un cuadrado. Escritura **inventada**: no es futhark nórdico, ni latín, ni números, ni hangul, ni kanji | Runas de un alfabeto antiguo [✓ Vol 01 pág. 12]; trazo y forma [◇ recomendado] |
+| Línea | De 4 a 12 glifos, en horizontal y con poco espacio entre ellos. Las líneas no están perfectamente alineadas: cada una flota un poco más adelante o más atrás que la de arriba | Líneas [✓ Vol 01 pág. 58]; desalineado [◇ recomendado] |
+| Grupo | De 1 a 3 líneas. En C20 hay **9 grupos** en columna, uno por dato del estado. El del **Aspecto** queda un poco separado de los demás y brilla un poco más cuando Sunny lo encuentra | 9 datos y «la runa que describía su Aspecto» [✓ Vol 01 pág. 12]; separación y brillo [◇ recomendado] |
+| Lo que hay entre los grupos | **Nada.** Aire vacío. Sin marco, panel, ventana, recuadro, rejilla, fondo de cristal ni líneas guía | Flotan «en el aire» [✓ Vol 01 pág. 12] |
+| Posición | Delante de su cara, a unos **40–50 cm** (un antebrazo), un poco por debajo de los ojos, en una columna más estrecha que sus hombros. Las líneas están a profundidades un poco distintas, para que se note el paralaje cuando la cámara empuja | «Frente a él» [✓ Vol 01 pág. 12]; distancia [◇ recomendado] |
+| Tamaño del glifo | Como la uña de un pulgar vista a esa distancia. En el primer plano de C20 cada línea mide más o menos lo que su ceja | [◇ recomendado] |
+| Aparición | Se encienden **de una en una**, cada una desde un punto de brillo débil, y bajan de la línea de arriba a la de abajo. No se abre ninguna ventana, no hay líneas de escaneo y no se escribe con cursor | Aparecen en cuanto se concentra [✓ Vol 01 pág. 12]; cómo [◇ recomendado] |
+| Disipación | Se deshacen en un **polvo fino de plata** que se apaga sin caer, en menos de un segundo. No se deslizan fuera de cuadro como una pestaña de móvil. Si el plano pide un gesto de mano (C21), la mano pasa a través y las runas se deshacen a su paso | «Disipó apresuradamente las runas» [✓ Vol 01 pág. 12]; cómo [◇ recomendado] |
+| Movimiento en reposo | Casi quietas. Flotan con una deriva muy lenta, de pocos milímetros, y el brillo late apenas, sin parpadeo | Brillan «ligeramente» [✓ Vol 01 pág. 63]; latido [◇] |
+| Luz que dan | Una luz **muy débil** que solo toca la cara de Sunny: pómulos, nariz y un punto en cada ojo. Nunca ilumina a otros personajes, la nieve ni la cadena | «Solo eran visibles para él» [✓ Vol 01 pág. 12]; luz [◇ recomendado] |
+| Quién las ve | Solo Sunny. Nadie más las mira ni reacciona. En un plano con otros personajes, las runas solo aparecen en el subjetivo de Sunny o por encima de su hombro | [✓ Vol 01 pág. 12] |
+| El texto en español | El motor **no escribe texto legible**. Si el video tiene que decir «Aspecto: [Esclavo del Templo]», lo pone el **editor** como rótulo aparte, en plata `#CFDAE8`, sin marco, con los corchetes de la novela, encima de la runa del Aspecto. N4 ya lo dice en voz | [◇ recomendado]; lo decide el editor |
+
+### 4. Material y acabado
+Luz pura, sin cuerpo: no es cristal, holograma, pantalla ni neón. El núcleo del trazo es casi blanco, el cuerpo es plata fría y tiene un halo corto y suave. No hay brillo que inunde la imagen, ni aberración cromática ni píxeles [◇ recomendado]. Sobre la tarde encapotada (C20, C21) se leen por contraste con la cara y el cielo gris, no porque deslumbren.
+
+### 5. Quién la usa y cuándo
+| Momento | Toma | Cómo |
+|---|---|---|
+| Voz del Hechizo sobre negro (págs. 9–10) | C07 `B0-P5` | Opcional, al 20 %, la pone el editor. No se genera |
+| Convoca el estado y lee su Aspecto (pág. 12) | C20 `BL-P4` | Primer plano. Aparecen una a una, se ordenan en 9 grupos y el del Aspecto se enciende un poco más |
+| Tropieza y las disipa (pág. 12) | C21 `BL-P12` | Se deshacen en polvo de plata. Después de esto no queda ninguna |
+| Las convoca otra vez para leer los Atributos (pág. 15) | Ninguna hoy | Si storyboard la añade, vale esta hoja tal cual |
+| Más adelante: la Campana de Plata (pág. 34), recompensas, el vacío de la evaluación | Bloques posteriores (`BR-P4`, `BK-P10`, `BK-P15`, `BZ-P3`) | La misma escritura y el mismo color. En la pág. 34 sale además una imagen pequeña de la campana con una línea de runas debajo |
+
+### 6. Color
+| Uso | Hex |
+|---|---|
+| Núcleo del trazo | `#F2F5FA` [◇ recomendado] |
+| Cuerpo del glifo, el color del Hechizo | `#CFDAE8` [◇, el de siempre: voz, runas y sueño] |
+| Halo, a baja opacidad | `#8FA3BD` [◇ recomendado] |
+| Reflejo en la cara de Sunny | `#B9C6D6` [◇ recomendado, el mismo de la nieve bajo la luna] |
+| Polvo de la disipación | `#CFDAE8` que se apaga hacia `#5C6B80` [◇ recomendado, el gris azulado de SS-FX-10 a 13] |
+
+**Colores prohibidos:** cian o azul eléctrico de interfaz (el «Sistema» de L12 y L13), violeta (reservado a las sombras del dios, SS-FX-01 y SS-FX-07), dorado, rojo (solo para las bayas) y verde.
+
+### 7. No hacer
+- **Nada que parezca un «Sistema» de videojuego:** ventana, panel azul, marco con esquinas biseladas, iconos (triángulo de aviso, sobre, barras de señal), botones, barras de vida o de progreso, rejilla hexagonal, líneas de escaneo, cursor ni la palabra «SISTEMA» (es lo que pinta L13: «[SISTEMA] Has entrado en la Pesadilla»).
+- Texto legible en cualquier idioma, números o letras latinas dentro de la imagen generada.
+- Runas reales reconocibles (futhark), letras coreanas, japonesas o chinas, ni símbolos mágicos de fantasía genérica (pentagramas, círculos de invocación).
+- Que ilumine la escena, a otros personajes o la nieve; que otro personaje las mire.
+- Brillo fuerte, destellos de lente o bloom que tape la cara de Sunny. En C20 primero se ven sus ojos (FX-09) y luego las runas.
+- Runas pegadas a una superficie, proyectadas en el suelo o girando alrededor de Sunny como un hechizo de ataque.
+- Que sigan en el aire después de C21.
+
+### 8. Bloques de prompt para Higgsfield
+Escritos por **artista-prompts** el 30 nov 2026 (v1). El fragmento corto de la tabla sigue vigente; el largo es para los planos en que las runas se ven de cerca (C20, C21).
+
+**Hoja de efecto** · REF-78 · `ref-78-runas-hechizo-v1.png` · v1
+```
+effect design sheet, no character, glowing ancient runes of one single invented writing system hanging in empty air, faint silver light, thin strokes of almost even width with short angled serifs like letters carved in stone, a mix of straight strokes and open curves, each glyph fitting inside a square, an unknown alphabet, not Norse runes, not Latin letters, not numbers, not Asian characters, four parts on one sheet: a) a full block of nine short groups stacked in a narrow column, each group one to three lines of four to twelve tightly spaced glyphs, the lines floating at slightly different depths and not perfectly aligned, the ninth group set a little apart from the others and glowing slightly brighter; b) six large single glyphs in a row to show the writing clearly; c) three steps of a line of runes lighting up one glyph at a time from a faint point of light; d) three steps of the runes breaking into fine silver dust that fades in the air without falling; a near-white core in every stroke, a cold silver body and a short soft halo, nothing between the groups, empty air, no frame, no panel, no window, no border, no grid, no glass, no hologram, no screen, no scan lines, no icons, no readable text, no cyan, no electric blue, no violet, no gold, no red, no green, plain dark neutral grey background, dark cinematic anime, action manhwa style, clean linework, hard shadows
+```
+- **Adjuntar:** ninguna (no hay REF de efectos; el atlas no sirve, §9).
+- **Color:** núcleo `#F2F5FA`, cuerpo `#CFDAE8`, halo `#8FA3BD`, fondo `#2A2C30` (§6).
+
+**Fragmento largo para planos** · v1 (C20, C21; en los demás, el de la tabla)
+```
+glowing ancient runes of an unknown alphabet hanging in the empty air about a forearm's length in front of his face, slightly below his eyes, faint silver light, thin carved-looking strokes, short lines of glyphs grouped in a narrow column at slightly different depths, no frame, no panel, no window, no hologram, no readable text, the faint silver glow touching only his cheekbones, the bridge of his nose and a small point in each eye, nothing else lit by them
+```
+
+### 9. Referencias
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (el Hechizo, no un «Sistema»), 12 (aparecen, las lee, las disipa, solo las ve él), 15 (las convoca otra vez), 34 (imagen y texto de un Recuerdo), 58 (líneas), 63 (brillo ligero), 95 (idioma rúnico), 123 y 171 (grupos), 309 (las lee con la mente).
+
+| Versión | Archivo | Fecha | Estado |
+|---|---|---|---|
+| v1 · por generar | Hoja de efecto (REF-78): `ref-78-runas-hechizo-v1.png` | — | **Generar.** Sin personaje, sobre fondo gris oscuro neutro `#2A2C30`: a) un bloque completo de 9 grupos en columna, como en C20, con el grupo del Aspecto separado; b) seis glifos grandes, para fijar la escritura; c) tres pasos de la aparición; d) tres pasos de la disipación. **Carpeta por decidir:** el mapa de `README.md` no tiene carpeta `referencias/` para efectos; se propone `biblioteca/referencias-efectos/` (lo decide el productor) |
+
+**Atlas de poses de Luis.** Solo vale para pose, nunca para diseño:
+- **L01-E02** y **L01-E05**: cabeza alzada y boca abierta, cuando lee su Aspecto y «perdió la compostura» [✓ Vol 01 pág. 12]. Con la cara de REF-03 o REF-72 y REF-20.
+- **L13-G47** (plano subjetivo, «visión de Sunny»): el encuadre si storyboard quiere enseñar las runas desde sus ojos. **L13-G46** (plano detalle): el encuadre de un primer plano de los glifos.
+- **No sirven ni como pose:** L12-O77 a O82 ni L13-G29 a G36. Su diseño es justo lo que este «No hacer» prohíbe, y su colocación (una ventana plana delante del cuerpo) también.

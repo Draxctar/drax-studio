@@ -2,9 +2,10 @@ import re, glob, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = os.path.normpath(os.path.join(HERE, '..', '..', '..', '..'))  # raíz del repositorio
 def blocks(path):
+    # Entre la etiqueta y el ``` puede haber avisos (> …), líneas en blanco o indicaciones; nunca otra etiqueta **…**
     t=open(path).read()
     out={}
-    for m in re.finditer(r'^\*\*([^*\n]+)\*\*[^\n]*\n```\n(.*?)\n```', t, re.M|re.S):
+    for m in re.finditer(r'^\*\*([^*\n]+)\*\*[^\n]*\n(?:(?!```|\*\*)[^\n]*\n)*```\n(.*?)\n```', t, re.M|re.S):
         out[m.group(1).strip()]=m.group(2).strip()
     return out
 def moves(path):

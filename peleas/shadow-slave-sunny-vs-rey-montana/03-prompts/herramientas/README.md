@@ -11,7 +11,7 @@ python3 build.py
 
 Reescribe `../prompts.md`, `../clips-video.md` y los prompts de 6 s de `../../02-secuencias/piloto-bloque-a/clips-6s.md`. Ya no escribe copias fuera del repositorio: los archivos del proyecto son un reflejo exacto del repositorio. Vuelve a ejecutarlo cada vez que cambie una ficha o el storyboard. Después, pasa el filtro de palabras prohibidas sobre los prompts.
 
-**Aviso (30 nov 2026):** hoy `build.py` se para con `KeyError` en `campamento-hoguera.md :: Fondo limpio`, porque la ficha del campamento cambió y ya no tiene ese bloque con ese nombre. Pasaba igual antes de reordenar las carpetas. `prompts.md` es el de la última ejecución buena (v17). Lo arregla artista-prompts.
+**Arreglado (artista-prompts, 30 nov 2026, v18):** `build.py` vuelve a generar sin errores. Causas y arreglos: a) en las fichas hay avisos (`> …`) entre la etiqueta del bloque y su ```` ``` ````, y `blocks.py` exigía el ```` ``` ```` justo debajo: ahora salta esas líneas (nunca otra etiqueta `**…**`); b) bloques renombrados con el mismo texto (camino empedrado y montaña negra, «Fondo limpio»/«Establishing» → su versión de sueño de entrada o caps. 13–14): tabla `ALIAS` de `gen.py`; c) la marcha del cap. 2 copia ahora los bloques «· B · marcha (tarde encapotada)» del camino; d) rutas de la reorganización (`biblioteca/*/shadow-slave/referencias/`, `00-produccion/revisiones.md`); e) de cada REF solo cuenta la versión más alta de `referencias/`, y si su fila dice «Regenerar» o «Rehacer» pasa a «por regenerar» (hoy, REF-12 v2 → v3). Pendiente: la luz propia de cada plano en `shots.py` aún nombra la luna en planos del campamento y de la marcha.
 
 ## Archivos
 

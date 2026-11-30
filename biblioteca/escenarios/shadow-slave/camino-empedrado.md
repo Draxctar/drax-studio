@@ -11,6 +11,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Fondo limpio de noche, con luna (REF-45 v5) | **Aprobado, vigente** solo para el **sueño de entrada** ([sueno-entrada](sueno-entrada.md), C2) [✓ Vol 01 pág. 11] |
 | Fondo limpio de la marcha, de tarde encapotada | **Generar** (REF-77 propuesta). Prioridad alta: lo usan los planos de la Llegada (BL-P1 a BL-P6) |
 | Establishing con la caravana | **Generar.** Prioridad media. Va de tarde (ver §5) |
+| Fondo limpio del anochecer, fin del empedrado (REF-79 propuesta) | **Generar después de aprobar REF-77**, con su misma cámara y geometría. Prioridad media: solo lo usa C29 (`BL-P18`). Detalle en §5b. No basta con oscurecer REF-77: REF-77 no tiene el final de las losas, las rocas afiladas, la entrada del claro ni las bayas |
 | Corrección del 30 nov 2026 | La ficha decía «Noche de luna brillante [✓ cap. 2]» para la subida. Esa luna es la del sueño. La marcha es de tarde: Héroe dice que pararán «pronto» para pasar la noche [✓ Vol 01 pág. 13] y el sol se esconde tras la montaña después, ya en el cap. 3 [✓ Vol 01 pág. 16] |
 
 ## 2. En la obra
@@ -41,7 +42,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Pared de roca | Basalto negro con hielo, vertical «como un muro» | [✓ Vol 01 pág. 11]; roca negra [✓ Vol 01 pág. 18] |
 | Abismo | Negro total, sin fondo visible, borde sin pretil | [✓ Vol 01 pág. 11] |
 | Mojones de piedra | Cada tanto, lisos, viejos y medio caídos, en el borde del abismo | [◇] (insinúan que fue camino de peregrinos [✓ Vol 01 pág. 36]) |
-| Bayas rojo brillante | Matas bajas de bayas pequeñas, rojo brillante, que destacan sobre la nieve blanca, a tramos al pie de la pared y sobre todo cerca del final del empedrado | Rojo brillante, contraste con el blanco [✓ Vol 01 pág. 17]; dónde [◇ recomendado] |
+| Bayas rojo brillante | Matas bajas de bayas pequeñas, rojo brillante, que destacan sobre la nieve blanca, **esparcidas en la nieve a los dos lados de la franja pisada**, en grupos «aquí y allá» a lo largo del camino y más densas donde acaba el empedrado. No forman una fila al pie de la pared | «Agrupándose aquí y allá a lo largo del camino», «entre la nieve», «donde el camino pavimentado terminaba» [✓ Vol 01 pág. 17]; reparto [◇ recomendado]. Corregido el 30 nov 2026: decía «al pie de la pared», y [bloodbane](../../objetos/shadow-slave/bloodbane.md) dice que no crece junto a la pared |
 | Nieve pisada | Franja central pisoteada y gris por la fila; nieve limpia en los bordes | [◇ recomendado] |
 | Final del empedrado | Las losas se acaban y empiezan rocas afiladas, ya cerca del campamento | [✓ Vol 01 pág. 17] |
 
@@ -51,6 +52,68 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | A · Sueño de entrada (noche) | **Luna radiante**, luz «fantasmal y pálida» [✓ Vol 01 pág. 11], desde el lado del abismo; pared en semisombra. Detalle en [sueno-entrada](sueno-entrada.md) | Viento fuerte, nieve que vuela de lado [✓ Vol 01 pág. 11] |
 | B · Marcha (cap. 2, tarde avanzada) | **Cielo encapotado gris acero, sol bajo tapado por la cresta.** Luz fría y difusa, sin sombras duras, que entra por el lado abierto del abismo; la pared queda más oscura. Sin luna ni estrellas [◇ recomendado; de día ✓ Vol 01 págs. 13 y 16] | Viento fuerte y cortante [✓ Vol 01 pág. 11], frío anormal [✓ Vol 01 pág. 13], nieve horizontal, aliento visible [◇] |
 | C · Fin de la marcha (cap. 3, anochecer) | La luz se apaga: el sol se esconde tras la montaña y el cielo se oscurece [✓ Vol 01 pág. 16]; gris azulado cada vez más oscuro, sin puesta de sol de colores [◇ recomendado] | Igual |
+
+### 5b. Momento C · anochecer y fin del empedrado (C29, `BL-P18`)
+
+Ficha de la toma C29 dentro de este escenario: la fila sale de las losas a las rocas afiladas mientras la luz se apaga. Es el último plano antes de acampar.
+
+- **Ficha:** `camino-empedrado-anochecer` · v1 · responsable **director-arte** · revisor **supervisor-calidad** (revisión 2, animática, junto con `fichas-llegada`) · estado **pendiente** · 30 nov 2026.
+
+**En la obra**
+- Sunny se pregunta para qué sirve [Hijo de las Sombras] «hasta que el sol se escondió detrás de la montaña y el cielo comenzó a oscurecerse» [✓ Vol 01 pág. 16].
+- Desde ese momento Sunny «se encontró capaz de ver perfectamente en la oscuridad, como si aún fuera tan brillante como el día» [✓ Vol 01 pág. 16]. Para los demás, oscurece.
+- Enseguida llega la orden: «¡Alto la caravana! ¡Preparen el campamento!». Paran en «el pequeño claro donde el camino se ensanchaba», protegido por «una masa saliente de roca». La hoguera se enciende **después**, ya parados [✓ Vol 01 pág. 16].
+- «Donde el camino pavimentado terminaba y comenzaban las rocas afiladas, crecían entre la nieve bayas de color rojo brillante esparcidas»; Sunny ya las había visto «agrupándose aquí y allá a lo largo del camino» y le parecían bonitas «en contraste con el blanco» [✓ Vol 01 pág. 17].
+- Las piedras de la montaña son negras [✓ Vol 01 pág. 18].
+
+**Detalle, pieza por pieza** (cámara C1 de §3, cuesta arriba: pared a la derecha, abismo a la izquierda)
+| Pieza | Detalle | Origen |
+|---|---|---|
+| Cielo | Encapotado, de gris azulado medio a casi negro en los 6 s. La única franja algo más clara es la que queda justo encima de la cresta, a la **derecha** (el lado de la pared, el oeste, por donde se ha ido el sol). Hacia el abismo, a la izquierda, ya es oscuro. Sin naranja, rosa ni dorado, sin disco de sol, sin luna ni estrellas | Sol tras la montaña [✓ Vol 01 pág. 16]; oeste = pared (§3); sin colores [◇ recomendado] |
+| Cresta y pared | Silueta negra recortada contra esa franja: la pared queda en sombra plena, sin detalle | [✓ Vol 01 págs. 11 y 18; luz ◇ recomendado] |
+| Losas | Las últimas losas grandes, en primer término y a media distancia. **Se acaban a media altura del cuadro** en un borde irregular, con la última losa partida | Fin del empedrado [✓ Vol 01 pág. 17]; forma [◇] |
+| Rocas afiladas | Más allá de las losas: lascas de roca **negra**, puntiagudas, que salen inclinadas de la nieve, de 20 a 60 cm. El camino se sigue por la nieve pisada entre ellas | [✓ Vol 01 págs. 17 y 18; tamaño ◇] |
+| Entrada del claro | Al fondo, el camino se ensancha. A la derecha, la masa oscura de la **roca saliente** como un techo sobre la pared. **Sin hoguera todavía**: no hay ninguna luz cálida en el cuadro | Claro y roca saliente [✓ Vol 01 pág. 16]; sin fuego hasta parar [✓ Vol 01 pág. 16] |
+| Bayas | Matas bajas de ramas negras retorcidas (ver [bloodbane](../../objetos/shadow-slave/bloodbane.md), REF-60), con racimos de bayas del tamaño de un guisante, **rojo brillante**. Esparcidas en la nieve a los dos lados de la franja pisada y más densas donde acaban las losas, en primer término. Son lo único con color del plano. No brillan solas | [✓ Vol 01 pág. 17]; forma, REF-60; reparto [◇ recomendado] |
+| Nieve | La superficie más clara del cuadro: devuelve la poca luz del cielo con un gris azulado. Franja central pisada y más oscura | [◇ recomendado] |
+| Viento | Baja un poco respecto a la marcha; algo de nieve suelta a ras del suelo | SS-SND-01 A «que se va calmando» (C29); [◇] |
+| La fila | Figuras de `PRISIONEROS-F1` y `SOLDADOS-F1` que se leen por la forma más que por el color, con los bordes blandos. El carro ya entra en el claro, al fondo. Sunny, `SUNNY-F1b`, pequeño en la fila | [✓ Vol 01 pág. 16]; lectura [◇ recomendado] |
+
+**Luz.** Ninguna fuente directa y ninguna sombra dura: toda la luz viene del cielo que se apaga, un poco más por la derecha (la cresta). La toma baja más o menos un paso de exposición en sus 6 s. **El plano es objetivo:** se ve oscurecer, aunque Sunny ya vea «como si fuera de día». Si storyboard quiere enseñar ese momento, va en un plano aparte, subjetivo de Sunny (ángulo L13-G47): el mismo encuadre con luz de día gris plana, sin fuente ni sombras, y algo más desaturado [◇ recomendado]. Hoy ninguna toma lo pide.
+
+**Paleta del anochecer** (todas [◇ recomendado], derivadas de §6)
+| Uso | Hex |
+|---|---|
+| Cielo, principio de la toma | `#3E4756` (el de §6) |
+| Cielo, final de la toma | `#2A303B` |
+| Franja sobre la cresta (lado de la pared) | `#59636F` |
+| Pared y cresta en silueta | `#101216` |
+| Abismo | `#05070C` (el de §6) |
+| Losas al anochecer | `#3A3E45` |
+| Rocas afiladas | `#15171C` |
+| Nieve al anochecer | `#6F7987` |
+| Nieve pisada al anochecer | `#4E5560` |
+| Bayas | `#B3122E` (sin cambio: siguen siendo el único rojo saturado) · ramas `#1C1416` |
+
+**No hacer (anochecer)**
+- Puesta de sol con colores, disco de sol, rayos entre nubes, luna o estrellas.
+- Hoguera, antorchas o cualquier luz cálida: el fuego se enciende ya parados, en C30.
+- Bayas que brillan, bayas de otro rojo o una fila de bayas pegada a la pared.
+- Losas que llegan hasta el claro: se acaban antes, donde empiezan las rocas.
+- Rocas grises o pardas (son negras), o redondeadas (son afiladas).
+- Un negro tan cerrado que la fila no se lea: tiene que entenderse que la caravana llega a algún sitio.
+- La luz de día de la visión de Sunny en este plano: C29 es objetivo.
+
+**REF propuesta:** **REF-79**, fondo limpio sin gente del anochecer, cámara C1: `ref-79-camino-empedrado-anochecer-v1.png`. Se genera **a partir de REF-77 aprobada** (mismo encuadre, misma geometría) más REF-60 (las bayas). **Mientras no exista:** C29 usa REF-77 oscurecida por el editor y las bayas solo en el prompt. Así se ve la luz, pero no el final del empedrado.
+
+**Atlas de poses de Luis.** Solo para pose o composición, nunca para el diseño:
+- **L12-O05**: composición del suelo, losas grandes con nieve en las juntas, para el tramo de losas antes del corte.
+- **L11-P05** y **L10-O64**: marcha encorvada y cansada de la fila, con la ropa de REF-38.
+- **L07-P04** (agachado, una mano en el suelo): solo si storyboard mete a Shifty yendo a cuatro patas hacia las bayas [✓ Vol 01 pág. 17]. En la novela eso pasa ya acampados, no en la marcha.
+- **L13-G42**: plano general. **L13-G47**: el subjetivo de Sunny, si llega a hacer falta.
+- No sirven: L03 y L12-O01 a O04 (cielo azul, sol, roca parda), ni la luz de L03, que es la del momento B, no la del anochecer.
+
+**Ojo, para el supervisor (posible choque de continuidad entre fichas):** aquí, cuesta arriba, la pared queda a la **derecha** [✓ Vol 01 pág. 11; abismo a la izquierda en la marcha, pág. 15]. En la planta de [campamento-hoguera](campamento-hoguera.md) §3, el camino entra por la izquierda con la pared arriba, y la cámara C3, «donde acaba el empedrado, mirando hacia el extremo alto», pone la pared a la **izquierda**. Las dos cosas no pueden ser verdad a la vez si el camino sigue recto. Hay que decidir si el camino gira al entrar en el claro o si se corrige la planta del campamento. Toca a REF-12 v3, que aún no se ha generado. No he cambiado la ficha del campamento.
 
 ## 6. Color
 | Uso | Hex |
@@ -62,7 +125,7 @@ Marcas: `[✓ Vol X pág. Y]` lo dice la novela (página del PDF de LatamNovels)
 | Cielo encapotado de tarde (marcha) | `#7A828C` [◇ recomendado] |
 | Nieve de tarde, luz difusa | `#C3C9CF` [◇ recomendado; el mismo de [sendero-peregrinos](sendero-peregrinos.md)] |
 | Nieve pisada | `#8E949A` [◇ recomendado] |
-| Anochecer del cap. 3 | `#3E4756` [◇ recomendado] |
+| Anochecer del cap. 3 | `#3E4756` [◇ recomendado]. Paleta completa del anochecer en §5b |
 | Bayas (son el Bloodbane) | `#B3122E`, el carmesí de [bloodbane](../../objetos/shadow-slave/bloodbane.md) [◇]. Pequeñas pero **rojo brillante**, saturadas contra la nieve blanca aun con la luz difusa: es lo único vivo del encuadre [✓ Vol 01 pág. 17]. Corregido el 30 nov tras la revisión: antes decía «apagadas» |
 
 ## 7. Sonido ambiente
@@ -81,6 +144,7 @@ Las runas del Aspecto (sunny-rey-BL-P4) no tienen voz: el viento baja 6 dB mient
 - Huesos en la marcha: solo salen en el sueño de entrada, en el tramo que luego será el campamento [✓ Vol 01 págs. 11 y 17]. Ver [sueno-entrada](sueno-entrada.md).
 - Barandillas, árboles, antorchas a lo largo del camino [◇].
 - Empedrado hasta el campamento: se acaba antes, donde empiezan las rocas afiladas [✓ Vol 01 pág. 17].
+- Hoguera o luz cálida en el anochecer: el fuego se enciende ya parados [✓ Vol 01 pág. 16]. Más «No hacer» del anochecer en §5b.
 
 ## 9. Bloques de prompt para Higgsfield
 **Aviso del director de arte (30 nov 2026), para artista-prompts:** los dos bloques de abajo dicen «at night» y «bright moonlight». Así valen solo para el **sueño de entrada**. La marcha (momento B de §5) necesita su establishing y su fondo limpio de tarde encapotada (REF-77): pendiente: artista-prompts. Los bloques no se han tocado. **Resuelto por artista-prompts el 30 nov 2026:** la marcha pasa a tarde avanzada encapotada; la luna queda solo en el bloque del sueño (momento A). Versiones anteriores tachadas debajo.
@@ -116,6 +180,13 @@ low clumps of small bright red berries standing out against white snow, clinging
 ```
 v anterior (superada): ~~`low clumps of small dull red berries clinging to the base of the rock wall here and there, the flagstones ending ahead where sharp jagged rocks begin`~~ («dull» contradice el «rojo brillante» de Vol 01 pág. 17).
 
+**Fondo limpio · C · anochecer y fin del empedrado** · REF-79 · `ref-79-camino-empedrado-anochecer-v1.png` (director de arte, 30 nov 2026; detalle en §5b)
+> **Hecho (artista-prompts, 30 nov 2026):** v1, con las piezas y la luz de §5b. La «Variante · C» de arriba solo cambia la luz; este bloque añade el final de las losas, las rocas afiladas, la entrada del claro con la roca saliente, sin fuego, y las bayas.
+```
+an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at dusk, seen looking uphill: a sheer black rock wall on the right in full shadow and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, the last large flagstones in the foreground and middle ground ending halfway up the frame in a ragged edge with the last flagstone cracked, beyond them sharp jagged black rock shards from knee to thigh height jutting at angles out of the snow with a trampled path of snow winding between them, in the background the road widening into a small clearing under a dark overhanging mass of black rock like a roof over the wall, no fire and no warm light anywhere, low clumps of twisted black almost leafless branches with clusters of small pea-sized bright red berries scattered in the snow on both sides of the trampled strip, densest where the flagstones end in the foreground, the berries the only color in the frame and not glowing, the sun gone behind the mountain, an overcast sky darkening from medium blue-grey to almost black, a slightly lighter band just above the ridge on the right, the abyss side already dark, the ridge and the wall a black silhouette against that band, the snow the lightest surface returning a dim blue-grey, no direct light, no hard shadows, a little loose snow drifting low over the ground, no sunset colors, no sun disc, no moon, no stars, no people
+```
+- **Adjuntar:** REF-77 aprobada (encuadre y geometría; la luz la marca el prompt) + REF-60 (bayas). Sin REF-77 aprobada, no se genera.
+
 **Fondo limpio · A · sueño de entrada (noche con luna)** · REF-45 v5 (aprobado; mismo texto, solo cambia el título)
 ```
 an empty ancient road paved with large irregular worn grey flagstones half covered in snow, climbing a black mountainside at night, seen looking uphill: a sheer black rock wall on the right and a bottomless black abyss on the left, the abyss edge completely open with no railing, no parapet and no low wall, a few plain weathered half-fallen stone markers without carvings at the edge, wind-blown snow, bright moonlight from the abyss side, no people
@@ -123,7 +194,7 @@ an empty ancient road paved with large irregular worn grey flagstones half cover
 v anterior (superada): el mismo bloque se titulaba «Fondo limpio», sin momento, y se usaba también para la marcha. Desde hoy, **solo el sueño de entrada** ([sueno-entrada](sueno-entrada.md), C2).
 
 ## 10. Referencias
-**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (sueño y marcha), 13 (pararán «pronto» para pasar la noche; frío anormal), 15 (el abismo), 16 (anochecer y campamento), 17 (fin del empedrado, bayas), 36 (carretera del Imperio sobre el camino de peregrinos).
+**Novela:** *Shadow Slave*, de Guiltythree. Vol 01 (LatamNovels), págs. 11 (sueño y marcha), 13 (pararán «pronto» para pasar la noche; frío anormal), 15 (el abismo), 16 (anochecer, Sunny ve en la oscuridad, claro con roca saliente, la hoguera se enciende ya parados), 17 (fin del empedrado, bayas), 36 (carretera del Imperio sobre el camino de peregrinos).
 **Webcomic oficial** (Aethon / Laurel Pursuit), eps. 1–13: pendiente de revisar como guía de diseño, sin copiar viñetas.
 
 | Versión | Archivo | Fecha | Estado |
@@ -134,6 +205,7 @@ v anterior (superada): el mismo bloque se titulaba «Fondo limpio», sin momento
 | v5 | Fondo limpio (REF-45): [`ref-45-camino-empedrado-v5.png`](referencias/ref-45-camino-empedrado-v5.png) | 2026-11-29 | **Aprobada, vigente**: losas grandes irregulares, borde abierto sin pretil [✓ cap. 2], pared a la derecha y abismo a la izquierda mirando cuesta arriba, mojones lisos medio caídos, luna del lado del abismo, nieve con viento [◇] |
 | v5 | Uso de REF-45 v5 | 2026-11-30 | **Solo para el sueño de entrada** (noche con luna [✓ Vol 01 pág. 11]). No vale para la marcha, que es de tarde [✓ Vol 01 págs. 13 y 16] |
 | v1 · por generar | Fondo limpio de la marcha, tarde encapotada (REF-77): `ref-77-camino-empedrado-tarde-v1.png` | — | **Generar.** Mismo encuadre y geografía que REF-45 v5 (cuesta arriba, pared a la derecha, losas grandes, sin pretil, mojones lisos), con la luz del momento B de §5. Bloque en §9, «Fondo limpio · B · marcha» |
+| v1 · por generar | Fondo limpio del anochecer y fin del empedrado (REF-79): `ref-79-camino-empedrado-anochecer-v1.png` | — | **Generar después de REF-77.** Cámara C1, la luz y las piezas de §5b. Bloque en §9, pendiente: artista-prompts |
 
 **Atlas de poses de Luis** (30 nov 2026; [revisión](../../../peleas/shadow-slave-sunny-vs-rey-montana/02-secuencias/llegada-pesadilla/atlas-revision.md)). Vale **solo como referencia de pose, gesto o encuadre**: la cara, el pelo, la ropa, el color y el estilo los manda la REF aprobada de arriba. No se sube al motor como imagen de referencia.
 - [L12](../../../peleas/shadow-slave-sunny-vs-rey-montana/02-secuencias/llegada-pesadilla/atlas/L12-entornos-equipo.jpg): **L12-O05** y **O06**, losas grandes con nieve entre las juntas [✓ Vol 01 pág. 11]; **L12-O10**, abismo oscuro sin fondo a la vista; **L12-O13**, perfil del desnivel.

@@ -7,8 +7,16 @@ E = R + '/biblioteca/escenarios/shadow-slave/'
 O = R + '/biblioteca/objetos/shadow-slave/'
 STYLE = 'dark cinematic anime, action manhwa style, clean linework, hard shadows'
 
+# Bloques renombrados en las fichas con el MISMO texto (solo cambió el título, 30 nov 2026): el nombre viejo apunta al nuevo
+ALIAS = {
+ ('camino-empedrado.md', 'Fondo limpio'): 'Fondo limpio · A · sueño de entrada (noche con luna)',
+ ('montana-negra.md', 'Establishing'): 'Establishing · sueño de entrada y caps. 13–14 (luna llena)',
+ ('montana-negra.md', 'Fondo limpio'): 'Fondo limpio · sueño de entrada y caps. 13–14 (luna llena)',
+}
+
 def B(path, label):
     b = blocks(path)
+    label = ALIAS.get((os.path.basename(path), label), label)
     if label not in b:
         raise KeyError(path + ' :: ' + label)
     return b[label]
@@ -86,8 +94,9 @@ ST = {
  'MR_A_E': (ES('mundo-real-sunny'), 'Establishing · A · parque'),
  'MR_C_E': (ES('mundo-real-sunny'), 'Establishing · C · sala blindada'),
  'MR_C_F': (ES('mundo-real-sunny'), 'Fondo limpio · C · sala blindada'),
- 'CAMINO_E': (ES('camino-empedrado'), 'Establishing'),
- 'CAMINO_F': (ES('camino-empedrado'), 'Fondo limpio'),
+ # v18: la marcha (cap. 2) es de tarde encapotada; los bloques de noche con luna quedan solo para el sueño de entrada (ficha, §9)
+ 'CAMINO_E': (ES('camino-empedrado'), 'Establishing · B · marcha (tarde encapotada)'),
+ 'CAMINO_F': (ES('camino-empedrado'), 'Fondo limpio · B · marcha (tarde encapotada)'),
  'MONT_E': (ES('montana-negra'), 'Establishing'),
  'MONT_F': (ES('montana-negra'), 'Fondo limpio'),
  'MONT_DIA_E': (ES('montana-negra'), 'Variante de día · caps. 8–9 (días de subida)'),
@@ -415,17 +424,27 @@ for sh in S:
 # ---- Estado de las hojas (v4): se lee de las carpetas referencias/ y de las fichas ----
 import glob
 APROB = {}   # REF-NN -> (ruta relativa al repo, con_nota)
-for png in sorted(glob.glob(os.path.join(R, '*', 'shadow-slave', 'referencias', 'ref-*.png'))):
+REHACER = {}  # REF-NN -> qué adjuntar al regenerarla (la última versión de la ficha está marcada «Regenerar» o «Rehacer»)
+# v18: solo cuenta la versión más alta de cada REF en referencias/ (las anteriores quedan como historial en la ficha)
+def _ver(png):
+    m = re.search(r'-v(\d+)\.png$', png)
+    return int(m.group(1)) if m else 0
+_last = {}
+for png in sorted(glob.glob(os.path.join(R, 'biblioteca', '*', 'shadow-slave', 'referencias', 'ref-*.png'))):
     rid = 'REF-' + os.path.basename(png).split('-')[1]
+    if rid not in _last or _ver(png) > _ver(_last[rid]):
+        _last[rid] = png
+for rid, png in sorted(_last.items()):
     rel = os.path.relpath(png, R)
     ficha = REFD[rid][3].split(' ')[0]
     row = [l for l in open(os.path.join(R, ficha)).read().split('\n') if os.path.basename(png) in l and l.startswith('|')]
-    assert row and 'Aprobada' in row[-1], (rid, ficha)
-    APROB[rid] = (rel, 'con nota' in row[-1])
-REHACER = {}  # REF-12 v2 aprobada con nota en la revisión 2 · piloto (2026-11-29)
-# Aprobadas en revisiones.md cuyo PNG todavía no está en referencias/: se adjunta el archivo de Luis
-APROB_EXT = {'REF-12': ('ref-12-campamento-hoguera-v2.png (archivo de Luis; falta subirlo a biblioteca/escenarios/shadow-slave/referencias/ y anotarlo en la ficha)', True)}
-APROB.update(APROB_EXT)
+    assert row, (rid, ficha)
+    st = row[-1]
+    if '**Regenerar**' in st or '**Rehacer**' in st:
+        REHACER[rid] = os.path.basename(png) + ' solo como planta (no como luz); ver la ficha'
+        continue
+    assert 'Aprobad' in st, (rid, ficha, st[:80])
+    APROB[rid] = (rel, 'con nota' in st)
 NO_GEN = []
 # v12: fondos nuevos del bloque A, por generar antes de sus planos (ficha del campamento, §9 y tabla de referencias)
 POR_GEN = {'REF-65': 'REF-12 v2 (`ref-12-campamento-hoguera-v2.png`)', 'REF-66': 'REF-12 v2 (`ref-12-campamento-hoguera-v2.png`)',
@@ -442,7 +461,7 @@ def estado(rid):
         extra = ' con nota' if nota else ''
         return f'**aprobada**{extra} → `{rel}`'
     if rid in REHACER:
-        return '**por rehacer, v2** (prompt nuevo en «Estado de las hojas»; la v1 no vale como hoja buena)'
+        return f'**por regenerar** (prompt nuevo en «Estado de las hojas»; adjuntar {REHACER[rid]})'
     if rid in POR_GEN:
         return f'**por generar** (prompt en la Parte 1; adjuntar {POR_GEN[rid]} como referencia de imagen)'
     if rid in OPCIONAL:
@@ -884,7 +903,7 @@ def render_refs():
             L += ['', f'### {GRUPOS[g]}', '']
             cur = g
         used = USE[rid]
-        L.append(f'#### {rid}' + (' v2 (por rehacer)' if rid in REHACER else '') + f' · {title}')
+        L.append(f'#### {rid}' + (' (por regenerar)' if rid in REHACER else '') + f' · {title}')
         L.append(f'- **Fuente:** `{src}`')
         L.append('- **Estado:** ' + estado(rid) + '.')
         if rid in OPCIONAL:
@@ -996,7 +1015,7 @@ def render_rehacer():
 
 # ---- v17 · Prefijo del supervisor para C03 (revisiones.md, «Revisión · prueba de video 1», «Para el próximo intento»), copiado tal cual
 def _prefijo_c03():
-    t = open(os.path.join(R, 'peleas', 'shadow-slave-sunny-vs-rey-montana', 'revisiones.md')).read()
+    t = open(os.path.join(R, 'peleas', 'shadow-slave-sunny-vs-rey-montana', '00-produccion', 'revisiones.md')).read()
     i = t.index('## Revisión · prueba de video 1')
     m = re.search(r'Delante, añadir:\n +```\n +(.*?)\n +```', t[i:], re.S)
     return m.group(1).strip()

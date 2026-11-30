@@ -23,8 +23,9 @@ Un objeto por ficha, para que su forma, su desgaste y quién lo lleva no cambien
 | [Cuchillo y piedra de Héroe](shadow-slave/cuchillo-heroe.md) | 8 | Héroe | Baja |
 | [Trozo de espada rota](shadow-slave/espada-rota.md) | 8 | Sunny | Baja |
 | [Anillos de los muertos](shadow-slave/anillos-muertos.md) | 8–10 | Shifty | Baja |
+| [Vaso de café](shadow-slave/vaso-cafe.md) | 1 | Sunny (`SUNNY-F0`), solo en el parque | Media (C01 abre el video; REF-80 por generar) |
 
-**Mundo real (cap. 1), sin ficha propia:** la taza de café de Sunny va en [`sunny.md`](../personajes/shadow-slave/sunny.md) (`SUNNY-F0`); las esposas y los rifles, en [`policias-sala-blindada.md`](../personajes/shadow-slave/policias-sala-blindada.md); el reloj, en [`policia-viejo.md`](../personajes/shadow-slave/policia-viejo.md); la silla, la puerta de bóveda y el mostrador con su terminal, en [`mundo-real-sunny.md`](../escenarios/shadow-slave/mundo-real-sunny.md). Solo piden ficha si un plano los ve de cerca.
+**Mundo real (cap. 1):** el vaso de café de Sunny tiene ficha propia desde el 30 nov 2026 ([vaso-cafe](shadow-slave/vaso-cafe.md)), porque C01 lo enseña en plano medio. Sin ficha propia: las esposas y los rifles, en [`policias-sala-blindada.md`](../personajes/shadow-slave/policias-sala-blindada.md); el reloj, en [`policia-viejo.md`](../personajes/shadow-slave/policia-viejo.md); la silla, la puerta de bóveda y el mostrador con su terminal, en [`mundo-real-sunny.md`](../escenarios/shadow-slave/mundo-real-sunny.md). Solo piden ficha si un plano los ve de cerca.
 
 Marcas: las mismas de [`biblioteca/personajes/README.md`](../personajes/README.md). La §8 (bloques de prompt) la escribe **artista-prompts**.
 

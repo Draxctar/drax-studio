@@ -17,7 +17,7 @@
 1. **Máximo 4 imágenes por toma** (límite de Higgsfield). Se adjuntan en el orden de la tarjeta.
 2. **Imagen 1 = fotograma inicial** (`sunny-rey-<ID>-v1.png`), la imagen fija del plano. Se genera antes, con el prompt de imagen del plano. Es la convención de [`clips-video.md`](../../03-prompts/clips-video.md) y del piloto del bloque A.
 3. **Imágenes 2 a 4 = REF aprobadas, marcadas DISEÑO.** La cara, el pelo, la ropa, el color y el fondo los manda siempre la REF de la ficha, nunca el atlas.
-4. **Códigos del atlas = POSE** (pose, gesto, encuadre o lectura de un material). Por la regla 2 de `atlas-revision.md` **no se adjuntan**: van en el texto del prompt, sobre todo en el del fotograma inicial. Solo entran en las 4 imágenes cuando no hay otra forma de dar la pose. Entonces se recortan a la silueta y se marcan **POSE · silueta**. En toda la llegada solo pasa en C13.
+4. **Códigos del atlas = POSE** (pose, gesto, encuadre o lectura de un material). Por la regla 2 de `atlas-revision.md` **no se adjuntan**: van en el texto del prompt, sobre todo en el del fotograma inicial. Solo entran en las 4 imágenes cuando no hay otra forma de dar la pose. Entonces se recortan a la silueta y se marcan **POSE · silueta**. En toda la llegada solo pasa en el fotograma inicial de C14.
 5. **No se usan** L04 (salvo L04-P01) ni L13 (salvo los ángulos L13-G42 a G47), y nada que el director de arte haya descartado. Cada código de pose se cita con la fase de la ficha, y el plano se dibuja con la ropa de la REF.
 6. **FX-01 (impact frame en blanco y negro) lo pone el editor.** En la llegada ningún golpe decide un giro: el latigazo lleva FX-02 (smear), como en el v1. Todo se genera en color.
 7. **Filtro:** nada de sangre visible ni pies descalzos. Sunny y los prisioneros, de rodillas arriba o con los pies tapados por nieve o sombra. La sangre, como gotas de tinta oscura.
@@ -32,52 +32,53 @@ Tiempo de montaje (lo que dura en el video), no el del clip generado: cada clip 
 | Escena | Págs. | Tomas (conjunto · ID) | Entra en | Dura | Acumulado |
 |---|---|---|---|---|---|
 | **1 · Mundo real** | 6–10 | C01 `B0-P1` · C02 `B0-P6` (OPCIONAL) · C03 `B0-P2` · C04 `B0-P3` (1/2) · C05 `B0-P3` (2/2) · C06 `B0-P4` · C07 `B0-P5` | 0:00 | 21 s (+3 s) | 0:21 |
-| **2 · El sueño de entrada** (OPCIONAL entera: falta el sí del guionista) | 9–11 | C08 `BS-P1` · C09 `BS-P2` · C10 `BS-P3` · C11 `BS-P4` · C12 `BS-P5` · C13 `BS-P6` · C14 `BS-P7` | 0:21 | 30 s | 0:51 |
-| **3 · La marcha** (hasta el latigazo y el regaño) | 11–14 | C15 `BL-P1` · C16 `BL-P2` · C17 `BL-P10` · C18 `BL-P3` · C19 `BL-P11` (OPC.) · C20 `BL-P4` · C21 `BL-P12` · C22 `BL-P13` (OPC.) · C23 `BL-P6` · C24 `BL-P5` · C25 `BL-P14` · C26 `BL-P15` · C27 `BL-P16` (OPC.) | 0:51 | 45 s (+12 s) | 1:36 |
-| **4 · Anochecer y campamento** | 15–17 | C28 `BL-P17` (OPC.) · C29 `BL-P18` · C30 `BL-P7` · C31 `BL-P8` · C32 `BL-P9` | 1:36 | 17 s (+4 s) | **1:53** |
+| **2 · El sueño de entrada** (versión corta, decisión de Luis) | 9–11 | C08 `BS-P1` · C11 `BS-P4` · C14 `BS-P7` (C09 y C10 fusionados en C08; C12 y C13, en C11) | 0:21 | 12 s | 0:33 |
+| **3 · La marcha** (hasta el latigazo y el regaño) | 11–14 | C15 `BL-P1` · C16 `BL-P2` · C17 `BL-P10` · C18 `BL-P3` · C19 `BL-P11` (OPC.) · C20 `BL-P4` · C21 `BL-P12` · C22 `BL-P13` (OPC.) · C23 `BL-P6` · C24 `BL-P5` · C25 `BL-P14` · C26 `BL-P15` · C27 `BL-P16` (OPC.) | 0:33 | 45 s (+12 s) | 1:18 |
+| **4 · Anochecer y campamento** | 15–17 | C28 `BL-P17` (OPC.) · C29 `BL-P18` · C30 `BL-P7` · C31 `BL-P8` · C32 `BL-P9` | 1:18 | 17 s (+4 s) | **1:35** |
 
 **Totales**
-- **Con el sueño, sin opcionales:** 113 s (1:53) en montaje y 26 clips de 6 s (156 s generados). C07 no se genera.
-- **Sin el sueño:** 83 s (1:23) y 19 clips (114 s generados). Si el sueño no entra, todo lo que va detrás adelanta 30 s.
-- **Con todo:** 132 s (2:12) y 31 clips (186 s generados).
+- **Con el sueño corto y sin opcionales (la versión que decidió Luis):** 95 s (1:35) en montaje y 22 clips de 6 s (132 s generados). C07 no se genera.
+- **Sin el sueño:** 83 s (1:23) y 19 clips (114 s generados).
+- **Con todo (sueño corto y los 5 opcionales):** 114 s (1:54) y 27 clips (162 s generados).
+- **La versión larga del sueño** (7 clips, 30 s) queda descartada: sus conjuntos se fusionan en C08, C11 y C14.
 - **Antes:** en el storyboard v1, gancho y llegada sumaban 59 s (5 + 9 planos). La diferencia viene del sueño, de los momentos de la novela que el v1 no tenía (muñecas, tropiezo, espalda abierta, regaño, anochecer) y de partir B0-P3 en dos tomas. Lo decide la revisión 2.
 
 ### Orden por toma (cronológico, el de la novela)
 
 | C | ID | Momento (pág.) | Monta | Entra en | 9:16 | Estado de imágenes |
 |---|---|---|---|---|---|---|
-| C01 | `B0-P1` | El banco y el café (6) | 3 s | 0:00 | V | Falta el vaso (sin REF) |
+| C01 | `B0-P1` | El banco y el café (6) | 3 s | 0:00 | V | Falta REF-80 (vaso, por generar) |
 | C02 | `B0-P6` · NUEVO · OPC. | Se entrega; «Código Negro» (6–7) | 3 s | (+) | V | Faltan REF-73 y REF-75 |
 | C03 | `B0-P2` · CORREGIDO | La puerta se abre y entra el policía viejo (7–8) | 4 s | 0:03 | — | Falta REF-74 (fondo) |
 | C04 | `B0-P3` (1/2) | Revisa las correas y mira el reloj (8) | 4 s | 0:07 | V | Completo |
 | C05 | `B0-P3` (2/2) | «No mueras» (9) | 4 s | 0:11 | V | Completo |
 | C06 | `B0-P4` | Se duerme; la sala se oscurece (9) | 3 s | 0:15 | V | Completo |
 | C07 | `B0-P5` | Negro; la voz del Hechizo, H0 (9–10) | 3 s | 0:18 | V | Lo hace el editor |
-| C08 | `BS-P1` · NUEVO | La montaña bajo la luna (11) | 4 s | 0:21 | — | Completo |
-| C09 | `BS-P2` · NUEVO | El camino: pared, abismo, viento (11) | 4 s | 0:25 | V | Completo |
-| C10 | `BS-P3` · NUEVO | El tiempo al revés (11) | 5 s | 0:29 | — | Sin clip de SS-FX-10 |
-| C11 | `BS-P4` · NUEVO | Los siglos; aparecen los huesos (11) | 4 s | 0:34 | — | Falta REF-76 |
-| C12 | `BS-P5` · NUEVO | Los huesos, de cerca (11) | 3 s | 0:38 | V | Falta REF-76 |
-| C13 | `BS-P6` · NUEVO | Los huesos se vuelven caravana (11) | 5 s | 0:41 | — | Falta REF-76 |
-| C14 | `BS-P7` · NUEVO | El tiempo se para; H0b (11) | 5 s | 0:46 | — | Falta REF-77 |
-| C15 | `BL-P1` · CORREGIDO | «Paso. Paso. Otro paso.» (11) | 4 s | 0:51 | V | Falta REF-77 |
-| C16 | `BL-P2` · CORREGIDO | Entre el corpulento y Shifty (11) | 6 s | 0:55 | V | Faltan REF-72 y REF-77 |
-| C17 | `BL-P10` · NUEVO | Los grilletes en las muñecas (11) | 3 s | 1:01 | V | Falta REF-72 |
-| C18 | `BL-P3` · CORREGIDO | La cadena, docenas de esclavos (11) | 6 s | 1:04 | — | Completo |
+| C08 | `BS-P1` · NUEVO | La montaña y el camino bajo la luna (11) | 3 s | 0:21 | V | Completo |
+| C09 | — | fusionado en C08 | — | — | — | — |
+| C10 | — | fusionado en C08 (el tiempo al revés, en el corte C08 → C11, editor) | — | — | — | — |
+| C11 | `BS-P4` · NUEVO | Los siglos: aparecen los huesos (11) | 4 s | 0:24 | — | Falta REF-76 |
+| C12 | — | fusionado en C11 | — | — | — | — |
+| C13 | — | fusionado en C11 (huesos → caravana, en el fundido C11 → C14, editor) | — | — | — | — |
+| C14 | `BS-P7` · NUEVO | La caravana fantasma; el tiempo se para; H0b (11) | 5 s | 0:28 | — | Faltan REF-76 (fotograma) y REF-77 |
+| C15 | `BL-P1` · CORREGIDO | «Paso. Paso. Otro paso.» (11) | 4 s | 0:33 | V | Falta REF-77 |
+| C16 | `BL-P2` · CORREGIDO | Entre el corpulento y Shifty (11) | 6 s | 0:37 | V | Faltan REF-72 y REF-77 |
+| C17 | `BL-P10` · NUEVO | Los grilletes en las muñecas (11) | 3 s | 0:43 | V | Falta REF-72 |
+| C18 | `BL-P3` · CORREGIDO | La cadena, docenas de esclavos (11) | 6 s | 0:46 | — | Completo |
 | C19 | `BL-P11` · NUEVO · OPC. | Pasan los jinetes (11) | 4 s | (+) | V | Falta REF-77 |
-| C20 | `BL-P4` | Las runas: Esclavo del Templo (12) | 6 s | 1:10 | V | Faltan REF-72 y una imagen de las runas |
-| C21 | `BL-P12` · NUEVO | El tropiezo; el grito de Shifty (12) | 5 s | 1:16 | V | Falta REF-72 |
+| C20 | `BL-P4` | Las runas: Esclavo del Templo (12) | 6 s | 0:52 | V | Faltan REF-72 y REF-78 (runas) |
+| C21 | `BL-P12` · NUEVO | El tropiezo; el grito de Shifty (12) | 5 s | 0:58 | V | Falta REF-72 |
 | C22 | `BL-P13` · NUEVO · OPC. | «La montaña lo matará»; Scholar (12–13) | 5 s | (+) | V | Completo |
-| C23 | `BL-P6` · CORREGIDO | Héroe le ofrece la cantimplora a Sunny (13) | 4 s | 1:21 | V | Completo |
-| C24 | `BL-P5` · CORREGIDO | El latigazo (13) | 3 s | 1:25 | V | Completo |
-| C25 | `BL-P14` · NUEVO | La espalda abierta (13) | 3 s | 1:28 | V | Completo |
-| C26 | `BL-P15` · NUEVO | El regaño del veterano (13–14) | 5 s | 1:31 | — | Falta REF-77 |
+| C23 | `BL-P6` · CORREGIDO | Héroe le ofrece la cantimplora a Sunny (13) | 4 s | 1:03 | V | Completo |
+| C24 | `BL-P5` · CORREGIDO | El latigazo (13) | 3 s | 1:07 | V | Completo |
+| C25 | `BL-P14` · NUEVO | La espalda abierta (13) | 3 s | 1:10 | V | Completo |
+| C26 | `BL-P15` · NUEVO | El regaño del veterano (13–14) | 5 s | 1:13 | — | Falta REF-77 |
 | C27 | `BL-P16` · NUEVO · OPC. | El juramento en silencio (14) | 3 s | (+) | V | Completo |
 | C28 | `BL-P17` · NUEVO · OPC. | Tiran a los débiles al abismo (15) | 4 s | (+) | — | Falta REF-77 |
-| C29 | `BL-P18` · NUEVO | Anochecer; fin del empedrado y las bayas (16–17) | 5 s | 1:36 | — | Falta REF-77 (momento C) |
-| C30 | `BL-P7` · CORREGIDO | El campamento bajo la roca (16–17) | 5 s | 1:41 | — | Falta REF-12 v3 |
-| C31 | `BL-P8` | Los ojos de Sunny (17) | 2 s | 1:46 | V | Falta REF-12 v3 |
-| C32 | `BL-P9` · CORREGIDO | Reconoce el lugar de los huesos (17) | 4 s + 1 s | 1:48 | — | Faltan REF-76 y REF-12 v3 |
+| C29 | `BL-P18` · NUEVO | Anochecer: «¡Alto la caravana!» (16) | 5 s | 1:18 | — | Faltan REF-77 y REF-79 (anochecer) |
+| C30 | `BL-P7` · CORREGIDO | El campamento; Shifty y las bayas (16–17) | 5 s | 1:23 | — | Falta REF-12 v3 |
+| C31 | `BL-P8` | Los ojos de Sunny (17) | 2 s | 1:28 | V | Falta REF-12 v3 |
+| C32 | `BL-P9` · CORREGIDO | Reconoce el lugar de los huesos (17) | 4 s + 1 s | 1:30 | — | Faltan REF-76 y REF-12 v3 |
 
 **Voz sobre la línea de tiempo** (textos en `pelea.md`, «Guion de voz final»): N1 sobre C01–C03 · D1 sobre C04–C05 (8 s, cabe justo) · H0 sobre C07 · el sueño sin narrador, H0b en C14 · N2 en C15 · N3 en C16 con cola sobre C17 · N4 de C18 a C20 («Inútil» al final de C20) · C21 a C29 sin narrador · N5 de C30 a C32. Ninguna voz cae sobre el latigazo (C24).
 
@@ -92,7 +93,7 @@ Campos de cada tarjeta: momento y página · duración · acción · encuadre y 
 ### Escena 1 · Mundo real (págs. 6–10)
 
 #### C01 · `sunny-rey-B0-P1` · El banco y el café
-- **Momento:** «Sunny estaba sentado en un banco oxidado frente a la comisaría», con un café de verdad [✓ pág. 6]. **Duración:** clip 6 s, se montan 3 s (0,5–3,5). **9:16:** V.
+- **Momento:** «Un joven de aspecto frágil, piel pálida y ojeras oscuras estaba sentado en un banco oxidado frente a la comisaría», con un café auténtico, no sintético; da un sorbo y hace una mueca: «¡Ah, qué amargo!» [✓ pág. 6]. **Duración:** clip 6 s, se montan 3 s (0,5–3,5). **9:16:** V.
 - **Acción:** Sunny, pálido y ojeroso, sostiene el vaso de café con las dos manos mientras los oficinistas pasan deprisa.
 - **Encuadre y cámara:** plano medio, normal; fija con una deriva lateral muy lenta (P 2,5 % en edición). Ángulo de referencia: L13-G43, plano medio.
 - **Personajes:** Sunny `SUNNY-F0` ([sunny](../../../../biblioteca/personajes/shadow-slave/sunny.md)). Transeúntes sin ficha, desenfocados y sin cara reconocible.
@@ -104,9 +105,9 @@ Campos de cada tarjeta: momento y página · duración · acción · encuadre y 
   1. `sunny-rey-B0-P1-v1.png` · fotograma inicial · DISEÑO · por generar
   2. REF-42 v3 · `SUNNY-F0` · DISEÑO
   3. REF-43 v1 · mundo real, A parque · DISEÑO
-  4. (libre) · el vaso de café no tiene REF: va en el texto (vaso de papel blanco con tapa marrón y sin logotipo)
+  4. REF-80 · vaso de café ([vaso-cafe](../../../../biblioteca/objetos/shadow-slave/vaso-cafe.md)): vaso de papel blanco, tapa marrón, sin logotipo · DISEÑO · **por generar**
 - **Pose del atlas:** ninguna. L09-V01 (banco y comisaría) y L13-G55 (taza) están **descartados**: banco de madera, fachada neoclásica, rótulo «POLICE» y taza de cerámica.
-- **Qué se mueve en 6 s:** 0–2: vapor del café, Sunny quieto y encogido. 2–4: bebe un sorbo despacio, con los ojos cerrados. 4–6: dos oficinistas altos cruzan por delante desenfocados; Sunny baja el vaso. La cámara apenas deriva.
+- **Qué se mueve en 6 s:** 0–2: vapor del café; Sunny levanta el vaso y aspira el aroma. 2–4: da un sorbo pequeño, con cautela, y hace una mueca de amargor. 4–6: dos oficinistas altos cruzan por delante desenfocados; Sunny baja el vaso. La cámara apenas deriva.
 - **Fotograma inicial / final:** inicial sí; final no hace falta.
 - **Continuidad:** abre el video. Sunny mira hacia la comisaría, a la derecha de cuadro, la dirección por la que entra en C02 o C03.
 
@@ -206,126 +207,79 @@ Campos de cada tarjeta: momento y página · duración · acción · encuadre y 
 - **Conjunto:** ninguno.
 - **Continuidad:** con el sueño, corte a C08. Sin el sueño, fundido desde negro a C15.
 
-### Escena 2 · El sueño de entrada (pág. 11) · OPCIONAL
+### Escena 2 · El sueño de entrada (pág. 11) · versión corta
 
-Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendiente», punto 3). Sin narrador: solo imagen, viento y cadenas. **Sunny no sale en cuadro:** es quien sueña ([sueno-entrada](../../../../biblioteca/escenarios/shadow-slave/sueno-entrada.md) §4). C10, C11, C13 y C14 se ruedan con la **misma cámara fija C2**, cuesta arriba, para que se lea como tiempo y no como cambio de lugar: pared y oeste a la derecha, abismo y este a la izquierda.
+**Decisión de Luis (30 nov 2026):** el sueño entra en versión corta, de unos 12 s en 3 clips: la montaña, los huesos y el tiempo que se para. Sin narrador: solo imagen, viento, cadenas y H0b. **Sunny no sale en cuadro:** es quien sueña ([sueno-entrada](../../../../biblioteca/escenarios/shadow-slave/sueno-entrada.md) §4).
 
-#### C08 · `sunny-rey-BS-P1` · La montaña bajo la luna · NUEVO
-- **Momento:** «Sunny soñó con una montaña […] Una luna radiante bañaba sus laderas con una luz fantasmal y pálida» [✓ pág. 11]; más alta que las otras cumbres, corta el cielo nocturno con sus bordes afilados. **Duración:** clip 6 s, se montan 4 s. **9:16:** —.
-- **Acción:** la montaña negra, sola, más alta que la cordillera, bajo la luna llena.
-- **Encuadre y cámara:** gran plano general, ligeramente contrapicado (domina la montaña); acercamiento muy lento. Cámara C1 de `sueno-entrada`. Ángulo: L13-G42.
+- **Una sola cámara para los tres clips:** C2 de `sueno-entrada`, cuesta arriba y fija. La pared y el oeste quedan a la derecha; el abismo y el este, a la izquierda; la cumbre y la luna, arriba. Así se lee como tiempo que pasa, no como cambio de lugar.
+- **Como mucho un efecto del Hechizo por clip** (al motor le cuesta el tiempo al revés): C08 ninguno · C11 **SS-FX-11** · C14 **SS-FX-13**.
+- **Lo que la novela pone y no se genera con IA:**
+  - **El tiempo al revés (SS-FX-10)** pasa al corte entre C08 y C11. El editor lo hace con un parpadeo de 12 fotogramas: la noche de luna, unos destellos de día gris y, al final, el gris de C11 [✓ pág. 11; ◇ cómo se resuelve]. Así no se pierde, aunque el sol cruzando el cielo al revés no se ve.
+  - **Los huesos que se vuelven caravana (SS-FX-12)** pasan al corte entre C11 y C14. Es un fundido cruzado de 12 fotogramas del último cuadro de C11 (huesos) al primero de C14 (siluetas) [◇].
+- **Conjuntos fusionados** (no se renumeran): C09 y C10 → **C08**; C12 y C13 → **C11**. C14 se queda como estaba, pero rehecho.
+
+#### C08 · `sunny-rey-BS-P1` · La montaña y el camino bajo la luna · NUEVO (fusiona C09 y C10)
+- **Momento:** «Sunny soñó con una montaña. […] Una luna radiante bañaba sus laderas con una luz fantasmal y pálida» [✓ pág. 11]. Es más alta que las otras cumbres y corta el cielo nocturno con sus bordes afilados. Los restos de un viejo camino se aferran a la ladera, con un acantilado a la derecha y «un silencioso mar negro de la nada» a la izquierda. El viento grita «con ira impotente» [✓ pág. 11]. **Duración:** clip 6 s, se montan 3 s (1,0–4,0). **9:16:** V (la cumbre y el camino quedan en el centro).
+- **Acción:** el viejo camino vacío sube hacia la montaña negra, que corta el cielo bajo la luna llena; el viento barre la nieve.
+- **Encuadre y cámara:** general, cuesta arriba, a la altura de los ojos y ligeramente contrapicado hacia la cumbre (domina la montaña). **Cámara C2, fija**, el mismo cuadro de C11 y C14. Ángulo: L13-G42.
 - **Personajes:** ninguno.
-- **Luz y hora:** noche, luna radiante, luz «fantasmal y pálida» desde el lado del abismo.
-- **Paleta:** luna `#CFDAE8`, nieve `#B9C6D6`, nieve en sombra `#5C6B80`, roca `#1A1C22`.
-- **Efecto:** nieve que el viento arranca de las crestas.
-- **Sonido:** SS-SND-01 A (viento que «grita con ira impotente»).
+- **Luz y hora:** noche; luna llena radiante, arriba a la izquierda, con luz «fantasmal y pálida» desde el lado del abismo. La pared queda en semisombra y las sombras sobre la nieve son duras y azuladas.
+- **Paleta:** luna `#CFDAE8`, nieve `#B9C6D6`, nieve en sombra `#5C6B80`, roca `#1A1C22`, losas `#5E6268`.
+- **Efecto:** ninguno del Hechizo. Solo nieve que vuela de lado y penachos de nieve que se desprenden de la cresta.
+- **Sonido y voz:** SS-SND-01 A (viento que grita). Sin voz. El parpadeo del corte a C11 lleva el sonido de SS-FX-10, pendiente de sonido-voz.
 - **Conjunto:**
-  1. `sunny-rey-BS-P1-v1.png` · fotograma inicial · DISEÑO · por generar
-  2. REF-46 v1 · montaña negra, luna · DISEÑO · con nota (silueta fija: pico en cuerno y tres dientes)
-- **Pose del atlas:** ninguna. L03-V01 y L12-O01 a O04 están descartados: montaña gris y parda, otra silueta, cielo azul.
-- **Qué se mueve en 6 s:** 0–6: penachos de nieve que vuelan de las crestas, nubes bajas que corren entre los picos menores; la cámara se acerca muy despacio. La luna no se mueve.
-- **Continuidad:** corte a C09; la luna queda arriba a la izquierda, como en C2.
+  1. `sunny-rey-BS-P1-v2.png` · fotograma inicial: el camino en C2 con la cumbre y la luna al fondo · DISEÑO · por generar (la v1 era la montaña sola)
+  2. REF-45 v5 · camino empedrado de noche · DISEÑO (solo vale para el sueño)
+  3. REF-46 v1 · montaña negra con luna · DISEÑO · con nota (silueta fija: pico en cuerno y tres dientes)
+- **Pose y encuadre del atlas:** L03-V03, L03-V04 y L03-D06 (cornisa sin pretil, pared a la derecha, caída a la izquierda); L12-O10 (abismo sin fondo a la vista); L03-D05 (nieve que el viento arrastra a ras de suelo). Solo la geometría: la roca es negra y el suelo son losas. L03-V01 y L12-O01 a O04 no se usan (montaña gris y parda, otra silueta, cielo azul).
+- **Qué se mueve en 6 s:** 0–2: ráfagas de nieve cruzan el cuadro de lado y la nieve suelta corre sobre las losas. 2–4: un penacho de nieve se desprende de la cresta de la cumbre. 4–6: el viento arrecia y la nieve vela un instante el camino. La luna y la cámara no se mueven.
+- **Fotograma inicial / final:** inicial sí; final no.
+- **Continuidad:** viene del negro de C07 (H0). Corte con el parpadeo del tiempo al revés a C11, en el mismo cuadro.
 
-#### C09 · `sunny-rey-BS-P2` · El camino · NUEVO
-- **Momento:** restos de un viejo camino entre la nieve; a la derecha un acantilado vertical, a la izquierda «un silencioso mar negro de la nada»; el viento choca una y otra vez [✓ pág. 11]. **Duración:** clip 6 s, se montan 4 s. **9:16:** V.
-- **Acción:** el camino vacío bajo la luna, azotado por el viento.
-- **Encuadre y cámara:** general, cuesta arriba, a la altura de los ojos; **cámara C2 fija**. Es el encuadre de C10, C11, C13 y C14.
-- **Luz y hora:** noche, luna desde el lado del abismo, pared en semisombra, sombras duras y azuladas.
-- **Paleta:** igual que C08; losas `#5E6268`.
-- **Efecto:** nieve horizontal.
-- **Sonido:** SS-SND-01 A.
-- **Conjunto:**
-  1. `sunny-rey-BS-P2-v1.png` · fotograma inicial · DISEÑO · por generar
-  2. REF-45 v5 · camino empedrado, de noche · DISEÑO (solo vale para el sueño)
-- **Pose y encuadre del atlas:** L03-V03, L03-V04 y L03-D06 (cornisa sin pretil, pared a la derecha, caída a la izquierda); L12-O10 (abismo sin fondo a la vista); L03-D05 (nieve que el viento arrastra a ras de suelo). Solo la geometría: la roca es negra y el suelo son losas.
-- **Qué se mueve en 6 s:** 0–6: la nieve cruza el cuadro de lado en ráfagas; nieve suelta que corre sobre las losas. Cámara fija.
-- **Fotograma final:** este fotograma inicial sirve también de inicio de C10.
-- **Continuidad:** se fija el encuadre C2 para las tomas siguientes.
+#### C09 · fusionado en C08
+#### C10 · fusionado en C08 (el tiempo al revés lo resuelve el editor en el corte C08 → C11)
 
-#### C10 · `sunny-rey-BS-P3` · El tiempo al revés · NUEVO
-- **Momento:** la luna cae tras el horizonte; el sol sale por el oeste, cruza el cielo y se pone por el este; los copos saltan del suelo a las nubes [✓ pág. 11]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
-- **Acción:** en el mismo encuadre, los días y las noches pasan al revés cada vez más rápido.
+#### C11 · `sunny-rey-BS-P4` · Los siglos: aparecen los huesos · NUEVO (fusiona C12 y C13)
+- **Momento:** en un instante pasan cientos de años; la nieve retrocede y deja al descubierto el viejo camino. «Escalofríos recorrieron la espalda de Sunny al notar huesos humanos esparcidos por el suelo» [✓ pág. 11]. **Duración:** clip 6 s, se montan 4 s (1,5–5,5). **9:16:** —.
+- **Acción:** en el mismo cuadro, la nieve se retira del camino como una marea y deja al descubierto las losas y los huesos esparcidos entre ellas.
 - **Encuadre y cámara:** C2, fija (no se mueve ni un píxel).
-- **Luz y hora:** ciclos cada vez más rápidos. La luna se hunde por la izquierda; un sol pálido, sin calor, sale por la derecha sobre la cresta y se pone por la izquierda; al final, parpadeo gris. Todo cruza **de derecha a izquierda**.
-- **Paleta:** sol `#E9E6DC`, día gris `#A7AEB5`, luna `#CFDAE8`.
-- **Efecto:** **SS-FX-10** (tiempo al revés).
-- **Sonido:** SS-SND-01 A, que se acelera hasta un zumbido (pendiente de sonido-voz).
+- **Personajes:** ninguno.
+- **Luz y hora:** gris de día frío, sin sol directo; sin luna.
+- **Paleta:** día gris `#A7AEB5`, huesos `#A39E93`, losas `#5E6268`, roca `#1A1C22`.
+- **Efecto:** **SS-FX-11** (siglos en un instante). Es el único del clip.
+- **Sonido y voz:** el viento se apaga y queda un soplo frío; el escalofrío es sonido, no imagen. El estruendo de cadenas (SS-SND-02) entra en el fundido a C14. Sin voz.
 - **Conjunto:**
-  1. `sunny-rey-BS-P2-v1.png` · fotograma inicial (el mismo de C09) · DISEÑO
-  2. `sunny-rey-BS-P3-final.png` · fotograma final, el camino de día gris · DISEÑO · por generar
-  3. REF-45 v5 · camino · DISEÑO
-  4. REF-47 v3 · montaña de día gris · DISEÑO (luz del día gris)
-- **Pose del atlas:** ninguna.
-- **Qué se mueve en 6 s:** 0–2: la luna baja hacia el abismo y los copos suben del suelo al cielo. 2–4: sale el sol por la derecha y cruza; primer ciclo de día y noche; las nubes corren hacia atrás. 4–6: los ciclos se aceleran hasta parpadear y la luz se queda en gris de día.
-- **Continuidad:** termina en el fotograma final, que es el inicio de C11.
-
-#### C11 · `sunny-rey-BS-P4` · Los siglos · NUEVO
-- **Momento:** en un instante pasan cientos de años; la nieve retrocede, deja al descubierto el camino y aparecen huesos humanos esparcidos [✓ pág. 11]. **Duración:** clip 6 s, se montan 4 s. **9:16:** —.
-- **Acción:** la nieve se retira del camino como una marea y deja las losas y los huesos al descubierto.
-- **Encuadre y cámara:** C2, fija.
-- **Luz y hora:** el parpadeo se queda en gris de día frío, sin sol directo.
-- **Paleta:** día gris `#A7AEB5`, huesos `#A39E93`, losas `#5E6268`.
-- **Efecto:** **SS-FX-11** (siglos en un instante).
-- **Sonido:** viento que se apaga; pendiente de sonido-voz.
-- **Conjunto:**
-  1. `sunny-rey-BS-P3-final.png` · fotograma inicial (el final de C10) · DISEÑO
-  2. `sunny-rey-BS-P4-final.png` · fotograma final con los huesos · DISEÑO · por generar
+  1. `sunny-rey-BS-P4-v1.png` · fotograma inicial: el camino en C2 cubierto de nieve, de día gris · DISEÑO · por generar
+  2. `sunny-rey-BS-P4-final.png` · fotograma final: el mismo cuadro con las losas y los huesos al descubierto · DISEÑO · por generar
   3. REF-76 · fondo C3, huesos en el camino · DISEÑO · **por generar**
-  4. REF-45 v5 · camino · DISEÑO
+  4. REF-45 v5 · camino · DISEÑO (solo la planta; la luz la marca el prompt)
 - **Pose del atlas:** L12-O06 (losas grandes e irregulares que asoman), solo como lectura del suelo.
-- **Qué se mueve en 6 s:** 0–3: la nieve se encoge hacia los bordes del camino en oleadas rápidas. 3–6: asoman las losas y, entre ellas, costillas, cráneos y huesos largos, grises y limpios, medio hundidos; nunca amontonados.
-- **Continuidad:** el final es el inicio de C13. C12 va en medio como inserto.
+- **Qué se mueve en 6 s:** 0–2: la nieve se encoge hacia los bordes del camino en oleadas rápidas. 2–4: asoman las losas y, entre ellas, costillas, cráneos y huesos largos, grises y limpios, medio hundidos; nunca amontonados y sin cráneos de frente en primer término. 4–6: quietud; polvo de escarcha que el viento arrastra entre los huesos.
+- **Fotograma inicial / final:** los dos. **El final se reutiliza en C32** (el recuerdo en el campamento).
+- **Continuidad:** el último cuadro se funde con el primero de C14 (los huesos se vuelven caravana).
 
-#### C12 · `sunny-rey-BS-P5` · Los huesos, de cerca · NUEVO
-- **Momento:** «Escalofríos recorrieron la espalda de Sunny al notar huesos humanos esparcidos por el suelo» [✓ pág. 11]. **Duración:** clip 6 s, se montan 3 s. **9:16:** V.
-- **Acción:** inserto a ras de las losas: huesos entre las piedras, sin cráneos de frente.
-- **Encuadre y cámara:** detalle, a ras del suelo (cámara C3 de `sueno-entrada`); deslizamiento lateral muy lento. Ángulo: L13-G46.
-- **Luz y hora:** gris de día frío.
-- **Paleta:** huesos `#A39E93`, losas `#5E6268`.
-- **Efecto:** ninguno.
-- **Sonido:** un soplo de viento frío; el escalofrío es sonido, no imagen (Sunny no sale).
-- **Conjunto:**
-  1. `sunny-rey-BS-P5-v1.png` · fotograma inicial · DISEÑO · por generar
-  2. REF-76 · huesos en el camino · DISEÑO · **por generar**
-- **Pose del atlas:** L12-O06 (empedrado).
-- **Qué se mueve en 6 s:** 0–6: polvo de escarcha que el viento arrastra entre los huesos; la cámara se desliza a ras.
-- **Continuidad:** **esta imagen se reutiliza en C32** (el recuerdo en el campamento).
+#### C12 · fusionado en C11
+#### C13 · fusionado en C11 (los huesos se vuelven caravana en el fundido C11 → C14)
 
-#### C13 · `sunny-rey-BS-P6` · Los huesos se vuelven caravana · NUEVO
-- **Momento:** los huesos desaparecen y en su lugar aparece una caravana de esclavos «moviéndose hacia atrás montaña abajo en el estruendo de cadenas» [✓ pág. 11]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
-- **Acción:** los huesos se borran y la caravana fantasma baja hacia cámara caminando de espaldas, unida por la línea de la cadena.
+#### C14 · `sunny-rey-BS-P7` · El tiempo se para · NUEVO (rehecho)
+- **Momento:** los huesos desaparecen y en su lugar aparece una caravana de esclavos, «moviéndose hacia atrás montaña abajo en el estruendo de cadenas». «El tiempo se ralentizó, se detuvo y luego reanudó su ritmo habitual», y la voz repite el mensaje [✓ pág. 11]. **Duración:** clip 6 s, se montan 5 s (0,5–5,5). **9:16:** —.
+- **Acción:** la caravana fantasma baja hacia cámara caminando de espaldas, frena y se para; tras un instante de quietud recupera el color y echa a andar cuesta arriba, ya en la luz de la marcha.
 - **Encuadre y cámara:** C2, fija.
-- **Personajes:** caravana fantasma `PRISIONEROS-F0` ([esclavos-caravana](../../../../biblioteca/personajes/shadow-slave/esclavos-caravana.md)): siluetas planas y oscuras, sin caras, que se ven siempre de espaldas.
-- **Luz y hora:** el mismo gris; siluetas sin color.
-- **Paleta:** silueta `#1C1F26`, huesos `#A39E93`, día gris `#A7AEB5`.
-- **Efecto:** **SS-FX-12** (huesos que se vuelven caravana).
-- **Sonido:** estruendo de cadenas (SS-SND-02) que crece; pendiente de sonido-voz.
-- **Conjunto:**
-  1. `sunny-rey-BS-P4-final.png` · fotograma inicial (el final de C11) · DISEÑO
-  2. REF-76 · huesos en el camino · DISEÑO · **por generar**
-  3. REF-45 v5 · camino · DISEÑO
-  4. **L10-O64 · POSE · silueta** (marcha encorvada, cabeza baja), recortada a silueta negra plana sin ropa ni cara. Es el único caso de la llegada: `PRISIONEROS-F0` es un efecto sin lámina y no hay otra forma de dar el paso.
-- **Pose del atlas (en texto):** L10-O61 (marcha con la cadena baja), L11-P05 (paso encorvado).
-- **Qué se mueve en 6 s:** 0–2: los huesos se desvanecen. 2–4: en el fondo del camino, arriba, aparecen las siluetas en fila, una tras otra. 4–6: bajan hacia cámara caminando hacia atrás; la cadena se balancea entre ellas.
-- **Continuidad:** el último cuadro es el inicio de C14.
-
-#### C14 · `sunny-rey-BS-P7` · El tiempo se para · NUEVO
-- **Momento:** «El tiempo se ralentizó, se detuvo y luego reanudó su ritmo habitual», y la voz repite el mensaje [✓ pág. 11]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
-- **Acción:** la caravana fantasma frena, se queda quieta y recupera el color; la luz pasa a la de la marcha y la fila empieza a subir, de espaldas a cámara.
-- **Encuadre y cámara:** C2, fija.
-- **Personajes:** `PRISIONEROS-F0` → `PRISIONEROS-F1` (recuperan el color).
-- **Luz y hora:** del gris a la **tarde avanzada encapotada**: cielo gris acero, sol tapado por la cresta, luz difusa sin sombras duras. Desde aquí ya no hay luna.
-- **Paleta:** cielo `#7A828C`, nieve `#C3C9CF`, losas `#5E6268`; prisioneros `#4C4C50`, `#5E5145`, `#55594F`.
-- **Efecto:** **SS-FX-13** (el tiempo se detiene).
-- **Sonido y voz:** cadenas que frenan, 1 s de silencio y el viento que vuelve. H0b (SS-SND-22 A).
-- **Conjunto:**
-  1. `sunny-rey-BS-P7-v1.png` · fotograma inicial: siluetas quietas en el camino gris · DISEÑO · por generar
+- **Personajes:** caravana fantasma `PRISIONEROS-F0` → `PRISIONEROS-F1` ([esclavos-caravana](../../../../biblioteca/personajes/shadow-slave/esclavos-caravana.md)). Al principio son siluetas planas y oscuras, sin caras, que se ven siempre de espaldas, unidas por la línea de la cadena. Al final son los prisioneros de REF-38.
+- **Luz y hora:** del gris de día a la **tarde avanzada encapotada**: cielo gris acero, sol tapado por la cresta, luz difusa sin sombras duras. Sin luna.
+- **Paleta:** silueta `#1C1F26` y día gris `#A7AEB5` → cielo `#7A828C`, nieve `#C3C9CF`, losas `#5E6268`; prisioneros `#4C4C50`, `#5E5145`, `#55594F`.
+- **Efecto:** **SS-FX-13** (el tiempo se detiene). Es el único del clip; la caravana que baja de espaldas es solo un modo de andar.
+- **Sonido y voz:** estruendo de cadenas (SS-SND-02) que frena; 1 s de silencio; vuelve el viento. **H0b** (SS-SND-22 A) desde el segundo de quietud.
+- **Conjunto (toma de video):**
+  1. `sunny-rey-BS-P7-v2.png` · fotograma inicial: las siluetas bajando de espaldas por el camino gris, en C2 · DISEÑO · por generar
   2. REF-77 · camino de tarde encapotada · DISEÑO · **por generar**
   3. REF-38 v1 · `PRISIONEROS-F1` · DISEÑO
   4. REF-45 v5 · camino · DISEÑO (solo la planta; la luz la da REF-77)
-- **Pose del atlas:** L10-O61 (marcha con la cadena baja).
-- **Qué se mueve en 6 s:** 0–2: las siluetas frenan y se quedan quietas; la nieve queda suspendida en el aire. 2–3: quietud total. 3–6: la luz cambia, las figuras recuperan el color y echan a andar hacia arriba, alejándose; la nieve vuelve a caer de lado.
-- **Continuidad:** corte a C15, ya en la marcha. La caravana sube; es la dirección de toda la escena 3.
+- **Para generar el fotograma inicial** (paso de imagen, antes del video): `sunny-rey-BS-P4-final.png` (el mismo cuadro, para el fundido) + REF-45 v5 + **L10-O64 · POSE · silueta** (marcha encorvada y cabeza baja, recortada a silueta negra plana, sin ropa ni cara). Es el único código del atlas que se adjunta en la llegada: `PRISIONEROS-F0` es un efecto sin lámina y no hay otra forma de dar el paso.
+- **Pose del atlas (en texto):** L10-O61 (marcha con la cadena baja), L11-P05 (paso encorvado).
+- **Qué se mueve en 6 s:** 0–2: las siluetas bajan hacia cámara caminando hacia atrás y la cadena se balancea entre ellas. 2–3: frenan y se quedan quietas; la nieve queda suspendida en el aire. 3–4: quietud total. 4–6: la luz pasa a la de la tarde, las figuras recuperan el color y echan a andar cuesta arriba, alejándose; la nieve vuelve a caer de lado.
+- **Fotograma inicial / final:** inicial sí; final opcional (la fila de color subiendo, en la luz de REF-77).
+- **Continuidad:** corte a C15, ya en la marcha. La caravana sube, que es la dirección de toda la escena 3.
 - **Duda de guion:** la novela pone aquí «¿Qué… qué demonios es esto?» [✓ pág. 11]. No está en el guion; lo decide el guionista.
 
 ### Escena 3 · La marcha (págs. 11–14)
@@ -369,7 +323,7 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 - **Continuidad:** viene de C15 (la misma cadena, de izquierda a derecha). La túnica de Sunny, entera por detrás.
 
 #### C17 · `sunny-rey-BL-P10` · Los grilletes en las muñecas · NUEVO
-- **Momento:** «Lo que más le dolía eran las muñecas, maltratadas por los grilletes de hierro»; cada roce del metal helado le da una punzada [✓ pág. 11]. **Duración:** clip 6 s, se montan 3 s. **9:16:** V.
+- **Momento:** «Sus muñecas eran la fuente principal de agonía: maltratadas por los grilletes de hierro, enviaban una punzada de dolor cada vez que el metal helado tocaba su piel irritada» [✓ pág. 11]. **Duración:** clip 6 s, se montan 3 s. **9:16:** V.
 - **Acción:** detalle de las manos de Sunny: el grillete helado golpea la piel irritada a cada paso y los dedos se encogen.
 - **Encuadre y cámara:** detalle, normal, fija con respiración. Ángulo: L13-G46.
 - **Personajes:** manos de Sunny `SUNNY-F1a`.
@@ -433,7 +387,7 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
   1. `sunny-rey-BL-P4-v2.png` · fotograma inicial · DISEÑO · por generar (v1 con la túnica de REF-03; aquí apenas se ve)
   2. REF-72 · `SUNNY-F1a` · DISEÑO · **por generar** (en primer plano vale REF-03)
   3. REF-20 v1 · expresiones de Sunny · DISEÑO
-  4. (falta) imagen de referencia de las runas SS-FX-03: no existe (ver «Huecos»)
+  4. REF-78 · runas del Hechizo, SS-FX-03 ([efectos](../../../../biblioteca/efectos.md)), plata fría `#CFDAE8` · DISEÑO · **por generar**
 - **Pose del atlas:** L01-E02 y L01-E05 (cabeza alzada y boca abierta: pierde la compostura).
 - **Qué se mueve en 6 s:** 0–1: los ojos se fijan en el aire. 1–3: las runas se encienden una a una, flotando. 3–5: las runas se ordenan en líneas; los ojos las leen. 5–6: la boca se abre y la cara se le cae.
 - **Continuidad:** las runas solo las ve él: en C21 desaparecen.
@@ -452,6 +406,7 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
   2. REF-72 · `SUNNY-F1a` · DISEÑO · **por generar**
   3. REF-25 v1 · `SHIFTY-F1` · DISEÑO
   4. REF-64 v1 · expresiones de Shifty · DISEÑO
+- **Runas, en texto (no caben en las 4 imágenes):** las de REF-78 (SS-FX-03): runas de un alfabeto antiguo, en plata fría `#CFDAE8`, finas y luminosas, flotando en el aire delante de la cara de Sunny; se deshacen en chispas de plata cuando las barre con la mano. Nada de paneles, marcos ni azul de «Sistema». REF-78 no se adjunta aquí: el aspecto lo fija C20, la toma anterior.
 - **Pose del atlas:** L01-P05 y L10-O60 (caída sobre una rodilla, la mano al suelo), L11-P06 (de rodillas, manos apoyadas), solo hasta la rodilla: los pies, tapados por la nieve. Shifty: L07-E04 (ojos muy abiertos). Para el grito no hay código: lo da REF-64.
 - **Qué se mueve en 6 s:** 0–2: Sunny pierde el paso y se va hacia delante. 2–3: la cadena se tensa con un tirón y Shifty se tambalea detrás. 3–5: Shifty le grita; Sunny barre las runas con la mano y se borran. 5–6: se levanta, recupera el paso y vuelve a dar un tirón sin querer.
 - **Continuidad:** después de esto ya no hay runas en el aire.
@@ -607,41 +562,43 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 - **Qué se mueve en 6 s:** 0–3: un esclavo cae de rodillas y no se levanta. 3–6: los soldados lo sueltan de la cadena y lo arrastran hacia el borde; corte antes del borde.
 - **Por qué es opcional:** es duro y no está en el guion. N3 ya cuenta que Sunny no llegará a los diecisiete.
 
-#### C29 · `sunny-rey-BL-P18` · Anochecer; el fin del empedrado · NUEVO
-- **Momento:** el sol se esconde detrás de la montaña [✓ pág. 16]; las losas se acaban donde empiezan «las rocas afiladas»; bayas rojas «agrupándose aquí y allá a lo largo del camino» [✓ pág. 17]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
-- **Acción:** la fila sale del empedrado a las rocas mientras la luz se apaga; al pie de la pared, matas de bayas rojas sobre la nieve.
-- **Encuadre y cámara:** general, cuesta arriba (C1 de `camino-empedrado`: pared a la derecha, abismo a la izquierda), normal; fija con respiración.
-- **Personajes:** `PRISIONEROS-F1`, Sunny `SUNNY-F1b` pequeño en la fila, `SOLDADOS-F1`.
-- **Luz y hora:** **anochecer** (momento C): gris azulado que se apaga, sin colores de puesta de sol.
-- **Paleta:** `#3E4756`; bayas `#B3122E` (el único rojo saturado).
-- **Efecto:** ninguno.
-- **Sonido:** SS-SND-01 A, que se va calmando; SS-SND-02.
+#### C29 · `sunny-rey-BL-P18` · Anochecer: «¡Alto la caravana!» · NUEVO
+- **Momento:** «el sol se escondió detrás de la montaña y el cielo comenzó a oscurecerse»; «—¡Alto la caravana! ¡Preparen el campamento!»; «los esclavos se detuvieron y cayeron al suelo, temblando y exhaustos», en «el pequeño claro donde el camino se ensanchaba», algo protegido del viento «por una masa saliente de roca» [✓ pág. 16]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
+- **Acción:** la luz se apaga tras la montaña; la fila llega al claro bajo la roca saliente, se para a la orden del soldado jefe y los esclavos se dejan caer al suelo.
+- **Encuadre y cámara:** general, cuesta arriba (C1 de `camino-empedrado`: pared a la derecha, abismo a la izquierda), con el claro y la roca saliente al fondo; normal; fija con respiración.
+- **Personajes:** `PRISIONEROS-F1`, Sunny `SUNNY-F1b` pequeño en la fila, `SOLDADOS-F1` (el soldado jefe, a caballo, alza el brazo).
+- **Luz y hora:** **anochecer** (momento C): el sol se esconde tras la montaña y el cielo se oscurece; gris azulado que se apaga, sin colores de puesta de sol. Aún no hay hoguera.
+- **Paleta:** `#3E4756`, roca `#1A1C22`, nieve en sombra `#5C6B80`; prisioneros grises y pardos; Imperio oliva `#423F35`.
+- **Efecto:** ninguno. Sunny empieza a ver en la oscuridad ([Hijo de las Sombras], pág. 16), pero no se muestra aquí: no hay plano suyo y la visión en la oscuridad (`SUNNY-P01`) sale en el bloque G.
+- **Sonido y voz:** SS-SND-01 A, que se va calmando; SS-SND-02 al pararse la cadena; SS-SND-05. La orden «¡Alto la caravana! ¡Preparen el campamento!» no está en el guion: hoy va de fondo, sin subtítulo (ver «Pendiente», guionista).
 - **Conjunto:**
   1. `sunny-rey-BL-P18-v1.png` · fotograma inicial · DISEÑO · por generar
-  2. REF-77 · camino, momento C anochecer · DISEÑO · **por generar** (no hay REF del anochecer: ver «Fichas que faltan»)
-  3. REF-60 v1 · bayas rojas · DISEÑO · con nota
-  4. REF-38 v1 · `PRISIONEROS-F1` · DISEÑO
-- **Pose del atlas:** L12-O05 (composición del suelo: losas con nieve en las juntas), L11-P05 y L10-O64 (marcha encorvada, cansada). Variante a comprobar en la pág. 17: Shifty a cuatro patas hacia las bayas (L07-P04, REF-25).
-- **Qué se mueve en 6 s:** 0–6: la luz baja poco a poco; la fila pasa de las losas a las rocas afiladas; el viento sacude las matas de bayas; la cámara no se mueve.
-- **Continuidad:** las bayas quedan a la izquierda del final del empedrado, como en C1 del campamento. Corte a la hoguera.
+  2. REF-79 · camino al anochecer, fin del empedrado, cámara C1 ([camino-empedrado](../../../../biblioteca/escenarios/shadow-slave/camino-empedrado.md)) · DISEÑO · **por generar** (después de aprobar REF-77, a partir de ella)
+  3. REF-38 v1 · `PRISIONEROS-F1` · DISEÑO
+  4. REF-37 v1 · `SOLDADOS-F1` · DISEÑO · con nota
+- **No cabe:** REF-12 (el claro y la roca saliente, al fondo y pequeños: los lleva el fotograma inicial) ni REF-13 (el carro, a la cabeza).
+- **Pose del atlas:** L02-P05 y L11-P06, L11-P07 (de rodillas, manos al suelo: caen al suelo, exhaustos), L10-O60; L11-P05 (marcha encorvada) para los que aún llegan.
+- **Qué se mueve en 6 s:** 0–2: la fila llega al claro mientras la luz baja. 2–3: el soldado jefe alza el brazo; la cadena se para. 3–6: los esclavos se dejan caer al suelo uno tras otro, temblando; la luz sigue apagándose.
+- **Continuidad:** corte a la hoguera ya encendida (C30), en la misma plataforma.
 
-#### C30 · `sunny-rey-BL-P7` · El campamento · CORREGIDO
-- **Momento:** acampan bajo la roca saliente con una gran hoguera; los esclavos se dejan caer en círculo; Sunny, de los débiles, queda por fuera [✓ págs. 16–17]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
-- **Acción:** la gran hoguera bajo la roca; los esclavos caen al suelo en círculo; Sunny, en el borde, al frío.
-- **Encuadre y cámara:** general, normal, fija con respiración (E2). Cámara C1 de `campamento-hoguera`.
-- **Personajes:** `SUNNY-F1b`, `PRISIONEROS-F1`, `SOLDADOS-F1` a pie, el carro al fondo.
-- **Luz y hora:** noche **sin luna**: la hoguera es la única luz cálida; los bordes, en el resplandor gris azulado de la nieve.
-- **Paleta:** fuego `#E8742A`, brasas `#FF9A3C`, resplandor de la nieve `#3A4658`, cielo y abismo `#07080B`, roca `#1A1C22`.
+#### C30 · `sunny-rey-BL-P7` · El campamento y las bayas · CORREGIDO
+- **Momento:** los soldados reúnen a los esclavos en un círculo apretado y encienden una gran hoguera; el carro, con la cadena principal sujeta, se empuja para bloquear el viento; los más débiles, como Sunny, quedan en el extremo exterior, «con la espalda congelándose por el frío» [✓ pág. 16]. «A unos pasos de ellos, donde el camino pavimentado terminaba y comenzaban las rocas afiladas, crecían entre la nieve bayas de color rojo brillante esparcidas»; «Los ojos del esclavo escurridizo brillaron mientras intentaba arrastrarse hacia las bayas a cuatro patas» [✓ pág. 17]. **Duración:** clip 6 s, se montan 5 s. **9:16:** —.
+- **Acción:** la gran hoguera bajo la roca, con el círculo de esclavos; Sunny en el borde, al frío. A unos pasos, donde acaba el empedrado, Shifty se arrastra a cuatro patas hacia las bayas rojas.
+- **Encuadre y cámara:** general, normal, fija con respiración (E2). Cámara C1 de `campamento-hoguera`, con el final del empedrado y las bayas a la izquierda.
+- **Personajes:** `SUNNY-F1b`, Shifty `SHIFTY-F1`, `PRISIONEROS-F1`, `SOLDADOS-F1` a pie, el carro de lado. Scholar, el corpulento y Héroe, solo si caben de fondo.
+- **Luz y hora:** noche **sin luna**: la hoguera es la única luz cálida; los bordes, en el resplandor gris azulado de la nieve. Las bayas, en el borde de la luz del fuego.
+- **Paleta:** fuego `#E8742A`, brasas `#FF9A3C`, resplandor de la nieve `#3A4658`, cielo y abismo `#07080B`, roca `#1A1C22`; bayas `#B3122E` (el único rojo saturado).
 - **Efecto:** chispas de la hoguera.
-- **Sonido y voz:** SS-SND-06, SS-SND-01 B, SS-SND-02. N5 (inicio).
+- **Sonido y voz:** SS-SND-06, SS-SND-01 B, SS-SND-02. N5 (inicio). El aviso de Scholar («Estas bayas se llaman Veneno de Sangre…», pág. 17) no está en el guion: ver «Pendiente», guionista.
 - **Conjunto:**
   1. `sunny-rey-BL-P7-v2.png` · fotograma inicial · DISEÑO · por generar
   2. REF-12 v3 · campamento sin luna · DISEÑO · **por generar** (la v2, solo como planta, recortando la luna)
-  3. REF-03 v1 · `SUNNY-F1b` · DISEÑO
-  4. REF-38 v1 · `PRISIONEROS-F1` · DISEÑO
-- **Pose del atlas:** L02-P05 (de rodillas, manos al suelo: caen al acampar), L11-P06 y L11-P07 (caídas), L11-E01 a E05 (caras de fondo, dentro de la gama de REF-38).
-- **Qué se mueve en 6 s:** 0–6: llamas y chispas; los esclavos se dejan caer junto al fuego uno tras otro; Sunny se sienta en el borde, de espaldas a la oscuridad, y se abraza las rodillas.
-- **Continuidad:** es la plataforma del ataque del bloque A: los mismos ejes (C1 hacia la pared).
+  3. REF-60 v1 · bayas rojas · DISEÑO · con nota
+  4. REF-25 v1 · `SHIFTY-F1` · DISEÑO
+- **No caben:** REF-03 (Sunny) ni REF-38 (prisioneros). Van en el fotograma inicial; en C31 Sunny vuelve con REF-03.
+- **Pose del atlas:** L07-P04 (Shifty agachado, una mano en el suelo: se arrastra hacia las bayas); L11-E01 a E05 (caras de fondo, dentro de la gama de REF-38).
+- **Qué se mueve en 6 s:** 0–3: llamas y chispas; el círculo se aprieta junto al fuego y Sunny, en el borde, encoge los hombros. 3–6: Shifty, con los ojos brillantes, se arrastra a cuatro patas hacia las bayas, tirando de la cadena, y se queda quieto con la mano a medio camino.
+- **Continuidad:** es la plataforma del ataque del bloque A, con los mismos ejes (C1 hacia la pared). Las bayas quedan a la izquierda, donde acaba el empedrado, como en la ficha del campamento.
 
 #### C31 · `sunny-rey-BL-P8` · Los ojos
 - **Momento:** «finalmente reconoció el lugar del campamento» [✓ pág. 17]. **Duración:** clip 6 s, se montan 2 s. **9:16:** V.
@@ -670,7 +627,7 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 - **Sonido y voz:** SS-SND-01 D (viento quieto). Final de N5 y 1 s de pausa.
 - **Conjunto:**
   1. `sunny-rey-BL-P9-v2.png` · fotograma inicial: la plataforma del campamento con los huesos bajo la nieve · DISEÑO · por generar
-  2. REF-76 · huesos · DISEÑO · **por generar** (si entra el sueño, reutilizar también `sunny-rey-BS-P5-v1.png`)
+  2. REF-76 · huesos · DISEÑO · **por generar** (reutilizar también `sunny-rey-BS-P4-final.png`, los huesos del sueño en C11)
   3. REF-12 v3 · campamento · DISEÑO · **por generar**
 - **Pose del atlas:** ninguna (ángulo L13-G45).
 - **Qué se mueve en 6 s:** 0–6: la nieve se mueve apenas sobre los huesos. Casi fija: puede ir como imagen fija con el movimiento en edición.
@@ -684,28 +641,28 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 
 | REF | Qué | Tomas |
 |---|---|---|
-| REF-03 v1 | `SUNNY-F1b` | C25, C27, C30, C31 · interina de REF-72 (sin espalda a la vista) en C16, C17, C20 |
+| REF-03 v1 | `SUNNY-F1b` | C25, C27, C31 (en C30 va en el fotograma) · interina de REF-72 (sin espalda a la vista) en C16, C17, C20 |
 | REF-06 v1 | Capa de piel y botas | C24 |
 | REF-07 v1 | `HEROE-F1` | C23, C26 |
 | REF-17 v1 | Grilletes y cadena | C15, C17 |
 | REF-20 v1 | Expresiones de Sunny | C06, C20, C25, C27, C31 |
 | REF-22 v1 | `ERUDITO-F1` | C22 |
-| REF-25 v1 | `SHIFTY-F1` | C16, C21 (C29, variante) |
+| REF-25 v1 | `SHIFTY-F1` | C16, C21, C30 |
 | REF-35 v1 | `VETERANO-F1` a caballo | C24, C26 |
 | REF-36 v5 | `CORPULENTO-F1` | C16, C22 |
-| REF-37 v1 | `SOLDADOS-F1` | C18, C19, C28 |
-| REF-38 v1 | `PRISIONEROS-F1` | C14, C18, C19, C28, C29, C30 |
+| REF-37 v1 | `SOLDADOS-F1` | C18, C19, C28, C29 |
+| REF-38 v1 | `PRISIONEROS-F1` | C14, C18, C19, C28, C29 (en C30 va en el fotograma) |
 | REF-39 v1 | `POLICIA-F1` | C03, C04, C05 |
 | REF-40 v1 | `CABALLO-F1` | C23, C26 |
 | REF-42 v3 | `SUNNY-F0` | C01, C02, C03, C04, C06 |
 | REF-43 v1 | Parque | C01 |
 | REF-44 v1 | Sala blindada | C03, C04, C05, C06 |
-| REF-45 v5 | Camino de noche (sueño) | C09, C10, C11, C13, C14 · solo planta en C15 |
+| REF-45 v5 | Camino de noche (sueño) | C08, C11, C14 (y el fotograma de C14) · solo planta en C15 |
 | REF-46 v1 | Montaña con luna | C08 |
-| REF-47 v3 | Montaña de día gris | C10, C18 |
+| REF-47 v3 | Montaña de día gris | C18 |
 | REF-58 v3 | Látigo | C24 |
 | REF-59 v1 | Cantimploras | C23 |
-| REF-60 v1 | Bayas | C29 |
+| REF-60 v1 | Bayas | C30 |
 | REF-63 v1 | Expresiones de Scholar | C22 |
 | REF-64 v1 | Expresiones de Shifty | C21 |
 | REF-12 v3 · **por generar** | Campamento sin luna | C30, C32 (C31 por fondo) |
@@ -713,12 +670,15 @@ Toda la escena depende de que el guionista meta el sueño (`fichas.md`, «Pendie
 | REF-73 · **por generar** | `OFICIAL-F1` | C02 |
 | REF-74 · **por generar** | `POLICIAS-F1` | C03 (no cabe; va en el fotograma) |
 | REF-75 · **por generar** | Vestíbulo | C02 |
-| REF-76 · **por generar** | Huesos en el camino | C11, C12, C13, C32 |
+| REF-76 · **por generar** | Huesos en el camino | C11, C32 (y el fotograma de C14) |
 | REF-77 · **por generar** | Camino de tarde (y anochecer) | C14, C15, C19, C28, C29 (fondo del fotograma en C16 a C27) |
+| REF-78 · **por generar** | Runas del Hechizo (SS-FX-03) | C20 · descritas en texto en C21 |
+| REF-79 · **por generar** (después de REF-77) | Camino al anochecer | C29 |
+| REF-80 · **por generar** | Vaso de café | C01 |
 
 Las aprobadas que no salen en la llegada aunque la ficha las cita: REF-13 (carro), REF-41 (bueyes), REF-54 (espada), REF-57 (lanza). Van pequeñas en C18 y C23 y las lleva el fotograma inicial; si artista-prompts necesita una de ellas, sustituye a la de menor prioridad de esa tarjeta.
 
-### Códigos del atlas usados (todos POSE; C13 es la única silueta adjunta)
+### Códigos del atlas usados (todos POSE; L10-O64 en el fotograma de C14 es la única silueta adjunta)
 
 | Código | Qué | Tomas |
 |---|---|---|
@@ -731,9 +691,9 @@ Las aprobadas que no salen en la llegada aunque la ficha las cita: REF-13 (carro
 | L02-V03 · L02-D08 | Espalda ensangrentada (dónde cae) | C16 |
 | L02-E04 · L02-E05 | Cabeza baja; dientes visibles | C22 |
 | L02-P05 | De rodillas, manos en el suelo | C30 |
-| L03-V03 · L03-V04 · L03-D06 | Cornisa, pared, borde | C09, C10 |
+| L03-V03 · L03-V04 · L03-D06 | Cornisa, pared, borde | C08 |
 | L03-D02 | Nieve pisada | C15 |
-| L03-D05 | Nieve arrastrada | C09 |
+| L03-D05 | Nieve arrastrada | C08 |
 | L04-P01 | Rifle bajo | C03 |
 | L05-P05 | Lanza vertical (solo el ángulo) | C23 |
 | L06-P01 · L06-P02 | De rodillas junto a la silla; mira el reloj | C04 |
@@ -741,7 +701,7 @@ Las aprobadas que no salen en la llegada aunque la ficha las cita: REF-13 (carro
 | L06-E01 | Ceño marcado | C04 |
 | L06-E03 · L06-E06 | Cara curtida, ojos severos | C05 |
 | L07-E01 · L07-E04 | Ojos rápidos | C16, C21 (E04) |
-| L07-P04 | A cuatro patas (variante a comprobar) | C29 |
+| L07-P04 | Agachado, una mano en el suelo (Shifty hacia las bayas) | C30 |
 | L08-P01 | Látigo alzado | C24 |
 | L08-P03 · L08-E02 | Señala; boca abierta | C26 |
 | L08-P04 · L08-E06 | Látigo recogido; ceño | C26 |
@@ -750,20 +710,21 @@ Las aprobadas que no salen en la llegada aunque la ficha las cita: REF-13 (carro
 | L09-V04 | Puerta acorazada abierta (encuadre) | C03 |
 | L10-O25 a O29 | Eslabones | C17 |
 | L10-O31 a O34 | Látigo en la mano | C24 |
-| L10-O60 | Arrodillada, mano en el suelo | C21, C28 |
-| L10-O61 | Marcha con la cadena baja | C13, C14, C16 |
-| L10-O64 | Marcha encorvada | **C13 (POSE · silueta, adjunta)**, C29 |
+| L10-O60 | Arrodillada, mano en el suelo | C21, C28, C29 |
+| L10-O61 | Marcha con la cadena baja | C14, C16 |
+| L10-O64 | Marcha encorvada | **C14 (POSE · silueta, adjunta al fotograma inicial)** |
 | L10-O86 · L10-O91 | Reloj y esfera | C04 |
 | L10-O99 | Puerta circular | C03 |
 | L11-V01 | Jinetes en los dos extremos (solo la idea) | C18 |
-| L11-P01 a P05 | Marcha encorvada | C13 (P05), C18, C29 (P05) |
-| L11-P06 · L11-P07 | Caídas de rodillas | C21 (P06), C28, C30 |
+| L11-P01 a P05 | Marcha encorvada | C14 (P05), C18, C29 (P05) |
+| L11-P06 · L11-P07 | Caídas de rodillas | C21 (P06), C28, C29 |
 | L11-P08 a P10 | Caídas | C28 |
 | L11-E01 a E05 | Caras de fondo | C30 |
+| L02-P05 (antes en C30) | De rodillas, manos en el suelo | C29 |
 | L11-D01 · L11-D02 | Manos con grilletes | C17 |
-| L12-O05 | Composición del suelo | C16, C29 |
-| L12-O06 | Detalle del empedrado | C11, C12, C15 |
-| L12-O10 | Abismo | C09 |
+| L12-O05 | Composición del suelo | C16 |
+| L12-O06 | Detalle del empedrado | C11, C15 |
+| L12-O10 | Abismo | C08 |
 | L12-O13 | Perfil del desnivel | C18 |
 | L12-O28 a O32 | Curvas del látigo | C24 |
 | L12-O58 a O61 | Paso del caballo | C18, C19, C23 |
@@ -773,7 +734,7 @@ Las aprobadas que no salen en la llegada aunque la ficha las cita: REF-13 (carro
 | L13-G43 | Plano medio | C01, C16, C21 |
 | L13-G44 | Contrapicado | C24 |
 | L13-G45 | Picado | C03, C18, C32 |
-| L13-G46 | Plano detalle | C12, C15, C17, C31 |
+| L13-G46 | Plano detalle | C15, C17, C31 |
 
 **Pendientes de Luis, no usados todavía:** L01-E08 (gesto de frío de `SUNNY-F1a`, alternativa en C16) y L05-E05 («Pensativo» de Héroe, pág. 16; entraría en un plano de Héroe al acampar, que hoy no existe).
 
@@ -800,16 +761,16 @@ De los 570 códigos se usan 93. El resto, por grupos:
 
 | Toma | Qué falta | Sin eso… |
 |---|---|---|
-| C01 | El vaso de café (`SUNNY-F0`): no hay REF; REF-42 lleva las manos vacías | Va solo en texto; el motor puede ponerle logotipo o forma de taza |
+| C01 | REF-80 (vaso de café), por generar; REF-42 lleva las manos vacías | Hasta que exista, va solo en texto y el motor puede ponerle logotipo o forma de taza |
 | C02 | REF-73 (oficial) y REF-75 (vestíbulo) | No se puede generar. Es opcional |
 | C03 | REF-74 (policías con rifle) | Salen del fotograma inicial, sin hoja que los fije |
-| C10, C11, C13, C14 | Clip o imagen de SS-FX-10 a SS-FX-13 y su sonido | Solo hay fragmento de prompt; el efecto se juega en la primera toma |
-| C11, C12, C13, C32 | REF-76 (huesos en el camino) | No hay sueño ni recuerdo que generar |
-| C13 | Lámina de `PRISIONEROS-F0` (siluetas) | Se cubre con L10-O64 recortado a silueta. Es el único código del atlas que entra en las 4 imágenes |
+| C11, C14 | Clip o imagen de SS-FX-11 y SS-FX-13, y su sonido (SS-FX-10 y SS-FX-12 pasan a cortes del editor) | Solo hay fragmento de prompt; el efecto se juega en la primera toma |
+| C11, C14 (fotograma), C32 | REF-76 (huesos en el camino) | No hay huesos del sueño ni recuerdo que generar |
+| C14 | Lámina de `PRISIONEROS-F0` (siluetas) | Se cubre con L10-O64 recortado a silueta, adjunto al generar el fotograma inicial. Es el único código del atlas que se adjunta |
 | C14 a C29 | REF-77 (camino de tarde encapotada) | Toda la marcha queda sin fondo aprobado; REF-45 v5 es de noche con luna y solo vale como planta |
-| C29 | REF del camino al **anochecer** (momento C): no existe ni está propuesta | Se saca de REF-77 oscurecida, sin hoja propia |
+| C29 | REF-79 (camino al anochecer), por generar después de REF-77 | Sin ella, el anochecer sale de REF-77 oscurecida |
 | C16, C17, C20, C21 | REF-72 (`SUNNY-F1a`, túnica entera) | REF-03 solo vale si no se ve la espalda; en C21 (cae hacia delante) se puede ver |
-| C20, C21 | Imagen de referencia de las runas del Hechizo (SS-FX-03): no hay hoja ni clip | El motor tiende al «Sistema» azul holográfico (lo que pinta el atlas). Hace falta una hoja en plata fría `#CFDAE8` |
+| C20 (C21 en texto) | REF-78 (runas del Hechizo, SS-FX-03), por generar | Sin ella, el motor tiende al «Sistema» azul holográfico que pinta el atlas |
 | C22 | Detalle de las marcas de la nuca (sin hoja) | No se ven en esta toma; hace falta si algún plano las enseña |
 | C30, C31, C32 | REF-12 v3 (campamento sin luna) | La v2 tiene luna: solo como planta |
 
@@ -823,27 +784,25 @@ Personaje, prenda, escenario, objeto o efecto que alguna toma necesita y que no 
 |---|---|---|---|---|
 | `SUNNY-F1a` (túnica entera) | Personaje, fase | Ficha sí; REF-72 por generar; el atlas no sirve (L01 trae la espalda rota) | C16, C17, C20, C21 | director-arte y artista-prompts |
 | Camino de tarde encapotada (momento B) | Escenario | Ficha sí; REF-77 por generar; L03 solo como guía de luz | C14–C29 | director-arte y artista-prompts |
-| Camino al anochecer (momento C) | Escenario | Ficha sí (§5); **ninguna REF propuesta** | C29 | director-arte (decidir si basta REF-77 oscurecida) |
-| Huesos en el camino (sueño, fondo C3) | Escenario | Ficha sí; REF-76 por generar | C11–C13, C32 | director-arte y artista-prompts (y antes, el sí del guionista) |
+| Huesos en el camino (sueño) | Escenario | Ficha sí; REF-76 por generar | C11, C14 (fotograma), C32 | director-arte y artista-prompts |
 | Campamento sin luna | Escenario | Ficha sí; REF-12 v3 por generar | C30–C32 | artista-prompts |
 | Oficial del vestíbulo | Personaje | Ficha sí; REF-73 por generar | C02 | director-arte, solo si C02 entra |
 | Vestíbulo | Escenario | Ficha sí; REF-75 por generar; L09-D01, D02, D04 de guía | C02 | director-arte, solo si C02 entra |
 | Policías de la sala | Personaje | Ficha sí; REF-74 por generar; L04-P01 de pose | C03 | artista-prompts |
-| Vaso de café | Objeto | Descrito en `sunny.md` (F0); **sin REF** | C01 | director-arte |
-| Runas del Hechizo (SS-FX-03) | Efecto | Fila en `efectos.md`; **sin hoja ni clip** | C07, C20, C21 | director-arte (hoja) y artista-prompts |
-| SS-FX-10 a SS-FX-13 | Efecto | Fragmento de prompt; sin clip ni sonido | C10, C11, C13, C14 | artista-prompts (prueba) y sonido-voz |
-| `PRISIONEROS-F0` (caravana fantasma) | Personaje, fase | Es un efecto, sin lámina; se cubre con L10-O64 en silueta | C13, C14 | director-arte (confirmar el recorte) |
+| SS-FX-11 y SS-FX-13 | Efecto | Fragmento de prompt; sin clip ni sonido | C11, C14 | artista-prompts (prueba) y sonido-voz |
+| SS-FX-10 y SS-FX-12 como corte de edición | Efecto | El fragmento es de video; falta la receta del corte (parpadeo y fundido) | Cortes C08 → C11 y C11 → C14 | editor; sonido-voz |
+| `PRISIONEROS-F0` (caravana fantasma) | Personaje, fase | Es un efecto, sin lámina; se cubre con L10-O64 en silueta | C14 | director-arte (confirmar el recorte) |
 | Marcas de la nuca de Sunny | Detalle | Bloque de prompt en `sunny.md`; sin hoja; decisión 10c de Luis | Ninguna hoy (C22 si se enseñan) | director-arte |
 | Esposas de policía | Objeto | **Sin ficha** | Ninguna: en C03 ya está atado con correas | Solo si se añade un plano de las esposas |
 | Expresión «Pensativo» de Héroe (L05-E05) | Gesto | Pendiente de Luis | Ninguna hoy | Luis, luego director-arte |
 
 ## Pendiente de otros puestos
 
-1. **guionista:** decidir si entra el sueño (C08–C14). Corregir N4, que dice «de noche» cuando la marcha es de tarde [✓ págs. 13 y 16], y N5, que dice «vio lo que iba a pasar» cuando lo que hace es reconocer el lugar [✓ pág. 17]. Decidir si entran las líneas de la novela que hoy no tienen texto: «¿Qué… qué demonios es esto?» (C14), el grito de Shifty (C21), el corpulento y Scholar (C22), el regaño (C26) y el juramento (C27).
-2. **director-arte:** las fichas de «Fichas técnicas que faltan». Una hoja de las runas en plata fría. Confirmar que L10-O64 recortado a silueta vale para `PRISIONEROS-F0` (C13).
+1. **guionista:** el sueño entra en versión corta (C08, C11, C14; decisión de Luis); falta escribirlo en el Esqueleto. Corregir N4, que dice «de noche» cuando la marcha es de tarde [✓ págs. 13 y 16], y N5, que dice «vio lo que iba a pasar» cuando lo que hace es reconocer el lugar [✓ pág. 17]. Decidir si entran las líneas de la novela que hoy no tienen texto: «¿Qué… qué demonios es esto?» (C14), el grito de Shifty (C21), el corpulento y Scholar (C22), el regaño (C26) y el juramento (C27).
+2. **director-arte:** las fichas de «Fichas técnicas que faltan». Confirmar que L10-O64 recortado a silueta vale para `PRISIONEROS-F0` (fotograma de C14).
 3. **artista-prompts:** un prompt de imagen (fotograma inicial) y uno de video por conjunto, con el orden de adjunto de cada tarjeta. Las v2 de `B0-P2`, `BL-P1` a `BL-P9` cambian de luz (tarde encapotada, campamento sin luna) y de fase (`SUNNY-F1a`).
-4. **sonido-voz:** SS-SND-30 se abre, no se cierra (C03). Sonido de SS-FX-10 a 13. SS-SND-23 queda solo en el vestíbulo (C02).
-5. **editor:** el montaje de la llegada cambia de 59 s a 83 s (sin sueño) o 113 s (con sueño). El orden cantimplora → latigazo se invierte respecto al v1 (BL-P6 antes que BL-P5). BL-P9 ya no es una visión: es un recuerdo.
+4. **sonido-voz:** SS-SND-30 se abre, no se cierra (C03). Sonido de SS-FX-11 y 13 (clips C11 y C14) y del parpadeo y el fundido de los cortes C08 → C11 y C11 → C14. SS-SND-23 queda solo en el vestíbulo (C02).
+5. **editor:** el montaje de la llegada cambia de 59 s a 95 s (con el sueño corto). Dos cortes del sueño son tuyos: el parpadeo del tiempo al revés (C08 → C11) y el fundido de huesos a caravana (C11 → C14), de 12 fotogramas cada uno. El orden cantimplora → latigazo se invierte respecto al v1 (BL-P6 antes que BL-P5). BL-P9 ya no es una visión: es un recuerdo.
 6. **supervisor-calidad:** revisión 2 (animática) de esta línea de tiempo, junto con `fichas-llegada` y `atlas-revision-llegada`.
 
 Crédito: *Shadow Slave*, de Guiltythree. Citas de la traducción al español de LatamNovels, Vol 01. Láminas del atlas: material aportado por Luis.

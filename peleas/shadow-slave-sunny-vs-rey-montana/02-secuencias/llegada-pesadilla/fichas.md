@@ -14,10 +14,11 @@
 
 | Ficha | ID de fase | Estado de referencia | Qué cambió hoy |
 |---|---|---|---|
-| [Sunny](../../../../biblioteca/personajes/shadow-slave/sunny.md) | `SUNNY-F0` | **Aprobada** (REF-42 v3). La taza de café no está en la hoja: se añade en el plano | Pelo, ojos y piel con sus páginas (Vol 01 págs. 6, 54, 64, 67; Vol 02 págs. 52, 123, 616). F0 pieza por pieza según REF-42 (cordones, canalé, bolsillo canguro, puntera de goma), taza sin logotipo, esposas al bajar y correas en la silla; paleta F0 con hex; nuevos «No hacer» |
+| [Sunny](../../../../biblioteca/personajes/shadow-slave/sunny.md) | `SUNNY-F0` | **Aprobada** (REF-42 v3). El vaso de café no está en la hoja: va con su propia REF (REF-80, ver abajo) | Pelo, ojos y piel con sus páginas (Vol 01 págs. 6, 54, 64, 67; Vol 02 págs. 52, 123, 616). F0 pieza por pieza según REF-42 (cordones, canalé, bolsillo canguro, puntera de goma), taza sin logotipo, esposas al bajar y correas en la silla; paleta F0 con hex; nuevos «No hacer» |
 | [Oficial del vestíbulo](../../../../biblioteca/personajes/shadow-slave/oficial-vestibulo.md) | `OFICIAL-F1` | **Generar** (REF-73), solo si el storyboard le da plano | **Ficha nueva**: uniforme de REF-39 mal llevado, chaqueta abierta, mancha de café, cinco expresiones del texto (págs. 6–7) |
 | [Policías de la sala blindada](../../../../biblioteca/personajes/shadow-slave/policias-sala-blindada.md) | `POLICIAS-F1` | **Generar** (REF-74, hoja de grupo de 3) | **Ficha nueva**, genérica: chaleco gris, sin casco y con la cara a la vista, rifle negro sin marca, esposas; seis en total |
 | [Policía viejo](../../../../biblioteca/personajes/shadow-slave/policia-viejo.md) | `POLICIA-F1` | **Aprobada** (REF-39 v1; subir el azul en edición) | Datos con página (Vol 01 págs. 7–9); uniforme pieza por pieza según REF-39; sin pistola a la vista (la REF no la tiene); paleta ampliada; más «No hacer» |
+| [Vaso de café](../../../../biblioteca/objetos/shadow-slave/vaso-cafe.md) | Objeto de `SUNNY-F0` · C01 | **Generar** (REF-80) | **Ficha nueva**: café auténtico y vegetal, no sintético (pág. 6); vaso desechable de papel de doble pared, blanco roto, tapa marrón, sin logotipo; con las dos manos; hilo de vapor; café solo; L13-G55 (taza de cerámica) descartada. Sale de la fila de `sunny.md` |
 | [Mundo real: banco y comisaría](../../../../biblioteca/escenarios/shadow-slave/mundo-real-sunny.md) | A parque · B vestíbulo · C sala blindada | A **aprobada** (REF-43) · B **generar** (REF-75) si hay plano · C **aprobada con nota** (REF-44: colchoneta gris claro, la ficha la pide negra) | Una sola ficha con tres zonas y cámaras; vestíbulo con mostrador, terminal y botón (pág. 7); sala con techo blindado, silla de plástico y «cama médica reforzada» (págs. 63–64), puerta de 2,2 m con pernos; **sin luz roja en el sótano**: la baliza es del vestíbulo; la sala se apaga desde los bordes al dormirse (pág. 9); clima y micropolvo (pág. 15); paleta ampliada |
 
 ## El sueño de entrada
@@ -44,7 +45,7 @@
 | [Caballo blanco de Héroe](../../../../biblioteca/personajes/shadow-slave/caballo-blanco-heroe.md) | `CABALLO-F1` | **Aprobada** (REF-40 v1) | Pág. 13; el blanco bajo cielo encapotado con hex |
 | [Veterano del látigo](../../../../biblioteca/personajes/shadow-slave/veterano-latigo.md) | `VETERANO-F1` a caballo | **Aprobada** (REF-35 v1) | Estado al día; el latigazo y el regaño con página (págs. 13–14): para el caballo unos pasos detrás y regaña de cerca |
 | [Soldados imperiales](../../../../biblioteca/personajes/shadow-slave/soldados-imperiales.md) | `SOLDADOS-F1` a caballo | **Aprobada con nota** (REF-37 v1) | Págs. 11, 16 y 33; pasan al paso por el lado del abismo; paleta de capucha, botas, caballos y manta |
-| [Camino empedrado](../../../../biblioteca/escenarios/shadow-slave/camino-empedrado.md) | Momento B · marcha (tarde) · C · anochecer | **Generar** (REF-77, tarde encapotada) · REF-45 v5 solo vale para el sueño | **Hora corregida**: la marcha es de tarde avanzada con cielo encapotado, no de noche (págs. 13 y 16). Cámaras, bayas rojas y fin del empedrado (pág. 17), carretera del Imperio (pág. 36), paleta de tarde |
+| [Camino empedrado](../../../../biblioteca/escenarios/shadow-slave/camino-empedrado.md) | Momento B · marcha (tarde) · C · anochecer | **Generar** (REF-77, tarde encapotada; REF-79, anochecer, después de REF-77) · REF-45 v5 solo vale para el sueño | **Hora corregida**: la marcha es de tarde avanzada con cielo encapotado, no de noche (págs. 13 y 16). Cámaras, bayas rojas y fin del empedrado (pág. 17), carretera del Imperio (pág. 36), paleta de tarde |
 | [Sendero de los peregrinos](../../../../biblioteca/escenarios/shadow-slave/sendero-peregrinos.md) | Tramo bajo = camino empedrado | Sin cambios de REF | **Hora aclarada**: su tramo bajo es la carretera de la marcha, que es de tarde; la luz difusa de día entra por el lado abierto |
 | [Montaña negra](../../../../biblioteca/escenarios/shadow-slave/montana-negra.md) | Momentos marcha y anochecer | **Aprobada** REF-47 (día gris) para los generales de la marcha, oscurecida en color | **Hora corregida**: luna solo en el sueño; marcha de tarde; anochecer (pág. 16); **la noche del ataque es sin luna** (pág. 25); roca negra con página |
 | [Grilletes y cadena](../../../../biblioteca/objetos/shadow-slave/grilletes-cadena.md) | — | **Aprobada** (REF-17 v1) | Págs. 11, 16, 20, 22 y 23; cerradura de caja con mecanismo «sofisticado»; escarcha en la marcha; la cadena en la caravana fantasma |
@@ -52,7 +53,8 @@
 | [Carro pesado y cuñas](../../../../biblioteca/objetos/shadow-slave/carro-cunas.md) | — | **Aprobada** (REF-13 v1) | Págs. 16 y 29; va a la cabeza de la caravana [◇ recomendado]; escarcha y madera mojada con hex |
 | [Capa de piel y botas](../../../../biblioteca/objetos/shadow-slave/capa-piel-botas.md) | Estado «Veterano» | **Aprobada** (REF-06 v1) | Págs. 13 y 34; la lleva el veterano en la llegada; «No hacer» de capa o botas en Sunny antes del cap. 8 |
 | Látigo, lanza, espada corta, cantimplora | — | **Aprobadas** (REF-58 v3, REF-57, REF-54 v3, REF-59) | Sin cambios hoy |
-| Efecto: runas del estado | SS-FX-03 | Sin clip | Sin cambios; anotado su uso en la llegada en `sunny.md` (pág. 12) |
+| [Efecto: runas del Hechizo](../../../../biblioteca/efectos.md#hoja-de-efecto--ss-fx-03--las-runas-del-hechizo) | SS-FX-03 · C20, C21 (C07 opcional) | **Generar** (REF-78, hoja de efecto); sin clip | **Hoja nueva** en `efectos.md`: glifos de inscripción grabada, inventados, en líneas y 9 grupos (págs. 12, 58, 123), sin marco ni panel, a un antebrazo de su cara; aparecen una a una y se disipan en polvo de plata; luz débil solo en su cara (pág. 63); solo las ve él; el texto en español lo pone el editor; nunca «Sistema» azul (L12-O77 a O82, L13-G29 a G36) |
+| [Camino empedrado · anochecer](../../../../biblioteca/escenarios/shadow-slave/camino-empedrado.md) | Momento C · §5b · C29 | **Generar** (REF-79) a partir de REF-77 | **Sección nueva**: el sol tras la cresta, del lado de la pared (pág. 16); fin de las losas y rocas negras afiladas (págs. 17–18); entrada del claro sin hoguera; bayas rojo brillante esparcidas en la nieve, no pegadas a la pared (pág. 17); paleta del anochecer; plano objetivo aunque Sunny ya vea en la oscuridad (pág. 16). Bayas de §4 corregidas. Aviso: posible choque de lados con la planta del campamento |
 
 ---
 
@@ -68,15 +70,16 @@
 | Sueño: tiempo al revés | 11 | Ciclos de día y noche cada vez más rápidos, sol pálido sin calor | Sol `#E9E6DC`, día gris `#A7AEB5` |
 | Sueño: huesos y caravana | 11 | Gris de día frío; huesos limpios, siluetas planas | Huesos `#A39E93`, silueta `#1C1F26` |
 | Marcha | 11–16 | **Tarde avanzada, cielo encapotado gris acero, sol tapado por la cresta, luz difusa sin sombras duras** | Cielo `#7A828C`, nieve `#C3C9CF`, losas `#5E6268` |
-| Anochecer, llegada al campamento | 16 | El sol se esconde tras la montaña; gris azulado que se apaga, sin colores de puesta | `#3E4756` |
+| Anochecer, llegada al campamento | 16–17 | El sol se esconde tras la montaña (franja algo más clara sobre la cresta, lado de la pared); gris azulado que se apaga, sin colores de puesta ni fuego; las bayas, único color | `#3E4756` → `#2A303B`, nieve `#6F7987`, bayas `#B3122E` |
 
 ## Color de cada uno en la llegada (sin mezclar)
 
 | Quién o qué | Color propio | Hex | Ficha |
 |---|---|---|---|
 | Sunny | Negro tinta y hierro frío; en F0, gris pardo de ropa barata | `#121218` · `#6E7A86` · `#5A524C` | `sunny.md` |
+| Vaso de café de Sunny (solo C01) | Blanco roto y tapa marrón: el lujo que se ha dado | `#F2F0EA` · `#5A3A26` | `vaso-cafe.md` |
 | Policía (todos) | Azul noche y acero | `#1E2A3A` · `#4A5560` | `policia-viejo.md`, `oficial-vestibulo.md`, `policias-sala-blindada.md` |
-| El Hechizo (voz, runas, sueño) | Plata fría | `#CFDAE8` | SS-FX-03, SS-FX-10 a 13 |
+| El Hechizo (voz, runas, sueño) | Plata fría; núcleo casi blanco, halo gris azulado. Nunca cian de interfaz | `#CFDAE8` · `#F2F5FA` · `#8FA3BD` | SS-FX-03 (hoja en `efectos.md`), SS-FX-10 a 13 |
 | El Imperio (Héroe, veterano, soldados) | Verde oliva | `#423F35` (apagado) | `heroe.md`, `soldados-imperiales.md` |
 | Shifty | Pardo barro | `#6B5A45` | `shifty.md` |
 | Scholar | Gris pizarra azulado | `#5A6470` | `erudito.md` |
@@ -94,6 +97,9 @@
 | REF-75 | Fondo limpio del vestíbulo | `mundo-real-sunny.md` | Solo si el vestíbulo tiene plano |
 | REF-76 | Fondo C3 del sueño: huesos en el camino | `sueno-entrada.md` | Solo si el guion mete el sueño |
 | REF-77 | Fondo limpio del camino de tarde encapotada | `camino-empedrado.md` | Ya: sunny-rey-BL-P1 a BL-P6 |
+| REF-78 | Hoja de efecto: runas del Hechizo (SS-FX-03) | `efectos.md` (hoja de SS-FX-03) | Ya: C20 (`BL-P4`) y C21 (`BL-P12`). Carpeta de la imagen por decidir (productor) |
+| REF-79 | Fondo limpio del anochecer y fin del empedrado | `camino-empedrado.md` §5b | C29 (`BL-P18`); se genera después de aprobar REF-77 |
+| REF-80 | Hoja de objeto: vaso de café | `vaso-cafe.md` | Ya: C01 (`B0-P1`) |
 
 ## Material externo: atlas de poses de Luis (30 nov 2026)
 
@@ -107,5 +113,11 @@ Luis subió un atlas de 13 láminas (L01–L13). Revisión completa, lámina por
 4. **sonido-voz:** sonido de SS-FX-10 a 13; revisar si SS-SND-23 (alarma) sigue bajo D1 en el sótano, ahora sin luz roja; SS-SND-30 dice que la puerta «se cierra» y en la novela se abre.
 5. ~~**director de arte (siguiente tanda):** la noche del ataque es sin luna (Vol 01 pág. 25), pero `campamento-hoguera.md` usa contraluz de luna.~~ **Hecho (30 nov 2026):** `campamento-hoguera.md` y el bloque A pasan a noche sin luna; REF-12 v2 a «regenerar»; REF-65 y REF-66, pendientes de reescritura por artista-prompts.
 6. **investigador-obra:** el webcomic oficial sigue sin consultar como guía de diseño.
+7. **Las tres fichas que faltaban en la línea de tiempo (30 nov 2026, director-arte):** runas del Hechizo (REF-78), camino al anochecer (REF-79) y vaso de café (REF-80). Lo que queda:
+   - **artista-prompts:** los bloques de REF-78 (hoja de SS-FX-03 en `efectos.md`, §8), REF-79 (`camino-empedrado.md` §9, «Fondo limpio · C») y REF-80 (`vaso-cafe.md` §8).
+   - **storyboard:** en `linea-temporal.md`, poner REF-80 en el hueco 4 de C01, REF-78 en el hueco 4 de C20 y REF-79 en el hueco 2 de C29 (con REF-77 oscurecida como interina). Quitar las tres filas de «D) Huecos» y de «Fichas técnicas que faltan». En C29, las bayas van esparcidas en la nieve donde acaban las losas, no «al pie de la pared».
+   - **supervisor-calidad:** decidir el choque de lados entre `camino-empedrado.md` (cuesta arriba, pared a la derecha) y la planta y la cámara C3 de `campamento-hoguera.md` (pared a la izquierda), antes de generar REF-12 v3 y REF-79.
+   - **productor:** decidir la carpeta de las REF de efectos (se propone `biblioteca/referencias-efectos/`).
+   - **editor:** si el video enseña el texto del Aspecto, el rótulo en español va aparte, en plata `#CFDAE8` y sin marco (hoja de SS-FX-03, §3).
 
 Crédito: *Shadow Slave*, de Guiltythree. Citas de la traducción al español de LatamNovels, Vol 01 y Vol 02.

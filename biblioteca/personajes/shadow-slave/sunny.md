@@ -10,7 +10,7 @@ Al 30 nov 2026 (el detalle de versiones está en la sección 18).
 | Qué | Estado |
 |---|---|
 | Referencia v1 grupal (29 nov 2026) | **Superada.** Sirven la cara, el pelo y la complexión; el vestuario no. |
-| `SUNNY-F0` · mundo real | **Aprobada** (REF-42 v3). Manos vacías: la taza de café no está en la hoja (ver §5). |
+| `SUNNY-F0` · mundo real | **Aprobada** (REF-42 v3). Manos vacías: el vaso de café no está en la hoja; tiene ficha propia, [vaso-cafe](../../objetos/shadow-slave/vaso-cafe.md) (REF-80 por generar). |
 | `SUNNY-F1a` · encadenado, **antes** del latigazo | **Generar** (REF-72 propuesta). Prioridad alta: es la de los planos de la Llegada anteriores al látigo. Se saca de REF-03 cambiando solo la espalda: túnica entera, sin rasgón ni manchas. |
 | `SUNNY-F1b` · encadenado, **después** del latigazo (antes `SUNNY-F1`) | **Aprobada** (REF-03 v1): ya trae el rasgón diagonal de la espalda. |
 | `SUNNY-F2` · sin grilletes | **Aprobada** (REF-04 v3). |
@@ -57,7 +57,7 @@ Gancho del cap. 1 (Vol 01 págs. 6–9). Escenario: [mundo real](../../escenario
 | Pantalón | Ropa barata | Pantalón de tela negro, recto y ancho, que cae sobre las zapatillas; gastado y desteñido en las rodillas, con manchas; bolsillos traseros de parche | [◇, REF-42]; material: lona de algodón barata [◇ recomendado] |
 | Calzado | Zapatillas baratas | Zapatillas de lona gris de caña baja, puntera de goma blanca sucia, cordones claros; la suela despegada en la punta | [◇, REF-42] |
 | Calcetines | No se ven | Tapados por el pantalón | [◇] |
-| Taza de café | Café auténtico | Vaso de papel blanco con tapa de plástico marrón, **sin logotipo legible**; lo lleva con las dos manos para calentarse | Taza de café «vegetal» auténtico, casi todos sus ahorros [✓ Vol 01 pág. 6]; diseño [◇ recomendado]. **Solo en el parque**: la tira al contenedor antes de cruzar [✓ Vol 01 pág. 6]. No está en REF-42 (manos vacías): se añade en el plano |
+| Taza de café | Café auténtico | Vaso de papel blanco con tapa de plástico marrón, **sin logotipo legible**; lo lleva con las dos manos para calentarse | Taza de café «vegetal» auténtico, casi todos sus ahorros [✓ Vol 01 pág. 6]; diseño [◇ recomendado]. **Solo en el parque**: la tira al contenedor antes de cruzar [✓ Vol 01 pág. 6]. No está en REF-42 (manos vacías): se añade en el plano. **Ficha propia desde el 30 nov 2026:** [vaso-cafe](../../objetos/shadow-slave/vaso-cafe.md) (forma, color, «No hacer», REF-80); manda sobre esta fila |
 | En el vestíbulo | Manos vacías | Se rasca la nuca al hablar | [✓ Vol 01 pág. 6] |
 | En el sótano · esposas | Esposas de policía | Lo esposan al bajar: esposas negras de bisagra rígida, manos delante. Se las quitan al sujetarlo a la silla y quedan solo las correas [◇ recomendado: una sola atadura se lee mejor] | Lo esposan [✓ Vol 01 pág. 7]. Ver [policías de la sala blindada](policias-sala-blindada.md) |
 | En el sótano · correas | Atado a la silla | Correas negras con hebilla en muñecas, tobillos y pecho, sobre la misma ropa; no se puede mover | Atado [✓ Vol 01 págs. 7–8]; correas [◇, [mundo-real-sunny](../../escenarios/shadow-slave/mundo-real-sunny.md)] |
@@ -131,7 +131,7 @@ Dentro de la fase 4, la hipotermia y el desgaste **suben**: en el sendero (campa
 ## 7. Objetos y armas que lleva
 | Objeto | Cuándo | Ficha |
 |---|---|---|
-| Taza de café auténtico | Cap. 1, solo en el parque [✓ Vol 01 pág. 6] | En esta ficha (§5, `SUNNY-F0`) |
+| Taza de café auténtico | Cap. 1, solo en el parque [✓ Vol 01 pág. 6] | [vaso-cafe](../../objetos/shadow-slave/vaso-cafe.md) (antes, en esta ficha, §5) |
 | Esposas de policía | Cap. 1, al bajar al sótano [✓ Vol 01 pág. 7] | [policias-sala-blindada](policias-sala-blindada.md) |
 | Grilletes de hierro y cadena larga | Cap. 2–5 (se los quita en el cap. 5) | [grilletes-cadena](../../objetos/shadow-slave/grilletes-cadena.md) |
 | Llave de los grilletes | Cap. 5–6 (abre sus grilletes y los del cadáver) | [llave-grilletes](../../objetos/shadow-slave/llave-grilletes.md) |

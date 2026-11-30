@@ -15,7 +15,7 @@ Marcas: las mismas de [`biblioteca/personajes/README.md`](../personajes/README.m
 | [Mundo real: banco y comisaría](shadow-slave/mundo-real-sunny.md) | 1 | Parque · vestíbulo · sala blindada · se duerme | A y C aprobados (REF-43, REF-44 con nota); B: generar si hay plano (REF-75) |
 | [Sueño de entrada](shadow-slave/sueno-entrada.md) | 1–2 | Montaña bajo la luna · tiempo al revés · huesos · caravana fantasma · el tiempo se detiene | Reutiliza REF-46 y REF-45 v5; huesos: generar si el guion lo mete (REF-76) |
 | [Montaña negra](shadow-slave/montana-negra.md) | 2–14 | Silueta fija; sueño con luna, marcha de tarde, ataque sin luna, día, luna creciente | Noche (REF-46) y día (REF-47) aprobados |
-| [Camino empedrado](shadow-slave/camino-empedrado.md) | 2–3 | Sueño (noche, luna) · marcha (tarde encapotada) · anochecer | Noche aprobada (REF-45 v5, solo el sueño); tarde: generar (REF-77) |
+| [Camino empedrado](shadow-slave/camino-empedrado.md) | 2–3 | Sueño (noche, luna) · marcha (tarde encapotada) · anochecer y fin del empedrado (§5b) | Noche aprobada (REF-45 v5, solo el sueño); tarde: generar (REF-77); anochecer: generar después de REF-77 (REF-79) |
 | [Campamento de la hoguera](shadow-slave/campamento-hoguera.md) | 3–8, 10 | Noche tranquila · visión de huesos · ataque · carro · tras la masacre (hoguera aún encendida) · visto desde el refugio (incluye el tizón) | Generar (prioridad alta) |
 | [Refugio de roca](shadow-slave/refugio-roca.md) | 10 | La guardia: el Rey ciego visto desde arriba | Generar |
 | [Ladera del derrumbe](shadow-slave/ladera-derrumbe.md) | 9–11 | Escalada · caída de Shifty · vista desde el sendero | Generar |
